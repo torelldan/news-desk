@@ -35,26 +35,6 @@
         "meds"
       ],
       "confidence": "reported",
-      "id": "gold-3",
-      "kind": "trigger",
-      "lane": "desk",
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "Desk threshold",
-      "sourceCount": 1,
-      "title": "Gold 4.56% on the day (threshold +3%)",
-      "url": "https://finance.yahoo.com/quote/GC%3DF",
-      "why": "Daily move from the stored gold series."
-    },
-    {
-      "action": "Run the short checklist: fuel, water, cash, meds.",
-      "checklist": [
-        "fuel",
-        "water",
-        "cash",
-        "meds"
-      ],
-      "confidence": "reported",
       "id": "silver-5",
       "kind": "trigger",
       "lane": "desk",
@@ -62,7 +42,7 @@
       "soWhat": "no action needed",
       "source": "Desk threshold",
       "sourceCount": 1,
-      "title": "Silver 10.39% on the day (threshold +5%)",
+      "title": "Silver 7.79% on the day (threshold +5%)",
       "url": "https://finance.yahoo.com/quote/SI%3DF",
       "why": "Daily move from the stored silver series."
     }

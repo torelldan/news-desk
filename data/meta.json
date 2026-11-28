@@ -1,14 +1,40 @@
 {
   "baseline": false,
-  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Current war coverage is on the board: Iran accused of deadly drone attack in Kuwait that sparks EU call to step up pressure on Tehran - CBS News. Global: Solomon Islands signs treaty with Australia that checks China's influence in the South Pacific - AP News. Rising topic: iran war (4 outlets this window).",
-  "checkedAt": "2026-11-27T06:39:47-06:00",
-  "checkedLabel": "Nov 27, 2026 6:39 AM CT",
+  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Rising topic: iran war (4 outlets this window).",
+  "checkedAt": "2026-11-28T10:26:18-06:00",
+  "checkedLabel": "Nov 28, 2026 10:26 AM CT",
   "errors": [
-    "GDACS: curl: (28) Operation timed out after 40001 milliseconds with 0 bytes received\n"
+    "GDACS: curl: (28) Operation timed out after 40001 milliseconds with 0 bytes received\n",
+    "SubTel Forum: mismatched tag: line 93, column 2"
   ],
   "retainDays": 120,
   "spikes": {
-    "labs": [],
+    "labs": [
+      {
+        "field": "ai",
+        "links": [
+          {
+            "source": "Google AI blog",
+            "title": "How Gemini is changing the game for Golden State's organization and fans.",
+            "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+          },
+          {
+            "source": "Google AI blog",
+            "title": "Introducing Tool Retrieval in the Gemini API",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+          },
+          {
+            "source": "DeepMind",
+            "title": "Introducing Gemini 4 Neon",
+            "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+          }
+        ],
+        "outlets": 2,
+        "state": "EVENT",
+        "title": "How Gemini is changing the game for Golden State's organization and fans.",
+        "topic": "Gemini"
+      }
+    ],
     "markets": [
       {
         "links": [
@@ -62,7 +88,7 @@
             "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPenQ0cmc5bERueVZGTThZdDJfSXgtZDZUenlDQVd2aVBRVHVmS0w0M1FQSEt1WEJ5cVZpQjBCcHloQ3cycFhxRW1FOXVqdHJLVlZDWUY4cmVMbGNKc0oyOHJ3STU4RV9KQmQ5MVBmVTFnRVBUczNQbDVHeGY1MjdOcmxDNnFpX1dGODdYRmN2TUlDZFh0NTZCeXlzV2JIaWRkdHNaSUV4bVpyaE1qZENxeml3X09hOVo4V3k4OXNfZEcwMDhOLWkteGNpNjJkU2VUVFEyVkJIOE1mallmOGhobVRjLWFQZEtrX0VsbFVRcw?oc=5"
           }
         ],
-        "outlets": 6,
+        "outlets": 5,
         "region": "USA",
         "state": "RISING",
         "title": "Arkansas’ economy growing moderately thanks to data center construction, defense spending, Federal Reserve says - The Arkansas Democrat-Gazette",
@@ -91,7 +117,7 @@
             "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT1NwZUhEUk1EN0VUT1dwa2U0cXQwY3JTMm11NXRsVS1mNUFfZ0ZrYXZldVdZbmRoektXRGo4NWI5d3VwUFNsRHJ6XzVHZ1h3Yl93OFY2QlFDODJUdzZpRlBkNXVGYW9KOTY2SEQ4bG1QZWE1WklQZDNMM3pZd0ZQR1BkZHZua1IxOGx1bGU5Mk1qTUZBWE0xM0FpMFhVdUFmT0JVclFkenZqZ2hESHNoMEREZjlHRzNEZ2c1QlRSSGh1QWpWc1BjR3FZcXhqckpNZV9J?oc=5"
           }
         ],
-        "outlets": 10,
+        "outlets": 9,
         "region": "North America",
         "state": "RISING",
         "title": "Bank Of Canada Maintains 2% Inflation Target - TradingView",
@@ -124,30 +150,30 @@
       {
         "links": [
           {
+            "source": "Global Banking & Finance Review",
+            "title": "ECB May Raise Rates Further as Euro Zone Inflation Stays Above 3% - Global Banking & Finance Review",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rSUV6QWJWY09xV2dYdU9vN0pFaFhYU05SWTR6cHppNHd1M0hDMG05aEFQQ0JTN2RBVFZMeW1xcXdVVWVWak5pSjB3NUdsVUs3UjhQb1FjbW1rOWlPbHQxQWxfb3BIMWJlZ0Jhc2tDczQzYlZUaEk0aG5zWWlxcm8?oc=5"
+          },
+          {
             "source": "EU Today",
             "title": "Hernández de Cos to Lead European Central Bank as Inflation and Public Debt Test Eurozone Stability - EU Today",
             "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zZDJhT2hMMk9iR24xWEZjTHlfLWI4a1M3RFNreTRiZHdzMVdZOWxtRHYtbE9WOEJ5a2tMSTIwT1BDZzRLQjNXRWhkcXpfaE4zWlAzYXBBTkxVZ0JKdnRaaQ?oc=5"
           },
           {
-            "source": "Morningstar",
-            "title": "What to Expect From November’s Eurozone Inflation Data - Morningstar",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1BKcTVlWjY3TllxTDNGS19nVmRwclZ3NlU4dWtMZUlNQl90VXBXZEUyVVBSdWpWekI1a1RLdWhaMDNaeEVjeVlJNFNYM2I3ZTlMcDdIVzdZUTNHSVM2UUdfdjRIWGhkbXQwZTZ5aDZGbmtsMTZvZHlXcnV1bVlJYWpZaEtIRld4QVpISzZoQVoyM2tk?oc=5"
-          },
-          {
             "source": "Le Monde.fr",
-            "title": "ECB: The new trio tasked with protecting Europe from inflation - Le Monde.fr",
+            "title": "At the helm of the ECB, the new trio tasked with protecting Europe from inflation - Le Monde.fr",
             "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlJDV2x2YzBidGM4Y2ZYWGxrbUNsT2ViNTNxZFN6MEg4TXdMcHMzakhFNnVWYnl0cFB5dWtqQ1FGd09VeXF3bE5idlpRekR1bFBrMkMwLVhoTFowRGtjWm9feGt2TFlFWl9Za2JfYXAtYWFBYnNLSVh1aW9XaVFuTjJrNFNkQ2R2RjdXTnR0cnU0UTZnVm8zakxTUmhHRDNqNmlXWllUSmlLY1Z3aEc0NGFuLWZSUWZnaWVrMFNQMUt5MVZIaWxaOXhR?oc=5"
           },
           {
-            "source": "www.tmgm.com",
-            "title": "Euro stages recovery from 19-month low ahead of ECB minutes and US inflation - www.tmgm.com",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcjRtbjh1OE9uVkpHWG9QYWF6NkZqSjUxd1lhaVNBLU9DMHo5VGJPVVZfWEM0cU1KSmRXNlNPRWFJNW5SM2ZCYmhxUGJUWW5pNEl2NDNwMUh2UUViYnBGTmtHdDQtb3N0OTF1U1R4ODNRdG9VTUVRUnI2MTZ3dVl5RVpHcVp3dFlxNFNoMWViVEdhRXRDN1R1U0JKOXNIT2daQnJQd2JVNGtZWXoteTV4eE1teWNMdUpMZnpVMGdlVmFBN0UtSjRIblNnLWRrOG01TmhnVg?oc=5"
+            "source": "Morningstar",
+            "title": "What to Expect From November’s Eurozone Inflation Data - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1BKcTVlWjY3TllxTDNGS19nVmRwclZ3NlU4dWtMZUlNQl90VXBXZEUyVVBSdWpWekI1a1RLdWhaMDNaeEVjeVlJNFNYM2I3ZTlMcDdIVzdZUTNHSVM2UUdfdjRIWGhkbXQwZTZ5aDZGbmtsMTZvZHlXcnV1bVlJYWpZaEtIRld4QVpISzZoQVoyM2tk?oc=5"
           }
         ],
         "outlets": 7,
         "region": "Europe",
         "state": "RISING",
-        "title": "Hernández de Cos to Lead European Central Bank as Inflation and Public Debt Test Eurozone Stability - EU Today",
+        "title": "ECB May Raise Rates Further as Euro Zone Inflation Stays Above 3% - Global Banking & Finance Review",
         "topic": "inflation"
       },
       {
@@ -177,6 +203,35 @@
       {
         "links": [
           {
+            "source": "BigGo Finance",
+            "title": "Nikkei Battles Toward 60,000 Mark; Next Week Brings Triple Test of BOJ's Ueda Presser, Nvidia CEO Testimony, U.S. Jobs Report - BigGo Finance",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sLWZWVENpN2pyd3h0TURSZkJ0X0hNX25BNzExU2dmN3BDYkhTYWo3Y3dtWlVDUUkzLXJJb2RCV2pPZzZ2RTVxbGZWVEVUVlItX2FhS0ZsY1k4TWtsdlM0Z0FkN3l2THlWeXBZUzNpZGVwSFBwZEE?oc=5"
+          },
+          {
+            "source": "Briefs Finance",
+            "title": "JGBs Rally as Nikkei Soars After Nvidia Leadership Return - Briefs Finance",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkdsMEM2Z2E2SkgxWkx4dS1fbXBNQ2FxUEZuRi1tcEM3d0tqNmRWbS1LZjh5QjlHWXo3dVNnR3RaRExVYUJubXBKUlY4NDVOREdCbXdVZk5VTXJreGRpcG52YmRLNVRwX3ZrWlo1RnlyTjkyR3czVk0wOTlyS3ZXMTFsSHItdjlqZjdCTkxpQQ?oc=5"
+          },
+          {
+            "source": "www.tmgm.com",
+            "title": "KOSPI leads gains as Asian stocks diverge following Nvidia earnings - www.tmgm.com",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX2l0cTQ2QUhnVDNzMkJQRjFhbnQ3ZlJVTG82amd1RC16QmFzNnVob1VQQTUySWpPYllQZk12SUJoY2Z3cm9DZFFOUmxTTEZYei1jVFlLanpxXzZSVFotVEFXQlhWbWxpSVN2b3RhaGJiVjQ0dHpiaU52M3RaM2JVY3IzNEQtTzNrTUFNZ3NKeEpZZmxhYURZR2U0d2h5QW5UdVhhYkFKY2t0Vk1VRFc5M3VnbEpjakJrMVNmUEx0N3IwdnRQNnFjVzh0OA?oc=5"
+          },
+          {
+            "source": "FXStreet",
+            "title": "Asian stocks trade mixed after Nvidia earnings, KOSPI leads gains - FXStreet",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMWZhN0FfLWRQRkZyOFBVd09SVUNOMnFKWkQtVzB6S2dWRDdiQWtfMGlwNGJPaHlRWWNudUVyZU9kdGxGemRmVG93N1FlSm0zY3ZaT29wNVNPd1M0Uk1fVlRvamhNTm5NdXdOMFEyMGtjS25yWUNYVGpVeTM2SzRVM1J6bmRabzMyNm1QYlFOVDNLbUE0VWhRRV9PX0FhOVVOVVRsMGVwV2QyRXc?oc=5"
+          }
+        ],
+        "outlets": 4,
+        "region": "Japan",
+        "state": "RISING",
+        "title": "Nikkei Battles Toward 60,000 Mark; Next Week Brings Triple Test of BOJ's Ueda Presser, Nvidia CEO Testimony, U.S. Jobs Report - BigGo Finance",
+        "topic": "Nvidia"
+      },
+      {
+        "links": [
+          {
             "source": "Nikkei Asia",
             "title": "Core inflation in Tokyo hits 16-month high, bolsters case for rate hike - Nikkei Asia",
             "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjdFdmk5ejkxcUtaY0FXczVsOVpuQWtEY3VyUWE3SkZJbjBCdW43YWtKcHNtY0FEZ3VlN0VRUTh5LWZYdEtXU21OSHdLVzZIRS1OamU3c3BOX3hCUmpDWV9tc1JvTnpITGxHVGtVMC11dEVZZFBuaUx1S1B4UjktX0VEalJzRE1zTXE5SE91NUhmSlpzcFZHRnpnbUVWOHhid00zMw?oc=5"
@@ -197,35 +252,11 @@
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDE0eEJrVjR4SWxiNnNmdmUzdDA0dEUxeVhzbDhSTUhvWU9ZeUJ4aldmYVlxeDlTTHU4LWFxc2s0and6dWRUcHEtNzJub2NnSkxkUDQyQW9Gc0RFaVlNdmNYaHpyekdtZldySndxc3BGX3ZBMHNtSjQ1cElidnJrdzd5WE51Z0Y0QzliaTBKVHYxQQ?oc=5"
           }
         ],
-        "outlets": 5,
+        "outlets": 4,
         "region": "Japan",
         "state": "RISING",
         "title": "Core inflation in Tokyo hits 16-month high, bolsters case for rate hike - Nikkei Asia",
         "topic": "inflation"
-      },
-      {
-        "links": [
-          {
-            "source": "Briefs Finance",
-            "title": "JGBs Rally as Nikkei Soars After Nvidia Leadership Return - Briefs Finance",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkdsMEM2Z2E2SkgxWkx4dS1fbXBNQ2FxUEZuRi1tcEM3d0tqNmRWbS1LZjh5QjlHWXo3dVNnR3RaRExVYUJubXBKUlY4NDVOREdCbXdVZk5VTXJreGRpcG52YmRLNVRwX3ZrWlo1RnlyTjkyR3czVk0wOTlyS3ZXMTFsSHItdjlqZjdCTkxpQQ?oc=5"
-          },
-          {
-            "source": "www.tmgm.com",
-            "title": "KOSPI leads gains as Asian stocks diverge following Nvidia earnings - www.tmgm.com",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX2l0cTQ2QUhnVDNzMkJQRjFhbnQ3ZlJVTG82amd1RC16QmFzNnVob1VQQTUySWpPYllQZk12SUJoY2Z3cm9DZFFOUmxTTEZYei1jVFlLanpxXzZSVFotVEFXQlhWbWxpSVN2b3RhaGJiVjQ0dHpiaU52M3RaM2JVY3IzNEQtTzNrTUFNZ3NKeEpZZmxhYURZR2U0d2h5QW5UdVhhYkFKY2t0Vk1VRFc5M3VnbEpjakJrMVNmUEx0N3IwdnRQNnFjVzh0OA?oc=5"
-          },
-          {
-            "source": "FXStreet",
-            "title": "Asian stocks trade mixed after Nvidia earnings, KOSPI leads gains - FXStreet",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMWZhN0FfLWRQRkZyOFBVd09SVUNOMnFKWkQtVzB6S2dWRDdiQWtfMGlwNGJPaHlRWWNudUVyZU9kdGxGemRmVG93N1FlSm0zY3ZaT29wNVNPd1M0Uk1fVlRvamhNTm5NdXdOMFEyMGtjS25yWUNYVGpVeTM2SzRVM1J6bmRabzMyNm1QYlFOVDNLbUE0VWhRRV9PX0FhOVVOVVRsMGVwV2QyRXc?oc=5"
-          }
-        ],
-        "outlets": 3,
-        "region": "Japan",
-        "state": "RISING",
-        "title": "JGBs Rally as Nikkei Soars After Nvidia Leadership Return - Briefs Finance",
-        "topic": "Nvidia"
       },
       {
         "links": [
@@ -332,7 +363,7 @@
       }
     ]
   },
-  "today": "2026-11-27",
+  "today": "2026-11-28",
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
