@@ -6,25 +6,25 @@
   ],
   "items": [
     {
-      "action": "no action needed",
+      "action": "Read the source. No kit change unless you are in the named area.",
       "confidence": "reported",
       "date": "2026-11-28",
-      "id": "local-nws-none",
+      "id": "local-nws:1dbbe9a52c421777",
       "kind": "nws",
-      "label": "Nov 28, 2026 10:26 AM CT",
+      "label": "Nov 28, 2026 10:21 PM CT",
       "lane": "local",
-      "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-11-28T10:26:18-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
+      "note": "* WHAT...South winds 15 to 20 mph with gusts up to 40 mph expected.\n\n* WHERE...A portion of Middle Tennessee.\n\n* WHEN...From 9 AM to 6 PM CST Sunday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+      "published": "2026-11-28T22:21:49-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
       "source": "NWS",
       "sourceCount": 1,
       "tags": [
         "tennessee",
         "williamson"
       ],
-      "title": "No active NWS alert for Thompson's Station (37179)",
-      "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
+      "title": "Wind Advisory issued November 28 at 6:36PM CST until November 29 at 6:00PM CST by NWS Nashville TN",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.90face16edd57b04a0a68c515772214eea98d473.001.1"
     },
     {
       "action": "no action needed",
@@ -35,7 +35,7 @@
       "label": "2026-11-24",
       "lane": "local",
       "note": "Bridge Repair",
-      "published": "2026-11-28T10:26:18-06:00",
+      "published": "2026-11-28T22:21:49-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "TDOT SmartWay",

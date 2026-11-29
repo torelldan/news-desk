@@ -5,7 +5,7 @@
       "assetId": "dxy",
       "category": "attack",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -47,12 +47,26 @@
       "assetId": "dxy",
       "category": "disaster",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored DXY days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "DXY",
+      "assetId": "dxy",
+      "category": "earthquake",
+      "days": 30,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored DXY days beside earthquake events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -103,7 +117,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -131,7 +145,7 @@
       "assetId": "dxy",
       "category": "war",
       "days": 30,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -145,7 +159,7 @@
       "assetId": "dxy",
       "category": "attack",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -187,12 +201,26 @@
       "assetId": "dxy",
       "category": "disaster",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored DXY days beside disaster events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "DXY",
+      "assetId": "dxy",
+      "category": "earthquake",
+      "days": 90,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored DXY days beside earthquake events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -243,7 +271,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -271,7 +299,7 @@
       "assetId": "dxy",
       "category": "war",
       "days": 90,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -285,7 +313,7 @@
       "assetId": "gold",
       "category": "attack",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -327,12 +355,26 @@
       "assetId": "gold",
       "category": "disaster",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored Gold days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "Gold",
+      "assetId": "gold",
+      "category": "earthquake",
+      "days": 30,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Gold days beside earthquake events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -383,7 +425,7 @@
       "assetId": "gold",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -411,7 +453,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 30,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -425,7 +467,7 @@
       "assetId": "gold",
       "category": "attack",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -467,12 +509,26 @@
       "assetId": "gold",
       "category": "disaster",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored Gold days beside disaster events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "Gold",
+      "assetId": "gold",
+      "category": "earthquake",
+      "days": 90,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Gold days beside earthquake events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -523,7 +579,7 @@
       "assetId": "gold",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -551,7 +607,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 90,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -565,7 +621,7 @@
       "assetId": "silver",
       "category": "attack",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -607,12 +663,26 @@
       "assetId": "silver",
       "category": "disaster",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored Silver days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "Silver",
+      "assetId": "silver",
+      "category": "earthquake",
+      "days": 30,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Silver days beside earthquake events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -663,7 +733,7 @@
       "assetId": "silver",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -691,7 +761,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 30,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -705,7 +775,7 @@
       "assetId": "silver",
       "category": "attack",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -747,12 +817,26 @@
       "assetId": "silver",
       "category": "disaster",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored Silver days beside disaster events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "Silver",
+      "assetId": "silver",
+      "category": "earthquake",
+      "days": 90,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Silver days beside earthquake events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -803,7 +887,7 @@
       "assetId": "silver",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -831,7 +915,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 90,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -887,12 +971,26 @@
       "assetId": "btc",
       "category": "disaster",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored BTC days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "BTC",
+      "assetId": "btc",
+      "category": "earthquake",
+      "days": 30,
+      "eventDays": 2,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored BTC days beside earthquake events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -943,7 +1041,7 @@
       "assetId": "btc",
       "category": "israel",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -971,7 +1069,7 @@
       "assetId": "btc",
       "category": "war",
       "days": 30,
-      "eventDays": 5,
+      "eventDays": 6,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1027,12 +1125,26 @@
       "assetId": "btc",
       "category": "disaster",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored BTC days beside disaster events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "BTC",
+      "assetId": "btc",
+      "category": "earthquake",
+      "days": 90,
+      "eventDays": 2,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored BTC days beside earthquake events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1083,7 +1195,7 @@
       "assetId": "btc",
       "category": "israel",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1111,7 +1223,7 @@
       "assetId": "btc",
       "category": "war",
       "days": 90,
-      "eventDays": 5,
+      "eventDays": 6,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1167,12 +1279,26 @@
       "assetId": "eth",
       "category": "disaster",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored ETH days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "ETH",
+      "assetId": "eth",
+      "category": "earthquake",
+      "days": 30,
+      "eventDays": 2,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored ETH days beside earthquake events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -1223,7 +1349,7 @@
       "assetId": "eth",
       "category": "israel",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1251,7 +1377,7 @@
       "assetId": "eth",
       "category": "war",
       "days": 30,
-      "eventDays": 5,
+      "eventDays": 6,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1264,13 +1390,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "attack",
-      "days": 90,
+      "days": 89,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside attack events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside attack events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1278,13 +1404,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "climate",
-      "days": 90,
+      "days": 89,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside climate events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside climate events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1292,13 +1418,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "cyber",
-      "days": 90,
+      "days": 89,
       "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside cyber events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside cyber events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1306,13 +1432,27 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "disaster",
-      "days": 90,
+      "days": 89,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored ETH days beside disaster events in this 89-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "ETH",
+      "assetId": "eth",
+      "category": "earthquake",
+      "days": 89,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside disaster events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside earthquake events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1320,13 +1460,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "economic",
-      "days": 90,
+      "days": 89,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside economic events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside economic events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1334,13 +1474,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "existential",
-      "days": 90,
+      "days": 89,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside existential events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside existential events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1348,13 +1488,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "g7",
-      "days": 90,
+      "days": 89,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside g7 events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside g7 events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1362,13 +1502,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "israel",
-      "days": 90,
-      "eventDays": 2,
+      "days": 89,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside israel events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside israel events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1376,13 +1516,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "outbreak",
-      "days": 90,
+      "days": 89,
       "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside outbreak events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside outbreak events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1390,13 +1530,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "war",
-      "days": 90,
-      "eventDays": 5,
+      "days": 89,
+      "eventDays": 6,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside war events in this 90-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside war events in this 89-day window to separate a link from coincidence."
       },
       "window": 90
     }
@@ -2640,10 +2780,77 @@
   "explainer": [
     "Gold/silver ratio 84.3 (1-month change 11.24%) and copper -16.93%. Association, not proof: industrial worry is hitting silver harder."
   ],
-  "infra": [],
-  "infraGaps": [
-    "SubTel Forum: mismatched tag: line 93, column 2"
+  "infra": [
+    {
+      "asset": "cable",
+      "cause": "unconfirmed",
+      "date": "2026-11-28",
+      "guest": "",
+      "id": "infra:3d2d8edb650ceacd",
+      "kind": "infra",
+      "label": "Nov 28, 2026 6:42 AM CT",
+      "lane": "threat",
+      "links": [
+        {
+          "source": "BurgasMedia",
+          "title": "Rough seas on southern Black Sea coast, disruption in Burgas after cable cut - BurgasMedia",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTdZai14YnJPNnExd2Zpd0VVZWt5blFKTWFUbW5majh0bkF2eTYxX3NLb2RDUzVkV1E4ZTFHRkN4VDBiSE1kSy1SZlZKekJianhkOEVrUjBmY2wtS3lSVUllNlRYRndxS0o3VkJwemtqZk1zRlhUWDVpTm4yS0dpdVdySDVta3o1NENnaElpWVJHc3ZBZnpYVlZ0dEZTa1M4d212WUxFXzlhODRxc09qOURKLXRsa2s?oc=5"
+        }
+      ],
+      "market": "Brent 3.76% over 5 days · TTF -1.49% over 5 days",
+      "note": "Brent 3.76% over 5 days · TTF -1.49% over 5 days",
+      "open": true,
+      "published": "2026-11-28T06:42:28-06:00",
+      "region": "Black Sea",
+      "severity": "ALERT",
+      "source": "BurgasMedia",
+      "sourceCount": 1,
+      "sourceId": "infra",
+      "tags": [
+        "infra",
+        "alert"
+      ],
+      "timeKnown": true,
+      "title": "Rough seas on southern Black Sea coast, disruption in Burgas after cable cut - BurgasMedia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTdZai14YnJPNnExd2Zpd0VVZWt5blFKTWFUbW5majh0bkF2eTYxX3NLb2RDUzVkV1E4ZTFHRkN4VDBiSE1kSy1SZlZKekJianhkOEVrUjBmY2wtS3lSVUllNlRYRndxS0o3VkJwemtqZk1zRlhUWDVpTm4yS0dpdVdySDVta3o1NENnaElpWVJHc3ZBZnpYVlZ0dEZTa1M4d212WUxFXzlhODRxc09qOURKLXRsa2s?oc=5",
+      "weekday": "Sat"
+    },
+    {
+      "asset": "cable",
+      "cause": "unconfirmed",
+      "date": "2026-11-27",
+      "guest": "",
+      "id": "infra:5446e49e5d1e6fe5",
+      "kind": "infra",
+      "label": "Nov 27, 2026 3:15 PM CT",
+      "lane": "threat",
+      "links": [
+        {
+          "source": "SubTel Forum",
+          "title": "Atlantic Guardian Returns to ACMA Service",
+          "url": "https://subtelforum.com/atlantic-guardian-returns-to-acma-service/"
+        }
+      ],
+      "market": "Brent 3.76% over 5 days · TTF -1.49% over 5 days",
+      "note": "Brent 3.76% over 5 days · TTF -1.49% over 5 days",
+      "open": true,
+      "published": "2026-11-27T15:15:00-06:00",
+      "region": "",
+      "severity": "STANDBY",
+      "source": "SubTel Forum",
+      "sourceCount": 1,
+      "sourceId": "infra",
+      "tags": [
+        "infra",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Atlantic Guardian Returns to ACMA Service",
+      "url": "https://subtelforum.com/atlantic-guardian-returns-to-acma-service/",
+      "weekday": "Fri"
+    }
   ],
+  "infraGaps": [],
   "note": "-1d is the move into the day before the event. +1d and +3d are moves from that same close to the stored close on or after those days. Correlation is Pearson between a category event-day (1/0) and that asset's daily percent change. Fewer than 5 paired days, or fewer than 3 event days, is n/a.",
   "vixZone": "15 to 25"
 }
