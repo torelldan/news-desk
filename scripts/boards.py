@@ -176,16 +176,54 @@ def is_us_place(place: str) -> bool:
     return bool(_US_PLACE.search(place or ""))
 
 
+_LOCAL_QUAKE = re.compile(
+    r"\b(nashville|franklin|brentwood|nolensville|murfreesboro|smyrna|columbia|"
+    r"hendersonville|gallatin|lebanon|dickson|spring hill|"
+    r"williamson|davidson|rutherford|maury|sumner|cheatham|"
+    r"new madrid|tiptonville|blytheville|caruthersville|sikeston|paducah|"
+    r"dyer county|lake county|obion)\b",
+    re.I,
+)
+_COAST_WARNING = re.compile(r"tsunami warning", re.I)
+_COAST_THAT_MATTERS = re.compile(
+    r"\b(gulf|atlantic|florida|georgia|carolina|virginia|maryland|"
+    r"texas|louisiana|alabama|mississippi|east coast|gulf coast|hawaii)\b",
+    re.I,
+)
+
+
+def local_quake(place: str = "", note: str = "", lat=None, lon=None) -> bool:
+    """A shock near Middle Tennessee or the New Madrid zone, or a tsunami warning for a coast that matters.
+
+    Alaska, California, and East Tennessee are not local to Thompson's Station.
+    """
+    if _LOCAL_QUAKE.search(place or ""):
+        return True
+    try:
+        lat_n = float(lat)
+        lon_n = float(lon)
+    except (TypeError, ValueError):
+        lat_n = lon_n = None
+    if lat_n is not None:
+        if 35.2 <= lat_n <= 36.6 and -88.3 <= lon_n <= -85.4:
+            return True
+        if 35.4 <= lat_n <= 37.4 and -90.6 <= lon_n <= -88.2:
+            return True
+    blob = f"{place or ''} {note or ''}"
+    return bool(_COAST_WARNING.search(blob) and _COAST_THAT_MATTERS.search(blob))
+
+
 def quake_severity(mag, place: str = "", tsunami: bool = False) -> str:
     """A distant quake with no warning, deaths, or major damage stays standby.
 
     ``tsunami`` here means a tsunami warning, not the USGS 'flag' bit on a routine ocean shock.
+    Only Middle Tennessee and the New Madrid zone use the local scale. Alaska does not.
     """
     try:
         mag = float(mag)
     except (TypeError, ValueError):
         return "STANDBY"
-    home = is_us_place(place)
+    home = local_quake(place)
     if home:
         if mag >= 7:
             return "CRITICAL"
@@ -276,7 +314,7 @@ def shape_board(rows: list[dict], today: str) -> list[dict]:
             sev = quake_severity(mag, place, warning)
             fresh = dict(row)
             fresh["severity"] = sev
-            fresh["usImpact"] = is_us_place(place)
+            fresh["usImpact"] = local_quake(place, row.get("note") or "", row.get("lat"), row.get("lon"))
             fresh["tags"] = ["quake", sev.lower()]
             located.append(fresh)
             if keep_quake(mag if mag is not None else 0, place):
@@ -375,8 +413,8 @@ def _yahoo(symbol: str, range_: str = "1mo", tz_name: str = "America/New_York") 
         price = usable[-1]
     else:
         change, pct = index_change(price, previous)
-    as_of = ""
-    if meta.get("regularMarketTime"):
+    as_of = points[-1]["date"] if points else ""
+    if not as_of and meta.get("regularMarketTime"):
         as_of = exchange_day(meta["regularMarketTime"], tz_name)
     if price is None and not points:
         return None
@@ -527,8 +565,8 @@ def _moex_quote() -> dict | None:
         print(f"  moex: {err}")
         return None
     quote = moex_level(payload)
-    if quote:
-        quote["asOf"] = datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/Moscow")).strftime("%Y-%m-%d")
+    if quote and not quote.get("asOf"):
+        quote["note"] = "MOEX did not publish a trade date with this level."
     return quote
 
 
@@ -704,6 +742,8 @@ def demote_stale_alerts(rows: list[dict], now: datetime) -> list[dict]:
     for row in rows:
         severity = (row.get("severity") or "").upper()
         gdacs = (row.get("kind") or "") == "gdacs" and severity in {"ACTION", "CRITICAL"}
+        if row.get("kind") in {"who", "cdc"}:
+            continue
         if severity != "ALERT" and not gdacs:
             continue
         published = d.parse_pubdate(row.get("published") or row.get("date") or "")
@@ -1208,15 +1248,24 @@ def fetch_storm_watch(now: datetime) -> dict:
     items.extend(outlooks)
     return {
         "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)",
-        "note": storm_watch_note(items),
+        "note": storm_watch_note(items, now.strftime("%Y-%m-%d")),
         "items": items,
         "gaps": gaps,
     }
 
 
-def storm_watch_note(items) -> str:
-    """The 'quiet list' sentence only when NHC actually reported no active systems."""
-    note = "Atlantic hurricane season runs through Nov 30."
+def storm_watch_note(items, today: str = "") -> str:
+    """The 'quiet list' sentence only when NHC actually reported no active systems.
+
+    The Atlantic season runs June 1 through Nov 30. After that date the note says the season is over.
+    """
+    day = (today or "")[:10]
+    try:
+        month, dom = int(day[5:7]), int(day[8:10])
+    except (TypeError, ValueError):
+        month, dom = 11, 30
+    in_season = (month, dom) >= (6, 1) and (month, dom) <= (11, 30)
+    note = "Atlantic hurricane season runs through Nov 30." if in_season else "Atlantic hurricane season is over until June 1."
     tropical = [item for item in items or [] if item.get("kind") == "tropical"]
     active = [item for item in tropical if not re.search(r"no active tropical", item.get("title") or "", re.I)]
     if tropical and not active:
@@ -1992,7 +2041,7 @@ def classify_desk(title: str, note: str, hinted: str) -> str:
         ("war-ukraine", r"\b(ukraine|kyiv|kharkiv|odesa|oleshky|donbas)\b"),
         ("israel", r"\b(israel|israeli|eisenkot|netanyahu|knesset|gaza)\b"),
         ("climate", r"\bcop\s*31\b|\bantalya\b"),
-        ("attack", r"\bkrak[oó]w\b"),
+        ("attack", r"\bkrak[oó]w\b.{0,40}\b(attack|stabbing|explosion|gunman|shot)\b|\b(attack|stabbing|explosion|gunman|shot)\b.{0,40}\bkrak[oó]w\b"),
         ("diplomacy", r"\bg7\b"),
         ("usgov", r"\b(white house|congress|pentagon|hegseth|massie|impeach|supreme court|midterms?|senate|rubio)\b"),
     )
@@ -2001,11 +2050,36 @@ def classify_desk(title: str, note: str, hinted: str) -> str:
         return hinted
     if matched:
         return matched[0]
-    if hinted in {"war-iran", "war-ukraine", "conflict", "windstorm"}:
+    if hinted in {"war-iran", "war-ukraine", "conflict", "windstorm", "attack", "diplomacy", "usgov", "israel", "climate"}:
         return "news"
-    if hinted in {"usgov", "israel", "climate", "diplomacy", "attack", "news"}:
-        return hinted
+    if hinted == "news":
+        return "news"
     return "news"
+
+
+_FILLER = re.compile(
+    r"\b(recruiting|recruits|call for applications|delegates for the)\b|"
+    r"\btravel to\b|"
+    r"\breturns to\b.{0,40}\bservice\b|"
+    r"\b(ceremony|ceremonial|ribbon-?cutting)\b",
+    re.I,
+)
+
+
+def desk_filler(title: str, note: str = "") -> bool:
+    """Recruiting, a travel schedule, or a ceremonial return is not a board item."""
+    return _FILLER.search(f"{title or ''} {note or ''}") is not None
+
+
+def align_severity_tag(row: dict) -> dict:
+    """The severity word on the tags matches the severity field."""
+    sev = (row.get("severity") or "standby").lower()
+    if sev not in {"standby", "alert", "action", "critical"}:
+        return row
+    tags = [tag for tag in (row.get("tags") or []) if tag not in {"standby", "alert", "action", "critical"}]
+    tags.append(sev)
+    row["tags"] = tags
+    return row
 
 
 def fold_desk_rows(rows: list[dict], cap: int = DESK_CAP) -> list[dict]:
@@ -2142,6 +2216,8 @@ def _try_desks(now):
             row = dict(row)
             title = row.get("title") or ""
             note = row.get("note") or ""
+            if desk_filler(title, note):
+                continue
             if global_event_type(title, note):
                 assigned = "global"
                 severity = global_severity(title, note, 1)

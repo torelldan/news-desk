@@ -223,11 +223,14 @@ def test_board_helpers():
     assert boards.index_change(100, 80) == (20.0, 25.0)
     assert boards.index_change(None, 10) == (None, None)
     assert boards.quake_severity(7.1) == "STANDBY"
-    assert boards.quake_severity(7.1, "12 km NE of Knoxville, Tennessee") == "CRITICAL"
+    assert boards.quake_severity(7.1, "12 km NE of Knoxville, Tennessee") == "STANDBY"
     assert boards.quake_severity(6.2) == "STANDBY"
     assert boards.quake_severity(6.5, "Vanuatu region") == "STANDBY"
-    assert boards.quake_severity(6.2, "Ridgecrest, California") == "ACTION"
+    assert boards.quake_severity(6.2, "Ridgecrest, California") == "STANDBY"
     assert boards.quake_severity(5.6, "Nashville, Tennessee") == "ALERT"
+    assert boards.quake_severity(6.4, "8 km N of New Madrid, Missouri") == "ACTION"
+    assert boards.local_quake("295 km ESE of Attu Station, Alaska") is False
+    assert boards.local_quake("Nashville, Tennessee") is True
     assert boards.quake_severity(4.6) == "STANDBY"
     assert boards.keep_quake(5.0, "Hasaki, Japan", False, "", 0) is False
     assert boards.keep_quake(5.7, "Hasaki, Japan", False, "", 0) is True
@@ -345,6 +348,26 @@ def test_trend_filter_and_confidence():
     assert citizen.trend_is_offline({"mode": "trends", "status": "ok", "note": "X trends by WOEID (US 23424977). The endpoint answered and none of the names matched."}) is False
     assert citizen.trend_is_offline({"mode": "offline"}) is True
     assert citizen.trend_is_offline({"mode": "trends", "note": "endpoint answered"}) is False
+    import boards
+    ukraine = citizen.filter_trends([{"trend_name": "russian ukraine war", "tweet_count": 10}], "US", [])
+    assert ukraine and ukraine[0]["matched"] == "matches: Ukraine"
+    assert "war" not in ukraine[0]["matched"].split(":")[-1].lower().split()
+    assert boards.classify_desk("Spain's far right eyeing role in power for first time in 51 years - BBC", "", "attack") == "news"
+    assert boards.classify_desk("Élie Youan after #WISMOT: The fans are our twelfth player - Wisła Kraków", "", "attack") == "news"
+    assert boards.desk_filler("G7 Engagement Group: The Young Ambassadors Society is recruiting the Italian Delegates for the Y7")
+    assert boards.desk_filler("Secretary Rubio’s Travel to Belgium")
+    assert boards.desk_filler("Atlantic Guardian Returns to ACMA Service")
+    assert "over until June 1" in boards.storm_watch_note([], "2026-12-01")
+    assert "runs through Nov 30" in boards.storm_watch_note([], "2026-11-30")
+    linked = citizen.assign_trend_sections({
+        "x_us": [{"name": "russian ukraine war", "place": "US", "volume": 10, "headlines": []}],
+        "x_world": [{"name": "pizza", "place": "worldwide", "volume": 3, "headlines": []}],
+        "google_all": [{"name": "war", "place": "US", "volume": "100+", "headlines": []}],
+    }, [{"section": "05 World threat board", "sub": "war-ukraine", "text": "Ukraine missile strikes on Kyiv"}])
+    assert linked["x_us"][0]["hits"][0]["sub"] == "war-ukraine"
+    assert linked["x_world"][0]["hits"] == []
+    assert linked["google_all"][0]["hits"] == []
+    assert "russian ukraine war" in [row["name"] for row in linked["bySection"]["05 World threat board"]["war-ukraine"]]
     assert citizen.topic_of("Iran war") == "iran-war"
     assert citizen.topic_of("Eisenkot asked to form Israel's government") == "israel"
     assert citizen.topic_of("COP31 opens in Antalya") == "climate"
@@ -1034,7 +1057,7 @@ def test_hazard_source_parsers():
     assert cable["severity"] == "ACTION" and cable["sourceCount"] == 2 and cable["open"] is True
     assert boards.promote_alert_strikes([], {"items": [{"title": "Damage from missile attack reported in Riyadh", "url": "https://example.com/r", "source": "AP", "severity": "ALERT", "published": "2026-11-19T08:00:00-06:00", "country": "Saudi Arabia"}]})[0]["severity"] == "ALERT"
     assert boards.news_event_severity("Ukraine: Civilian casualties in 2026 already far exceed previous years’ tolls - UN News") == "ALERT"
-    assert boards.quake_severity(6.2, "Ridgecrest, California") == "ACTION"
+    assert boards.quake_severity(6.2, "Ridgecrest, California") == "STANDBY"
     assert boards.global_event_type("G7 Foreign Ministers' meeting: Press remarks by Kaja Kallas upon arrival") == ""
     assert boards.global_event_type("Takeaways from the Trump-Xi-Putin summit and GTA VI launches: Morning Rundown") == ""
     assert "US" in boards.major_powers("First three-way summit between China, Russia and the US")

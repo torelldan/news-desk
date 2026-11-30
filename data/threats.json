@@ -18,19 +18,19 @@
       "note": "USGS earthquake. A tsunami flag is set; that is not a warning of U.S. impact.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
       "published": "2026-11-29T21:07:41-06:00",
-      "severity": "CRITICAL",
+      "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "USGS",
       "sourceCount": 1,
       "sourceId": "quake",
       "tags": [
         "quake",
-        "critical"
+        "standby"
       ],
       "timeKnown": true,
       "title": "M7.4 295 km ESE of Attu Station, Alaska",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-      "usImpact": true,
+      "usImpact": false,
       "weekday": "Sun"
     },
     {
@@ -50,19 +50,19 @@
       "note": "USGS earthquake.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
       "published": "2026-11-29T21:12:50-06:00",
-      "severity": "ACTION",
+      "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "USGS",
       "sourceCount": 1,
       "sourceId": "quake",
       "tags": [
         "quake",
-        "action"
+        "standby"
       ],
       "timeKnown": true,
       "title": "M6.0 287 km ESE of Attu Station, Alaska",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
-      "usImpact": true,
+      "usImpact": false,
       "weekday": "Sun"
     },
     {
@@ -82,19 +82,19 @@
       "note": "USGS earthquake.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
       "published": "2026-11-29T21:35:07-06:00",
-      "severity": "ALERT",
+      "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "USGS",
       "sourceCount": 1,
       "sourceId": "quake",
       "tags": [
         "quake",
-        "alert"
+        "standby"
       ],
       "timeKnown": true,
       "title": "M5.6 287 km ESE of Attu Station, Alaska",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee",
-      "usImpact": true,
+      "usImpact": false,
       "weekday": "Sun"
     },
     {
@@ -335,7 +335,7 @@
       "sourceId": "who",
       "tags": [
         "who",
-        "standby"
+        "alert"
       ],
       "timeKnown": true,
       "title": "Influenza A(H5N1) - United States of America",
@@ -679,8 +679,8 @@
       "sourceId": "cyber-news",
       "tags": [
         "headline",
-        "standby",
-        "cyber"
+        "cyber",
+        "standby"
       ],
       "timeKnown": true,
       "title": "The US Government Is Under AI Cyberattack - Forbes",
@@ -709,8 +709,8 @@
       "sourceId": "cyber-news",
       "tags": [
         "headline",
-        "standby",
-        "cyber"
+        "cyber",
+        "standby"
       ],
       "timeKnown": true,
       "title": "An unclassified CIA system was breached in a cyberattack, AP source says - Federal News Network",
@@ -794,8 +794,8 @@
       "sourceId": "cyber-news",
       "tags": [
         "headline",
-        "standby",
-        "cyber"
+        "cyber",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Important Notice of Data Breach for ECM/HOME Team Clients - Nevada County (.gov)",
@@ -823,8 +823,8 @@
       "sourceId": "cyber-news",
       "tags": [
         "headline",
-        "standby",
-        "cyber"
+        "cyber",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters",
@@ -857,8 +857,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "war-iran"
+        "war-iran",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Iran launches a third round of strikes on Bahrain, host of U.S. Navy's 5th Fleet - NPR",
@@ -889,8 +889,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "war-ukraine"
+        "war-ukraine",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Ukraine: Civilian casualties in 2026 already far exceed previous years’ tolls - UN News",
@@ -920,43 +920,12 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "usgov"
+        "usgov",
+        "standby"
       ],
       "timeKnown": true,
       "title": "WATCH: The Supreme Court case that could change America’s gun laws - NPR",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMdVNZNXVyMEJROUtCTG9NR2M5aFBRZl8xMFZmNHhOZDFqU1d2VlJqQllIR0RiVWFjNVZsRnI5by13RWNGYWc4U0lob3hxTkhEbnR2anZSNUE1VXUxSE04ei05aGd4Tkp5c190anlKbnNCakU?oc=5",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-30",
-      "guest": "",
-      "id": "headline:23c6c9b66318fea1",
-      "kind": "usgov",
-      "label": "Nov 30, 2026 7:21 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-30T07:21:22-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "U.S. Department of State (.gov)",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "standby",
-        "usgov"
-      ],
-      "timeKnown": true,
-      "title": "Secretary Rubio’s Travel to Belgium - U.S. Department of State (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWN0dnpsM2dEcXJhT0lfeXVMa2QyNU5GOXVXVnBZTGJJSnZ0Rl9sZldfaFdSNW1iNi11eGxuZFRNSDk1ZGxPYllGejFGSzBMWGlpMHkxYUFMLW45VjJ1c3JIWXU1QUwtMUMxYzVZcXF2cGJCVHlCUk1BdTJUWThGRk5ybXpESFV4S1h2djJxTlRlcFh5c2VPaWZGblhqa0E?oc=5",
       "weekday": "Mon"
     },
     {
@@ -982,8 +951,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "war-iran"
+        "war-iran",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed - Axios",
@@ -1017,43 +986,12 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "attack"
+        "attack",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Man pictured at anti-racism march is not the Krakow gunman - Full Fact",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tVUZxajV2dGtBa1JBRm91YUlmMi11SDBiZS1QY3RUQjExRTVvYmpkZjFySF95R0dqaW84TzBxU1V1REdLRGZEbFFjMFAyZzJFLW1qdU1YUWI2NjhkQTN4SWFFTGFFSmtycS1EVUo5eFhZZ1dydVFoTzByUQ?oc=5",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-30",
-      "guest": "",
-      "id": "headline:d56113e4d854ab5c",
-      "kind": "attack",
-      "label": "Nov 30, 2026 12:03 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-30T00:03:19-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "BBC",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "standby",
-        "attack"
-      ],
-      "timeKnown": true,
-      "title": "Spain's far right eyeing role in power for first time in 51 years - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14QlNaNndNY1ZSUGlJbktnMjNaeXZoTE5BaWlXcEhRU2VTczlhQk9CU09qTDV6OTNfamVEajhfb0RMNDFWQi01a2hZenJEd3VXRHIyVHMtVXI?oc=5",
       "weekday": "Mon"
     },
     {
@@ -1079,8 +1017,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "war-iran"
+        "war-iran",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict - CNN",
@@ -1110,43 +1048,12 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "war-iran"
+        "war-iran",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Iran Update, November 29, 2026 - Institute for the Study of War",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdk56dnh3NlhYVlZ2UFNaVXEtMmEtOGlVWEN1SDg1UUVGaDg2WDIwcUUtWWhuRzAtbTBidnUzMXlyZDk2Yk1adEFRMDEzeGxQLW9mSmlsUnlCSFJsT2o2VHVHalpFMkZ4NjJDRGJMNUQycTJpeE1HOUQ0b3YtbUVTbklSclY1Zw?oc=5",
-      "weekday": "Sun"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-29",
-      "guest": "",
-      "id": "headline:bf0f83d895721eee",
-      "kind": "attack",
-      "label": "Nov 29, 2026 2:36 PM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-29T14:36:39-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Wisła Kraków",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "standby",
-        "attack"
-      ],
-      "timeKnown": true,
-      "title": "Élie Youan after #WISMOT: The fans are our twelfth player - Wisła Kraków",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUNROWhMU2NSemRlTWZJaC1PdkZrVGVBc004cDMyWE9wWmdZUmFnTGxRYUNBNTdhVUhTa0djbGR6eDNSQmFOaXlUTmt2WTE0bFB2M1FqSWZIYVNnRm5iUnpUTUNpTzc4QlVWeG5sTDlQT0d4a05NcnRhNFRwVjlhWWNfdWd1VTRYOWU1MGJpeG03bGhjLVE?oc=5",
       "weekday": "Sun"
     },
     {
@@ -1179,8 +1086,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "israel"
+        "israel",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
@@ -1210,8 +1117,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "diplomacy"
+        "diplomacy",
+        "standby"
       ],
       "timeKnown": true,
       "title": "U.K., France and Six Other Countries Urge Palestinian Authority to Hold Elections - Haaretz",
@@ -1241,8 +1148,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "windstorm"
+        "windstorm",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Storm Bruna is weakening in southern Gran Canaria, but weather warnings will return on Tuesday. - Maspalomas 24h",
@@ -1272,47 +1179,12 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "usgov"
+        "usgov",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-      "weekday": "Fri"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-27",
-      "guest": "",
-      "id": "headline:f8732376bea3aa2c",
-      "kind": "diplomacy",
-      "label": "Nov 27, 2026 4:48 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-27T04:48:29-06:00",
-      "related": 3,
-      "relatedSources": [
-        "https://houseofsaud.com/",
-        "Ministère de l'Europe et des Affaires étrangères",
-        "Global Policy Journal"
-      ],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Ministero degli Affari Esteri e della Cooperazione Internazionale",
-      "sourceCount": 4,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "standby",
-        "diplomacy"
-      ],
-      "timeKnown": true,
-      "title": "G7 Engagement Group: The Young Ambassadors Society is recruiting the Italian Delegates for the Y7 - Ministero degli Affari Esteri e della Cooperazione Internazionale",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQckdvUHJJeTA1MkhDS0dqVll3amxBSjBvczB0czVGY3gyNnNpclRqc3BLRzJmaG5MYi02elhFSFhiVkVqNWxPeVlIMmJWVmg5SjJYalpRR3F2WGdYVS02Q0hqdV9fQlRHdmxacHB2eWNUWno0eVRwdU9DRmVXWWdhMFhvY2ZCak1qYms1RmJsX0Z5a3B1TE9UWElWWjIzNGhBTkF4NE82WWJwdF9qYWpuZWxqTEhhdm9NV3dOTmgxNDQyTmpBRE5KUlB0MlFOdEVPdHBwUmY1dVg0M2w0Zzh6OEp6bC1vNnJwc3hmZDcxRmRmdW8zcDBDQmFpMmxxRm91ajZhcHBrbm5vWlF4Sng0?oc=5",
       "weekday": "Fri"
     },
     {
@@ -1338,8 +1210,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "war-ukraine"
+        "war-ukraine",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify - CNBC",
@@ -1369,44 +1241,13 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "usgov"
+        "usgov",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Inside Congress Live, Nov 25, 2026 - Live Updates - Politico",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KamZfUTJ6ZktlcmFiWGVZdmhqME1sOWhRd0tfYTNIVVpIc1NXS3JKMDV3U1c3dUoxR0d3aUdqLVgtSzVxMzU4U1pqN0JUU0RwUFo4bHdxVXdMUQ?oc=5",
       "weekday": "Wed"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-24",
-      "guest": "",
-      "id": "headline:d406fc43b358645e",
-      "kind": "attack",
-      "label": "Nov 24, 2026 4:15 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-24T04:15:23-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "MILMAG",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "standby",
-        "attack"
-      ],
-      "timeKnown": true,
-      "title": "CZ P13 for German Bundeswehr - MILMAG",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54OXdkTjNGZERsYjZoLVRPZHFqejFJUEZtV2cwR3RoRVUzb1ZEMUVINTNISDlCMzdkbE9EdE81TnJzdm9yc0pHZENUNEt0bzNiNXl0WEEzV2lDN3F6YzhF?oc=5",
-      "weekday": "Tue"
     },
     {
       "action": "No action for 37179. This is a European named storm, not an Atlantic hurricane.",
@@ -1431,8 +1272,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "windstorm"
+        "windstorm",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Storm Charles brings heavy rain to the Algarve - The Portugal News",
@@ -1469,8 +1310,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "climate"
+        "climate",
+        "standby"
       ],
       "timeKnown": true,
       "title": "COP31: Key outcomes agreed at the UN climate talks in Antalya - Carbon Brief",
@@ -1500,8 +1341,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "war-ukraine"
+        "war-ukraine",
+        "standby"
       ],
       "timeKnown": true,
       "title": "NATO to meet after Russia-Ukraine war once again inches onto European territory - NPR",
@@ -1531,8 +1372,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "climate"
+        "climate",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Climate change talks fall apart in final hours over fossil fuels - NPR",
@@ -1564,8 +1405,8 @@
       "sourceId": "headline",
       "tags": [
         "headline",
-        "standby",
-        "war-ukraine"
+        "war-ukraine",
+        "standby"
       ],
       "timeKnown": true,
       "title": "Russia pummels Ukraine, missile hits Poland, after Putin threat - AFP.com",
@@ -2110,40 +1951,6 @@
       "weekday": "Mon"
     },
     {
-      "asset": "cable",
-      "cause": "unconfirmed",
-      "date": "2026-11-27",
-      "guest": "",
-      "id": "infra:5446e49e5d1e6fe5",
-      "kind": "infra",
-      "label": "Nov 27, 2026 3:15 PM CT",
-      "lane": "threat",
-      "links": [
-        {
-          "source": "SubTel Forum",
-          "title": "Atlantic Guardian Returns to ACMA Service",
-          "url": "https://subtelforum.com/atlantic-guardian-returns-to-acma-service/"
-        }
-      ],
-      "market": "Brent -3.92% over 5 days · TTF -2.83% over 5 days",
-      "note": "Brent -3.92% over 5 days · TTF -2.83% over 5 days",
-      "open": true,
-      "published": "2026-11-27T15:15:00-06:00",
-      "region": "",
-      "severity": "STANDBY",
-      "source": "SubTel Forum",
-      "sourceCount": 1,
-      "sourceId": "infra",
-      "tags": [
-        "infra",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Atlantic Guardian Returns to ACMA Service",
-      "url": "https://subtelforum.com/atlantic-guardian-returns-to-acma-service/",
-      "weekday": "Fri"
-    },
-    {
       "date": "2026-11-26",
       "guest": "",
       "id": "attack:7f89f8cd845265b1",
@@ -2163,7 +1970,9 @@
       "timeKnown": true,
       "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’ - CNBC",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXdZWk9aY1VrSmlEbExnWV93RnFxTDFwV3RLdjhtYW1SaXU0aXJCbGJBRUVOS0FramRyaVdva0VwUWRLQlBZdHcwYktUWVlwaEp4MTNEeUN3Y2Q1bi1RUG5TRTZoWlY0S2lFUVpqSVF3NzJQZ2hiUGFjU19LTW93cERfYzNNY3VKalHSAY8BQVVfeXFMTXlQSEhkZ20xOFJXTzlvczJPelo5S294dENlYTBpMzAxVHVxeHhFNUk3eHZVYVQzY0t6cWZ5T1hEYUdjbkc1SmROUVVTVWc4Mjdza3FYNXplRTE0Qk5NY1NyTTNwdEN6Z2JyWEJhOVRVd3RVOVRoTVlubGNUYTBsWS1zTkZ3czV6WThYWkk4RVU?oc=5",
-      "weekday": "Thu"
+      "weekday": "Thu",
+      "soWhat": "no action needed",
+      "action": "no action needed"
     }
   ]
 }

@@ -47,7 +47,7 @@ All sections are `<section data-sec=...>` blocks in `template.html`. Each one st
 | # | Section (on-screen title) | What it shows | Data it reads (`DESK.*`) |
 |---|---|---|---|
 | — | Header + **Refresh** link | Last refresh time (CT), X status, the Refresh link (opens the GitHub Actions page) | `meta.json` |
-| 02 | **Today** | X trending topics (US WOEID 23424977, world WOEID 1) kept when they match a fixed threat theme or a distinctive name on today's board (strike places, quake and storm locations, cyber organizations, infrastructure, war names, spike topics). Generic words such as national, security, world, or government do not match. A multi-word name has to match as a phrase or on every significant word. `trends.note` and `googleNote` are counted from the names that were kept, for example "1 of 80 X trends matched today's board." `trends.status` is `ok`, `partial`, or `offline`; the page uses that field, not the wording of the note, to decide offline. `dynamicTermCount` is how many board terms were checked. The Today section also has a Trending now panel (`x_us`, `x_world`, `google_all`) that lists every name from those feeds, with board matches highlighted. Google news items travel with `google_all`; a short Google News lookup fills headlines for the top names that do not already have any. Falls back to X recent-search counts, and Google Trends adds context. | `trends.json` |
+| 02 | **Today** | X trending topics (US WOEID 23424977, world WOEID 1) kept when they match a fixed threat theme or a distinctive name on today's board (strike places, quake and storm locations, cyber organizations, infrastructure, war names, spike topics). Generic words such as national, security, world, or government do not match. A multi-word name has to match as a phrase or on every significant word. `trends.note` and `googleNote` are counted from the names that were kept, for example "1 of 80 X trends matched today's board." `trends.status` is `ok`, `partial`, or `offline`; the page uses that field, not the wording of the note, to decide offline. `dynamicTermCount` is how many board terms were checked. The Today section also has a Trending now panel (`x_us`, `x_world`, `google_all`) that lists every name from those feeds, with board matches highlighted, plus a By section view (`trends.bySection`). A trend is tied to a section only by a proper name or a multi-word phrase, never by a generic word such as war. Google news items travel with `google_all`; a short Google News lookup fills headlines for the top names that do not already have any. Falls back to X recent-search counts, and Google Trends adds context. | `trends.json` |
 | — | **Morning brief** | 3–5 sentences built from the board by `citizen.morning_brief` | `meta.json` → `brief` |
 | — | **Standing orders** | Only threat and local items whose so-what line asks for an action (`needsAction`) | `threats.json`, `local.json` |
 | 01 | **Economic watch** | 7 regions, 10 index venues: index level, % change, OPEN/CLOSED in CT, region headlines (Google News) | `markets.json` |
@@ -103,7 +103,7 @@ Two rules adjust severity after classification:
 
 | Source (kind) | Rule in code | STANDBY | ALERT | ACTION | CRITICAL |
 |---|---|---|---|---|---|
-| **USGS quakes** (`quake`), `boards.quake_severity` | A distant shock with no tsunami warning, deaths, or major damage stays standby. The board keeps M4.5+ in the U.S. and M5.5+ elsewhere, at most 6 rows. A GDACS earthquake next to a USGS shock is the same event | abroad, and home < M5.5 | home M5.5–5.9; a tsunami warning | home M6–6.9 | home M7+ |
+| **USGS quakes** (`quake`), `boards.quake_severity` | Local means Middle Tennessee or the New Madrid zone, or a tsunami warning for a Gulf, Atlantic, or Hawaii coast. Alaska and the rest of the country stay standby unless that warning is real. The board still keeps M4.5+ in the U.S. and M5.5+ elsewhere, at most 6 rows | distant, including Alaska | local M5.5–5.9; a tsunami warning | local M6–6.9 | local M7+ |
 | **NWS alerts** (`nws`), `boards.alert_severity` | Event name first, then the CAP severity | anything else | Tornado / Hurricane / Tropical Storm / Flash Flood **Watch**; any other watch or advisory | Tropical Storm Warning, Flash Flood Warning, any other **Warning**; CAP `Severe` | **Tornado Warning**, **Hurricane Warning**; CAP `Extreme` |
 | **NHC RSS on the threat board** (`storm`), `_storm_severity` | Outlook / "no tropical cyclones" rows are dropped | other | — | "Hurricane <Name>", Tropical Storm Warning | Hurricane Warning |
 | **NHC Storm watch** (`tropical`), `tropical_severity` | Track and advisory vs Tennessee (box 34.98–36.72 N, 90.35–81.62 W, or ≤ 450 km of home) | no U.S. watch, track misses TN | U.S. hurricane / TS / storm-surge watch or warning in effect | forecast point reaches TN | forecast point reaches TN at ≥ 64 kt (hurricane strength) |
@@ -202,7 +202,7 @@ Every fetch "fails soft": on error, the previous JSON for that board is kept and
 |---|---|---|---|
 | `gulf-storm` | An NHC `storm` row mentions hurricane / tropical storm / depression **and** "Gulf" outside the standing basin header | ACTION | raises the item to ACTION |
 | `outbreak-us` | A WHO or CDC row names the United States | ALERT | raises to ALERT |
-| `quake-m7` | Any quake M7+ | CRITICAL | raises to CRITICAL |
+| `quake-m7` | Local M7+ (Middle Tennessee or New Madrid) | CRITICAL | raises to CRITICAL and says it is a local hazard |
 | `tn-warning` | A Tennessee-tagged NWS row with tornado or hurricane **and** "warning" | CRITICAL | raises to CRITICAL |
 | `gold-3` / `silver-5` | Gold ≥ +3% or silver ≥ +5% on the day | ALERT | trigger row only |
 | `btc-drop` / `eth-drop` | BTC or ETH ≤ −10% on the day | ALERT | trigger row only |
@@ -307,7 +307,7 @@ The Storm watch card sits at the top of **Preparedness triggers**. Its rows come
    - **SPC watches**: each current watch, or "No SPC tornado or severe thunderstorm watches";
    - **SPC outlooks**: "Day N convective outlook: <category> at Thompson's Station (37179)" for days 1–3.
 
-The card header shows the highest shown severity among its rows. The note line is "Atlantic hurricane season runs through Nov 30." and adds "A quiet tropical line means NHC reported no active systems." **only** when the tropical status really is the quiet line (PR #16). Each gap is shown as "Source down: …". NHC and SPC also appear on the World desk source map with a count and last-check time (`apply_storm_sources`).
+The card header shows the highest shown severity among its rows. Through Nov 30 the note says the Atlantic season runs through that date. From Dec 1 it says the season is over until June 1. It adds "A quiet tropical line means NHC reported no active systems." only when the tropical status really is the quiet line. Each gap is shown as "Source down: …". NHC and SPC also appear on the World desk source map with a count and last-check time (`apply_storm_sources`).
 
 ### 4.6 Static cards
 

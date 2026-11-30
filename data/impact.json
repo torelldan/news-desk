@@ -2741,42 +2741,7 @@
   "explainer": [
     "Gold/silver ratio 85.0 (1-month change 10.01%) and copper -15.77%. Association, not proof: industrial worry is hitting silver harder."
   ],
-  "infra": [
-    {
-      "asset": "cable",
-      "cause": "unconfirmed",
-      "date": "2026-11-27",
-      "guest": "",
-      "id": "infra:5446e49e5d1e6fe5",
-      "kind": "infra",
-      "label": "Nov 27, 2026 3:15 PM CT",
-      "lane": "threat",
-      "links": [
-        {
-          "source": "SubTel Forum",
-          "title": "Atlantic Guardian Returns to ACMA Service",
-          "url": "https://subtelforum.com/atlantic-guardian-returns-to-acma-service/"
-        }
-      ],
-      "market": "Brent -3.92% over 5 days · TTF -2.83% over 5 days",
-      "note": "Brent -3.92% over 5 days · TTF -2.83% over 5 days",
-      "open": true,
-      "published": "2026-11-27T15:15:00-06:00",
-      "region": "",
-      "severity": "STANDBY",
-      "source": "SubTel Forum",
-      "sourceCount": 1,
-      "sourceId": "infra",
-      "tags": [
-        "infra",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Atlantic Guardian Returns to ACMA Service",
-      "url": "https://subtelforum.com/atlantic-guardian-returns-to-acma-service/",
-      "weekday": "Fri"
-    }
-  ],
+  "infra": [],
   "infraGaps": [],
   "note": "-1d is the move into the day before the event. +1d and +3d are moves from that same close to the stored close on or after those days. Correlation is Pearson between a category event-day (1/0) and that asset's daily percent change. Fewer than 5 paired days, or fewer than 3 event days, is n/a.",
   "vixZone": "15 to 25"
