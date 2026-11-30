@@ -882,7 +882,7 @@ def test_hazard_source_parsers():
         {"Title": "Weekly COVID data package", "ItemDefaultUrl": "/old", "PublicationDate": "2026-11-11T00:00:00Z"},
         {"Title": "Middle East respiratory syndrome coronavirus - Kingdom of Saudi Arabia", "ItemDefaultUrl": "/mers", "PublicationDate": "2026-10-15T00:00:00Z"},
     ]}, "2026-11-12")
-    assert len(who) == 1 and who[0]["severity"] == "ALERT"
+    assert len(who) == 1 and who[0]["severity"] == "STANDBY"
     assert who[0]["url"].endswith("/2026-DON625")
     assert "Cases are under follow-up." in who[0]["note"]
     rss = '''<?xml version="1.0"?><rss version="2.0"><channel>
@@ -1165,6 +1165,60 @@ def test_infra_collector_when_feeds_fail():
     assert any("feed down" in gap for gap in gaps)
 
 
+def test_section_matches_and_quotes():
+    import boards
+    import citizen
+    import deskextra
+    bars = [{"date": "2026-11-26", "price": 57499.16}, {"date": "2026-11-27", "price": 58711.11}]
+    level, change, pct, as_of = boards.settle_index_quote(bars, 58711.11, "2026-11-30", 57499.16)
+    assert as_of == "2026-11-27" and round(level, 2) == 58711.11
+    level, change, pct, as_of = boards.settle_index_quote(
+        [{"date": "2026-11-27", "price": 3606.49}], 3674.49, "2026-11-30", 3606.49,
+    )
+    assert as_of == "2026-11-30" and round(level, 2) == 3674.49
+    assert round(pct, 2) == 1.89
+    level, change, pct, as_of = boards.settle_index_quote(
+        [{"date": "2026-11-27", "price": 22694.77}], 22902.43, "2026-11-30", 22694.77,
+    )
+    assert as_of == "2026-11-30" and round(pct, 2) == 0.92
+    assert deskextra.who_severity("Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic") == "STANDBY"
+    assert deskextra.who_severity("Influenza A(H5N1) - United States of America") == "ALERT"
+    catalog = [
+        {"section": "01 Economic watch", "sub": "Japan", "text": "Nikkei Monday rally in Tokyo"},
+        {"section": "05 World threat board", "sub": "israel", "text": "Israel election - The New York Times"},
+        {"section": "07 Frontier lab", "sub": "physics", "text": "Quantum paper - The New York Times"},
+        {"section": "09 Intel briefs", "sub": "Huberman", "text": "Huberman Lab weight loss"},
+        {"section": "05 World threat board", "sub": "who", "text": "Influenza United States of America"},
+        {"section": "05 World threat board", "sub": "war-iran", "text": "Iran war missile"},
+        {"section": "05 World threat board", "sub": "quake", "text": "Earthquake in Kermadec Islands Region"},
+        {"section": "05 World threat board", "sub": "global", "text": "International Criminal Court meets"},
+        {"section": "09 Intel briefs", "sub": "Julian Dorey", "text": "Julian Dorey interview"},
+        {"section": "05 World threat board", "sub": "usgov", "text": "White House Congress"},
+        {"section": "09 Intel briefs", "sub": "Lex", "text": "Elon Musk on the program"},
+    ]
+    names = [
+        "Good Monday", "Cyber Monday", "Mutant Monday", "Victory Monday",
+        "America in Bloom", "November to January", "cook islands",
+        "free coffee dunkin code", "Spain", "ageing", "Duterte",
+        "Iran", "Elon Musk", "White House Christmas",
+    ]
+    doc = {"x_us": [{"name": name, "place": "US", "volume": 1, "headlines": [
+        {"title": "Markets wrap - The New York Times"},
+        {"title": "weight loss tips"},
+        {"title": "International Criminal Court weighs a case"},
+    ]} for name in names], "x_world": [], "google_all": []}
+    linked = citizen.assign_trend_sections(doc, catalog)
+    by_name = {row["name"]: row["hits"] for row in linked["x_us"]}
+    for name in names:
+        if name in {"Iran", "Elon Musk", "White House Christmas"}:
+            continue
+        assert by_name[name] == [], name
+    assert any(hit["sub"] == "war-iran" for hit in by_name["Iran"])
+    assert any(hit["sub"] == "Lex" for hit in by_name["Elon Musk"])
+    assert any(hit["sub"] == "usgov" for hit in by_name["White House Christmas"])
+    assert "bySection" in linked
+
+
 if __name__ == "__main__":
     test_x_created_at_with_milliseconds()
     test_ct_conversion()
@@ -1193,4 +1247,5 @@ if __name__ == "__main__":
     test_nov12_rules()
     test_hazard_source_parsers()
     test_infra_collector_when_feeds_fail()
+    test_section_matches_and_quotes()
     print("ok")

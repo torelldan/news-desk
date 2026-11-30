@@ -174,6 +174,22 @@ _TERM_STOP = {
     "patches", "flaw", "disclosed", "ridge", "foreign", "ministry", "austrian",
     "series", "credentials", "coded", "assure", "contact", "details", "website",
     "diplomats", "access", "hit", "neutralization", "cyberattack", "river",
+    "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
+    "january", "february", "march", "april", "june", "july", "august",
+    "september", "october", "november", "december",
+    "spring", "summer", "autumn", "winter", "holiday", "christmas",
+    "good", "cyber", "black", "america", "american", "united", "states",
+    "free", "first", "last", "only", "final", "top", "best", "big",
+    "day", "week", "year", "live", "times", "islands", "island",
+    "market", "markets", "york", "journal", "post", "street",
+    "weight", "loss", "criminal", "court", "coffee", "code", "dunkin",
+    "bloom", "victory", "mutant", "home", "office", "fleet", "intelligence", "lady",
+}
+
+
+_ALLOWED_PHRASES = {
+    "white house", "elon musk", "hong kong", "new madrid", "saudi arabia",
+    "united nations", "middle east",
 }
 
 
@@ -521,21 +537,34 @@ def fill_trend_headlines(groups: list, per_list: int = 15, budget_s: float = 35)
         row.setdefault("headlines", [])
 
 
-def _section_phrases(text: str) -> tuple[list[str], list[str]]:
-    """Proper names and two-word phrases. Generic words never count."""
+def _proper_names(text: str) -> list[str]:
+    """Capitalized names and a few fixed phrases. Not outlet suffixes or weekdays."""
     raw = text or ""
-    entities = []
-    for token in re.findall(r"\b[A-Z][A-Z0-9]{2,5}\b", raw):
+    found = []
+    folded = " " + re.sub(r"[^a-z0-9]+", " ", _fold_term(raw)) + " "
+    for phrase in _ALLOWED_PHRASES:
+        if f" {phrase} " in folded:
+            found.append(phrase)
+    for token in re.findall(r"\b[A-Z]{2,5}\b", raw):
         if _term_ok(token.lower()):
-            entities.append(token.lower())
-    for token in re.findall(r"\b[A-Z][a-z]{3,}\b", raw):
-        if _term_ok(token.lower()):
-            entities.append(token.lower())
-    words = [word.lower() for word in re.findall(r"[A-Za-z][A-Za-z0-9'-]{3,}", raw) if _term_ok(word.lower())]
-    phrases = []
-    for index in range(len(words) - 1):
-        phrases.append(f"{words[index]} {words[index + 1]}")
-    return list(dict.fromkeys(entities))[:12], list(dict.fromkeys(phrases))[:8]
+            found.append(token.lower())
+    for seq in re.findall(r"\b[A-Z][A-Za-z0-9'-]*(?:\s+[A-Z][A-Za-z0-9'-]*){0,3}\b", raw):
+        parts = [part.lower() for part in seq.split()]
+        kept = [part for part in parts if _term_ok(part)]
+        if len(kept) >= 2:
+            found.append(" ".join(kept))
+        elif len(kept) == 1:
+            found.append(kept[0])
+    return list(dict.fromkeys(found))[:16]
+
+
+def _name_terms(name: str) -> list[str]:
+    """Specific tokens in the trend name, including a lowercase name such as iran."""
+    found = list(_proper_names(name))
+    for token in re.findall(r"[a-z0-9][a-z0-9'-]{3,}", _fold_term(name)):
+        if _term_ok(token):
+            found.append(token)
+    return list(dict.fromkeys(found))
 
 
 def _trend_blob(row: dict) -> str:
@@ -610,34 +639,47 @@ def assign_trend_sections(doc: dict, catalog: list[dict]) -> dict:
     )
     prepared = []
     for section in catalog or []:
-        entities, phrases = _section_phrases(section.get("text") or "")
-        if not entities and not phrases:
+        entities = _proper_names(section.get("text") or "")
+        if not entities:
             continue
         prepared.append({
             "section": section.get("section") or "",
             "sub": section.get("sub") or "",
             "entities": entities,
-            "phrases": phrases,
         })
+    from collections import Counter
+    common = Counter()
+    for section in prepared:
+        for entity in set(section["entities"]):
+            common[entity] += 1
     for source, rows in lists:
         for row in rows:
             name_blob = " " + re.sub(r"[^a-z0-9]+", " ", _fold_term(row.get("name") or "")) + " "
-            full_blob = " " + re.sub(r"[^a-z0-9]+", " ", _fold_term(_trend_blob(row))) + " "
+            name_terms = set(_name_terms(row.get("name") or ""))
+            headline_terms = set()
+            for item in row.get("headlines") or []:
+                for term in _proper_names(item.get("title") or item.get("text") or ""):
+                    if " " in term:
+                        headline_terms.add(term)
             hits = []
             for section in prepared:
-                terms = []
-                for phrase in section["phrases"]:
-                    if f" {phrase} " in full_blob:
-                        terms.append(phrase)
-                if not terms:
-                    for entity in section["entities"]:
-                        # A single name has to be in the trend name, not only in a headline.
-                        if re.search(rf"\b{re.escape(entity)}\b", name_blob):
-                            terms.append(entity)
-                            break
-                if not terms:
-                    continue
-                hit = {"section": section["section"], "sub": section["sub"], "terms": terms[:3]}
+                in_name = [entity for entity in section["entities"] if entity in name_terms or f" {entity} " in name_blob]
+                sole_name = len(name_terms) == 1
+                strong = [
+                    entity for entity in in_name
+                    if " " in entity or (sole_name and entity in name_terms) or common[entity] <= 4
+                ]
+                if strong:
+                    terms = strong[:3]
+                elif len(in_name) >= 2:
+                    terms = in_name[:3]
+                else:
+                    headline_hits = [entity for entity in section["entities"] if entity in headline_terms and " " in entity]
+                    if len(headline_hits) >= 2:
+                        terms = headline_hits[:3]
+                    else:
+                        continue
+                hit = {"section": section["section"], "sub": section["sub"], "terms": terms}
                 hits.append(hit)
                 bucket = tree.setdefault(section["section"], {}).setdefault(section["sub"] or "Items", [])
                 if not any(item.get("name") == row.get("name") and item.get("source") == source for item in bucket):
@@ -1847,14 +1889,13 @@ def fetch_radar(now: datetime) -> dict:
         })
         stories[-1]["soWhat"] = so_what(stories[-1])
     cutoff = (now.date() - timedelta(days=7)).isoformat()
+    fresh = []
     for story in stories:
         day = (story.get("date") or story.get("published") or "")[:10]
-        if story.get("call") == "real" and day and day < cutoff:
-            story["call"] = "mixed"
-            story["severity"] = "STANDBY"
-            story["soWhat"] = "no action needed"
-            story["read"] = (story.get("read") or "") + " This track is older than 7 days, so it is no longer an alert."
-    return {"items": stories, "note": "Public news search only. Spread velocity is how many of those headlines are from the last 3 days. Score is a desk count, not a prediction."}
+        if day and day < cutoff:
+            continue
+        fresh.append(story)
+    return {"items": fresh, "note": "Public news search only. Spread velocity is how many of those headlines are from the last 3 days. Score is a desk count, not a prediction. Tracks older than 7 days are left off."}
 
 
 def _sp500(markets) -> tuple:

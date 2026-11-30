@@ -405,27 +405,55 @@ def _yahoo(symbol: str, range_: str = "1mo", tz_name: str = "America/New_York") 
         if index < len(volumes) and volumes[index] is not None:
             point["volume"] = volumes[index]
         points.append(point)
-    price = meta.get("regularMarketPrice")
-    previous = meta.get("chartPreviousClose")
-    usable = [point["price"] for point in points if point.get("price") is not None]
-    if len(usable) >= 2:
-        change, pct = index_change(usable[-1], usable[-2])
-        price = usable[-1]
-    else:
-        change, pct = index_change(price, previous)
-    as_of = points[-1]["date"] if points else ""
-    if not as_of and meta.get("regularMarketTime"):
-        as_of = exchange_day(meta["regularMarketTime"], tz_name)
-    if price is None and not points:
+    live_date = ""
+    if meta.get("regularMarketTime"):
+        live_date = exchange_day(meta["regularMarketTime"], tz_name)
+    level, change, pct, as_of = settle_index_quote(
+        points,
+        meta.get("regularMarketPrice"),
+        live_date,
+        meta.get("chartPreviousClose"),
+    )
+    if level is None and not points:
         return None
     return {
-        "level": None if price is None else round(float(price), 2),
+        "level": None if level is None else round(float(level), 2),
         "change": change,
         "changePct": pct,
         "asOf": as_of,
         "points": points[-400:],
         "source": f"https://finance.yahoo.com/quote/{quoted}",
     }
+
+
+def settle_index_quote(points, live_price, live_date: str = "", previous=None):
+    """Use a newer live print when it is actually a new close.
+
+    If the live price is the same as the last daily bar, the clock moved and the
+    print did not. Nikkei did that on Nov 30. Shanghai and Hang Seng had a real
+    Monday print that differed from Friday's bar.
+    """
+    bars = [point for point in points or [] if point.get("price") is not None and point.get("date")]
+    bar = bars[-1] if bars else None
+    base = bars[-2]["price"] if len(bars) >= 2 else previous
+    if bar is None:
+        change, pct = index_change(live_price, previous)
+        return live_price, change, pct, live_date or ""
+    bar_price = bar["price"]
+    bar_date = bar["date"]
+    if live_price is not None and live_date and live_date > bar_date:
+        try:
+            live_f = float(live_price)
+            bar_f = float(bar_price)
+            unchanged = abs(live_f - bar_f) <= max(0.05, abs(bar_f) * 0.0005)
+        except (TypeError, ValueError):
+            unchanged = False
+            live_f = live_price
+        if not unchanged:
+            change, pct = index_change(live_f, bar_price)
+            return live_f, change, pct, live_date
+    change, pct = index_change(bar_price, base)
+    return bar_price, change, pct, bar_date
 
 
 def _headlines(query: str, now: datetime, retain_days: int = 120, limit: int = 40) -> list[dict]:
@@ -594,6 +622,7 @@ def fetch_markets(now: datetime, previous: dict | None = None, retain_days: int 
                 "changePct": quote.get("changePct"),
                 "asOf": quote.get("asOf") or "",
                 "source": quote.get("source") or fallback,
+                "note": quote.get("note") or ("" if quote.get("level") is not None else ("MOEX did not publish a level on this check." if imoex else "")),
             })
         prior_regions = {row.get("id"): row for row in ((previous or {}).get("regions") or [])}
         old_heads = (prior_regions.get(spec["id"]) or {}).get("headlines") or []
@@ -759,14 +788,20 @@ def demote_stale_alerts(rows: list[dict], now: datetime) -> list[dict]:
 
 
 def _drop_old_health(rows: list[dict], now: datetime) -> list[dict]:
-    """WHO and CDC notes older than two weeks are not a current outbreak."""
-    cutoff = (now - timedelta(days=14)).date().isoformat()
+    """WHO notices older than about 10 days, and CDC notes older than two weeks, are not current."""
+    who_cutoff = (now - timedelta(days=10)).date().isoformat()
+    cdc_cutoff = (now - timedelta(days=14)).date().isoformat()
     out = []
     for row in rows:
-        if row.get("kind") in {"who", "cdc"} and (row.get("date") or "9999") < cutoff:
+        kind = row.get("kind")
+        day = row.get("date") or "9999"
+        if kind == "who" and day < who_cutoff:
             continue
-        if row.get("kind") in {"who", "cdc"} and re.search(r"did not answer|data package|technical package", f"{row.get('title') or ''} {row.get('note') or ''}", re.I):
-            if (row.get("date") or "9999") < cutoff:
+        if kind == "cdc" and day < cdc_cutoff:
+            continue
+        if kind in {"who", "cdc"} and re.search(r"did not answer|data package|technical package", f"{row.get('title') or ''} {row.get('note') or ''}", re.I):
+            limit = who_cutoff if kind == "who" else cdc_cutoff
+            if day < limit:
                 continue
         out.append(row)
     return out
