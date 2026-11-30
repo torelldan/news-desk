@@ -2,9 +2,9 @@
   "series": [
     {
       "asOf": "2026-11-30",
-      "changePct": 0.12,
+      "changePct": 0.47,
       "id": "dxy",
-      "level": 104.137,
+      "level": 104.496,
       "name": "DXY",
       "points": [
         {
@@ -504,7 +504,7 @@
         },
         {
           "date": "2026-11-30",
-          "price": 104.137,
+          "price": 104.496,
           "volume": 0
         }
       ],
@@ -512,9 +512,9 @@
     },
     {
       "asOf": "2026-11-30",
-      "changePct": 1.31,
+      "changePct": 1.02,
       "id": "gold",
-      "level": 3687.3999,
+      "level": 3676.8,
       "name": "Gold",
       "points": [
         {
@@ -1014,17 +1014,17 @@
         },
         {
           "date": "2026-11-30",
-          "price": 3687.3999,
-          "volume": 31852
+          "price": 3676.8,
+          "volume": 95360
         }
       ],
       "source": "https://finance.yahoo.com/quote/GC%3DF"
     },
     {
       "asOf": "2026-11-30",
-      "changePct": 2.67,
+      "changePct": 0.24,
       "id": "silver",
-      "level": 44.32,
+      "level": 43.27,
       "name": "Silver",
       "points": [
         {
@@ -1524,17 +1524,17 @@
         },
         {
           "date": "2026-11-30",
-          "price": 44.32,
-          "volume": 14695
+          "price": 43.27,
+          "volume": 37968
         }
       ],
       "source": "https://finance.yahoo.com/quote/SI%3DF"
     },
     {
-      "asOf": "2026-11-29",
-      "changePct": 1.55,
+      "asOf": "2026-11-30",
+      "changePct": -2.44,
       "id": "btc",
-      "level": 60211.34,
+      "level": 58823.44,
       "name": "BTC",
       "points": [
         {
@@ -1895,16 +1895,20 @@
         },
         {
           "date": "2026-11-29",
-          "price": 60211.34
+          "price": 60293.54
+        },
+        {
+          "date": "2026-11-30",
+          "price": 58823.44
         }
       ],
       "source": "https://www.coingecko.com/en/coins/bitcoin"
     },
     {
-      "asOf": "2026-11-29",
-      "changePct": 2.1,
+      "asOf": "2026-11-30",
+      "changePct": -2.76,
       "id": "eth",
-      "level": 1676.99,
+      "level": 1631.91,
       "name": "ETH",
       "points": [
         {
@@ -2265,7 +2269,11 @@
         },
         {
           "date": "2026-11-29",
-          "price": 1676.99
+          "price": 1678.18
+        },
+        {
+          "date": "2026-11-30",
+          "price": 1631.91
         }
       ],
       "source": "https://www.coingecko.com/en/coins/ethereum"

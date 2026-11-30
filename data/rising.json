@@ -1,46 +1,136 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "change": "updated",
+      "date": "2026-11-30",
+      "note": "",
+      "section": "Rising situations",
+      "severity": "ALERT",
+      "title": "gdacs is FADING"
+    },
+    {
+      "change": "updated",
+      "date": "2026-11-30",
+      "note": "",
+      "section": "Rising situations",
+      "severity": "ALERT",
+      "title": "windstorm is RISING"
+    }
+  ],
   "gaps": [],
   "items": [
     {
       "links": [
         {
-          "source": "BurgasMedia",
-          "title": "Rough seas on southern Black Sea coast, disruption in Burgas after cable cut - BurgasMedia",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTdZai14YnJPNnExd2Zpd0VVZWt5blFKTWFUbW5majh0bkF2eTYxX3NLb2RDUzVkV1E4ZTFHRkN4VDBiSE1kSy1SZlZKekJianhkOEVrUjBmY2wtS3lSVUllNlRYRndxS0o3VkJwemtqZk1zRlhUWDVpTm4yS0dpdVdySDVta3o1NENnaElpWVJHc3ZBZnpYVlZ0dEZTa1M4d212WUxFXzlhODRxc09qOURKLXRsa2s?oc=5"
+          "source": "GDACS",
+          "title": "Earthquake in Northern Mid-Atlantic Ridge",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1580115&episodeid=1749695&eventtype=EQ"
+        },
+        {
+          "source": "GDACS",
+          "title": "Earthquake in Vanuatu",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1580116&episodeid=1749698&eventtype=EQ"
+        },
+        {
+          "source": "GDACS",
+          "title": "Earthquake in New Zealand",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1580097&episodeid=1749675&eventtype=EQ"
+        },
+        {
+          "source": "GDACS",
+          "title": "Earthquake in Kermadec Islands Region",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1580088&episodeid=1749660&eventtype=EQ"
         }
       ],
-      "reasons": "1 open infrastructure incident",
-      "score": 1,
-      "state": "RISING",
-      "topic": "infra"
+      "reasons": "",
+      "score": 0,
+      "sourceCount": 4,
+      "spark": [
+        {
+          "price": 6
+        },
+        {
+          "price": 7
+        },
+        {
+          "price": 8
+        },
+        {
+          "price": 8
+        },
+        {
+          "price": 6
+        },
+        {
+          "price": 7
+        },
+        {
+          "price": 6
+        },
+        {
+          "price": 5
+        },
+        {
+          "price": 6
+        },
+        {
+          "price": 7
+        },
+        {
+          "price": 7
+        },
+        {
+          "price": 3
+        },
+        {
+          "price": 1
+        },
+        {
+          "price": 4
+        }
+      ],
+      "state": "FADING",
+      "topic": "gdacs"
     },
     {
       "links": [
         {
-          "source": "Haaretz",
-          "title": "U.K., France and Six Other Countries Urge Palestinian Authority to Hold Elections - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSzVUWllpQ0M3T0h1aVpBc1N0S3g3amx5Q3NSQ25rZ0RCQ1dobWtSQTdqMFZ1SWZTY0txZmNGTXM1MVBSNWhkdnhKZ1pBOWU3MEdHTlhkNkgzal9zYVNycjJDVDZSRWxYRFZWdkF1dlJrQ3JCWmpSRUJjNWNxRUdxWjRfbndEcUFnVTRfT3NGMzJhaTE4dWxvb0NoaGRmRVAwUXYwVnlOODhwUWwyTUdyU25vTkFGdHp1QmctOXJOTm1KR0R0M1oxT054QVBZcV90LU9WdVdreVoyM1NwdldSaHViUE1JQmhveGI4YS1RYmpacWE5dGJibFVHV0tWejNXT3o1MXg4N0I?oc=5"
+          "source": "Maspalomas 24h",
+          "title": "Storm Bruna is weakening in southern Gran Canaria, but weather warnings will return on Tuesday. - Maspalomas 24h",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0tCaC04bDRGQjBhTUNyUV83YThnR08xOUQwZHBtU1E3cFBkdzRCOHZ1YThKb2ZhZU0zaVNsTTlkYUF4QmZnaVFXRHVZTzR5RHJNQzd3ZmVOSG92QlhubG5TbGZjYWNDUnd2SmdCVVNvVFctaGNseXc1ZkRrWWs3bmJtcVhUczNZeVJYR3RDeWFnLUcwMUMwbHdYNjk2aHJsN0FVRXBfNldBUQ?oc=5"
         },
         {
-          "source": "Ministero degli Affari Esteri e della Cooperazione Internazionale",
-          "title": "G7 Engagement Group: The Young Ambassadors Society is recruiting the Italian Delegates for the Y7 - Ministero degli Affari Esteri e della Cooperazione Internazionale",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQckdvUHJJeTA1MkhDS0dqVll3amxBSjBvczB0czVGY3gyNnNpclRqc3BLRzJmaG5MYi02elhFSFhiVkVqNWxPeVlIMmJWVmg5SjJYalpRR3F2WGdYVS02Q0hqdV9fQlRHdmxacHB2eWNUWno0eVRwdU9DRmVXWWdhMFhvY2ZCak1qYms1RmJsX0Z5a3B1TE9UWElWWjIzNGhBTkF4NE82WWJwdF9qYWpuZWxqTEhhdm9NV3dOTmgxNDQyTmpBRE5KUlB0MlFOdEVPdHBwUmY1dVg0M2w0Zzh6OEp6bC1vNnJwc3hmZDcxRmRmdW8zcDBDQmFpMmxxRm91ajZhcHBrbm5vWlF4Sng0?oc=5"
-        },
-        {
-          "source": "Reuters",
-          "title": "ECB's Panetta warns payment fragmentation risks higher costs, weaker ties - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNU5EQ1p2aUFRRHpDTlgzZGJxRFpXZEhSOVExODkwVkhHbzZ3Y1hyWU1nMUpFd0JqNU1XVTIxZTNHNnFuZkVIMzdxZEIyb2VyV3F5b0xlV0JCXzhqRlpuWE8yUDZzOEJZY1NmQ1RZek5PNmQybDdnX08zM00zNkIzTUxqTGNuUEhsM1NZM2dfWG9zaXNiLU5lRlRYLUhLdjRfLVdoNWpjbjdnbjFsOEpuSV9URnhSZVowRllmd292YWlyZw?oc=5"
+          "source": "The Portugal News",
+          "title": "Storm Charles brings heavy rain to the Algarve - The Portugal News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3BmbmVRTEZCMWFNQkE2RG9wVGFCODlfb1pGUklLQXpFaS1kYVIxdm9uXzdNY2tkTXZNanVodkZwMFVFY282VVFDMk9RenMzMGVOQ0l5Mzgxa0RLRHk3bmhoSmNKN2tLMUQ5UFRSeTFZN2VlZkZROEItV2dySzhtYlZJeWhFNWhIZFAxZ0hHZks5cEhRdXkxdThhUjRtN0xPVFRWWQ?oc=5"
         }
       ],
-      "reasons": "1.6x usual volume",
-      "score": 1,
-      "sourceCount": 3,
+      "reasons": "",
+      "score": 0,
+      "sourceCount": 2,
       "spark": [
         {
           "price": 1
         },
         {
+          "price": 1
+        },
+        {
+          "price": 1
+        },
+        {
+          "price": 1
+        },
+        {
+          "price": 1
+        },
+        {
+          "price": 1
+        },
+        {
+          "price": 1
+        },
+        {
           "price": 2
         },
         {
@@ -53,52 +143,80 @@
           "price": 1
         },
         {
-          "price": 1
-        },
-        {
-          "price": 1
-        },
-        {
-          "price": 1
-        },
-        {
-          "price": 1
-        },
-        {
-          "price": 1
-        },
-        {
           "price": 2
         },
         {
           "price": 2
         },
         {
-          "price": 3
-        },
-        {
-          "price": 3
+          "price": 2
         }
       ],
       "state": "RISING",
-      "topic": "diplomacy"
+      "topic": "windstorm"
     },
     {
       "links": [
         {
-          "source": "Al Jazeera",
-          "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGl2dEc3N1IyaHBuWF9vTjZPV2s4YnltNWNweldlZlR6RzJBUW5QR1gzTGhBX0dSR0FraU5mMzY2OGJxYnFmV1RyVFhhUW0yM1NKQXJ0aDNLcVk2STJQNWl0Q1Y0N25DMTBRY0N2XzIxd25WQ0dNUnIxYjRTeVRlVXJPTG82Y3VKYzZuX1hTZ29vaW45QkRLd2tnbHYyTm_SAaQBQVVfeXFMTTNMN2dTbWFtZERHLUQyNnloR1VrdDdOU2d4WHNQS21BalRPNTdXZmhOelNTZHFtYTJLUmludDQ3UlFvOHYzMV9HNUIzaTFkRENHWDRXZGlZVmRXT1l1Vy1rRjVoWUZSQnEtOVE2TVRsRE1WQTBvV2JiX3A0ci10d0NYOHVvYXlmcFk0NXFPcDRMWWFTUGNTbE5HajZUdUMyc0d3eFY?oc=5"
+          "source": "The Washington Post",
+          "title": "Opinion | Russian missiles hit Poland. NATO should shoot down the next ones.",
+          "url": "https://www.washingtonpost.com/opinions/2026/11/30/nato-should-down-russian-missiles-over-ukraine-heading-poland/"
         },
         {
-          "source": "The New York Times",
-          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5"
+          "source": "Українська правда",
+          "title": "Polish national security chief calls for end to restrictions on shooting down Russian missiles",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065245/"
         },
         {
-          "source": "PBS",
-          "title": "Kushner says Russia is 'comfortable' with NATO-like security guarantees for Ukraine to end war after Trump talks with Putin - PBS",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZGtncEo5UWFCS09PLVJ5Rlk0RDJiQkpHSUJTQmVoeTVyX3F4N3gyTk4xeXA4NWE4ck15X0htT0FxRkc5dGp6b0pvRDVqWURRSldmSXEzaGJSZDV2dHd0ZnZaYzJSZUxxZUhqbHJNNUhLTnV1MHZjV0NFUVBMVURvdU15TDhOMm05NFhnU29pd3cwSmtGNThSYVlBQ2JqM001bUdsdE04N2VTOUYyekw1d3EySHR4U2RTNnFmeXBGYnlRMDdvc1hqSmJBb0NGVkluNzhGUFVXWnlOV01uRWc4Y3I2MWNhTmRyNlhKbNIB8gFBVV95cUxOR3dkTWZRMzdtWk1FMFpZdXNlckQzMk90RUhGaGF6SzFmRjJXNXozRmQ3bWMwUWlHSzk5alRMZFQ3RXNTeTJzT21HWXZNX2VMSGlUdDVJMF81Mk1PZEJab2h1YXpwRFAyR3RVOGpXVHVRVk1rNkhKdEVVZHZRT2pXZl85UlhkSzN2Zmx1WFNyclAzaGw3dXZmck80THZpdHNuRnJpWkM2LXFUak5qU3JoS29UNUozUnFLcGR4ckx1eWUxbzNXbWl4MkQ1UFB1Ui1Oa09WcUlkVXhmcHhVMGlQeVBvdXlKbGxrMDBvX0lPeURzZw?oc=5"
+          "source": "The Independent",
+          "title": "Ukraine-Russia war latest: Polish airport suspends flights as jets scrambled in response to attacks near border",
+          "url": "https://www.the-independent.com/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html"
+        }
+      ],
+      "reasons": "US daily list 1000+",
+      "score": 3,
+      "state": "RISING",
+      "topic": "russian ukraine war"
+    },
+    {
+      "links": [
+        {
+          "source": "NPR",
+          "title": "Iran launches a third round of strikes on Bahrain, host of U.S. Navy's 5th Fleet - NPR",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RGxpNDRlLU9XRVNDenV4bWMzQU03QzRvRlc0eEN0aFF5aV9OYkg3VGZtT3M1UUNyRnpWVmFnbDdRbmRKazhsQnNmVjh2MFJUNk45dmVIaUtucWh5bW9haDR0Z2ZIZjBfMU1QVVhFc05BMlVIZnB4RUF0WQ?oc=5"
+        },
+        {
+          "source": "Axios",
+          "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed - Axios",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?oc=5"
+        },
+        {
+          "source": "CNN",
+          "title": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlpfNlhWT0x3YU1BNndUUVFCdUV0cDFKWEVpQk9Mb19wcGt4R2xINXVNbXNpS1RieXZDZWtCZXF0X2dLQ3pRbzAyMU1FOGh2cEx2Njd6b2VWSFZkd1VQUmM2SmdGWTJkNkxJWFUxUlJ6MkJDcTNuR1BmU042SFBaOWJ2aGppSmFSdGc?oc=5"
+        }
+      ],
+      "reasons": "4 outlets this window",
+      "score": 4,
+      "state": "RISING",
+      "topic": "iran war"
+    },
+    {
+      "links": [
+        {
+          "source": "UN News",
+          "title": "Ukraine: Civilian casualties in 2026 already far exceed previous years’ tolls - UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2S212VmNSVjM3WHJzb3pwWDlFUjEyeEF5QTZRU3RBeV9GZjVOU2RoT1JBQjdZbzkyY0djTG4ybjFVMlFySnVYYjBWcjhPQXptMmtDTlVtdw?oc=5"
+        },
+        {
+          "source": "CNBC",
+          "title": "Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UYkNOcV9TeElnTHlhSTRvWktGNmtNRS1fWGcxQUtKX3I1b0dhRkkxLUE4VW1XUC01UXVUd1FGVjh0aGdHVTBGVHJvbVdsMjZ3bDR0UC0xSTRVYzRWSU1vbHJoanNBZnhzYkkzQUZYWGNIWDR0bmtEMlluQTjSAYIBQVVfeXFMTVBta3Z1MXJQQ1htZ3AtNExvaW5wTlg5TFRyWDdBdUVjX3o3MjFqOE9pcDVFNm9iQjEwMkpDOGZpWldTX2VhUW5FX3ZTekQ1V0JDbzdtamxsRkpWLUtDSmNySWt3M1N2MmhLcW4xdTJhRnhLNTBXaVJFNm9zR0V4OVNwUQ?oc=5"
+        },
+        {
+          "source": "NPR",
+          "title": "NATO to meet after Russia-Ukraine war once again inches onto European territory - NPR",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR05nOTY4VjA4TXR0SF9VSVphYkR3RmF2Qmxoajd6SW1JY2xtSUZURVhmZGRrSk4xYnFmZVN3Z2xMZFltUmY2OHZZUzBSVW5JZHZDak1nMXJ1S09Ha21nQzJFUVMtalo1NXU2Tlc3YXhqVDNOcFJYMk5pNEIzbE02X1hfTXlER2JVMDJMYjBEQUVZdVVWei01ZE94Y3h0Tzd5Zk9faUtuUkRhWHRaY01NYUJ3MGpMMU56Z2JLWDN6bFdGZw?oc=5"
         }
       ],
       "reasons": "4 outlets this window",
@@ -110,41 +228,18 @@
       "links": [
         {
           "source": "NPR",
-          "title": "Iran launches a third round of strikes on Bahrain, host of U.S. Navy's 5th Fleet - NPR",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RGxpNDRlLU9XRVNDenV4bWMzQU03QzRvRlc0eEN0aFF5aV9OYkg3VGZtT3M1UUNyRnpWVmFnbDdRbmRKazhsQnNmVjh2MFJUNk45dmVIaUtucWh5bW9haDR0Z2ZIZjBfMU1QVVhFc05BMlVIZnB4RUF0WQ?oc=5"
+          "title": "WATCH: The Supreme Court case that could change America’s gun laws - NPR",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMdVNZNXVyMEJROUtCTG9NR2M5aFBRZl8xMFZmNHhOZDFqU1d2VlJqQllIR0RiVWFjNVZsRnI5by13RWNGYWc4U0lob3hxTkhEbnR2anZSNUE1VXUxSE04ei05aGd4Tkp5c190anlKbnNCakU?oc=5"
         },
         {
-          "source": "The Washington Post",
-          "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5"
+          "source": "U.S. Department of State (.gov)",
+          "title": "Secretary Rubio’s Travel to Belgium - U.S. Department of State (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWN0dnpsM2dEcXJhT0lfeXVMa2QyNU5GOXVXVnBZTGJJSnZ0Rl9sZldfaFdSNW1iNi11eGxuZFRNSDk1ZGxPYllGejFGSzBMWGlpMHkxYUFMLW45VjJ1c3JIWXU1QUwtMUMxYzVZcXF2cGJCVHlCUk1BdTJUWThGRk5ybXpESFV4S1h2djJxTlRlcFh5c2VPaWZGblhqa0E?oc=5"
         },
-        {
-          "source": "Institute for the Study of War",
-          "title": "Iran Update, November 28, 2026 - Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNVQ4RWg1SzltMmM3STVXOU16ampaTkg2dnhEbjVpaE4tYU1WRHlwZGRJajVMVVEwMlFmRmJ2MmUxQlE5WEUyZG5KVHBQaTFPeXFzNnJEeEROYlJHejNsOUFxZWRKSHZ3b2JfM1VaUTczcThpUkg0NGE4RG1QeExqcnZfeXBQdw?oc=5"
-        }
-      ],
-      "reasons": "4 outlets this window",
-      "score": 4,
-      "state": "RISING",
-      "topic": "iran war"
-    },
-    {
-      "links": [
         {
           "source": "NBC News",
           "title": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1h6S2owdkRyNUYtZjlkb2xrSTdIeGVhMUZQQWM3NFpCa2JvZE1VQ1JGUjVWSWFYNk5ZZmVURV9meERmNGdJNFJvNTB6ZzhtNU9jOHhvME1fS3ZHU1lCeXpBa3NpUndiZm5HVWhMOW9vRzZrNER1NUFlSTd6Ymo1YzduVU5ONlJRTk10Smt5eTZyR1U?oc=5"
-        },
-        {
-          "source": "Politico",
-          "title": "Inside Congress Live, Nov 25, 2026 - Live Updates - Politico",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KamZfUTJ6ZktlcmFiWGVZdmhqME1sOWhRd0tfYTNIVVpIc1NXS3JKMDV3U1c3dUoxR0d3aUdqLVgtSzVxMzU4U1pqN0JUU0RwUFo4bHdxVXdMUQ?oc=5"
         }
       ],
       "reasons": "4 outlets this window",
@@ -155,19 +250,19 @@
     {
       "links": [
         {
+          "source": "Euromaidan Press",
+          "title": "Trump calls Kyiv's front-line ceasefire offer positive but says \"We'll see\" on a G20 invite for Zelenskyy - Euromaidan Press",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb01JbktoUFJfOWUyRFZBMHpMSkg0WjhWWkVEelRtZTh1SXNrOEhtWUZmbmkxbV9RWVJ4aHRhdk9JZEthREFnLUZRQ2ZqdVdlSnRsQmpqSGc0dkhrYk5qcWFFRUgydFZfZnNhZ3lLazY0SC1VLUx1ZkxJY0djOV8wbHBKY1dVZk5VLUF4YnRnd3N5ZlZscEZXdkRxSERSRUlFY3BKMjZjTTBua2p5V21NaEZ4X1BTNlJMYnRjVExiVlJPRVNqck1xbkEzcUw5Smd1X0M1MDZrU1U?oc=5"
+        },
+        {
           "source": "Reuters",
           "title": "International Criminal Court meets under cloud of US sanctions - Reuters",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5"
         },
         {
-          "source": "Bloomberg",
-          "title": "North Korea’s Kim to Visit China for Possible Summit With Xi - Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRVF2TG1RYUM3Q3dvUDN6YjltWHVOcGY0amgxUlJqR1d0S3lUalJIakxxRnZvZTYzMjFxYXRIbjBiUkhzWE1SS3otOTVFVzNmcWNaNkJjWEQyUkFGdWJyVHdyVENPRi1NOTBPRUNnbEhQcVJsSHZwY0lCRzBnUm51eGdQajRkNEF1eThuMmpqTUZDd0N6ZFNtakRNYkVWckxlejZ3ZkJNV2JpV3l6RUFYNDl3?oc=5"
-        },
-        {
-          "source": "The Washington Post",
-          "title": "Under sanctions from Washington, the International Criminal Court holds its annual meeting - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY3dVOUF4cmozRGdILXJSazh3STdLMThENlBRWlpwYU55dmxwdkE4ODRjNVhDM2xSZ1hJMGJSMk9JNUFlR3laLVlfZEhqdGRaSzZPdmJheUFLeGtnaHhVTzhUcnI0M3ozOFExV2hoeHNTV096N1FhZkkwczJOT3Q1UFpYalJHay1tVTZzdGZuTFhNMXhYbEpWYTFDTFV6ZS0zLWpxTUpCc21RSG56MnRocS16WVpYUFpFTlpWbkJ0S2w4aThGellUbGJCQ3o1UUkw?oc=5"
+          "source": "Reuters",
+          "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5"
         }
       ],
       "reasons": "6 outlets this window",
