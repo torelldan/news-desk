@@ -1763,8 +1763,12 @@ def parse_relief_disasters(html: str, today: str, limit: int = 8) -> list[dict]:
     return rows
 
 
-def who_severity(title: str) -> str:
-    if re.search(r"outbreak|cases|deaths|epidemic|disease|virus|fever", title or "", re.I):
+def who_severity(title: str, note: str = "") -> str:
+    """A WHO notice is an alert only when it names the United States. Other countries stay standby."""
+    blob = f"{title or ''} {note or ''}"
+    if not re.search(r"\b(united states|u\.s\.|usa)\b", blob, re.I):
+        return "STANDBY"
+    if re.search(r"outbreak|cases|deaths|epidemic|disease|virus|fever|influenza", blob, re.I):
         return "ALERT"
     return "STANDBY"
 
@@ -1790,7 +1794,7 @@ def parse_who_dons(payload: dict | None, today: str, days: int = 14, limit: int 
             "title": title,
             "url": url,
             "date": day,
-            "severity": who_severity(title),
+            "severity": who_severity(title, _plain(item.get("Summary") or "")),
             "note": _plain(item.get("Summary") or "")[:500],
         })
         if len(rows) >= limit:

@@ -1328,7 +1328,7 @@ def main() -> int:
         prev_log = load_json(DATA / "trendlog.json", {})
         log, rising_items, rising_changes = deskextra.update_trendlog(prev_log, history, now.date().isoformat(), threat_items)
         save_json(DATA / "trendlog.json", {"topics": log["topics"], "clusters": log["clusters"], "states": log["states"], "checkedAt": log["checkedAt"]})
-        rising_rows = deskextra.attach_rising_links(deskextra.rising_from_trends(trends, rising_items), threat_items)
+        rising_rows = deskextra.attach_rising_links(deskextra.rising_from_trends(trends, rising_items), threat_items, now.date().isoformat())
         infra_alerts = [row for row in threat_items if row.get("kind") == "infra" and row.get("severity") in {"ALERT", "ACTION", "CRITICAL"}]
         if infra_alerts and not any((item.get("topic") or "").lower() == "infra" for item in rising_rows):
             rising_rows.insert(0, {
