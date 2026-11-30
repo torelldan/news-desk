@@ -1,5 +1,7 @@
 {
-  "gaps": [],
+  "gaps": [
+    "Israel: curl: (22) The requested URL returned error: 429\n"
+  ],
   "items": [
     {
       "action": "no action needed",
@@ -258,36 +260,6 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-11-29",
-      "guest": "",
-      "id": "gdacs:9bb6e609613119de",
-      "kind": "gdacs",
-      "label": "Nov 29, 2026 6:00 PM CT",
-      "lane": "threat",
-      "lat": -19.0523,
-      "lon": 169.5922,
-      "note": "Green alert. Vanuatu",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-29T18:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "GDACS",
-      "sourceCount": 1,
-      "sourceId": "gdacs",
-      "tags": [
-        "gdacs",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Earthquake in Vanuatu",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1580116&episodeid=1749698&eventtype=EQ",
-      "weekday": "Sun"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
       "date": "2026-11-23",
       "guest": "",
       "id": "who:5f55a69471a9b14a",
@@ -297,7 +269,6 @@
       "note": "Between 16 October and 4 November 2026, the United States of America, through its International Health Regulations (IHR) National Focal Point, notified WHO of three laboratory-confirmed human infections with influenza A(H5) virus in Washington State. These included one fatal case, the first reported death following exposure to infected dairy cattle or a related contaminated environment. All three cases were adults who worked on dairy cattle farms in Yakima County, Washington State, where the hig",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
       "published": "2026-11-23T18:00:00-06:00",
-      "raisedBy": "outbreak-us",
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "WHO",
@@ -314,7 +285,7 @@
     },
     {
       "action": "no action needed",
-      "arrowDay": "↑",
+      "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
       "date": "2026-11-22",
@@ -324,7 +295,7 @@
       "label": "Nov 22, 2026 6:00 PM CT",
       "lane": "threat",
       "note": "In October 2026, a cluster of four cases of acute flaccid paralysis (AFP) was identified in Al-Mayadin District, Deir Ez Zor Governorate, Syrian Arab Republic. As of 13 November 2026, three confirmed cases of circulating vaccine-derived poliovirus type 1 (cVDPV1) have been reported. Vaccine-derived poliovirus type 1 (VDPV1) was also detected in three contacts who did not present with AFP and are therefore not included in the reported paralytic poliomyelitis case count. Between 9 and 20 November ",
-      "outlook": "Higher than yesterday. Treat the next 72 hours as rising.",
+      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
       "published": "2026-11-22T18:00:00-06:00",
       "severity": "STANDBY",
       "soWhat": "",
@@ -744,6 +715,41 @@
     {
       "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
       "arrowDay": "→",
+      "arrowWeek": "↓",
+      "confidence": "reported",
+      "date": "2026-11-23",
+      "demoted": "older than 72h",
+      "guest": "",
+      "id": "headline:6195664d2b986e71",
+      "kind": "war-ukraine",
+      "label": "Nov 23, 2026 3:47 AM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+      "published": "2026-11-23T03:47:36-06:00",
+      "related": 2,
+      "relatedSources": [
+        "CNBC",
+        "NPR"
+      ],
+      "severity": "STANDBY",
+      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "source": "Al Jazeera",
+      "sourceCount": 3,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "war-ukraine",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGl2dEc3N1IyaHBuWF9vTjZPV2s4YnltNWNweldlZlR6RzJBUW5QR1gzTGhBX0dSR0FraU5mMzY2OGJxYnFmV1RyVFhhUW0yM1NKQXJ0aDNLcVk2STJQNWl0Q1Y0N25DMTBRY0N2XzIxd25WQ0dNUnIxYjRTeVRlVXJPTG82Y3VKYzZuX1hTZ29vaW45QkRLd2tnbHYyTm_SAaQBQVVfeXFMTTNMN2dTbWFtZERHLUQyNnloR1VrdDdOU2d4WHNQS21BalRPNTdXZmhOelNTZHFtYTJLUmludDQ3UlFvOHYzMV9HNUIzaTFkRENHWDRXZGlZVmRXT1l1Vy1rRjVoWUZSQnEtOVE2TVRsRE1WQTBvV2JiX3A0ci10d0NYOHVvYXlmcFk0NXFPcDRMWWFTUGNTbE5HajZUdUMyc0d3eFY?oc=5",
+      "weekday": "Mon"
+    },
+    {
+      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
       "date": "2026-11-17",
@@ -773,38 +779,6 @@
       "timeKnown": true,
       "title": "Iran launches a third round of strikes on Bahrain, host of U.S. Navy's 5th Fleet - NPR",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RGxpNDRlLU9XRVNDenV4bWMzQU03QzRvRlc0eEN0aFF5aV9OYkg3VGZtT3M1UUNyRnpWVmFnbDdRbmRKazhsQnNmVjh2MFJUNk45dmVIaUtucWh5bW9haDR0Z2ZIZjBfMU1QVVhFc05BMlVIZnB4RUF0WQ?oc=5",
-      "weekday": "Tue"
-    },
-    {
-      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-17",
-      "demoted": "older than 72h",
-      "guest": "",
-      "id": "headline:e9bea024fcae8468",
-      "kind": "war-ukraine",
-      "label": "Nov 17, 2026 2:00 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-17T02:00:00-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "UN News",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "war-ukraine",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Ukraine: Civilian casualties in 2026 already far exceed previous years’ tolls - UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2S212VmNSVjM3WHJzb3pwWDlFUjEyeEF5QTZRU3RBeV9GZjVOU2RoT1JBQjdZbzkyY0djTG4ybjFVMlFySnVYYjBWcjhPQXptMmtDTlVtdw?oc=5",
       "weekday": "Tue"
     },
     {
@@ -847,12 +821,12 @@
       "guest": "",
       "id": "headline:7774db6b58598b05",
       "kind": "war-iran",
-      "label": "Nov 30, 2026 6:57 AM CT",
+      "label": "Nov 30, 2026 9:15 AM CT",
       "lane": "news",
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-30T06:57:55-06:00",
-      "related": 1,
+      "published": "2026-11-30T09:15:47-06:00",
+      "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
       "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
@@ -936,23 +910,21 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-11-29",
+      "date": "2026-11-28",
       "guest": "",
-      "id": "headline:273c1f0835ae87b7",
+      "id": "headline:94bcd251f21eaa3b",
       "kind": "war-iran",
-      "label": "Nov 29, 2026 12:30 PM CT",
+      "label": "Nov 28, 2026 11:00 PM CT",
       "lane": "news",
       "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-29T12:30:00-06:00",
-      "related": 1,
-      "relatedSources": [
-        "The Economist"
-      ],
+      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+      "published": "2026-11-28T23:00:01-06:00",
+      "related": 0,
+      "relatedSources": [],
       "severity": "STANDBY",
       "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "Politico",
-      "sourceCount": 2,
+      "source": "The Washington Post",
+      "sourceCount": 1,
       "sourceId": "headline",
       "tags": [
         "headline",
@@ -960,78 +932,9 @@
         "standby"
       ],
       "timeKnown": true,
-      "title": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure - Politico",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3pEb3o5Z3QxdGZhblJiXzhoUGRLT0VMYzdtYkppVjlFdmhsaENmbjYzaTN1SlpZRmV4ZFB1d3dJLUN3UkVIbm1RZzM0ZjZqblBkRW1aQ1ZDVi0wVTM5NVVidGpDcnZ3VUtRb1N0RzlVYzlZd09NTDBQdW9GTDFWR0Zzb0ZjRUdvNzVtZ2pfNXJPVGYxNzF1b1BMdW10bktnY0tFNC1n?oc=5",
-      "weekday": "Sun"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-29",
-      "guest": "",
-      "id": "headline:c151059fba698b48",
-      "kind": "israel",
-      "label": "Nov 29, 2026 12:03 PM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-29T12:03:32-06:00",
-      "related": 6,
-      "relatedSources": [
-        "NPR",
-        "NBC News",
-        "Politico",
-        "DW.com",
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "The New York Times",
-      "sourceCount": 7,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "israel",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2FoTXZWbG16cVlnQ2ptby0yYXdadG1xRVFqV1V4cWZfbHJZclBNLTh4NExTVm0xVXROUFFWamxCa2JjS1pQYTVjYXpnTXZmSU9QUXgtLURqYzI2TVF3ajUtLTdGWV9DRUJ2aVhtQ3dvR3I0WWJ1QndTTEdZVW9wbTM3M0l1Wm5kVUtlb2w2UlQ0aUhXR2Jxd3U5WVhIZEU?oc=5",
-      "weekday": "Sun"
-    },
-    {
-      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-29",
-      "guest": "",
-      "id": "headline:6a77200bf9f57836",
-      "kind": "war-ukraine",
-      "label": "Nov 29, 2026 8:10 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-29T08:10:04-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "Al Jazeera",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "war-ukraine",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNk54R0ctaUpIYTliTmpvck80TmxSYzlnQnhWYlNHbExIQnhMLXJJMFZYQVhoUUd5bWtCOGhzM1ZOSUlwaENjRHNVOFBmVE9BRTI0bE04NUMzQ1ZzWE91UGdnU0s5dVRHZE8zN1ZLcVZWZGlHel84VmJ5MWptaHd0dlVzaHJDZUJJc2szT21LdTVBX3BtU3JENG1oNF9pcmdpeUpwUzU0MGowNVBpTERjNm0xRFptZ9IBuwFBVV95cUxOQ1lVSi13VG11djhFbER1R05UZmRBRU5YR3c5VXBUdTVIX2czX0NwSmpwWV81LXJXYm82cE0yLVpDNkU4N285TUl1MHJrVDRqZmdxZ2toeEhlUDZ5WG5uUFo2STA3cWxLaVRDS3hlX1QzVWtKTER3RDVlcDRheFpMcmhtNjRNZXhXWklzczJqeXdiWTNUbnJKVXl6NzdGWGZ1WHIwUUlIa241MDB2UFFhRkhONTBOaE9HWVNV?oc=5",
-      "weekday": "Sun"
+      "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
+      "weekday": "Sat"
     },
     {
       "action": "No action for 37179. This is a European named storm, not an Atlantic hurricane.",
@@ -1130,37 +1033,6 @@
       "weekday": "Thu"
     },
     {
-      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-26",
-      "guest": "",
-      "id": "headline:2c71a9b51798f9b2",
-      "kind": "war-ukraine",
-      "label": "Nov 26, 2026 4:45 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-26T04:45:45-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "CNBC",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "war-ukraine",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UYkNOcV9TeElnTHlhSTRvWktGNmtNRS1fWGcxQUtKX3I1b0dhRkkxLUE4VW1XUC01UXVUd1FGVjh0aGdHVTBGVHJvbVdsMjZ3bDR0UC0xSTRVYzRWSU1vbHJoanNBZnhzYkkzQUZYWGNIWDR0bmtEMlluQTjSAYIBQVVfeXFMTVBta3Z1MXJQQ1htZ3AtNExvaW5wTlg5TFRyWDdBdUVjX3o3MjFqOE9pcDVFNm9iQjEwMkpDOGZpWldTX2VhUW5FX3ZTekQ1V0JDbzdtamxsRkpWLUtDSmNySWt3M1N2MmhLcW4xdTJhRnhLNTBXaVJFNm9zR0V4OVNwUQ?oc=5",
-      "weekday": "Thu"
-    },
-    {
       "action": "no action needed",
       "arrowDay": "→",
       "arrowWeek": "→",
@@ -1229,14 +1101,14 @@
       "confidence": "reported",
       "date": "2026-11-23",
       "guest": "",
-      "id": "headline:336566e2073e01b8",
+      "id": "headline:4d716bd118404ad9",
       "kind": "windstorm",
       "label": "Nov 23, 2026 7:54 PM CT",
       "lane": "news",
       "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-23T19:54:09-06:00",
-      "related": 3,
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-11-23T19:54:21-06:00",
+      "related": 4,
       "relatedSources": [],
       "severity": "STANDBY",
       "soWhat": "No action for 37179. This is a European named storm, not an Atlantic hurricane.",
@@ -1249,8 +1121,8 @@
         "standby"
       ],
       "timeKnown": true,
-      "title": "Quarteira braces for Storm Charles - The Portugal News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXpST05mSkhHNnZvQlRhVFp2TVZzcHZVX1J1VlE3elA0dmJKeWgtYkFsN1E0d3AwUWVVLTFUOHZ2d3M3VzJTOXFTODkyNVBnRjc2VEtNRUNCeDhiakV6clFPR1d4a2xTN01td0xDUnFIc0o5ci0yT01mNkZWcC1hMnZnVjd2eUUyLThQSjZTbjI1LUdS?oc=5",
+      "title": "Storm Charles brings heavy rain to the Algarve - The Portugal News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3BmbmVRTEZCMWFNQkE2RG9wVGFCODlfb1pGUklLQXpFaS1kYVIxdm9uXzdNY2tkTXZNanVodkZwMFVFY282VVFDMk9RenMzMGVOQ0l5Mzgxa0RLRHk3bmhoSmNKN2tLMUQ5UFRSeTFZN2VlZkZROEItV2dySzhtYlZJeWhFNWhIZFAxZ0hHZks5cEhRdXkxdThhUjRtN0xPVFRWWQ?oc=5",
       "weekday": "Mon"
     },
     {
@@ -1294,20 +1166,54 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-11-23",
+      "date": "2026-11-19",
       "guest": "",
-      "id": "headline:32b5b2716b9f8e1a",
+      "id": "headline:4aae24c051838e4f",
       "kind": "war-ukraine",
-      "label": "Nov 23, 2026 3:44 AM CT",
+      "label": "Nov 19, 2026 2:00 AM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+      "published": "2026-11-19T02:00:00-06:00",
+      "related": 2,
+      "relatedSources": [
+        "Pew Research Center",
+        "The Economist"
+      ],
+      "severity": "STANDBY",
+      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "source": "PBS",
+      "sourceCount": 3,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "war-ukraine",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Kushner says Russia is 'comfortable' with NATO-like security guarantees for Ukraine to end war after Trump talks with Putin - PBS",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZGtncEo5UWFCS09PLVJ5Rlk0RDJiQkpHSUJTQmVoeTVyX3F4N3gyTk4xeXA4NWE4ck15X0htT0FxRkc5dGp6b0pvRDVqWURRSldmSXEzaGJSZDV2dHd0ZnZaYzJSZUxxZUhqbHJNNUhLTnV1MHZjV0NFUVBMVURvdU15TDhOMm05NFhnU29pd3cwSmtGNThSYVlBQ2JqM001bUdsdE04N2VTOUYyekw1d3EySHR4U2RTNnFmeXBGYnlRMDdvc1hqSmJBb0NGVkluNzhGUFVXWnlOV01uRWc4Y3I2MWNhTmRyNlhKbNIB8gFBVV95cUxOR3dkTWZRMzdtWk1FMFpZdXNlckQzMk90RUhGaGF6SzFmRjJXNXozRmQ3bWMwUWlHSzk5alRMZFQ3RXNTeTJzT21HWXZNX2VMSGlUdDVJMF81Mk1PZEJab2h1YXpwRFAyR3RVOGpXVHVRVk1rNkhKdEVVZHZRT2pXZl85UlhkSzN2Zmx1WFNyclAzaGw3dXZmck80THZpdHNuRnJpWkM2LXFUak5qU3JoS29UNUozUnFLcGR4ckx1eWUxbzNXbWl4MkQ1UFB1Ui1Oa09WcUlkVXhmcHhVMGlQeVBvdXlKbGxrMDBvX0lPeURzZw?oc=5",
+      "weekday": "Thu"
+    },
+    {
+      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-11-17",
+      "guest": "",
+      "id": "headline:3848ed67dcc33b6a",
+      "kind": "war-ukraine",
+      "label": "Nov 17, 2026 2:00 AM CT",
       "lane": "news",
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-23T03:44:26-06:00",
+      "published": "2026-11-17T02:00:00-06:00",
       "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
       "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "NPR",
+      "source": "Radio Free Europe/Radio Liberty",
       "sourceCount": 1,
       "sourceId": "headline",
       "tags": [
@@ -1316,9 +1222,9 @@
         "standby"
       ],
       "timeKnown": true,
-      "title": "NATO to meet after Russia-Ukraine war once again inches onto European territory - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR05nOTY4VjA4TXR0SF9VSVphYkR3RmF2Qmxoajd6SW1JY2xtSUZURVhmZGRrSk4xYnFmZVN3Z2xMZFltUmY2OHZZUzBSVW5JZHZDak1nMXJ1S09Ha21nQzJFUVMtalo1NXU2Tlc3YXhqVDNOcFJYMk5pNEIzbE02X1hfTXlER2JVMDJMYjBEQUVZdVVWei01ZE94Y3h0Tzd5Zk9faUtuUkRhWHRaY01NYUJ3MGpMMU56Z2JLWDN6bFdGZw?oc=5",
-      "weekday": "Mon"
+      "title": "Pentagon Official Says Ukraine War Likely To Last Through Winter, Despite Mediation Efforts - Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWDV6ZGR5YldWX2pWS0RmNUxCTlh2NTE4d2lDMUJVa05HbkVjYzRqN2J2d2Y5QU9UMWJ6U054bWJpYjU5WVZ6TUtfNDNTTERyN0JldGZmV21CcTZ5OVYtNFBVaDRDWmI0LVpRTjhMUk1kbkRCQkVSejZvQkR0ajZmRXdCVUlja3dfWmtjQzZ6OUZrbDdlN2ZkddIBmwFBVV95cUxQRjhCcTdwMnFSQWtTNHZ1c3JjS3F6MmhxMVpSOWRPUUxaWUVmcGZaWTEybzhYT2V2cTdHNGJNTkdNVW5mZ294enIxYTIxRFZIQTItQ0ZzT0UwTXA4RHpBU2s1OUE4c0dkeG9tcDZEbnFpamVEOFFkUnM5djlmcGRKbzdPSnU3V1UzVjZZN1BQbW5ZWDZUNVhacnZJNA?oc=5",
+      "weekday": "Tue"
     },
     {
       "action": "no action needed",
@@ -1329,12 +1235,12 @@
       "guest": "",
       "id": "neo:d5eb32273fa1fafc",
       "kind": "neo",
-      "label": "Nov 30, 2026 10:58 AM CT",
+      "label": "Nov 30, 2026 11:21 AM CT",
       "lane": "threat",
       "lunar": 0.29,
       "note": "Miss distance about 68,410 miles (0.3 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-30T10:58:55-06:00",
+      "published": "2026-11-30T11:21:32-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1358,12 +1264,12 @@
       "guest": "",
       "id": "neo:9934e838c1539fdc",
       "kind": "neo",
-      "label": "Nov 30, 2026 10:58 AM CT",
+      "label": "Nov 30, 2026 11:21 AM CT",
       "lane": "threat",
       "lunar": 3.1,
       "note": "Miss distance about 739,358 miles (3.1 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-30T10:58:55-06:00",
+      "published": "2026-11-30T11:21:32-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1387,12 +1293,12 @@
       "guest": "",
       "id": "neo:1095427f35282423",
       "kind": "neo",
-      "label": "Nov 30, 2026 10:58 AM CT",
+      "label": "Nov 30, 2026 11:21 AM CT",
       "lane": "threat",
       "lunar": 3.52,
       "note": "Miss distance about 840,032 miles (3.5 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-30T10:58:55-06:00",
+      "published": "2026-11-30T11:21:32-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1416,12 +1322,12 @@
       "guest": "",
       "id": "neo:7b85606f3b77e4fb",
       "kind": "neo",
-      "label": "Nov 30, 2026 10:58 AM CT",
+      "label": "Nov 30, 2026 11:21 AM CT",
       "lane": "threat",
       "lunar": 3.71,
       "note": "Miss distance about 885,670 miles (3.7 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-30T10:58:55-06:00",
+      "published": "2026-11-30T11:21:32-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1445,12 +1351,12 @@
       "guest": "",
       "id": "neo:d545dfda650a0803",
       "kind": "neo",
-      "label": "Nov 30, 2026 10:58 AM CT",
+      "label": "Nov 30, 2026 11:21 AM CT",
       "lane": "threat",
       "lunar": 4.56,
       "note": "Miss distance about 1,089,112 miles (4.6 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-30T10:58:55-06:00",
+      "published": "2026-11-30T11:21:32-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1474,11 +1380,11 @@
       "guest": "",
       "id": "clock:bulletin",
       "kind": "clock",
-      "label": "Nov 30, 2026 10:58 AM CT",
+      "label": "Nov 30, 2026 11:21 AM CT",
       "lane": "threat",
       "note": "The official setting is published by the Bulletin. This row is only the link.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-30T10:58:55-06:00",
+      "published": "2026-11-30T11:21:32-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "Bulletin of the Atomic Scientists",
@@ -1511,14 +1417,14 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5"
         },
         {
-          "source": "Council on Foreign Relations",
-          "title": "A Guide to Trump’s Second-Term Sanctions - Council on Foreign Relations",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVN0LXVRSlBzd1RLaHY4MzFCYmc4ZXA3R09rdWhaVy1wVy1seS1UVDhxd1RLWnkxYmJPT2JPV2h4RkhJSVB6R19oQW9GeUtfRU5KR3Z4d2MwVE9JQjRlMWlKdTRfRnU5MzMzaTFPb1llbHBuZ3ppalJjOUtjRzA5Q085NUtfM0cyLThrTVBnSURDMmZ4NEc1Yg?oc=5"
-        },
-        {
           "source": "JusticeInfo.net",
           "title": "US sanctions: how will the States Parties to the ICC respond? - JusticeInfo.net",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc3FuMUFOd1k5cmFDbVRoRU1SaVBHaDNCSDBYWExYSWszTVRLZFhGZThHajdyLV9IRG9fbE92TktUOGNhbG1WbU1Zc1JHZWVvay1VSWk4MUNvaHVpdW5zTlpGOUw4eUkyUnZDa19UZGFXa29DbGp4aWFVSWZLeGlmYlJfWlZnZHNESHRXVlFqVkpTSHhFanpSMTdES05aUmh6WHhvNQ?oc=5"
+        },
+        {
+          "source": "Council on Foreign Relations",
+          "title": "A Guide to Trump’s Second-Term Sanctions - Council on Foreign Relations",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVN0LXVRSlBzd1RLaHY4MzFCYmc4ZXA3R09rdWhaVy1wVy1seS1UVDhxd1RLWnkxYmJPT2JPV2h4RkhJSVB6R19oQW9GeUtfRU5KR3Z4d2MwVE9JQjRlMWlKdTRfRnU5MzMzaTFPb1llbHBuZ3ppalJjOUtjRzA5Q085NUtfM0cyLThrTVBnSURDMmZ4NEc1Yg?oc=5"
         },
         {
           "source": "Reuters",
@@ -1531,8 +1437,8 @@
       "published": "2026-11-29T19:03:00-06:00",
       "related": 2,
       "relatedSources": [
-        "Council on Foreign Relations",
-        "JusticeInfo.net"
+        "JusticeInfo.net",
+        "Council on Foreign Relations"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
@@ -1550,30 +1456,35 @@
     },
     {
       "action": "no action needed",
-      "arrowDay": "↓",
+      "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "guest": "",
-      "id": "headline:42ecbaef56836adc",
+      "id": "headline:de8e2ecc159b49da",
       "kind": "global",
-      "label": "Nov 29, 2026 3:33 AM CT",
+      "label": "Nov 30, 2026 10:35 AM CT",
       "lane": "news",
       "links": [
         {
           "source": "Reuters",
-          "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5"
+          "title": "Summit's China-licensed drug rivals Keytruda in late-stage lung cancer trial - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbHUxQVZXb0ZjUmdGMzVIZmxtQkVIUFdYRXhKTE1aZjd0d2VNQVkzNDBCZVhiSU1WZWJCeVZIRzNJSjZIbldRZURlbEhucVpYWktvdHVEcVZLSzFqb2ZCaGdpSzNrc1ZsWElxTEpjdWJtRkZYUkItRXRYaTdORVQ0cXhJbXBBZGhIZEl0YXBxTDNCNkZpMU9VTHlFWENCaWhrNndRLVhhOXBsZ3dxdzdUMVpqMUJVRnRIa25XZjlUMXZnZ19PdGIyNmxieTFkejI2ejFObjYxMjdQalE?oc=5"
         },
         {
           "source": "South China Morning Post",
           "title": "Is North Korean leader Kim Jong-un’s China trip linked to the Xi-Trump summit? - South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXRpSjFwSUtKMjBSdjdVSUU5ZWZwQUR5Z2xIXzRrZmZ5VnVCX2N2ZDljLUZ3ekp6eGNYN2dRSm5tM3RhMTRLUFI5WWlmWHBWLVZGRU1BaDVBRGc5WEhGcGdIQkRjNFNBQ0pEQnJtOEtEU1RJT2syYVdUMGx6aFUwTGhQdGZUcjlJdE5yUHJzTlFDdmx6cEdxeElyM2NxTUFSVXZ6cXA1enNMOGZNUHdJNExlLUFUTjBLNWtsTmoxVHJIdw?oc=5"
+        },
+        {
+          "source": "Reuters",
+          "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5"
         }
       ],
       "note": "",
-      "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
-      "published": "2026-11-29T03:33:35-06:00",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-11-30T10:35:16-06:00",
       "related": 1,
       "relatedSources": [
         "South China Morning Post"
@@ -1588,9 +1499,44 @@
         "standby"
       ],
       "timeKnown": true,
-      "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5",
-      "weekday": "Sun"
+      "title": "Summit's China-licensed drug rivals Keytruda in late-stage lung cancer trial - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbHUxQVZXb0ZjUmdGMzVIZmxtQkVIUFdYRXhKTE1aZjd0d2VNQVkzNDBCZVhiSU1WZWJCeVZIRzNJSjZIbldRZURlbEhucVpYWktvdHVEcVZLSzFqb2ZCaGdpSzNrc1ZsWElxTEpjdWJtRkZYUkItRXRYaTdORVQ0cXhJbXBBZGhIZEl0YXBxTDNCNkZpMU9VTHlFWENCaWhrNndRLVhhOXBsZ3dxdzdUMVpqMUJVRnRIa25XZjlUMXZnZ19PdGIyNmxieTFkejI2ejFObjYxMjdQalE?oc=5",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-11-30",
+      "guest": "",
+      "id": "headline:60a4fa3cacaed5fb",
+      "kind": "global",
+      "label": "Nov 30, 2026 10:02 AM CT",
+      "lane": "news",
+      "links": [
+        {
+          "source": "Geopolitical Futures",
+          "title": "Daily Memo: Kim to Travel to China, Niger Imposes Sanctions on Chinese Firm - Geopolitical Futures",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGphUEZCeHNCekxhVHFqM1hnbDJPWlBDdi1TcURpeXBwdTZzNVJxQW5iaTM0dF9YQjJBZHdEQ09UWEFRV2FqVDVBcDg3ZHZqNVBva1BDendaZ1pwaVRobExZdWlrN0dLMlQzWEhQZXlid1RuQUQ1TG9nTC1LT0VGamxwZXQ2QVhRTWJKNHdqMHVDVWNqWG1Fa3FqenZpS1RoTGdOTkZvQjdRZw?oc=5"
+        }
+      ],
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-11-30T10:02:51-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "Geopolitical Futures",
+      "sourceCount": 1,
+      "sourceId": "global",
+      "tags": [
+        "global",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Daily Memo: Kim to Travel to China, Niger Imposes Sanctions on Chinese Firm - Geopolitical Futures",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGphUEZCeHNCekxhVHFqM1hnbDJPWlBDdi1TcURpeXBwdTZzNVJxQW5iaTM0dF9YQjJBZHdEQ09UWEFRV2FqVDVBcDg3ZHZqNVBva1BDendaZ1pwaVRobExZdWlrN0dLMlQzWEhQZXlid1RuQUQ1TG9nTC1LT0VGamxwZXQ2QVhRTWJKNHdqMHVDVWNqWG1Fa3FqenZpS1RoTGdOTkZvQjdRZw?oc=5",
+      "weekday": "Mon"
     },
     {
       "action": "no action needed",
@@ -1643,50 +1589,6 @@
       "confidence": "reported",
       "date": "2026-11-30",
       "guest": "",
-      "id": "headline:a1fbb0c8e2dd55a4",
-      "kind": "global",
-      "label": "Nov 30, 2026 7:03 AM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "DW.com",
-          "title": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies - DW.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3BoWjNJQWlyMHVhZE9ycHpFZ2VYZThYdHRDbUJiSERweTN5OFVsb1NrODNaRW5GT3FYTkJGS0dmQUJFVlRJa2h5UWJlYzVzY29oNlJIbG1XN2g0enZXU1ZFc3RVSjJhVkdjUjFTcklwZTM0Ymh6NHFXWUh5OGRqeGthS2IxQmt1bWJYRGFTRDNZNFQtbV84ZEVmdmItdVMzR0RJ0gGjAUFVX3lxTE9QTkZLbVZrVTVWSVYxbkxVZUJ4NEhSeWdEZFJzQkIxNVAyOVRMQkczeVBpZGEyM2dWSEpLUllyTU5sTlpvWEp4Z2ZkUVF2MzhPQmJzckM1WTkxaDlyWDZNZ0lfMC1CVVpScFNLY0poM0h1WnNYU1U0QzRjN2ZpMFlNb1BWUzhXdnJCVHFScm5GOFRTeWZ6Q2lqRG44TldNQnNSeG8?oc=5"
-        },
-        {
-          "source": "TheBanker.com",
-          "title": "EU drives fresh surge in global sanctions - TheBanker.com",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00Q2U3aWhxMERKZWFDVVRNSnBXaXREdGpCbnhiRUVNOGdDZGpaUEktX2FIVzUyRTVuY0UycXI3Xy1mOGtFeDd5SXVjelYxZGgtZVpiTGRCeGJWUDQyRGlCWkc2QWJiVU5XYzE5QVhHSkZDNjd6T3V2UjNR?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-30T07:03:26-06:00",
-      "related": 1,
-      "relatedSources": [
-        "TheBanker.com"
-      ],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "DW.com",
-      "sourceCount": 2,
-      "sourceId": "global",
-      "tags": [
-        "global",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3BoWjNJQWlyMHVhZE9ycHpFZ2VYZThYdHRDbUJiSERweTN5OFVsb1NrODNaRW5GT3FYTkJGS0dmQUJFVlRJa2h5UWJlYzVzY29oNlJIbG1XN2g0enZXU1ZFc3RVSjJhVkdjUjFTcklwZTM0Ymh6NHFXWUh5OGRqeGthS2IxQmt1bWJYRGFTRDNZNFQtbV84ZEVmdmItdVMzR0RJ0gGjAUFVX3lxTE9QTkZLbVZrVTVWSVYxbkxVZUJ4NEhSeWdEZFJzQkIxNVAyOVRMQkczeVBpZGEyM2dWSEpLUllyTU5sTlpvWEp4Z2ZkUVF2MzhPQmJzckM1WTkxaDlyWDZNZ0lfMC1CVVpScFNLY0poM0h1WnNYU1U0QzRjN2ZpMFlNb1BWUzhXdnJCVHFScm5GOFRTeWZ6Q2lqRG44TldNQnNSeG8?oc=5",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-30",
-      "guest": "",
       "id": "headline:76710be6584a9181",
       "kind": "global",
       "label": "Nov 30, 2026 10:29 AM CT",
@@ -1722,34 +1624,41 @@
       "confidence": "reported",
       "date": "2026-11-30",
       "guest": "",
-      "id": "headline:4478c4d6b52ec40b",
+      "id": "headline:a1fbb0c8e2dd55a4",
       "kind": "global",
-      "label": "Nov 30, 2026 7:29 AM CT",
+      "label": "Nov 30, 2026 7:03 AM CT",
       "lane": "news",
       "links": [
         {
-          "source": "Reuters",
-          "title": "Summit's lung cancer drug cuts risk of disease progression in late-stage trial - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbHUxQVZXb0ZjUmdGMzVIZmxtQkVIUFdYRXhKTE1aZjd0d2VNQVkzNDBCZVhiSU1WZWJCeVZIRzNJSjZIbldRZURlbEhucVpYWktvdHVEcVZLSzFqb2ZCaGdpSzNrc1ZsWElxTEpjdWJtRkZYUkItRXRYaTdORVQ0cXhJbXBBZGhIZEl0YXBxTDNCNkZpMU9VTHlFWENCaWhrNndRLVhhOXBsZ3dxdzdUMVpqMUJVRnRIa25XZjlUMXZnZ19PdGIyNmxieTFkejI2ejFObjYxMjdQalE?oc=5"
+          "source": "DW.com",
+          "title": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies - DW.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3BoWjNJQWlyMHVhZE9ycHpFZ2VYZThYdHRDbUJiSERweTN5OFVsb1NrODNaRW5GT3FYTkJGS0dmQUJFVlRJa2h5UWJlYzVzY29oNlJIbG1XN2g0enZXU1ZFc3RVSjJhVkdjUjFTcklwZTM0Ymh6NHFXWUh5OGRqeGthS2IxQmt1bWJYRGFTRDNZNFQtbV84ZEVmdmItdVMzR0RJ0gGjAUFVX3lxTE9QTkZLbVZrVTVWSVYxbkxVZUJ4NEhSeWdEZFJzQkIxNVAyOVRMQkczeVBpZGEyM2dWSEpLUllyTU5sTlpvWEp4Z2ZkUVF2MzhPQmJzckM1WTkxaDlyWDZNZ0lfMC1CVVpScFNLY0poM0h1WnNYU1U0QzRjN2ZpMFlNb1BWUzhXdnJCVHFScm5GOFRTeWZ6Q2lqRG44TldNQnNSeG8?oc=5"
+        },
+        {
+          "source": "TheBanker.com",
+          "title": "EU drives fresh surge in global sanctions - TheBanker.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00Q2U3aWhxMERKZWFDVVRNSnBXaXREdGpCbnhiRUVNOGdDZGpaUEktX2FIVzUyRTVuY0UycXI3Xy1mOGtFeDd5SXVjelYxZGgtZVpiTGRCeGJWUDQyRGlCWkc2QWJiVU5XYzE5QVhHSkZDNjd6T3V2UjNR?oc=5"
         }
       ],
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-11-30T07:29:58-06:00",
-      "related": 0,
-      "relatedSources": [],
+      "published": "2026-11-30T07:03:26-06:00",
+      "related": 1,
+      "relatedSources": [
+        "TheBanker.com"
+      ],
       "severity": "STANDBY",
       "soWhat": "",
-      "source": "Reuters",
-      "sourceCount": 1,
+      "source": "DW.com",
+      "sourceCount": 2,
       "sourceId": "global",
       "tags": [
         "global",
         "standby"
       ],
       "timeKnown": true,
-      "title": "Summit's lung cancer drug cuts risk of disease progression in late-stage trial - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbHUxQVZXb0ZjUmdGMzVIZmxtQkVIUFdYRXhKTE1aZjd0d2VNQVkzNDBCZVhiSU1WZWJCeVZIRzNJSjZIbldRZURlbEhucVpYWktvdHVEcVZLSzFqb2ZCaGdpSzNrc1ZsWElxTEpjdWJtRkZYUkItRXRYaTdORVQ0cXhJbXBBZGhIZEl0YXBxTDNCNkZpMU9VTHlFWENCaWhrNndRLVhhOXBsZ3dxdzdUMVpqMUJVRnRIa25XZjlUMXZnZ19PdGIyNmxieTFkejI2ejFObjYxMjdQalE?oc=5",
+      "title": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3BoWjNJQWlyMHVhZE9ycHpFZ2VYZThYdHRDbUJiSERweTN5OFVsb1NrODNaRW5GT3FYTkJGS0dmQUJFVlRJa2h5UWJlYzVzY29oNlJIbG1XN2g0enZXU1ZFc3RVSjJhVkdjUjFTcklwZTM0Ymh6NHFXWUh5OGRqeGthS2IxQmt1bWJYRGFTRDNZNFQtbV84ZEVmdmItdVMzR0RJ0gGjAUFVX3lxTE9QTkZLbVZrVTVWSVYxbkxVZUJ4NEhSeWdEZFJzQkIxNVAyOVRMQkczeVBpZGEyM2dWSEpLUllyTU5sTlpvWEp4Z2ZkUVF2MzhPQmJzckM1WTkxaDlyWDZNZ0lfMC1CVVpScFNLY0poM0h1WnNYU1U0QzRjN2ZpMFlNb1BWUzhXdnJCVHFScm5GOFRTeWZ6Q2lqRG44TldNQnNSeG8?oc=5",
       "weekday": "Mon"
     },
     {
@@ -1847,8 +1756,8 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTdZai14YnJPNnExd2Zpd0VVZWt5blFKTWFUbW5majh0bkF2eTYxX3NLb2RDUzVkV1E4ZTFHRkN4VDBiSE1kSy1SZlZKekJianhkOEVrUjBmY2wtS3lSVUllNlRYRndxS0o3VkJwemtqZk1zRlhUWDVpTm4yS0dpdVdySDVta3o1NENnaElpWVJHc3ZBZnpYVlZ0dEZTa1M4d212WUxFXzlhODRxc09qOURKLXRsa2s?oc=5"
         }
       ],
-      "market": "Brent -3.8% over 5 days · TTF -3.55% over 5 days",
-      "note": "Brent -3.8% over 5 days · TTF -3.55% over 5 days",
+      "market": "Brent -3.88% over 5 days · TTF -3.55% over 5 days",
+      "note": "Brent -3.88% over 5 days · TTF -3.55% over 5 days",
       "open": true,
       "published": "2026-11-28T06:42:28-06:00",
       "region": "Black Sea",
