@@ -1028,13 +1028,6 @@ def main() -> int:
         baseline = False
         change_items = [row for row in all_items if row["id"] not in prev_seen]
     change_items.sort(key=lambda row: row.get("published") or "", reverse=True)
-    change_groups = desk_changes(
-        now, prev_meta, prev_seen, change_items, page_changes,
-        prev_markets, boards_out.get("markets") or {},
-        prev_threats, boards_out.get("threats") or {},
-        prev_science, boards_out.get("science") or {},
-    )
-
     import citizen
     today = now.strftime("%Y-%m-%d")
     prev_history = load_json(DATA / "history.json", {"days": []})
@@ -1046,6 +1039,14 @@ def main() -> int:
         errors.append(f"X trends: {err}")
         trends = {"mode": "offline", "status": "offline", "sources": {"x": "offline"}, "note": f"X trends failed: {err}", "items": []}
     triggers = citizen.evaluate_triggers(threat_items, boards_out.get("assets") or {}, trends)
+    if boards_out.get("threats") is not None:
+        boards_out["threats"]["items"] = threat_items
+    change_groups = desk_changes(
+        now, prev_meta, prev_seen, change_items, page_changes,
+        prev_markets, boards_out.get("markets") or {},
+        prev_threats, boards_out.get("threats") or {},
+        prev_science, boards_out.get("science") or {},
+    )
     citizen.apply_outlook(threat_items, prev_history, today)
     trends = citizen.annotate_trends(trends, threat_items)
     google_trends = citizen.fetch_google_trends(now)
@@ -1289,6 +1290,23 @@ def main() -> int:
             citizen.fill_trend_headlines([trends.get("x_us") or [], trends.get("x_world") or [], trends.get("google_all") or []])
         except Exception as err:
             print(f"  trend headlines: {err}")
+        trends = citizen.assign_trend_sections(trends, citizen.catalog_from_desk({
+            "orders": [row for row in threat_items if (row.get("severity") or "") in {"ALERT", "ACTION", "CRITICAL"}],
+            "markets": boards_out.get("markets") or {},
+            "triggers": (triggers or {}).get("items") or [],
+            "local": (local or {}).get("items") or [],
+            "sources": catalog_rows,
+            "changes": change_groups,
+            "threats": threat_items,
+            "strikes": strike_doc.get("items") or [],
+            "impact": impact if isinstance(impact, dict) else {},
+            "science": (boards_out.get("science") or {}).get("items") or [],
+            "radar": (radar or {}).get("items") or [],
+            "lookback": lookback or {},
+            "episodes": episodes,
+            "signals": signals,
+            "storms": (storms or {}).get("items") or [],
+        }))
         save_json(DATA / "trends.json", trends)
     except Exception as err:
         errors.append(f"Strikes: {err}")

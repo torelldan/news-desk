@@ -120,6 +120,32 @@ def match_theme(text: str) -> str:
     return found
 
 
+def theme_match_label(text: str) -> str:
+    """The specific name behind a theme. Never the bare word war."""
+    found = topic_of(text)
+    labels = {
+        "ukraine-war": "Ukraine",
+        "iran-war": "Iran",
+        "us-gov": "US government",
+        "israel": "Israel",
+        "g7": "G7",
+        "election": "election",
+        "attack": "Krakow",
+        "hurricane": "hurricane",
+        "flood": "flood",
+        "tornado": "tornado",
+        "earthquake": "earthquake",
+        "outbreak": "outbreak",
+        "cyber": "cyber",
+        "economic": "economic",
+        "climate": "climate summit",
+    }
+    label = labels.get(found, "")
+    if label.lower() in {"war", "national", "security", "market", "news", "world", "global"}:
+        return ""
+    return label
+
+
 _TERM_STOP = {
     "the", "news", "update", "updates", "and", "for", "with", "from", "that", "this",
     "after", "before", "over", "into", "about", "says", "said", "new", "latest",
@@ -495,6 +521,147 @@ def fill_trend_headlines(groups: list, per_list: int = 15, budget_s: float = 35)
         row.setdefault("headlines", [])
 
 
+def _section_phrases(text: str) -> tuple[list[str], list[str]]:
+    """Proper names and two-word phrases. Generic words never count."""
+    raw = text or ""
+    entities = []
+    for token in re.findall(r"\b[A-Z][A-Z0-9]{2,5}\b", raw):
+        if _term_ok(token.lower()):
+            entities.append(token.lower())
+    for token in re.findall(r"\b[A-Z][a-z]{3,}\b", raw):
+        if _term_ok(token.lower()):
+            entities.append(token.lower())
+    words = [word.lower() for word in re.findall(r"[A-Za-z][A-Za-z0-9'-]{3,}", raw) if _term_ok(word.lower())]
+    phrases = []
+    for index in range(len(words) - 1):
+        phrases.append(f"{words[index]} {words[index + 1]}")
+    return list(dict.fromkeys(entities))[:12], list(dict.fromkeys(phrases))[:8]
+
+
+def _trend_blob(row: dict) -> str:
+    parts = [row.get("name") or ""]
+    for item in row.get("headlines") or []:
+        parts.append(item.get("title") or item.get("text") or "")
+    return " ".join(parts)
+
+
+def catalog_from_desk(parts: dict | None) -> list[dict]:
+    """Section and sub-section text the trend linker can match."""
+    parts = parts or {}
+    rows = []
+
+    def add(section: str, sub: str, text: str) -> None:
+        text = (text or "").strip()
+        if text:
+            rows.append({"section": section, "sub": sub or "Items", "text": text[:400]})
+
+    for item in parts.get("orders") or []:
+        add("Standing orders", item.get("kind") or "Orders", f"{item.get('title') or ''} {item.get('note') or ''}")
+    for region in (parts.get("markets") or {}).get("regions") or []:
+        names = " ".join(f"{venue.get('indexName') or ''} {venue.get('name') or ''}" for venue in region.get("venues") or [])
+        heads = " ".join((row.get("title") or "") for row in (region.get("headlines") or [])[:6])
+        spikes = " ".join((row.get("topic") or "") for row in region.get("spikes") or [])
+        add("01 Economic watch", region.get("name") or "Markets", f"{names} {heads} {spikes}")
+    for item in parts.get("triggers") or []:
+        add("Preparedness triggers", item.get("id") or "Trigger", f"{item.get('title') or ''} {item.get('why') or ''}")
+    for item in parts.get("local") or []:
+        add("Local 37179", item.get("kind") or "Local", f"{item.get('title') or ''} {item.get('note') or ''}")
+    for item in parts.get("sources") or []:
+        add("03 Watchlist", item.get("short") or item.get("name") or "Source", f"{item.get('name') or ''} {item.get('subtitle') or ''}")
+    groups = (parts.get("changes") or {}).get("groups") or {}
+    for name, group in groups.items():
+        for item in (group or [])[:8]:
+            add("04 What changed", name, item.get("title") or item.get("name") or "")
+    for item in parts.get("threats") or []:
+        add("05 World threat board", item.get("kind") or "Threat", f"{item.get('title') or ''} {' '.join(item.get('tags') or [])}")
+    for item in parts.get("strikes") or []:
+        add("05 World threat board", "strike", f"{item.get('country') or ''} {item.get('title') or ''}")
+    impact = parts.get("impact") or {}
+    for item in impact.get("infra") or impact.get("items") or []:
+        add("06 Impact map", item.get("region") or item.get("kind") or "Impact", f"{item.get('title') or ''} {item.get('asset') or ''} {item.get('note') or ''}")
+    for item in parts.get("science") or []:
+        add("07 Frontier lab", item.get("field") or item.get("kind") or "Lab", f"{item.get('title') or ''} {' '.join(item.get('tags') or [])}")
+    for item in parts.get("sources") or []:
+        add("08 World desk", item.get("lane") or "Source", item.get("name") or "")
+    for item in parts.get("radar") or []:
+        add("Narrative radar", item.get("title") or "Radar", f"{item.get('title') or ''} {item.get('note') or ''}")
+    look = parts.get("lookback") or {}
+    for key in ("newSince", "escalated", "fizzled"):
+        for item in look.get(key) or []:
+            add("Weekly look-back", key, item.get("title") or "")
+    for item in parts.get("episodes") or []:
+        add("09 Intel briefs", item.get("source") or "Brief", f"{item.get('title') or ''} {item.get('guest') or ''}")
+    for item in parts.get("signals") or []:
+        add("Situation log", item.get("source") or "Log", item.get("title") or "")
+    for item in parts.get("rising") or []:
+        add("Rising topics", item.get("topic") or "Rising", item.get("topic") or "")
+    for item in parts.get("storms") or []:
+        add("Storms", item.get("kind") or "Storm", f"{item.get('title') or ''} {item.get('note') or ''}")
+    return rows
+
+
+def assign_trend_sections(doc: dict, catalog: list[dict]) -> dict:
+    """Match every listed trend to board sections. Single generic words do not count."""
+    tree: dict[str, dict[str, list]] = {}
+    lists = (
+        ("X US", doc.get("x_us") or []),
+        ("X worldwide", doc.get("x_world") or []),
+        ("Google US", doc.get("google_all") or []),
+    )
+    prepared = []
+    for section in catalog or []:
+        entities, phrases = _section_phrases(section.get("text") or "")
+        if not entities and not phrases:
+            continue
+        prepared.append({
+            "section": section.get("section") or "",
+            "sub": section.get("sub") or "",
+            "entities": entities,
+            "phrases": phrases,
+        })
+    for source, rows in lists:
+        for row in rows:
+            name_blob = " " + re.sub(r"[^a-z0-9]+", " ", _fold_term(row.get("name") or "")) + " "
+            full_blob = " " + re.sub(r"[^a-z0-9]+", " ", _fold_term(_trend_blob(row))) + " "
+            hits = []
+            for section in prepared:
+                terms = []
+                for phrase in section["phrases"]:
+                    if f" {phrase} " in full_blob:
+                        terms.append(phrase)
+                if not terms:
+                    for entity in section["entities"]:
+                        # A single name has to be in the trend name, not only in a headline.
+                        if re.search(rf"\b{re.escape(entity)}\b", name_blob):
+                            terms.append(entity)
+                            break
+                if not terms:
+                    continue
+                hit = {"section": section["section"], "sub": section["sub"], "terms": terms[:3]}
+                hits.append(hit)
+                bucket = tree.setdefault(section["section"], {}).setdefault(section["sub"] or "Items", [])
+                if not any(item.get("name") == row.get("name") and item.get("source") == source for item in bucket):
+                    bucket.append({
+                        "name": row.get("name") or "",
+                        "source": source,
+                        "place": row.get("place") or "",
+                        "volume": row.get("volume"),
+                        "matched": row.get("matched") or "",
+                        "terms": terms[:3],
+                    })
+            unique_hits = []
+            seen_hits = set()
+            for hit in hits:
+                key = (hit["section"], hit["sub"])
+                if key in seen_hits:
+                    continue
+                seen_hits.add(key)
+                unique_hits.append(hit)
+            row["hits"] = unique_hits[:6]
+    doc["bySection"] = tree
+    return doc
+
+
 def trend_is_offline(doc: dict | None) -> bool:
     """Offline only from an explicit status. Old files fall back to mode, never the note."""
     doc = doc or {}
@@ -829,8 +996,10 @@ def evaluate_triggers(threats: list[dict], assets: dict, trends: dict) -> dict:
         if kind in {"who", "cdc"} and re.search(r"\b(united states|u\.s\.|usa)\b", blob, re.I):
             raise_to(item, "ALERT", "outbreak-us")
             add("outbreak-us", "Outbreak notice names the United States", "ALERT", blob[:180], url)
-        if kind == "quake":
+        if kind == "quake" and item.get("usImpact"):
             mag = item.get("magnitude")
+            if mag is None:
+                mag = item.get("mag")
             if mag is None:
                 found = re.search(r"M\s*([0-9]+(?:\.[0-9]+)?)", blob)
                 mag = float(found.group(1)) if found else None
@@ -862,9 +1031,20 @@ def evaluate_triggers(threats: list[dict], assets: dict, trends: dict) -> dict:
     for row in fired:
         unique[row["id"]] = row
     rows = list(unique.values())
+    for item in threats or []:
+        import boards
+        boards.align_severity_tag(item)
+        item["soWhat"] = so_what(item)
+        item["action"] = "no action needed" if item["soWhat"] in {"", "no action needed"} else item["soWhat"]
     for row in rows:
-        row["action"] = "Run the short checklist: fuel, water, cash, meds."
         row["soWhat"] = so_what(row)
+        if (row.get("severity") or "") in {"ACTION", "CRITICAL"} and row["soWhat"] not in {"", "no action needed"}:
+            row["action"] = "Run the short checklist: fuel, water, cash, meds."
+            if row.get("id") == "quake-m7":
+                row["soWhat"] = "What to do: fuel, water, cash, and meds, because this threshold is a local hazard."
+                row["action"] = row["soWhat"]
+        else:
+            row["action"] = "no action needed" if row["soWhat"] in {"", "no action needed"} else row["soWhat"]
     return {
         "items": rows,
         "checklist": CHECKLIST if rows else [],
@@ -1045,13 +1225,19 @@ def filter_trends(raw: list[dict], place: str, terms: list | None = None) -> lis
         name = (row.get("trend_name") or row.get("name") or "").strip()
         theme = match_theme(name)
         board = match_board_term(name, terms)
-        if board:
+        label = theme_match_label(name)
+        if board and board.lower() not in {"war", "national", "security", "market"}:
             matched = f"matches: {board}"
             theme = theme or "board"
-        elif theme:
+        elif label:
+            matched = f"matches: {label}"
+            theme = theme or "board"
+        elif theme and theme != "war":
             matched = f"matches: {theme.replace('-', ' ')}"
         else:
             matched = ""
+            if theme == "war":
+                theme = ""
         if not name or not theme:
             continue
         key = name.lower()
@@ -1431,9 +1617,8 @@ def fetch_local(now: datetime) -> dict:
             attrs = feat.get("attributes") or {}
             desc = (attrs.get("DESCRIPTION") or "Road notice").strip()
             when = _millis_day(attrs.get("REVISED_DATE")) or now.strftime("%Y-%m-%d")
-            ended = when < now.strftime("%Y-%m-%d") and re.search(r"scheduled|widening|project", desc, re.I)
-            live = re.search(r"debris|closure|blocked|crash|flood|disabled", desc, re.I)
-            if ended and not live:
+            ended = when < now.strftime("%Y-%m-%d")
+            if ended:
                 hidden_roads += 1
                 continue
             kept_roads += 1
@@ -1488,7 +1673,11 @@ def fetch_local(now: datetime) -> dict:
         if williamson:
             items.extend(williamson)
         if tema_err:
-            gaps.append(f"TEMA: {tema_err}")
+            text = str(tema_err)
+            if "403" in text:
+                gaps.append("TEMA: the news page returned HTTP 403, so there is no state notice on this check.")
+            else:
+                gaps.append(f"TEMA: {text.splitlines()[0]}")
         elif not williamson:
             gaps.append("TEMA news page answered with no dated notices.")
 
@@ -1657,6 +1846,14 @@ def fetch_radar(now: datetime) -> dict:
             "published": top.get("published") or now.isoformat(timespec="seconds"),
         })
         stories[-1]["soWhat"] = so_what(stories[-1])
+    cutoff = (now.date() - timedelta(days=7)).isoformat()
+    for story in stories:
+        day = (story.get("date") or story.get("published") or "")[:10]
+        if story.get("call") == "real" and day and day < cutoff:
+            story["call"] = "mixed"
+            story["severity"] = "STANDBY"
+            story["soWhat"] = "no action needed"
+            story["read"] = (story.get("read") or "") + " This track is older than 7 days, so it is no longer an alert."
     return {"items": stories, "note": "Public news search only. Spread velocity is how many of those headlines are from the last 3 days. Score is a desk count, not a prediction."}
 
 
@@ -1752,13 +1949,13 @@ def weekly_lookback(history: dict, today: str) -> dict:
     import boards
     old_rows = list(old.values())
     now_rows = list(now.values())
-    escalated, fizzled = [], []
+    fresh, raised, fizzled = [], [], []
     for row in now_rows:
         before = next((prev for prev in old_rows if boards.same_story(row.get("title") or "", prev.get("title") or "") or prev.get("id") == row.get("id")), None)
         if before is None and _rank(row.get("severity") or "") >= _rank("ALERT"):
-            escalated.append({"title": row.get("title"), "severity": row.get("severity"), "note": f"New since {past.get('date')} · now {row.get('severity')}"})
+            fresh.append({"title": row.get("title"), "severity": row.get("severity"), "note": f"New since {past.get('date')} · now {row.get('severity')}"})
         elif before and _rank(row.get("severity") or "") > _rank(before.get("severity") or ""):
-            escalated.append({"title": row.get("title"), "severity": row.get("severity"), "note": f"{before.get('severity')} → {row.get('severity')} since {past.get('date')}"})
+            raised.append({"title": row.get("title"), "severity": row.get("severity"), "note": f"{before.get('severity')} → {row.get('severity')} since {past.get('date')}"})
     for row in old_rows:
         after = next((cur for cur in now_rows if boards.same_story(row.get("title") or "", cur.get("title") or "") or cur.get("id") == row.get("id")), None)
         if after is None and _rank(row.get("severity") or "") >= _rank("ALERT"):
@@ -1783,7 +1980,7 @@ def weekly_lookback(history: dict, today: str) -> dict:
             elif after is None:
                 calls.append({"title": row.get("id"), "verdict": "wrong", "note": "The stored outlook said higher, and the item left the board."})
     from deskextra import story_family
-    seen_titles = {row.get("title") for row in escalated}
+    seen_titles = {row.get("title") for row in fresh + raised}
     past_date = past.get("date") or ""
 
     def _family_row(row):
@@ -1796,14 +1993,14 @@ def weekly_lookback(history: dict, today: str) -> dict:
 
     for row in now_rows:
         if story_family(row.get("title") or "") in {"g7", "wh-letter"} and row.get("title") not in seen_titles:
-            escalated.append(_family_row(row))
+            fresh.append(_family_row(row))
             seen_titles.add(row.get("title"))
     for snap in days:
         if (snap.get("date") or "") <= past_date:
             continue
         for row in snap.get("threats") or []:
             if story_family(row.get("title") or "") == "wh-letter" and row.get("title") not in seen_titles:
-                escalated.append(_family_row(row))
+                fresh.append(_family_row(row))
                 seen_titles.add(row.get("title"))
 
     def _cluster_notes(rows):
@@ -1813,8 +2010,8 @@ def weekly_lookback(history: dict, today: str) -> dict:
     return {
         "since": past.get("date") or "",
         "note": f"Compared with the stored board on {past.get('date') or 'the oldest day'}.",
-        "newSince": _cluster_notes(escalated)[:12],
-        "escalated": _cluster_notes(escalated)[:12],
+        "newSince": _cluster_notes(fresh)[:12],
+        "escalated": _cluster_notes(raised)[:12],
         "fizzled": _cluster_notes(fizzled)[:12],
         "calls": _cluster_notes(calls)[:12],
     }

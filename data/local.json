@@ -2,7 +2,7 @@
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
     "1 ended road projects hidden.",
-    "TEMA: curl: (22) The requested URL returned error: 403\n"
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
@@ -25,27 +25,6 @@
       ],
       "title": "No active NWS alert for Thompson's Station (37179)",
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
-    },
-    {
-      "action": "no action needed",
-      "confidence": "reported",
-      "date": "2026-11-24",
-      "id": "local-road:50ce61859269cdc9",
-      "kind": "road",
-      "label": "2026-11-24",
-      "lane": "local",
-      "note": "Bridge Repair",
-      "published": "2026-11-30T09:11:16-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TDOT SmartWay",
-      "sourceCount": 1,
-      "tags": [
-        "tennessee",
-        "williamson"
-      ],
-      "title": "State Route 96 WB in Williamson County - near LOG MILE 6 Bridge Repair will result in WB closed on Tue from 9:00 AM to 3:00 PM (CT).",
-      "url": "https://smartway.tn.gov/"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"

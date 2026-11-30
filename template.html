@@ -912,6 +912,18 @@ function topSeverity(items) {
     return rankOf({ severity: sev }) > rankOf({ severity: best }) ? sev : best;
   }, "STANDBY");
 }
+function trendChip(section) {
+  const groups = ((DESK.trends || {}).bySection || {})[section] || {};
+  let count = 0;
+  Object.keys(groups).forEach((key) => { count += (groups[key] || []).length; });
+  return count ? ` · ${count} trending` : "";
+}
+function radarFresh(item) {
+  const day = String((item && (item.date || item.published)) || "").slice(0, 10);
+  const today = String(DESK.today || "").slice(0, 10);
+  if (!day || !today) return true;
+  return (Date.parse(today) - Date.parse(day)) / 86400000 <= 7;
+}
 function paintSections() {
   const setSum = (id, chip, count, headline) => {
     const sec = document.querySelector(`[data-sec="${id}"]`);
@@ -926,7 +938,10 @@ function paintSections() {
       if (pm) pm.textContent = open ? "−" : "+";
     }
     const klass = String(chip || "STANDBY").toLowerCase();
-    sum.innerHTML = `<span class="sev sev-${esc(klass)}">${esc(chip || "STANDBY")}</span> ${esc(String(count))} · ${esc(clip(headline || "Nothing new", 88))}`;
+    const mark = / · \d+ trending$/.exec(headline || "");
+    const clean = mark ? headline.slice(0, mark.index) : (headline || "Nothing new");
+    const extra = mark ? mark[0] : "";
+    sum.innerHTML = `<span class="sev sev-${esc(klass)}">${esc(chip || "STANDBY")}</span> ${esc(String(count))}${esc(extra)} · ${esc(clip(clean, 72))}`;
   };
   const brief = publicText(DESK.brief || "");
   const tape = marketTape();
@@ -934,7 +949,7 @@ function paintSections() {
   const today = todayItems();
   setSum("today", today.length ? topSeverity(today) : "STANDBY", String(today.length), today[0] ? (today[0].name || today[0].title) : "No matching topic");
   const orders = state.more["orders-all"] ? orderItems() : orderItems().slice(0, 5);
-  setSum("orders", orders.length ? topSeverity(orders) : "STANDBY", String(orders.length), orders[0] ? orders[0].title : "Nothing needs an action");
+  setSum("orders", orders.length ? topSeverity(orders) : "STANDBY", String(orders.length), (orders[0] ? orders[0].title : "Nothing needs an action") + trendChip("Standing orders"));
   const regions = ((DESK.markets || {}).regions || []);
   const mover = regions.map((region) => {
     const venue = (region.venues || [])[0] || {};
@@ -943,35 +958,35 @@ function paintSections() {
   const econLine = mover
     ? `${mover.region.name} ${mover.venue.indexName || ""} ${mover.venue.changePct == null ? "no quote" : (mover.venue.changePct > 0 ? "+" : "") + mover.venue.changePct + "%"}`
     : "No quotes";
-  setSum("econ", tape ? tape.severity : "STANDBY", String(regions.length), tape ? tape.title : econLine);
+  setSum("econ", tape ? tape.severity : "STANDBY", String(regions.length), (tape ? tape.title : econLine) + trendChip("01 Economic watch"));
   const triggers = preparednessItems();
   const triggerLead = triggers[0];
   const triggerLine = triggerLead && triggerLead.kind === "blackout"
     ? `${triggerLead.days > 1 ? triggerLead.days + " days" : triggerLead.days === 1 ? "Tomorrow" : triggerLead.days === 0 ? "Today" : "Test day passed"} · Rumor. No blackout is scheduled`
     : (triggerLead ? triggerLead.title : "No trigger is on");
-  setSum("triggers", triggers.length ? topSeverity(triggers) : "STANDBY", String(triggers.length), triggerLine);
+  setSum("triggers", triggers.length ? topSeverity(triggers) : "STANDBY", String(triggers.length), triggerLine + trendChip("Preparedness triggers"));
   const local = localItems();
-  setSum("local", local.length ? topSeverity(local) : "STANDBY", String(local.length), local[0] ? local[0].title : "No local notice");
+  setSum("local", local.length ? topSeverity(local) : "STANDBY", String(local.length), (local[0] ? local[0].title : "No local notice") + trendChip("Local 37179"));
   const watching = watchItems();
-  setSum("watch", watching.length ? topSeverity(watching) : "STANDBY", String(watching.length), watching[0] ? watching[0].title : "Nothing to monitor");
+  setSum("watch", watching.length ? topSeverity(watching) : "STANDBY", String(watching.length), (watching[0] ? watching[0].title : "Nothing to monitor") + trendChip("03 Watchlist"));
   const changes = changeRows();
   const changeHead = changes.length ? changeLead(changes) : null;
-  setSum("changed", changes.length ? changeStatus(changes) : "STANDBY", String(changes.length), changeHead ? (changeHead.title || changeHead.name) : "No change versus yesterday");
+  setSum("changed", changes.length ? changeStatus(changes) : "STANDBY", String(changes.length), (changeHead ? (changeHead.title || changeHead.name) : "No change versus yesterday") + trendChip("04 What changed"));
   const board = boardRows();
   const threatLead = board.length ? leadItem(board) : null;
-  setSum("threats", board.length ? topSeverity(board) : "STANDBY", String(board.length), threatLead ? threatLead.title : "No threat in this window");
+  setSum("threats", board.length ? topSeverity(board) : "STANDBY", String(board.length), (threatLead ? threatLead.title : "No threat in this window") + trendChip("05 World threat board"));
   const bullets = marketBullets();
-  setSum("impact", bullets.length && tape ? tape.severity : "STANDBY", String(bullets.length), bullets[0] || "No clear link between the headlines and these prices");
+  setSum("impact", bullets.length && tape ? tape.severity : "STANDBY", String(bullets.length), (bullets[0] || "No clear link between the headlines and these prices") + trendChip("06 Impact map"));
   const papers = labItems();
-  setSum("labs", "STANDBY", String(papers.length), papers[0] ? papers[0].title : "No lab item in this window");
+  setSum("labs", "STANDBY", String(papers.length), (papers[0] ? papers[0].title : "No lab item in this window") + trendChip("07 Frontier lab"));
   const sources = mapSources();
-  setSum("map", "STANDBY", String(sources.length), sources[0] ? (sources[0].short || sources[0].name) : "No source");
+  setSum("map", "STANDBY", String(sources.length), ((sources[0] ? (sources[0].short || sources[0].name) : "No source")) + trendChip("08 World desk"));
   const radar = radarItems();
-  setSum("radar", radar.some((item) => item.call === "real") ? "ALERT" : "STANDBY", String(radar.length), radar[0] ? radar[0].title : "No narrative in this window");
+  setSum("radar", radar.some((item) => item.call === "real" && radarFresh(item)) ? "ALERT" : "STANDBY", String(radar.length), (radar[0] ? radar[0].title : "No narrative in this window") + trendChip("Narrative radar"));
   const look = lookRows();
-  setSum("look", (DESK.lookback || {}).escalated && (DESK.lookback.escalated || []).length ? "ALERT" : "STANDBY", String(look.length), look[0] ? look[0].title : "Nothing escalated this week");
+  setSum("look", (DESK.lookback || {}).escalated && (DESK.lookback.escalated || []).length ? "ALERT" : "STANDBY", String(look.length), (look[0] ? look[0].title : "Nothing escalated this week") + trendChip("Weekly look-back"));
   const briefs = briefLines();
-  setSum("briefs", "STANDBY", String(briefs.length), briefs[0] ? briefs[0].title : "Nothing in this window");
+  setSum("briefs", "STANDBY", String(briefs.length), (briefs[0] ? briefs[0].title : "Nothing in this window") + trendChip("09 Intel briefs"));
   const log = logPool();
   const buckets = { "24h": 0, "48h": 0, "72h": 0, "4d": 0 };
   (state.range === "all" ? allItems().filter((item) => matches(item) && safeUrl(item.url)) : log).forEach((item) => {
@@ -981,7 +996,7 @@ function paintSections() {
   const logLine = state.range === "all"
     ? `24h ${buckets["24h"]} · 48h ${buckets["48h"]} · 72h ${buckets["72h"]} · 4+ ${buckets["4d"]}`
     : (log[0] ? log[0].title : "Nothing in this window");
-  setSum("log", "STANDBY", String(log.length), logLine);
+  setSum("log", "STANDBY", String(log.length), logLine + trendChip("Situation log"));
 }
 function fold(id, title, body, fallback) {
   const open = isOpen(id, fallback);
@@ -1342,12 +1357,16 @@ function renderTrending(doc) {
     "x-world": doc.x_world || [],
     "google": doc.google_all || []
   };
-  const tab = lists[state.trendTab] ? state.trendTab : "x-us";
+  const tab = state.trendTab === "sections" || lists[state.trendTab] ? state.trendTab : "x-us";
   const tabs = [
     ["x-us", "X US"],
     ["x-world", "X worldwide"],
-    ["google", "Google US"]
+    ["google", "Google US"],
+    ["sections", "By section"]
   ].map(([id, label]) => `<button type="button" data-trend-tab="${id}" class="${tab === id ? "on" : ""}" role="tab" aria-selected="${tab === id ? "true" : "false"}">${label}</button>`).join("");
+  if (tab === "sections") {
+    return `<section class="trending"><h3 class="group">Trending now</h3><div class="tabs" role="tablist">${tabs}</div>${renderTrendSections(doc)}</section>`;
+  }
   const query = (state.q || "").trim().toLowerCase();
   const rows = (lists[tab] || []).filter((row) => !query || String(row.name || "").toLowerCase().includes(query));
   const body = rows.length ? rows.map((row, index) => {
@@ -1355,7 +1374,8 @@ function renderTrending(doc) {
     const open = state.trendOpen === key;
     const volume = trendVolume(row.volume);
     const hit = row.matched ? " hit" : "";
-    const label = row.matched ? `<span class="meta">${esc(row.matched)}</span>` : "";
+    const chips = (row.hits || []).slice(0, 3).map((hit) => `<span class="meta">${esc(hit.sub || hit.section || "")}</span>`).join(" ");
+    const label = [row.matched ? `<span class="meta">${esc(row.matched)}</span>` : "", chips].filter(Boolean).join(" ");
     const q = encodeURIComponent(row.name || "");
     const xUrl = safeUrl(`https://x.com/search?q=${q}&src=typed_query&f=live`);
     const newsUrl = safeUrl(`https://news.google.com/search?q=${q}&hl=en-US&gl=US&ceid=US:en`);
@@ -1373,6 +1393,23 @@ function renderTrending(doc) {
     return `<div class="trend-item"><button type="button" class="trend-row${hit}" data-trend="${esc(key)}" aria-expanded="${open ? "true" : "false"}"><span class="trend-name"><b>${esc(row.name || "")}</b>${label}</span><span class="meta">${esc(volume)}</span></button>${detail}</div>`;
   }).join("") : `<p class="empty">${(lists[tab] || []).length ? "No names match this search." : (tab === "google" ? "Google's daily list was not stored on this check." : "No names in this list.")}</p>`;
   return `<section class="trending"><h3 class="group">Trending now</h3><div class="tabs" role="tablist">${tabs}</div><div class="trend-list">${body}</div></section>`;
+}
+function renderTrendSections(doc) {
+  const tree = doc.bySection || {};
+  const names = Object.keys(tree);
+  if (!names.length) return `<p class="empty">No trend matched a board section.</p>`;
+  return names.map((section) => {
+    const subs = tree[section] || {};
+    const subNames = Object.keys(subs);
+    const count = subNames.reduce((sum, name) => sum + (subs[name] || []).length, 0);
+    const open = !!state.more["trend-" + section];
+    const body = subNames.map((sub) => {
+      const rows = subs[sub] || [];
+      const lines = rows.map((row) => `<p class="meta"><b class="trend-name">${esc(row.name || "")}</b> · ${esc(row.source || "")} · ${esc(trendVolume(row.volume))}${row.terms && row.terms.length ? " · " + esc(row.terms.join(", ")) : ""}</p>`).join("");
+      return `<p class="src">${esc(sub)} · ${rows.length}</p>${lines}`;
+    }).join("");
+    return `<button type="button" class="fold-btn" data-more="trend-${esc(section)}" aria-expanded="${open ? "true" : "false"}"><span>${esc(section)}</span><span>${count} trending</span></button>${open ? `<div class="fold-body">${body}</div>` : ""}`;
+  }).join("");
 }
 function renderOrders() {
   const unique = orderItems();
@@ -1546,7 +1583,10 @@ function blackoutHtml(card) {
 }
 function stormNote(doc, items) {
   const active = items.some((item) => item.kind === "tropical" && !/no active tropical/i.test(item.title || ""));
-  let note = (doc && doc.note) || "Atlantic hurricane season runs through Nov 30.";
+  const today = (DESK.today || "").slice(5);
+  const inSeason = !today || (today >= "06-01" && today <= "11-30");
+  const season = inSeason ? "Atlantic hurricane season runs through Nov 30." : "Atlantic hurricane season is over until June 1.";
+  let note = (doc && doc.note) || season;
   if (active) note = note.replace(/\s*A quiet tropical line means NHC reported no active systems\.?/i, "");
   return note.trim();
 }
@@ -1812,12 +1852,16 @@ function renderMarkets() {
   const html = (desk.regions || []).map((region) => {
     const venues = (region.venues || []).map((venue) => {
       const status = venueStatus(venue, now);
+      const missing = venue.level === null || venue.level === undefined || venue.level === "";
       const change = venue.changePct === null || venue.changePct === undefined ? "n/a" : `${venue.changePct > 0 ? "+" : ""}${venue.changePct}%`;
       const src = safeUrl(venue.source);
-      const level = src
-        ? `<a href="${esc(src)}" target="_blank" rel="noopener">${esc(fmtNum(venue.level))}</a>`
-        : esc(fmtNum(venue.level));
-      return `<div class="venue"><div><b>${esc(venue.name)}</b> ${esc(venue.indexName)}<div class="meta">${esc(status.hours)}</div></div><div><span class="${status.open ? "pill-open" : "pill-closed"}">${esc(status.why)}</span><div>${level} <span class="meta">${esc(change)}</span></div></div></div>`;
+      const level = missing
+        ? esc(venue.note || "No level on this check.")
+        : (src
+          ? `<a href="${esc(src)}" target="_blank" rel="noopener">${esc(fmtNum(venue.level))}</a>`
+          : esc(fmtNum(venue.level)));
+      const asOf = venue.asOf ? ` · as of ${venue.asOf}` : "";
+      return `<div class="venue"><div><b>${esc(venue.name)}</b> ${esc(venue.indexName)}<div class="meta">${esc(status.hours)}</div></div><div><span class="${status.open ? "pill-open" : "pill-closed"}">${esc(status.why)}</span><div>${level} <span class="meta">${esc(missing ? "" : change)}${esc(asOf)}</span></div></div></div>`;
     }).join("");
     const headlines = (region.headlines || []).filter(passes).filter((item) => {
       if ((region.id === "usa") && /\b(china|yuan|renminbi)\b/i.test(item.title || "") && !/\b(federal reserve|\bfed\b|united states|u\.s\.|white house|treasury)\b/i.test(item.title || "")) return false;

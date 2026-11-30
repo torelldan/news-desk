@@ -727,6 +727,8 @@ def infra_noise(title: str, note: str = "") -> bool:
     blob = f"{title or ''} {note or ''}"
     if section_noise(title):
         return True
+    if re.search(r"\breturns to\b.{0,40}\bservice\b", blob, re.I):
+        return True
     return re.search(r"\b(op-ed|oped|essay|explainer|what is|how to)\b", blob, re.I) is not None
 
 
@@ -845,31 +847,56 @@ def infra_dedupe(rows: list[dict]) -> list[dict]:
     return kept
 
 
-def attach_rising_links(items: list | None, threats: list | None) -> list:
-    """Volume rows such as quake or relief get the threat-board items behind them."""
+def attach_rising_links(items: list | None, threats: list | None, today: str = "") -> list:
+    """Volume rows such as quake or relief get the threat-board items behind them.
+
+    Evidence older than 7 days, and headlines that are not a real attack, are left off.
+    """
+    import boards
+    cutoff = ""
+    if today:
+        try:
+            cutoff = (datetime.fromisoformat(today[:10]) - timedelta(days=7)).date().isoformat()
+        except ValueError:
+            cutoff = ""
     aliases = {
         "quake": "quake", "relief": "relief", "cyber": "cyber",
         "ukraine war": "war-ukraine", "iran war": "war-iran", "us gov": "usgov",
+        "russian ukraine war": "war-ukraine",
     }
     by_kind: dict[str, list] = {}
     for row in threats or []:
         by_kind.setdefault(row.get("kind") or "", []).append(row)
+
+    def usable(row: dict) -> bool:
+        title = row.get("title") or ""
+        if boards.desk_filler(title, row.get("note") or ""):
+            return False
+        if row.get("kind") == "attack" and boards.classify_desk(title, row.get("note") or "", "attack") == "news":
+            return False
+        if cutoff and (row.get("date") or "9999") < cutoff:
+            return False
+        return bool(row.get("url"))
+
     for item in items or []:
-        if item.get("links"):
-            continue
         topic = (item.get("topic") or "").lower()
         matches = list(by_kind.get(aliases.get(topic, topic)) or [])
         if not matches and topic:
             matches = [row for row in threats or [] if topic in (row.get("title") or "").lower()]
         links = []
         for row in matches:
-            if not row.get("url"):
+            if not usable(row):
                 continue
-            links.append({"title": row.get("title") or "", "url": row.get("url") or "", "source": row.get("source") or ""})
+            links.append({
+                "title": row.get("title") or "",
+                "url": row.get("url") or "",
+                "source": row.get("source") or "",
+                "date": row.get("date") or "",
+            })
             if len(links) >= 4:
                 break
+        item["links"] = links
         if links:
-            item["links"] = links
             item["sourceCount"] = max(int(item.get("sourceCount") or 0), len(links))
     return items or []
 
@@ -1482,10 +1509,17 @@ def moex_level(payload: dict) -> dict | None:
                         break
                 change = None if prev in (None, 0) else round(price - prev, 2)
                 pct = None if change is None else round(100.0 * change / prev, 2)
+                as_of = ""
+                for dkey in ("SYSTIME", "TRADEDATE", "UPDATETIME", "TIME"):
+                    raw = row.get(dkey)
+                    if raw:
+                        as_of = str(raw)[:10]
+                        break
                 return {
                     "level": round(price, 2),
                     "change": change,
                     "changePct": pct,
+                    "asOf": as_of,
                     "source": "https://iss.moex.com/iss/engines/stock/markets/index/securities/IMOEX.json",
                 }
     return None
