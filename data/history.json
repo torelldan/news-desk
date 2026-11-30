@@ -13684,22 +13684,12 @@
     },
     {
       "date": "2026-11-30",
-      "label": "Nov 30, 2026 9:11 AM CT",
+      "label": "Nov 30, 2026 10:58 AM CT",
       "outlooks": [
         {
           "id": "quake:4e5c7c7ccdba572e",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "CRITICAL"
-        },
-        {
-          "id": "quake:9c7448b29c7c5ebc",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ACTION"
-        },
-        {
-          "id": "quake:31e3f7fcbe42efa9",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
         },
         {
           "id": "quake:d1e6183c6471bca0",
@@ -13717,6 +13707,21 @@
           "severity": "STANDBY"
         },
         {
+          "id": "quake:9c7448b29c7c5ebc",
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "quake:35deed5d09a14ec6",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:75202440a7dd5ca1",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "gdacs:68502d58d34fb6bf",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -13727,34 +13732,24 @@
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:39c5bc1b2a072983",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:97f2605491f91b50",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "who:5f55a69471a9b14a",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
         },
         {
           "id": "who:744cc6c7c9502795",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
+          "outlook": "Higher than yesterday. Treat the next 72 hours as rising.",
+          "severity": "ALERT"
         },
         {
           "id": "who:778d5a5f4f90f206",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
+          "outlook": "Higher than yesterday. Treat the next 72 hours as rising.",
+          "severity": "ALERT"
         },
         {
           "id": "who:0347bc994bb6a179",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
+          "outlook": "Higher than yesterday. Treat the next 72 hours as rising.",
+          "severity": "ALERT"
         },
         {
           "id": "cyber:97b34dc1b9c9554a",
@@ -13764,6 +13759,11 @@
         {
           "id": "cyber:2a3f92d3c14cae78",
           "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
+        },
+        {
+          "id": "headline:a1a48d8e3c6771a7",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
         },
         {
@@ -13807,23 +13807,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:27d94d3a5e0fb64c",
+          "id": "cyber:10b360638c87eb4f",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:a105eb6090186b9f",
+          "id": "cyber:2e69bc62b7e8eb6f",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:30e363bbe46a0113",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:a45de3eafbe032bd",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "cyber:a08d7032d93f573c",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -13837,12 +13832,7 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:e041211ddb8e4887",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:23c6c9b66318fea1",
+          "id": "headline:87c1276e3d5e7c72",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -13857,33 +13847,23 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:d56113e4d854ab5c",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:6a374220895943dd",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:99c842150d3a8ccc",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:bf0f83d895721eee",
+          "id": "headline:273c1f0835ae87b7",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:1948016ec077c37f",
+          "id": "headline:c151059fba698b48",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:ddfce1fcaf40904f",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:6a77200bf9f57836",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -13897,8 +13877,8 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:f8732376bea3aa2c",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:4ccbe59f9fb2c108",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -13912,32 +13892,22 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:d406fc43b358645e",
+          "id": "headline:3a14747fcbcbea3f",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:4d716bd118404ad9",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:336566e2073e01b8",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:747fc3d7b3581e1e",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:138e783f2a18cddb",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
           "id": "headline:32b5b2716b9f8e1a",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:ffbfc2ed6517c7aa",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:0d2a21f91d66b840",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -13972,22 +13942,32 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:cbaa4e8fd97b1f1b",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "ALERT"
-        },
-        {
           "id": "headline:32135b68aa421014",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
         },
         {
-          "id": "headline:26c958d502618110",
+          "id": "headline:42ecbaef56836adc",
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:e1117511809fc9ec",
           "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "ALERT"
+          "severity": "STANDBY"
         },
         {
           "id": "headline:a1fbb0c8e2dd55a4",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:76710be6584a9181",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:4478c4d6b52ec40b",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -13997,44 +13977,22 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:bbbd23f17cbe972f",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:7354c31ac8bf2dfa",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:888613cadcf4aa47",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "global:f877c93a738667ea",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "infra:5446e49e5d1e6fe5",
+          "id": "infra:3d2d8edb650ceacd",
           "outlook": null,
-          "severity": "STANDBY"
+          "severity": "ALERT"
         }
       ],
       "threats": [
         {
           "id": "quake:4e5c7c7ccdba572e",
           "kind": "quake",
-          "severity": "CRITICAL",
+          "severity": "STANDBY",
           "title": "M7.4 295 km ESE of Attu Station, Alaska"
-        },
-        {
-          "id": "quake:9c7448b29c7c5ebc",
-          "kind": "quake",
-          "severity": "ACTION",
-          "title": "M6.0 287 km ESE of Attu Station, Alaska"
-        },
-        {
-          "id": "quake:31e3f7fcbe42efa9",
-          "kind": "quake",
-          "severity": "ALERT",
-          "title": "M5.6 287 km ESE of Attu Station, Alaska"
         },
         {
           "id": "quake:d1e6183c6471bca0",
@@ -14055,6 +14013,24 @@
           "title": "M6.4 Mauritius - Reunion region"
         },
         {
+          "id": "quake:9c7448b29c7c5ebc",
+          "kind": "quake",
+          "severity": "STANDBY",
+          "title": "M6.0 287 km ESE of Attu Station, Alaska"
+        },
+        {
+          "id": "quake:35deed5d09a14ec6",
+          "kind": "quake",
+          "severity": "STANDBY",
+          "title": "M5.9 Balleny Islands region"
+        },
+        {
+          "id": "gdacs:75202440a7dd5ca1",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Argentina"
+        },
+        {
           "id": "gdacs:68502d58d34fb6bf",
           "kind": "gdacs",
           "severity": "STANDBY",
@@ -14067,18 +14043,6 @@
           "title": "Earthquake in Vanuatu"
         },
         {
-          "id": "gdacs:39c5bc1b2a072983",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in New Zealand"
-        },
-        {
-          "id": "gdacs:97f2605491f91b50",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in Kermadec Islands Region"
-        },
-        {
           "id": "who:5f55a69471a9b14a",
           "kind": "who",
           "severity": "ALERT",
@@ -14087,19 +14051,19 @@
         {
           "id": "who:744cc6c7c9502795",
           "kind": "who",
-          "severity": "STANDBY",
+          "severity": "ALERT",
           "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic"
         },
         {
           "id": "who:778d5a5f4f90f206",
           "kind": "who",
-          "severity": "STANDBY",
+          "severity": "ALERT",
           "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria"
         },
         {
           "id": "who:0347bc994bb6a179",
           "kind": "who",
-          "severity": "STANDBY",
+          "severity": "ALERT",
           "title": "Chikungunya virus disease - Switzerland"
         },
         {
@@ -14113,6 +14077,12 @@
           "kind": "cyber",
           "severity": "ALERT",
           "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack"
+        },
+        {
+          "id": "headline:a1a48d8e3c6771a7",
+          "kind": "cyber",
+          "severity": "ALERT",
+          "title": "Air Force's cloud computing platform hacked in latest cyberattack on federal assets - WRAL"
         },
         {
           "id": "cyber:4bae3c17b167259a",
@@ -14163,28 +14133,22 @@
           "title": "An unclassified CIA system was breached in a cyberattack, AP source says - Federal News Network"
         },
         {
-          "id": "cyber:27d94d3a5e0fb64c",
+          "id": "cyber:10b360638c87eb4f",
           "kind": "cyber",
           "severity": "STANDBY",
-          "title": "Japan’s JERA power company says it was hacked"
+          "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts"
         },
         {
-          "id": "cyber:a105eb6090186b9f",
+          "id": "cyber:2e69bc62b7e8eb6f",
           "kind": "cyber",
           "severity": "STANDBY",
-          "title": "Boston Scientific Data Breach Exposes 177,000 People"
+          "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported"
         },
         {
-          "id": "headline:30e363bbe46a0113",
+          "id": "cyber:a08d7032d93f573c",
           "kind": "cyber",
           "severity": "STANDBY",
-          "title": "Important Notice of Data Breach for ECM/HOME Team Clients - Nevada County (.gov)"
-        },
-        {
-          "id": "headline:a45de3eafbe032bd",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters"
+          "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students"
         },
         {
           "id": "headline:9ae1c881d2394b64",
@@ -14199,16 +14163,10 @@
           "title": "Ukraine: Civilian casualties in 2026 already far exceed previous years’ tolls - UN News"
         },
         {
-          "id": "headline:e041211ddb8e4887",
+          "id": "headline:87c1276e3d5e7c72",
           "kind": "usgov",
           "severity": "STANDBY",
-          "title": "WATCH: The Supreme Court case that could change America’s gun laws - NPR"
-        },
-        {
-          "id": "headline:23c6c9b66318fea1",
-          "kind": "usgov",
-          "severity": "STANDBY",
-          "title": "Secretary Rubio’s Travel to Belgium - U.S. Department of State (.gov)"
+          "title": "EXCLUSIVE: Rubio tells diplomats to defend US data access law as concern over American reach grows - Reuters"
         },
         {
           "id": "headline:7774db6b58598b05",
@@ -14223,40 +14181,28 @@
           "title": "Man pictured at anti-racism march is not the Krakow gunman - Full Fact"
         },
         {
-          "id": "headline:d56113e4d854ab5c",
-          "kind": "attack",
-          "severity": "STANDBY",
-          "title": "Spain's far right eyeing role in power for first time in 51 years - BBC"
-        },
-        {
-          "id": "headline:6a374220895943dd",
-          "kind": "war-iran",
-          "severity": "STANDBY",
-          "title": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict - CNN"
-        },
-        {
           "id": "headline:99c842150d3a8ccc",
           "kind": "war-iran",
           "severity": "STANDBY",
           "title": "Iran Update, November 29, 2026 - Institute for the Study of War"
         },
         {
-          "id": "headline:bf0f83d895721eee",
-          "kind": "attack",
+          "id": "headline:273c1f0835ae87b7",
+          "kind": "war-iran",
           "severity": "STANDBY",
-          "title": "Élie Youan after #WISMOT: The fans are our twelfth player - Wisła Kraków"
+          "title": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure - Politico"
         },
         {
-          "id": "headline:1948016ec077c37f",
+          "id": "headline:c151059fba698b48",
           "kind": "israel",
           "severity": "STANDBY",
-          "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters"
+          "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End - The New York Times"
         },
         {
-          "id": "headline:ddfce1fcaf40904f",
-          "kind": "diplomacy",
+          "id": "headline:6a77200bf9f57836",
+          "kind": "war-ukraine",
           "severity": "STANDBY",
-          "title": "U.K., France and Six Other Countries Urge Palestinian Authority to Hold Elections - Haaretz"
+          "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village - Al Jazeera"
         },
         {
           "id": "headline:b95ea20b4479b951",
@@ -14271,10 +14217,10 @@
           "title": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News"
         },
         {
-          "id": "headline:f8732376bea3aa2c",
+          "id": "headline:4ccbe59f9fb2c108",
           "kind": "diplomacy",
           "severity": "STANDBY",
-          "title": "G7 Engagement Group: The Young Ambassadors Society is recruiting the Italian Delegates for the Y7 - Ministero degli Affari Esteri e della Cooperazione Internazionale"
+          "title": "Saudi FM's 4 G7 Paris Bilaterals on Hormuz Navigation - https://houseofsaud.com/"
         },
         {
           "id": "headline:2c71a9b51798f9b2",
@@ -14289,40 +14235,28 @@
           "title": "Inside Congress Live, Nov 25, 2026 - Live Updates - Politico"
         },
         {
-          "id": "headline:d406fc43b358645e",
-          "kind": "attack",
+          "id": "headline:3a14747fcbcbea3f",
+          "kind": "usgov",
           "severity": "STANDBY",
-          "title": "CZ P13 for German Bundeswehr - MILMAG"
+          "title": "Gophers Set to Play Cal Saturday in Pentagon Match Up - University of Minnesota Athletics - University of Minnesota Athletics"
         },
         {
-          "id": "headline:4d716bd118404ad9",
+          "id": "headline:336566e2073e01b8",
           "kind": "windstorm",
           "severity": "STANDBY",
-          "title": "Storm Charles brings heavy rain to the Algarve - The Portugal News"
+          "title": "Quarteira braces for Storm Charles - The Portugal News"
         },
         {
-          "id": "headline:747fc3d7b3581e1e",
+          "id": "headline:138e783f2a18cddb",
           "kind": "climate",
           "severity": "STANDBY",
-          "title": "COP31: Key outcomes agreed at the UN climate talks in Antalya - Carbon Brief"
+          "title": "Why COP31 climate talks collapsed and what to expect next - Atlantic Council"
         },
         {
           "id": "headline:32b5b2716b9f8e1a",
           "kind": "war-ukraine",
           "severity": "STANDBY",
           "title": "NATO to meet after Russia-Ukraine war once again inches onto European territory - NPR"
-        },
-        {
-          "id": "headline:ffbfc2ed6517c7aa",
-          "kind": "climate",
-          "severity": "STANDBY",
-          "title": "Climate change talks fall apart in final hours over fossil fuels - NPR"
-        },
-        {
-          "id": "headline:0d2a21f91d66b840",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Russia pummels Ukraine, missile hits Poland, after Putin threat - AFP.com"
         },
         {
           "id": "neo:d5eb32273fa1fafc",
@@ -14361,22 +14295,22 @@
           "title": "Doomsday Clock"
         },
         {
-          "id": "headline:cbaa4e8fd97b1f1b",
-          "kind": "global",
-          "severity": "ALERT",
-          "title": "Trump calls Kyiv's front-line ceasefire offer positive but says \"We'll see\" on a G20 invite for Zelenskyy - Euromaidan Press"
-        },
-        {
           "id": "headline:32135b68aa421014",
           "kind": "global",
           "severity": "ALERT",
           "title": "International Criminal Court meets under cloud of US sanctions - Reuters"
         },
         {
-          "id": "headline:26c958d502618110",
+          "id": "headline:42ecbaef56836adc",
           "kind": "global",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters"
+        },
+        {
+          "id": "headline:e1117511809fc9ec",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Trump calls Kyiv's front-line ceasefire offer positive but says \"We'll see\" on a G20 invite for Zelenskyy - Euromaidan Press"
         },
         {
           "id": "headline:a1fbb0c8e2dd55a4",
@@ -14385,41 +14319,41 @@
           "title": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies - DW.com"
         },
         {
+          "id": "headline:76710be6584a9181",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Kim Jong Un makes rare diplomatic move with top US rival weeks before major summit in Trump's backyard - Fox News"
+        },
+        {
+          "id": "headline:4478c4d6b52ec40b",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Summit's lung cancer drug cuts risk of disease progression in late-stage trial - Reuters"
+        },
+        {
           "id": "headline:097dc697f2cb7bb9",
           "kind": "global",
           "severity": "STANDBY",
           "title": "Under sanctions from Washington, the International Criminal Court holds its annual meeting - AP News"
         },
         {
-          "id": "headline:bbbd23f17cbe972f",
+          "id": "headline:7354c31ac8bf2dfa",
           "kind": "global",
           "severity": "STANDBY",
-          "title": "IAEA working with Russia, Ukraine on ceasefire to repair power link at Zaporizhzhia nuclear plant - Reuters"
+          "title": "Solomon Islands signs treaty with Australia that checks China's influence in the South Pacific - AP News"
         },
         {
-          "id": "headline:888613cadcf4aa47",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says - CoinDesk"
-        },
-        {
-          "id": "global:f877c93a738667ea",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader"
-        },
-        {
-          "id": "infra:5446e49e5d1e6fe5",
+          "id": "infra:3d2d8edb650ceacd",
           "kind": "infra",
-          "severity": "STANDBY",
-          "title": "Atlantic Guardian Returns to ACMA Service"
+          "severity": "ALERT",
+          "title": "Rough seas on southern Black Sea coast, disruption in Burgas after cable cut - BurgasMedia"
         }
       ],
       "trends": [
         {
-          "category": "ukraine-war",
-          "name": "russian ukraine war",
-          "volume": "1000+"
+          "category": "economic",
+          "name": "White House Christmas",
+          "volume": 6313
         },
         {
           "category": "iran-war",
@@ -14443,7 +14377,6 @@
         }
       ],
       "triggers": [
-        "quake-m7",
         "outbreak-us"
       ]
     }
