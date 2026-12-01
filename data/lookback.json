@@ -1,95 +1,125 @@
 {
   "calls": [],
-  "escalated": [],
+  "escalated": [
+    {
+      "note": "STANDBY → ALERT since 2026-11-24",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes - Defense News"
+    }
+  ],
   "fizzled": [
     {
-      "note": "On the board 2026-11-23 at ALERT, absent now.",
+      "note": "On the board 2026-11-24 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation"
+    },
+    {
+      "note": "On the board 2026-11-24 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day"
+    },
+    {
+      "note": "On the board 2026-11-24 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble"
     },
     {
-      "note": "On the board 2026-11-23 at ALERT, absent now.",
+      "note": "On the board 2026-11-24 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access"
+      "title": "Trump Administration Imposes Sanctions on Megaspeed, Singaporean Firm at Center of Nvidia Scandal - The New York Times"
     },
     {
-      "note": "On the board 2026-11-23 at ALERT, absent now.",
+      "note": "On the board 2026-11-24 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "EU proposes sweeping new Russia sanctions targeting banks, crypto and sports events - AP News"
+      "title": "Germany Eyes EU Sanctions to Bar Russia From Hockey Championship - Bloomberg.com"
     },
     {
-      "note": "On the board 2026-11-23 at ALERT, absent now.",
+      "note": "On the board 2026-11-24 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Internet services disrupted across Pakistan due to undersea cable fault - Daily Ausaf"
     },
     {
-      "note": "ALERT → STANDBY since 2026-11-23",
+      "note": "ALERT → STANDBY since 2026-11-24",
       "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
-      "title": "At least 15 killed in Ukraine’s Kyiv region as Russia intensifies attacks - Al Jazeera"
+      "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic"
+    },
+    {
+      "note": "ALERT → STANDBY since 2026-11-24",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "title": "At least 6 killed, several injured in shooting at Polish market square: Police - ABC News - Breaking News, Latest News and Videos"
     }
   ],
   "newSince": [
     {
-      "note": "New since 2026-11-23 · now ALERT",
+      "note": "New since 2026-11-24 · now ACTION",
+      "related": 1,
+      "relatedSources": [],
+      "severity": "ACTION",
+      "sourceCount": 1,
+      "title": "The Atlantic hurricane season runs from June 1st through November 30th."
+    },
+    {
+      "note": "New since 2026-11-24 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Influenza A(H5N1) - United States of America"
+      "title": "Freezing Fog Advisory"
     },
     {
-      "note": "New since 2026-11-23 · now ALERT",
+      "note": "New since 2026-11-24 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Czechia suspends government portals, digital ID service after cyberattack"
+      "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline - AP News"
     },
     {
-      "note": "New since 2026-11-23 · now ALERT",
+      "note": "New since 2026-11-24 · now ALERT",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
+    },
+    {
+      "note": "New since 2026-11-24 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack"
     },
     {
-      "note": "New since 2026-11-23 · now ALERT",
+      "note": "New since 2026-11-24 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Air Force's cloud computing platform hacked in latest cyberattack on federal assets - WRAL"
+      "title": "The latest from the Board of Peace, Trump's group to oversee ceasefire in Gaza - NPR"
     },
     {
-      "note": "New since 2026-11-23 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "CVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
-    },
-    {
-      "note": "New since 2026-11-23 · now ALERT",
+      "note": "New since 2026-11-24 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "International Criminal Court meets under cloud of US sanctions - Reuters"
     },
     {
-      "note": "New since 2026-11-23 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Rough seas on southern Black Sea coast, disruption in Burgas after cable cut - BurgasMedia"
-    },
-    {
-      "note": "New since 2026-11-23 · now STANDBY",
+      "note": "New since 2026-11-24 · now STANDBY",
       "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
@@ -97,6 +127,6 @@
       "title": "Saudi FM's 4 G7 Paris Bilaterals on Hormuz Navigation - https://houseofsaud.com/"
     }
   ],
-  "note": "Compared with the stored board on 2026-11-23.",
-  "since": "2026-11-23"
+  "note": "Compared with the stored board on 2026-11-24.",
+  "since": "2026-11-24"
 }

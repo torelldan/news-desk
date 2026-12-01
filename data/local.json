@@ -1,30 +1,30 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "1 ended road projects hidden.",
-    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
+    "3 ended road projects hidden.",
+    "TEMA news page answered with no dated notices."
   ],
   "items": [
     {
-      "action": "no action needed",
+      "action": "Read the source. No kit change unless you are in the named area.",
       "confidence": "reported",
-      "date": "2026-11-30",
-      "id": "local-nws-none",
+      "date": "2026-12-01",
+      "id": "local-nws:abafb94704058183",
       "kind": "nws",
-      "label": "Nov 30, 2026 11:21 AM CT",
+      "label": "Dec 1, 2026 12:08 AM CT",
       "lane": "local",
-      "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-11-30T11:21:32-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
+      "note": "* WHAT...Visibility below 1 mile in freezing fog.\n\n* WHERE...A portion of Middle Tennessee.\n\n* WHEN...Until 8 AM CST Tuesday.\n\n* IMPACTS...Low visibility could make driving conditions hazardous.",
+      "published": "2026-12-01T00:08:05-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
       "source": "NWS",
       "sourceCount": 1,
       "tags": [
         "tennessee",
         "williamson"
       ],
-      "title": "No active NWS alert for Thompson's Station (37179)",
-      "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
+      "title": "Freezing Fog Advisory issued November 30 at 10:26PM CST until December 1 at 8:00AM CST by NWS Nashville TN",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e040e29fa54cbbe05edaba28cf6cb2a3c61b37a.001.1"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
