@@ -1,9 +1,11 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Current war coverage is on the board: Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes - Defense News. Global: The latest from the Board of Peace, Trump's group to oversee ceasefire in Gaza - NPR. Rising topic: supreme court assault weapons ban (US daily list 1000+).",
-  "checkedAt": "2026-12-01T00:08:05-06:00",
-  "checkedLabel": "Dec 1, 2026 12:08 AM CT",
-  "errors": [],
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Canada imposes sanctions on Russia's missile programme - Reuters. Rising topic: Supreme Court (also showing up off X).",
+  "checkedAt": "2026-12-01T09:33:17-06:00",
+  "checkedLabel": "Dec 1, 2026 9:33 AM CT",
+  "errors": [
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it."
+  ],
   "retainDays": 120,
   "spikes": {
     "labs": [
@@ -51,7 +53,7 @@
             "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS01Z05TS2pZQWJ3X25fT1pDWUZsRFZPd2lSRllRcV96bEFlUzFtajNVbjZObE5OUWpmcUhzSDNBMUc0MkR4VlNEX0UzNDluVi1MVllIYXJidzA2M3d5ci1XTDJNNGhIZmhtU2ZQMlFsZjBfUHZmQ2Jfb2RhQ0RpNzBLMmJNWDdfOTFQRlo0dy1OR0NDa0RlT204dXpJY3BPM1VFZDJwbEp5WnZTTzg4Q2kzRdIBuAFBVV95cUxPRGhaazZxVW9xUUo5dGVVeTFLVDkyT0tsYnJpSjMzazFkakR1aXBFMU9ldkYxOVJrdC1Md2NyanR2SlZSOEllUUtXZkNHYkplT3RacWp2ektOZ0hwS0RIWk1sTGVIWUpyQTRBM1V3MUI0U3JUVDhTSm1VNHN1d2ZtS1p4eDhrYmFzSVVOd1ZDbndqTXdWS1pWS3pINmM2NUxKbmg0MW93eFpuM1dtM0QzN3VuQ1VRWWpJ?oc=5"
           }
         ],
-        "outlets": 7,
+        "outlets": 6,
         "region": "USA",
         "state": "RISING",
         "title": "US Fed enters quiet period as policymakers see inflation broadening - The National",
@@ -85,30 +87,6 @@
         "state": "RISING",
         "title": "Market Minute: RSM’s Federal Reserve outlook for 2027 - The Real Economy Blog",
         "topic": "Federal Reserve"
-      },
-      {
-        "links": [
-          {
-            "source": "BigGo Finance",
-            "title": "Caught Between Tariffs and Energy Costs, Richard Koo Says Fed Rate Hikes Can Only Be \"Slower and Longer\" - BigGo Finance",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VZmZ2dTZST0tLa1dhbDN2YTZFelA3eWZaN1lZdUxlUTdNSERUNzlCRGlpaVAxamlTVlpiREhuNGk5eThtajFhaWZaNFJJY3BXY0wyX1Nyc1R4UlExTjBiSExyc2VwMm53bjltaVMwMlZlYm14RUE?oc=5"
-          },
-          {
-            "source": "TradingView",
-            "title": "ETFs That Are Poised to Benefit From New Tariff Proposals - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0V0Z01odENBTUVWZUs3Skl3ZXpmQ0REN0Rza1dzYk5XM2hjTDFtWjBZeHhlOTV6ZGRwQ3A1SVY3VnVWekpqRVYtbDBybDQySUFpWVJCM0k1TUFETkRIRHlHcTJFeVYtNC1Ca1ZFOVVHS2hnaTBSTzZFVDYxV3pQY24zUzZFTUFKRGQwRlV4dW5lY0pmTG0yOVR1bXRJSUV0US1LcG1nc09rVmpxNVpya1hSOA?oc=5"
-          },
-          {
-            "source": "BBC",
-            "title": "Fresh US tariffs weigh on markets ahead of Fed decision - BBC",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNLUJmVTF1eXhwY1dUMUlXZ3ItZi1Ub2RXVGpQMlI3MzZUd1Y2dnVsemdRX04tRjBqRDkweXlvV0NEQ3piTVNPNHRvZm5XVUlIdkhwQV9WdmY?oc=5"
-          }
-        ],
-        "outlets": 3,
-        "region": "USA",
-        "state": "RISING",
-        "title": "Caught Between Tariffs and Energy Costs, Richard Koo Says Fed Rate Hikes Can Only Be \"Slower and Longer\" - BigGo Finance",
-        "topic": "tariffs"
       },
       {
         "links": [
@@ -166,35 +144,6 @@
       {
         "links": [
           {
-            "source": "CNBC",
-            "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations - CNBC",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmR2JGclVQUFFIWVlOYTFZWHh0c2JPaTFuV3FlcFB5RXZ3T3B0TlQ2dm9jVWlLc0daeXp3RXJhNUVMTVl1WDlYeC1KRGtwa0o4NjNSS1hZaUVQbkZPcGRvamhCbldpWkVCd0ZTV3BLZXpHS2xNUlHSAXtBVV95cUxOSG9Ib05Tam93eTJ0dVgzWEtYVl9vWEpOUDVsYlJyd1ZheHRNRHJSSlFsODVHZGR5NUppMm12NTZ3eFJtM3prMlVuOVRmUDBULWkwa3Z5OEtoUVpsMkVVb01Gb3lOVzJUbFpkLUFXUy1KTzdFRl9tdWtCMHc?oc=5"
-          },
-          {
-            "source": "Nikkei Asia",
-            "title": "Core inflation in Tokyo hits 16-month high, bolsters case for rate hike - Nikkei Asia",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjdFdmk5ejkxcUtaY0FXczVsOVpuQWtEY3VyUWE3SkZJbjBCdW43YWtKcHNtY0FEZ3VlN0VRUTh5LWZYdEtXU21OSHdLVzZIRS1OamU3c3BOX3hCUmpDWV9tc1JvTnpITGxHVGtVMC11dEVZZFBuaUx1S1B4UjktX0VEalJzRE1zTXE5SE91NUhmSlpzcFZHRnpnbUVWOHhid00zMw?oc=5"
-          },
-          {
-            "source": "investingLive",
-            "title": "Tokyo CPI preview: core inflation seen jumping to 3% three weeks before BoJ decision - investingLive",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHF4cTNXZ2w4MUtRdm9zZ0trOVcyWnFCOVpkdFFlU1F3cHJ3Vy1qeEdHeWRqaWxUbnJWNC14NDJnbVRSWE41RXhWRkd2cWJoMHdqN0NuSml3TFFULUJkVzJGUmo4MlRBRlR1YWlQOTJ0VkVCa0xySTU1QjF6eUNvVDkzWklkODhTdmdGYUgwNXp5djRCY2lFUURkVGlaRGQ3cWZlVXJOMlNYR2JHZGFNLTkzQ19TODBEc3dKM2hTNEc?oc=5"
-          },
-          {
-            "source": "BeInCrypto",
-            "title": "What Could Stall Japan's December Rate Hike? Look Beyond Inflation - BeInCrypto",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybWhBLWJHSktFOXJvQndOMmczYnc1NFVfaVAyOVpkX1owLWxhWjU3ay1GTFVJNDhrSDBOTFVpZTZIbFpuRHJkY1Zwb3Nxal9ZWHlCQTR0ZlRBcFRsd0ZXemNpUEdYMGFDOEE?oc=5"
-          }
-        ],
-        "outlets": 5,
-        "region": "Japan",
-        "state": "RISING",
-        "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations - CNBC",
-        "topic": "inflation"
-      },
-      {
-        "links": [
-          {
             "source": "The Economic Times",
             "title": "Japan’s Nikkei rises as tech stocks rally; Nvidia hearing in focus - The Economic Times",
             "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmNEVUZNamhtdXZvWDlFSGlhbFJxako4Y2pSTEZHN2dVTjdnSWJTdnJEZk92X3gxWVdQREVaczEtQ1c5YUVhTEZVdW1kZEltWkkwWlVXQmVyZ0JXNDU5RXpiSnNRNml2MlNyQjJIdk42N0FBSm84SDM2d2QtdjE0NUs0ZVRqSFlKcVdwZ09qM1dOaFRDWFBSRjcyYXlELTVRdU1RbGJ5bDZUZnRFQ0QtN2pTN0xFNUx3N2NlQW1FWFBmQkdlalhCTDhhdkkxTEswR0cyWnA0b0TSAd4BQVVfeXFMTlUtTHNoYW43Wml1TWprZFJseWp6a2NjOG1DdFFmU1F5OUh5TnVMY2tWQ2hVaktkNW5VNWdtc3JwaEhfd3RzaUFBbjRtYlpTVE40eGdwYW5odFk0QjViRlo2N3doRkdXRTFoZ09wVURJcTdlaklUZWUweWR3emdQd1VMS0E4MDFzX18yRUh6b3BJZGZuV2QwOGl5Z0NaOFU2dTBGUzRkNUNremtzbVFMcTZXLU55eEVVS2hIODdWbXE5dVZ0RDhhaUxaZkFLR2VkLTdBOC1TdUpfVGY0NDNR?oc=5"
@@ -224,9 +173,43 @@
       {
         "links": [
           {
+            "source": "CNBC",
+            "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmR2JGclVQUFFIWVlOYTFZWHh0c2JPaTFuV3FlcFB5RXZ3T3B0TlQ2dm9jVWlLc0daeXp3RXJhNUVMTVl1WDlYeC1KRGtwa0o4NjNSS1hZaUVQbkZPcGRvamhCbldpWkVCd0ZTV3BLZXpHS2xNUlHSAXtBVV95cUxOSG9Ib05Tam93eTJ0dVgzWEtYVl9vWEpOUDVsYlJyd1ZheHRNRHJSSlFsODVHZGR5NUppMm12NTZ3eFJtM3prMlVuOVRmUDBULWkwa3Z5OEtoUVpsMkVVb01Gb3lOVzJUbFpkLUFXUy1KTzdFRl9tdWtCMHc?oc=5"
+          },
+          {
+            "source": "Nikkei Asia",
+            "title": "Core inflation in Tokyo hits 16-month high, bolsters case for rate hike - Nikkei Asia",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjdFdmk5ejkxcUtaY0FXczVsOVpuQWtEY3VyUWE3SkZJbjBCdW43YWtKcHNtY0FEZ3VlN0VRUTh5LWZYdEtXU21OSHdLVzZIRS1OamU3c3BOX3hCUmpDWV9tc1JvTnpITGxHVGtVMC11dEVZZFBuaUx1S1B4UjktX0VEalJzRE1zTXE5SE91NUhmSlpzcFZHRnpnbUVWOHhid00zMw?oc=5"
+          },
+          {
+            "source": "investingLive",
+            "title": "Tokyo CPI preview: core inflation seen jumping to 3% three weeks before BoJ decision - investingLive",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHF4cTNXZ2w4MUtRdm9zZ0trOVcyWnFCOVpkdFFlU1F3cHJ3Vy1qeEdHeWRqaWxUbnJWNC14NDJnbVRSWE41RXhWRkd2cWJoMHdqN0NuSml3TFFULUJkVzJGUmo4MlRBRlR1YWlQOTJ0VkVCa0xySTU1QjF6eUNvVDkzWklkODhTdmdGYUgwNXp5djRCY2lFUURkVGlaRGQ3cWZlVXJOMlNYR2JHZGFNLTkzQ19TODBEc3dKM2hTNEc?oc=5"
+          },
+          {
+            "source": "BeInCrypto",
+            "title": "What Could Stall Japan's December Rate Hike? Look Beyond Inflation - BeInCrypto",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ybWhBLWJHSktFOXJvQndOMmczYnc1NFVfaVAyOVpkX1owLWxhWjU3ay1GTFVJNDhrSDBOTFVpZTZIbFpuRHJkY1Zwb3Nxal9ZWHlCQTR0ZlRBcFRsd0ZXemNpUEdYMGFDOEE?oc=5"
+          }
+        ],
+        "outlets": 4,
+        "region": "Japan",
+        "state": "RISING",
+        "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations - CNBC",
+        "topic": "inflation"
+      },
+      {
+        "links": [
+          {
             "source": "Times Now",
             "title": "Stock Market Today (December 1): Sensex, Nifty Open Lower As Investors Track Oil Prices, RBI Policy - Times Now",
             "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0lsSzJOdTgzRmxTWE5nUGZjeldOZ1k1QjlINGdFOV9yRnZ4em9xMWsybU1sY09VX0FpbGN0UXYxd0dGUWpFS2tvODJpX28zZkRGX2pKMWZLbmNkLXR5OTk5VEo1MV93UU1HSUdHSnk4clFadDZ3MGhFNi1HS3k3VUVaeEVNMVI2UGs0Umd6WHBkTEp5RHVCU2lieUhSZ3ZOT3JkeVN4YThhVDZGTmRWZ1Q2ZC1jRXNKdFV2c0lLel9ETTJYTDBfUFhqMkcxeGhMY2lweUVUQkFGRXpYSUYtVndxWTJCUHJGb2JxeURHY3VzVkMzVERvU2hB?oc=5"
+          },
+          {
+            "source": "Times Now",
+            "title": "Stock Market Today (December 1): Sensex Slides Over 700 Points, Investors Eye Oil Prices, RBI Policy - Times Now",
+            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0lsSzJOdTgzRmxTWE5nUGZjeldOZ1k1QjlINGdFOV9yRnZ4em9xMWsybU1sY09VX0FpbGN0UXYxd0dGUWpFS2tvODJpX28zZkRGX2pKMWZLbmNkLXR5OTk5VEo1MV93UU1HSUdHSnk4clFadDZ3MGhFNi1HS3k3VUVaeEVNMVI2UGs0Umd6WHBkTEp5RHVCU2lieUhSZ3ZOT3JkeVN4YThhVDZGTmRWZ1Q2ZC1jRXNKdFV2c0lLel9ETTJYTDBfUFhqMkcxeGhMY2lweUVUQkFGRXpYSUYtVndxWTJCUHJGb2JxeURHY3VzVkMzVERvU2hB0gH_AUFVX3lxTE5id3kxNzN3WUhxY3MtOFlHSG1TNGFtOU9YUVBVc3ZVcWk1SFptVFJvNk9jUlVjTm11Vm5TcndGcXA5WnhXUkwybERZczkyU1JkWVM1a0p1Q0lib2Nlb1R2QVFoeDlyclBVS2hoTlgyMXdNTy1rUmY1SEZwa3EwSmNhVkN0ZlFlSGRyRkJIdUdsRkw5YTEzbkhFU1ZSbllVUUVxdTVKRTAtQkhHTEQ4UVRMV3R0ZldJTHIzVkVPb2x4UnRqLUw1a212dkZaQjlaY3dwTWcwRjhqMFJBNjdKUDZiY2E4Ujc3VGMtQmt3eU9xd1lSYnJBSjB3b0gwOEsyYw?oc=5"
           },
           {
             "source": "Times Now",
@@ -237,11 +220,6 @@
             "source": "NDTV Profit",
             "title": "Stock Markets This Week: Trading Activity Of Foreign Investors, Oil, RBI Policy To Be Key Drivers - NDTV Profit",
             "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUxhdTBUOE1ESURRSDhBbm5SVHBfNXR6bF9EakpPbzZuZ1dSa09SdEZuNkpKTnpweHBwdlZyVXFEQlBZRGc3NERoNmhzamJtZnk2cUJ0dGU5WDNyWkhBRVFnUU9Bb3FXQXp6THhqQlFEcXBOUFo5dHl3U2RMZHpUYmtNVElETUtkT1pfZmV6dHZEOERuLXhlMlFBcVpXLW1yaktKQUFsZnRvWlhYdW5QWXpMTkJKdU9JRnBjNjkyUTJWVjhhS0FiYmV0UzRwb01hLUo5RdIB3AFBVV95cUxPZXlmSmd0cWo5ZUd3X2hWako2ZzVYUHBhNTRjS1RQWVc3QXpRMVRRUmRMWDBMVnRtQ281YlRQZ0ttQ0l6TXhYSmN2VjRROUFqazJ5X0E0WlVoRTlDQWVCOEZlcGtrUmdrR0p3ODdLVWI2YV95M01TbXptUWd5czZqS0hRZXYxdmV4X2w2SFdYT29QMTVzZHlhXzZxNUhKbjRHcTExZURBNjRUQ21yNHJ0Y2p4ejhIUjcwNFgzV3lNTXdKSVlPdDloQzJSOUVFODZ3UG8wUm5jeDJDVjIw?oc=5"
-          },
-          {
-            "source": "The Times of India",
-            "title": "Stock market outlook: RBI policy, GDP data, crude oil prices to drive Dalal Street this week - The Times of India",
-            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaGNMempPaFl3Z0tERkJqX2p4dmM4eUVDV19JaGN0MWV6aWJQVnN2b3NYWXNEQVAtS2VuS1Bldms1Y3BRdWFfT2k1Yld1OHBVNGF6bnM3ejc3UVc1UDRYcnoxbWlrUU9udXVqSFFqN0dFU05pdnlWVS11V21pOG5TRFdjTmJGLXdWWXlPbHoyTWJrUXB6Y0FzQ1IwNHpYOXF5RDNjNmZDeXo4Z3ZINk9XYW1lZFNlZUpQMkZlLXNIM0ZkRldaaC1jbVphbTZOSzMxQU41OUJHZFhpWWJCMmEzcUdIYlRLVllsUEtvZTdYSHhZbk1ibmV3cV81U01YQjZPTVp1T1VB0gGLAkFVX3lxTFBUWW5pR3lTcThyN0VfZGwtSFhVRmk2c2xDaGl6bnU5NXQ5d3F3dTVfeHloWHJpdVNHME1ubnNfUGptdjJFUTg1SzlOdUpMUUZWN2FwQlNfV1Z2Z0oxdk9EUDZrRDZRVlNkcWxDbFhtRVFGel9fZUVvRHFybV9aOUhNa2FsVnZKR0ZDMGkyV284bTNFSmpZMXp5YXNwd0pkdTV5MHU2M0NYZFlzVDUtVFBXOXNObDB0ZGpmeVFlMEd6cmcySFZPN1ZYM0xocmF3QnBjNl9SejZ6VGt1S2FnaDFMbDVsUmluWHdYZUE4NDhndTNyUEMwOTRxMmF4ZU4tWEt4cDljU3pPR1F6WQ?oc=5"
           }
         ],
         "outlets": 6,
@@ -328,9 +306,9 @@
   },
   "today": "2026-12-01",
   "trends": {
-    "google": "Google Trends US daily list answered (10 topics). 2 of 10 Google trends matched today's board.",
+    "google": "Google Trends US daily list answered (10 topics). 1 of 10 Google trends matched today's board.",
     "mode": "trends",
-    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board. The endpoint answered and none of the names matched."
+    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board."
   },
   "x": {
     "detail": "",
