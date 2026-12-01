@@ -1183,11 +1183,31 @@ def test_flybys_and_phenomena():
     assert hidden["withheld"] and hidden["r"] == "" and hidden["flight"] == ""
     close = flybys.shape_aircraft({"hex": "fff555", "lat": 35.85, "lon": -86.95, "alt_baro": 15000})
     assert close["close"] and close["flags"] == []
-    first = [flybys.shape_aircraft({"hex": "abc123", "lat": 35.5, "lon": -87.0, "alt_baro": 4000})]
-    second_raw = {"hex": "abc123", "lat": 35.501, "lon": -87.001, "alt_baro": 4200}
-    circled = flybys.loiter_hexes([flybys.shape_aircraft(second_raw)], first)
-    assert "abc123" in circled
-    assert "loiter" in flybys.shape_aircraft(second_raw, loiter=True)["flags"]
+    from datetime import datetime
+    import desklib as dlib
+    parked = flybys.shape_aircraft({"hex": "abc123", "lat": 35.5, "lon": -87.0, "alt_baro": 4000, "t": "C172", "category": "A1"})
+    moved = flybys.shape_aircraft({"hex": "abc123", "lat": 35.501, "lon": -87.001, "alt_baro": 4200, "t": "C172", "category": "A1"})
+    now = datetime(2026, 12, 1, 13, 38, tzinfo=dlib.CT)
+    recent = {"at": "2026-12-01T13:33:00-06:00", "aircraft": [parked]}
+    older = {"at": "2026-12-01T12:50:00-06:00", "aircraft": [parked]}
+    assert flybys.prior_snapshot([recent], now) is None
+    assert flybys.prior_snapshot([recent, older], now)["at"].startswith("2026-12-01T12:50")
+    assert "abc123" in flybys.loiter_hexes([moved], [parked])
+    held = flybys.shape_aircraft({"hex": "abc123", "lat": 35.501, "lon": -87.001, "alt_baro": 4200, "t": "C172", "category": "A1"}, loiter=True)
+    assert held["severity"] == "ALERT"
+    pattern = flybys.shape_aircraft({"hex": "aab8c2", "flight": "N790HP", "lat": 36.1915, "lon": -86.7973, "alt_baro": 5750, "t": "B429", "category": "A7", "squawk": "0167"}, loiter=True)
+    assert pattern["pattern"] == "BNA" and pattern["severity"] == "STANDBY"
+    rotor = flybys.shape_aircraft({"hex": "rot1", "lat": 35.5, "lon": -87.0, "alt_baro": 4000, "t": "B429", "category": "A7"}, loiter=True)
+    assert rotor["pattern"] == "" and rotor["severity"] == "STANDBY" and "loiter" in rotor["flags"]
+    pair_now = datetime(2026, 12, 1, 13, 38, 40, tzinfo=dlib.CT)
+    five = [{"at": "2026-12-01T13:33:40-06:00", "aircraft": [parked]}]
+    count, label = flybys.window_fields(pair_now, five, {"abc123", "other"})
+    assert label == "last 5 min"
+    note = flybys.history_note([
+        {"at": "2026-12-01T13:38:18-06:00", "label": "1:38 PM CT", "dayLabel": "Tue Dec 1"},
+        {"at": "2026-12-01T13:33:40-06:00", "label": "1:33 PM CT", "dayLabel": "Tue Dec 1"},
+    ])
+    assert "3 AM" not in note and "1:38 PM" in note and "1:33 PM" in note
     assert phenomena.is_uso("Unidentified submerged object near a UAP report")
     assert phenomena.is_uso("United Service Organizations holiday show") is False
     assert phenomena.is_uso("USO concert", "unidentified flying object nearby")
