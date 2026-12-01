@@ -66,6 +66,8 @@ def main() -> None:
         "local": load("local.json", {"place": "Thompson's Station / Williamson County / 37179", "items": [], "gaps": []}),
         "storms": load("storms.json", {"place": "37179", "items": [], "gaps": [], "note": ""}),
         "radar": load("radar.json", {"items": [], "note": ""}),
+        "flybys": load("flybys.json", {"aircraft": [], "count": 0, "flagged": 0, "gap": ""}),
+        "phenomena": load("phenomena.json", {"items": [], "gaps": [], "links": [], "note": ""}),
         "impact": load("impact.json", {"events": [], "correlations": [], "note": ""}),
         "macro": load("macro.json", {"regions": {}, "gaps": []}),
         "strikes": load("strikes.json", {"items": [], "counts": {}, "gaps": []}),

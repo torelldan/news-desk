@@ -1165,6 +1165,34 @@ def test_infra_collector_when_feeds_fail():
     assert any("feed down" in gap for gap in gaps)
 
 
+def test_flybys_and_phenomena():
+    import citizen
+    import flybys
+    import phenomena
+    assert citizen._term_ok("power") is False
+    home = flybys.HOME_LAT, flybys.HOME_LON
+    low_far = flybys.shape_aircraft({"hex": "abc123", "flight": "N123", "lat": 35.45, "lon": -86.907, "alt_baro": 1500, "gs": 90, "track": 10, "squawk": "1200", "t": "C172", "r": "N123"})
+    assert "low" in low_far["flags"] and low_far["severity"] == "STANDBY"
+    near_bna = flybys.shape_aircraft({"hex": "bbb111", "lat": 36.12, "lon": -86.68, "alt_baro": 1800, "squawk": "1200"})
+    assert "low" not in near_bna["flags"] and near_bna["pattern"] == "BNA"
+    emergency = flybys.shape_aircraft({"hex": "ccc222", "lat": 35.9, "lon": -86.9, "alt_baro": 8000, "squawk": "7700"})
+    assert emergency["severity"] == "ALERT" and "emergency" in emergency["flags"]
+    military = flybys.shape_aircraft({"hex": "ddd333", "flight": "RCH123", "lat": 35.7, "lon": -86.8, "alt_baro": 20000, "dbFlags": 1})
+    assert "military" in military["flags"] and "government" in military["flags"] and military["severity"] == "STANDBY"
+    hidden = flybys.shape_aircraft({"hex": "eee444", "r": "N999", "lat": 35.85, "lon": -86.95, "alt_baro": 12000, "dbFlags": 8})
+    assert hidden["withheld"] and hidden["r"] == "" and hidden["flight"] == ""
+    close = flybys.shape_aircraft({"hex": "fff555", "lat": 35.85, "lon": -86.95, "alt_baro": 15000})
+    assert close["close"] and close["flags"] == []
+    first = [flybys.shape_aircraft({"hex": "abc123", "lat": 35.5, "lon": -87.0, "alt_baro": 4000})]
+    second_raw = {"hex": "abc123", "lat": 35.501, "lon": -87.001, "alt_baro": 4200}
+    circled = flybys.loiter_hexes([flybys.shape_aircraft(second_raw)], first)
+    assert "abc123" in circled
+    assert "loiter" in flybys.shape_aircraft(second_raw, loiter=True)["flags"]
+    assert phenomena.is_uso("Unidentified submerged object near a UAP report")
+    assert phenomena.is_uso("United Service Organizations holiday show") is False
+    assert phenomena.is_uso("USO concert", "unidentified flying object nearby")
+
+
 def test_section_matches_and_quotes():
     import boards
     import citizen
@@ -1248,4 +1276,5 @@ if __name__ == "__main__":
     test_hazard_source_parsers()
     test_infra_collector_when_feeds_fail()
     test_section_matches_and_quotes()
+    test_flybys_and_phenomena()
     print("ok")

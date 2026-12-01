@@ -1,0 +1,237 @@
+"""Aircraft within 43 nm of Thompson's Station, on the existing desk refresh.
+
+adsb.lol is the source. adsb.fi is only the live fallback, never stored as history
+beyond the one snapshot that was actually shown. Traces are not pulled.
+"""
+from __future__ import annotations
+
+import json
+import math
+import urllib.request
+from datetime import datetime, timedelta
+
+import desklib as d
+
+HOME_LAT = 35.802
+HOME_LON = -86.907
+RADIUS_NM = 43
+CLOSE_NM = 22
+LOW_FT = 3000
+LOL = "https://api.adsb.lol/v2/point/35.802/-86.907/43"
+FI = "https://opendata.adsb.fi/api/v3/lat/35.802/lon/-86.907/dist/43"
+# Approach and pattern circles. Trainers and Nashville arrivals sit inside these.
+ZONES = (
+    ("BNA", 36.126, -86.678, 15),
+    ("Smyrna", 36.009, -86.520, 8),
+    ("Franklin", 35.925, -86.869, 6),
+    ("Columbia", 35.554, -87.179, 8),
+)
+GOV_CALLS = ("PAT", "RCH", "SAM", "SPAR", "EVAC", "GOLD", "NOAA", "NASA", "CNV", "ASY")
+EMERGENCY_SQUAWK = {"7500", "7600", "7700"}
+
+
+def haversine_nm(lat1, lon1, lat2, lon2) -> float:
+    radius = 3440.065
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dphi = math.radians(lat2 - lat1)
+    dlmb = math.radians(lon2 - lon1)
+    a = math.sin(dphi / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dlmb / 2) ** 2
+    return 2 * radius * math.asin(min(1, math.sqrt(a)))
+
+
+def in_pattern(lat, lon) -> str:
+    if lat is None or lon is None:
+        return ""
+    for name, zlat, zlon, radius in ZONES:
+        if haversine_nm(lat, lon, zlat, zlon) <= radius:
+            return name
+    return ""
+
+
+def _num(value):
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        return float(value)
+    return None
+
+
+def _flags(raw: dict, distance: float | None, pattern: str, loiter: bool) -> list[str]:
+    flags = []
+    bits = int(raw.get("dbFlags") or 0)
+    if bits & 1:
+        flags.append("military")
+    squawk = str(raw.get("squawk") or "").strip()
+    emergency = str(raw.get("emergency") or "").lower()
+    if squawk in EMERGENCY_SQUAWK or emergency in {"general", "lifeguard", "minfuel", "nordo", "unlawful", "downed"}:
+        if squawk in EMERGENCY_SQUAWK or emergency not in {"", "none"}:
+            flags.append("emergency")
+    flight = (raw.get("flight") or "").strip().upper()
+    if any(flight.startswith(prefix) for prefix in GOV_CALLS):
+        flags.append("government")
+    if bits & 8:
+        flags.append("withheld")
+    alt = raw.get("alt_baro")
+    low = alt == "ground" or (isinstance(alt, (int, float)) and not isinstance(alt, bool) and alt < LOW_FT)
+    if low and not pattern:
+        flags.append("low")
+    if loiter:
+        flags.append("loiter")
+    return flags
+
+
+def shape_aircraft(raw: dict, loiter: bool = False) -> dict | None:
+    lat, lon = _num(raw.get("lat")), _num(raw.get("lon"))
+    if lat is None or lon is None:
+        return None
+    distance = _num(raw.get("dst"))
+    if distance is None:
+        distance = haversine_nm(lat, lon, HOME_LAT, HOME_LON)
+    if distance > RADIUS_NM + 0.5:
+        return None
+    pattern = in_pattern(lat, lon)
+    flags = _flags(raw, distance, pattern, loiter)
+    withheld = "withheld" in flags
+    flight = (raw.get("flight") or "").strip()
+    severity = "ALERT" if "emergency" in flags or "loiter" in flags else "STANDBY"
+    return {
+        "hex": str(raw.get("hex") or "").lower(),
+        "flight": "" if withheld else flight,
+        "r": "" if withheld else (raw.get("r") or ""),
+        "t": raw.get("t") or "",
+        "desc": raw.get("desc") or "",
+        "alt": raw.get("alt_baro"),
+        "gs": raw.get("gs"),
+        "track": raw.get("track"),
+        "lat": round(lat, 4),
+        "lon": round(lon, 4),
+        "squawk": "" if withheld else str(raw.get("squawk") or ""),
+        "dbFlags": int(raw.get("dbFlags") or 0),
+        "emergency": raw.get("emergency") or "",
+        "category": raw.get("category") or "",
+        "distanceNm": round(float(distance), 1),
+        "close": float(distance) <= CLOSE_NM,
+        "pattern": pattern,
+        "flags": flags,
+        "severity": severity,
+        "withheld": withheld,
+    }
+
+
+def loiter_hexes(current: list[dict], previous: list[dict] | None) -> set[str]:
+    """Same hex, little net progress since the previous refresh. One snapshot is not a circle."""
+    if not previous:
+        return set()
+    prior = {row.get("hex"): row for row in previous if row.get("hex")}
+    found = set()
+    for row in current:
+        old = prior.get(row.get("hex"))
+        if not old or old.get("lat") is None or row.get("lat") is None:
+            continue
+        moved = haversine_nm(old["lat"], old["lon"], row["lat"], row["lon"])
+        if moved < 3:
+            found.add(row["hex"])
+    return found
+
+
+def _get_json(url: str) -> dict:
+    req = urllib.request.Request(url, headers={"User-Agent": "news-desk/1.0", "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=40) as resp:
+        return json.loads(resp.read().decode("utf-8", "replace"))
+
+
+def fetch_raw() -> tuple[list[dict], str, str]:
+    """adsb.lol first. adsb.fi only if that request fails. One request either way."""
+    try:
+        payload = _get_json(LOL)
+        return payload.get("ac") or [], "adsb.lol", ""
+    except Exception as err:
+        lol_err = str(err).splitlines()[0][:180]
+    try:
+        payload = _get_json(FI)
+        return payload.get("ac") or [], "adsb.fi", lol_err
+    except Exception as err:
+        raise RuntimeError(f"adsb.lol failed ({lol_err}); adsb.fi failed ({str(err).splitlines()[0][:160]})")
+
+
+def build_snapshot(raw_rows: list[dict], now: datetime, source: str, previous: list[dict] | None = None) -> dict:
+    preliminary = []
+    for raw in raw_rows or []:
+        shaped = shape_aircraft(raw, loiter=False)
+        if shaped and shaped["hex"]:
+            preliminary.append(shaped)
+    circling = loiter_hexes(preliminary, previous)
+    aircraft = []
+    for raw in raw_rows or []:
+        shaped = shape_aircraft(raw, loiter=(str(raw.get("hex") or "").lower() in circling))
+        if shaped and shaped["hex"]:
+            aircraft.append(shaped)
+    aircraft.sort(key=lambda row: (row["severity"] != "ALERT", not row["flags"], row["distanceNm"]))
+    local = now.astimezone(d.CT)
+    return {
+        "at": local.isoformat(timespec="seconds"),
+        "label": local.strftime("%-I:%M %p CT").replace("AM", "AM").replace(" 0", " "),
+        "day": local.strftime("%Y-%m-%d"),
+        "dayLabel": local.strftime("%a %b %-d"),
+        "source": source,
+        "radiusNm": RADIUS_NM,
+        "home": [HOME_LAT, HOME_LON],
+        "aircraft": aircraft,
+        "count": len(aircraft),
+        "flagged": sum(1 for row in aircraft if row["flags"]),
+    }
+
+
+def prune_history(snapshots: list[dict], now: datetime) -> list[dict]:
+    week = (now.astimezone(d.CT) - timedelta(days=7)).isoformat(timespec="seconds")
+    quarter = (now.astimezone(d.CT) - timedelta(days=90)).isoformat(timespec="seconds")
+    kept = []
+    for snap in snapshots or []:
+        at = snap.get("at") or ""
+        if not at or at < quarter:
+            continue
+        if at < week:
+            flagged = [row for row in snap.get("aircraft") or [] if row.get("flags")]
+            if not flagged:
+                continue
+            snap = dict(snap)
+            snap["aircraft"] = flagged
+            snap["count"] = len(flagged)
+        kept.append(snap)
+    kept.sort(key=lambda snap: snap.get("at") or "", reverse=True)
+    return kept[:600]
+
+
+def refresh(now: datetime, history: dict | None) -> tuple[dict, dict]:
+    snapshots = list((history or {}).get("snapshots") or [])
+    previous = (snapshots[0].get("aircraft") if snapshots else None) or []
+    try:
+        raw_rows, source, fallback_note = fetch_raw()
+        current = build_snapshot(raw_rows, now, source, previous)
+        if fallback_note:
+            current["fallbackNote"] = f"adsb.lol did not answer ({fallback_note}). This snapshot is from adsb.fi."
+        gap = ""
+    except Exception as err:
+        current = build_snapshot([], now, "")
+        current["gap"] = str(err).splitlines()[0][:220]
+        gap = current["gap"]
+        source = ""
+    # adsb.fi is a live fallback only. Do not keep it in the history file.
+    if source == "adsb.lol" and (current.get("aircraft") or not gap):
+        snapshots.insert(0, {
+            "at": current["at"],
+            "label": current["label"],
+            "day": current["day"],
+            "dayLabel": current["dayLabel"],
+            "source": current.get("source") or "",
+            "radiusNm": RADIUS_NM,
+            "aircraft": current.get("aircraft") or [],
+        })
+    snapshots = prune_history(snapshots, now)
+    hour_ago = (now.astimezone(d.CT) - timedelta(hours=1)).isoformat(timespec="seconds")
+    recent = {row.get("hex") for row in current.get("aircraft") or [] if row.get("hex")}
+    for snap in snapshots:
+        if (snap.get("at") or "") >= hour_ago:
+            recent.update(row.get("hex") for row in snap.get("aircraft") or [] if row.get("hex"))
+    current["lastHour"] = len(recent)
+    current["attribution"] = "Data © adsb.lol contributors"
+    slim = dict(current)
+    return slim, {"snapshots": snapshots, "note": "Samples exist only when the desk refreshes, about 3 AM to 11 AM CT."}
