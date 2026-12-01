@@ -91,7 +91,7 @@ def shape_aircraft(raw: dict, loiter: bool = False) -> dict | None:
     flags = _flags(raw, distance, pattern, loiter)
     withheld = "withheld" in flags
     flight = (raw.get("flight") or "").strip()
-    severity = "ALERT" if "emergency" in flags or "loiter" in flags else "STANDBY"
+    severity = severity_for(flags, pattern, raw.get("category") or "", raw.get("t") or "")
     return {
         "hex": str(raw.get("hex") or "").lower(),
         "flight": "" if withheld else flight,
@@ -116,8 +116,24 @@ def shape_aircraft(raw: dict, loiter: bool = False) -> dict | None:
     }
 
 
+def is_rotor(category: str = "", type_code: str = "") -> bool:
+    if (category or "").upper() == "A7":
+        return True
+    code = (type_code or "").upper()
+    return code.startswith(("B06", "B407", "B412", "B429", "B430", "B206", "B212", "R22", "R44", "R66", "EC1", "EC3", "H60", "S76", "A109", "AW1"))
+
+
+def severity_for(flags: list[str], pattern: str = "", category: str = "", type_code: str = "") -> str:
+    """ALERT only for an emergency squawk, or loiter that is not a pattern helicopter."""
+    if "emergency" in flags:
+        return "ALERT"
+    if "loiter" in flags and not pattern and not is_rotor(category, type_code):
+        return "ALERT"
+    return "STANDBY"
+
+
 def loiter_hexes(current: list[dict], previous: list[dict] | None) -> set[str]:
-    """Same hex, little net progress since the previous refresh. One snapshot is not a circle."""
+    """Same hex with little net progress. The caller must pass a sample at least 30 minutes older."""
     if not previous:
         return set()
     prior = {row.get("hex"): row for row in previous if row.get("hex")}
@@ -130,6 +146,27 @@ def loiter_hexes(current: list[dict], previous: list[dict] | None) -> set[str]:
         if moved < 3:
             found.add(row["hex"])
     return found
+
+
+def prior_snapshot(snapshots: list[dict] | None, now: datetime) -> dict | None:
+    """Newest stored sample at least 30 minutes earlier, and not more than six hours earlier.
+
+    A refresh a few minutes ago is ignored. One snapshot cannot show a circle.
+    """
+    now_local = now.astimezone(d.CT)
+    ordered = sorted(snapshots or [], key=lambda snap: snap.get("at") or "", reverse=True)
+    for snap in ordered:
+        try:
+            at = datetime.fromisoformat(snap.get("at") or "")
+        except ValueError:
+            continue
+        minutes = (now_local - at.astimezone(d.CT)).total_seconds() / 60
+        if minutes < 30:
+            continue
+        if minutes > 360:
+            break
+        return snap
+    return None
 
 
 def _get_json(url: str) -> dict:
@@ -158,7 +195,7 @@ def build_snapshot(raw_rows: list[dict], now: datetime, source: str, previous: l
         shaped = shape_aircraft(raw, loiter=False)
         if shaped and shaped["hex"]:
             preliminary.append(shaped)
-    circling = loiter_hexes(preliminary, previous)
+    circling = loiter_hexes(preliminary, previous) if previous else set()
     aircraft = []
     for raw in raw_rows or []:
         shaped = shape_aircraft(raw, loiter=(str(raw.get("hex") or "").lower() in circling))
@@ -200,9 +237,77 @@ def prune_history(snapshots: list[dict], now: datetime) -> list[dict]:
     return kept[:600]
 
 
+def window_fields(now: datetime, snapshots: list[dict], current_hexes: set[str]) -> tuple[int, str]:
+    """How many tails are in the recent samples, and an honest name for that window."""
+    now_local = now.astimezone(d.CT)
+    oldest = 0.0
+    hexes = set(current_hexes)
+    saw_older = False
+    for snap in snapshots or []:
+        try:
+            at = datetime.fromisoformat(snap.get("at") or "").astimezone(d.CT)
+        except ValueError:
+            continue
+        minutes = (now_local - at).total_seconds() / 60
+        if minutes < 1 or minutes > 60:
+            continue
+        saw_older = True
+        oldest = max(oldest, minutes)
+        hexes.update(row.get("hex") for row in snap.get("aircraft") or [] if row.get("hex"))
+    if not saw_older:
+        return len(hexes), ""
+    if oldest >= 50:
+        return len(hexes), "last hour"
+    return len(hexes), f"last {max(1, round(oldest))} min"
+
+
+def history_note(snapshots: list[dict]) -> str:
+    """Say when samples were actually stored, including an afternoon refresh."""
+    if not snapshots:
+        return "No samples stored yet. A sample is saved only when the desk refreshes."
+    by_day = {}
+    for snap in sorted(snapshots, key=lambda row: row.get("at") or "", reverse=True):
+        by_day.setdefault(snap.get("dayLabel") or snap.get("day") or "Earlier", []).append(snap.get("label") or "")
+    parts = []
+    for day, labels in by_day.items():
+        times = ", ".join(label.replace(" CT", "") for label in labels if label)
+        parts.append(f"{day} at {times} CT" if times else day)
+    return "Samples on file: " + "; ".join(parts) + ". A sample is saved only when the desk refreshes."
+
+
+def restamp_stored(snapshots: list[dict]) -> list[dict]:
+    """Re-apply loiter using each snapshot's own clock. A 5-minute pair is not loiter."""
+    ordered = sorted(snapshots or [], key=lambda snap: snap.get("at") or "")
+    out = []
+    for snap in ordered:
+        try:
+            when = datetime.fromisoformat(snap.get("at") or "")
+        except ValueError:
+            out.append(snap)
+            continue
+        prior = prior_snapshot([row for row in out], when)
+        circling = loiter_hexes(snap.get("aircraft") or [], (prior or {}).get("aircraft"))
+        fresh = dict(snap)
+        aircraft = []
+        for row in snap.get("aircraft") or []:
+            item = dict(row)
+            flags = [flag for flag in item.get("flags") or [] if flag != "loiter"]
+            if item.get("hex") in circling:
+                flags.append("loiter")
+            item["flags"] = flags
+            item["severity"] = severity_for(flags, item.get("pattern") or "", item.get("category") or "", item.get("t") or "")
+            aircraft.append(item)
+        fresh["aircraft"] = aircraft
+        fresh["flagged"] = sum(1 for row in aircraft if row.get("flags"))
+        out.append(fresh)
+    out.sort(key=lambda snap: snap.get("at") or "", reverse=True)
+    return out
+
+
 def refresh(now: datetime, history: dict | None) -> tuple[dict, dict]:
     snapshots = list((history or {}).get("snapshots") or [])
-    previous = (snapshots[0].get("aircraft") if snapshots else None) or []
+    prior = prior_snapshot(snapshots, now)
+    previous = (prior or {}).get("aircraft") or []
     try:
         raw_rows, source, fallback_note = fetch_raw()
         current = build_snapshot(raw_rows, now, source, previous)
@@ -226,12 +331,9 @@ def refresh(now: datetime, history: dict | None) -> tuple[dict, dict]:
             "aircraft": current.get("aircraft") or [],
         })
     snapshots = prune_history(snapshots, now)
-    hour_ago = (now.astimezone(d.CT) - timedelta(hours=1)).isoformat(timespec="seconds")
-    recent = {row.get("hex") for row in current.get("aircraft") or [] if row.get("hex")}
-    for snap in snapshots:
-        if (snap.get("at") or "") >= hour_ago:
-            recent.update(row.get("hex") for row in snap.get("aircraft") or [] if row.get("hex"))
-    current["lastHour"] = len(recent)
+    count, label = window_fields(now, snapshots, {row.get("hex") for row in current.get("aircraft") or [] if row.get("hex")})
+    current["lastHour"] = count
+    current["windowLabel"] = label
     current["attribution"] = "Data © adsb.lol contributors"
     slim = dict(current)
-    return slim, {"snapshots": snapshots, "note": "Samples exist only when the desk refreshes, about 3 AM to 11 AM CT."}
+    return slim, {"snapshots": snapshots, "note": history_note(snapshots)}

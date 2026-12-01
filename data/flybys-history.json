@@ -1,5 +1,4 @@
 {
-  "note": "Samples exist only when the desk refreshes, about 3 AM to 11 AM CT.",
   "snapshots": [
     {
       "aircraft": [
@@ -11,9 +10,7 @@
           "desc": "",
           "distanceNm": 24.0,
           "emergency": "none",
-          "flags": [
-            "loiter"
-          ],
+          "flags": [],
           "flight": "N790HP",
           "gs": 37.4,
           "hex": "aab8c2",
@@ -21,7 +18,7 @@
           "lon": -86.7973,
           "pattern": "BNA",
           "r": "N790HP",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "squawk": "0167",
           "t": "B429",
           "track": 285.52,
@@ -35,9 +32,7 @@
           "desc": "",
           "distanceNm": 33.4,
           "emergency": "none",
-          "flags": [
-            "loiter"
-          ],
+          "flags": [],
           "flight": "MTU93",
           "gs": 90.1,
           "hex": "a7a9b1",
@@ -45,7 +40,7 @@
           "lon": -86.2365,
           "pattern": "",
           "r": "N593MT",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "squawk": "1200",
           "t": "",
           "track": 271.91,
@@ -59,9 +54,7 @@
           "desc": "",
           "distanceNm": 41.0,
           "emergency": "none",
-          "flags": [
-            "loiter"
-          ],
+          "flags": [],
           "flight": "N694HA",
           "gs": 86.1,
           "hex": "a93a42",
@@ -69,7 +62,7 @@
           "lon": -86.3912,
           "pattern": "",
           "r": "N694HA",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "squawk": "1200",
           "t": "RV12",
           "track": 149.26,
@@ -969,7 +962,8 @@
       "dayLabel": "Tue Dec 1",
       "label": "1:38 PM CT",
       "radiusNm": 43,
-      "source": "adsb.lol"
+      "source": "adsb.lol",
+      "flagged": 4
     },
     {
       "aircraft": [
@@ -2056,7 +2050,9 @@
       "dayLabel": "Tue Dec 1",
       "label": "1:33 PM CT",
       "radiusNm": 43,
-      "source": "adsb.lol"
+      "source": "adsb.lol",
+      "flagged": 10
     }
-  ]
+  ],
+  "note": "Samples on file: Tue Dec 1 at 1:38 PM, 1:33 PM CT. A sample is saved only when the desk refreshes."
 }
