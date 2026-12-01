@@ -1,7 +1,8 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "TEMA news page answered with no dated notices."
+    "1 ended road projects hidden.",
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
@@ -10,10 +11,10 @@
       "date": "2026-12-01",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 1, 2026 9:33 AM CT",
+      "label": "Dec 1, 2026 1:38 PM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-01T09:33:17-06:00",
+      "published": "2026-12-01T13:38:18-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -24,24 +25,6 @@
       ],
       "title": "No active NWS alert for Thompson's Station (37179)",
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
-    },
-    {
-      "confidence": "rumor",
-      "date": "",
-      "id": "local-na:ca1472070abfafdd",
-      "kind": "na",
-      "label": "n/a",
-      "lane": "local",
-      "note": "n/a — SmartWay returned no Williamson County events.",
-      "published": "",
-      "severity": "STANDBY",
-      "source": "n/a",
-      "sourceCount": 0,
-      "tags": [
-        "tennessee"
-      ],
-      "title": "TDOT Williamson roads",
-      "url": "https://smartway.tn.gov/"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"

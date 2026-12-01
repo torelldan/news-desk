@@ -1,34 +1,14 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Canada imposes sanctions on Russia's missile programme - Reuters. Rising topic: Supreme Court (also showing up off X).",
-  "checkedAt": "2026-12-01T09:33:17-06:00",
-  "checkedLabel": "Dec 1, 2026 9:33 AM CT",
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Current war coverage is on the board: Russia kills 6 in Ukraine attack; U.K. summons Russian diplomat after embassy damaged - NBC News. Global: Summit's China-licensed lung cancer drug rivals Keytruda in late-stage trial - Reuters. Rising topic: Senate Democrats (also showing up off X).",
+  "checkedAt": "2026-12-01T13:38:18-06:00",
+  "checkedLabel": "Dec 1, 2026 1:38 PM CT",
   "errors": [
-    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it."
+    "European storm: 0 headlines for this check."
   ],
   "retainDays": 120,
   "spikes": {
-    "labs": [
-      {
-        "field": "ai",
-        "links": [
-          {
-            "source": "Google AI blog",
-            "title": "How Gemini is changing the game for Golden State's organization and fans.",
-            "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
-          },
-          {
-            "source": "DeepMind",
-            "title": "Introducing Gemini 4 Neon",
-            "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-          }
-        ],
-        "outlets": 2,
-        "state": "EVENT",
-        "title": "How Gemini is changing the game for Golden State's organization and fans.",
-        "topic": "Gemini"
-      }
-    ],
+    "labs": [],
     "markets": [
       {
         "links": [
@@ -115,6 +95,11 @@
       {
         "links": [
           {
+            "source": "Morningstar",
+            "title": "Eurozone Inflation Slows More Than Expected; ECB Rate Hike Remains on Track - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMy1EXzVKWTZkaUNtTHI5SV9IZWlpYkpkd0hKbzB4TE56clJ0Q2JDM0dyNHd3SklSOTJxS1pLcVBLSU02QkMtUHM4WjZvYlRtQ1BRaWZmcTM1NXAyNWVvT1B0Tkh3SlhHSTgtVGI3Y0x4Y01RR0dNdlJTa3NPVXBhOTJMWU96MmJDQzc3SkRCeWZhOXR4RlNRTW9wTFlUMzkzUngtbnNPUlZQdFIxLWpiU3NPUUdiZ28?oc=5"
+          },
+          {
             "source": "VT Markets",
             "title": "Lagarde Signals Steady ECB Stance as Euro Slips on Growth Drag and Inflation Risks - VT Markets",
             "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZF9WbHVnNnVDeDd5RDRmSDNyZ3BIZzZqaHBUVUxDRzhfeW5uVmptRkJ1Z29Kd193UG1xWWNqMzEzS0dRSUFxb2FIR3g2SmMwRkVNVExydE9GVXU4b2VOWVllYm15R21HWWJid1kydzhnNVFkS3BuQlNWUUpra25UaXZBNUQ3OE5JR000aWJoQjBXb3UtNGROOWQ4OFh6eWIxX2M3Mk9jYU01dDJTNWpnRGZkUzRXNkptMFhaaE9EQ1hQaHgyei13?oc=5"
@@ -128,17 +113,12 @@
             "source": "Global Banking & Finance Review",
             "title": "ECB May Raise Rates Further as Euro Zone Inflation Stays Above 3% - Global Banking & Finance Review",
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rSUV6QWJWY09xV2dYdU9vN0pFaFhYU05SWTR6cHppNHd1M0hDMG05aEFQQ0JTN2RBVFZMeW1xcXdVVWVWak5pSjB3NUdsVUs3UjhQb1FjbW1rOWlPbHQxQWxfb3BIMWJlZ0Jhc2tDczQzYlZUaEk0aG5zWWlxcm8?oc=5"
-          },
-          {
-            "source": "EU Today",
-            "title": "Hernández de Cos to Lead European Central Bank as Inflation and Public Debt Test Eurozone Stability - EU Today",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zZDJhT2hMMk9iR24xWEZjTHlfLWI4a1M3RFNreTRiZHdzMVdZOWxtRHYtbE9WOEJ5a2tMSTIwT1BDZzRLQjNXRWhkcXpfaE4zWlAzYXBBTkxVZ0JKdnRaaQ?oc=5"
           }
         ],
         "outlets": 7,
         "region": "Europe",
         "state": "RISING",
-        "title": "Lagarde Signals Steady ECB Stance as Euro Slips on Growth Drag and Inflation Risks - VT Markets",
+        "title": "Eurozone Inflation Slows More Than Expected; ECB Rate Hike Remains on Track - Morningstar",
         "topic": "inflation"
       },
       {
@@ -222,7 +202,7 @@
             "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUxhdTBUOE1ESURRSDhBbm5SVHBfNXR6bF9EakpPbzZuZ1dSa09SdEZuNkpKTnpweHBwdlZyVXFEQlBZRGc3NERoNmhzamJtZnk2cUJ0dGU5WDNyWkhBRVFnUU9Bb3FXQXp6THhqQlFEcXBOUFo5dHl3U2RMZHpUYmtNVElETUtkT1pfZmV6dHZEOERuLXhlMlFBcVpXLW1yaktKQUFsZnRvWlhYdW5QWXpMTkJKdU9JRnBjNjkyUTJWVjhhS0FiYmV0UzRwb01hLUo5RdIB3AFBVV95cUxPZXlmSmd0cWo5ZUd3X2hWako2ZzVYUHBhNTRjS1RQWVc3QXpRMVRRUmRMWDBMVnRtQ281YlRQZ0ttQ0l6TXhYSmN2VjRROUFqazJ5X0E0WlVoRTlDQWVCOEZlcGtrUmdrR0p3ODdLVWI2YV95M01TbXptUWd5czZqS0hRZXYxdmV4X2w2SFdYT29QMTVzZHlhXzZxNUhKbjRHcTExZURBNjRUQ21yNHJ0Y2p4ejhIUjcwNFgzV3lNTXdKSVlPdDloQzJSOUVFODZ3UG8wUm5jeDJDVjIw?oc=5"
           }
         ],
-        "outlets": 6,
+        "outlets": 5,
         "region": "India",
         "state": "RISING",
         "title": "Stock Market Today (December 1): Sensex, Nifty Open Lower As Investors Track Oil Prices, RBI Policy - Times Now",
@@ -306,7 +286,7 @@
   },
   "today": "2026-12-01",
   "trends": {
-    "google": "Google Trends US daily list answered (10 topics). 1 of 10 Google trends matched today's board.",
+    "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
     "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board."
   },
