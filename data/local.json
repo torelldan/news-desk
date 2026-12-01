@@ -1,8 +1,7 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "1 ended road projects hidden.",
-    "TEMA news page answered with no dated notices."
+    "1 ended road projects hidden."
   ],
   "items": [
     {
@@ -11,10 +10,10 @@
       "date": "2026-12-01",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 1, 2026 2:42 PM CT",
+      "label": "Dec 1, 2026 3:40 PM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-01T14:42:15-06:00",
+      "published": "2026-12-01T15:40:17-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -25,6 +24,26 @@
       ],
       "title": "No active NWS alert for Thompson's Station (37179)",
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
+    },
+    {
+      "action": "no action needed",
+      "confidence": "reported",
+      "date": "2026-12-01",
+      "id": "local-tema:fd58518bbcba1603",
+      "kind": "tema",
+      "label": "Dec 1, 2026",
+      "lane": "local",
+      "note": "TEMA news release, Dec 1, 2026. Tennessee. Not a Williamson County / 37179 notice.",
+      "published": "2026-12-01T12:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "TEMA",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee"
+      ],
+      "title": "Tennessee Receives $4.16 Million to Strengthen Response to Drone Threats",
+      "url": "https://www.tn.gov/tema/news/2026/12/1/tennessee-receives--4-16-million-to-strengthen-response-to-drone-threats.html"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
