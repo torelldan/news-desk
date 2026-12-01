@@ -1081,6 +1081,18 @@ def main() -> int:
     except Exception as err:
         errors.append(f"Narrative radar: {err}")
         radar = {"items": [], "note": f"n/a — {err}"}
+    try:
+        import flybys
+        flybys_doc, flybys_history = flybys.refresh(now, load_json(DATA / "flybys-history.json", {"snapshots": []}))
+    except Exception as err:
+        errors.append(f"Flybys: {err}")
+        flybys_doc, flybys_history = {"aircraft": [], "gap": str(err), "count": 0, "flagged": 0, "source": ""}, {"snapshots": [], "note": ""}
+    try:
+        import phenomena
+        phenomena_doc = phenomena.fetch(now)
+    except Exception as err:
+        errors.append(f"Phenomena: {err}")
+        phenomena_doc = {"items": [], "gaps": [str(err)], "links": [], "note": ""}
     impact = citizen.impact_report(threat_items, boards_out.get("assets") or {})
     infra_rows, infra_gaps = collect_infra(now)
     for gap in infra_gaps:
@@ -1272,6 +1284,9 @@ def main() -> int:
     save_json(DATA / "local.json", local)
     save_json(DATA / "storms.json", storms)
     save_json(DATA / "radar.json", radar)
+    save_json(DATA / "flybys.json", flybys_doc)
+    save_json(DATA / "flybys-history.json", flybys_history)
+    save_json(DATA / "phenomena.json", phenomena_doc)
     save_json(DATA / "impact.json", impact)
     save_json(DATA / "history.json", history)
     save_json(DATA / "lookback.json", lookback)
@@ -1306,6 +1321,7 @@ def main() -> int:
             "episodes": episodes,
             "signals": signals,
             "storms": (storms or {}).get("items") or [],
+            "phenomena": (phenomena_doc or {}).get("items") or [],
         }))
         save_json(DATA / "trends.json", trends)
     except Exception as err:

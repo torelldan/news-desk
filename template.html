@@ -261,6 +261,12 @@
   .assets { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 8px; }
   .spark { width: 100%; height: 36px; }
   .note-plain { color: var(--dim); font-size: 12px; }
+  .fly-map { width: 100%; height: 280px; border: 1px solid var(--line); background: #000; }
+  .fly-scroll { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 8px; }
+  .fly-scroll button { flex: 0 0 auto; white-space: nowrap; }
+  .fly-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .fly-table th, .fly-table td { text-align: left; padding: 4px 6px; border-bottom: 1px dotted var(--line); }
+  @media (max-width: 800px) { .fly-map { height: 220px; } }
   .markets, .threats, .labs { display: grid; gap: 10px; }
   @media (min-width: 801px) {
     .markets { grid-template-columns: 1fr 1fr; }
@@ -335,6 +341,10 @@
     <button type="button" class="fold-btn section-head" data-fold="sec-triggers" aria-expanded="false"><span class="sec-title">Preparedness triggers</span><span class="sec-sum" id="sum-triggers"></span><span class="pm">+</span></button>
     <div class="section-body" id="triggers"></div>
   </section>
+  <section class="section shut" data-sec="flybys">
+    <button type="button" class="fold-btn section-head" data-fold="sec-flybys" aria-expanded="false"><span class="sec-title">Flybys · 37179</span><span class="sec-sum" id="sum-flybys"></span><span class="pm">+</span></button>
+    <div class="section-body" id="flybys"></div>
+  </section>
   <section class="section shut" data-sec="local">
     <button type="button" class="fold-btn section-head" data-fold="sec-local" aria-expanded="false"><span class="sec-title">Local · 37179</span><span class="sec-sum" id="sum-local"></span><span class="pm">+</span></button>
     <div class="section-body" id="local"></div>
@@ -376,6 +386,10 @@
       <div class="list" id="pages" style="margin-top:10px"></div>
     </div>
   </section>
+  <section class="section shut" data-sec="phenomena">
+    <button type="button" class="fold-btn section-head" data-fold="sec-phenomena" aria-expanded="false"><span class="sec-title">10 // Phenomena</span><span class="sec-sum" id="sum-phenomena"></span><span class="pm">+</span></button>
+    <div class="section-body" id="phenomena"></div>
+  </section>
   <section class="section shut" data-sec="radar">
     <button type="button" class="fold-btn section-head" data-fold="sec-radar" aria-expanded="false"><span class="sec-title">Narrative radar</span><span class="sec-sum" id="sum-radar"></span><span class="pm">+</span></button>
     <div class="section-body" id="radar"></div>
@@ -408,7 +422,7 @@
 <div id="tip" role="tooltip"></div>
 <script>
 /*__DATA__*/
-const state = { q: "", tag: "", tab: "ledger", range: "all", field: "", focus: "", open: {}, more: {}, assetsOff: [], trendTab: "x-us", trendOpen: "" };
+const state = { q: "", tag: "", tab: "ledger", range: "all", field: "", focus: "", open: {}, more: {}, assetsOff: [], trendTab: "x-us", trendOpen: "", flyFilter: "flagged", flyWhen: "", phenTab: "world", phenUso: false, flyHistory: null, flyHistoryLoading: false };
 
 function ageHours(item) {
   let stamp = Date.parse(item && item.published || "");
@@ -997,6 +1011,11 @@ function paintSections() {
     ? `24h ${buckets["24h"]} · 48h ${buckets["48h"]} · 72h ${buckets["72h"]} · 4+ ${buckets["4d"]}`
     : (log[0] ? log[0].title : "Nothing in this window");
   setSum("log", "STANDBY", String(log.length), logLine + trendChip("Situation log"));
+  const fly = (DESK.flybys || {}).aircraft || [];
+  const flyFlags = fly.filter((row) => (row.flags || []).length);
+  setSum("flybys", flyFlags.some((row) => row.severity === "ALERT") ? "ALERT" : "STANDBY", String(fly.length), flyFlags[0] ? (flyFlags[0].flight || flyFlags[0].hex || "Flagged") : "No flagged aircraft");
+  const phen = ((DESK.phenomena || {}).items || []);
+  setSum("phenomena", phen.some((row) => row.severity === "ALERT") ? "ALERT" : "STANDBY", String(phen.length), (phen[0] ? phen[0].title : "No phenomenon in this window") + trendChip("Phenomena"));
 }
 function fold(id, title, body, fallback) {
   const open = isOpen(id, fallback);
@@ -2204,6 +2223,106 @@ function renderBoards() {
   renderImpact();
   renderLabs();
 }
+function flyAlt(value) {
+  if (value === "ground") return "ground";
+  if (typeof value === "number") return `${Math.round(value).toLocaleString("en-US")} ft`;
+  return "alt n/a";
+}
+function flyHead(value) {
+  return typeof value === "number" ? `${Math.round(value)}°` : "heading n/a";
+}
+function flySnapshot() {
+  const live = DESK.flybys || {};
+  if (!state.flyWhen) return live;
+  const snaps = ((state.flyHistory || {}).snapshots) || [];
+  return snaps.find((snap) => snap.at === state.flyWhen) || live;
+}
+function flyRows(snap) {
+  const rows = (snap && snap.aircraft) || [];
+  const filter = state.flyFilter || "flagged";
+  if (filter === "all") return rows;
+  if (filter === "military") return rows.filter((row) => (row.flags || []).includes("military"));
+  if (filter === "close") return rows.filter((row) => row.close);
+  if (filter === "emergency") return rows.filter((row) => (row.flags || []).includes("emergency"));
+  return rows.filter((row) => (row.flags || []).length);
+}
+function renderFlybys() {
+  const host = document.getElementById("flybys");
+  if (!host) return;
+  if (isOpen("sec-flybys") && !state.flyHistory && !state.flyHistoryLoading) {
+    state.flyHistoryLoading = true;
+    fetch("data/flybys-history.json").then((res) => res.json()).then((doc) => {
+      state.flyHistory = doc;
+      state.flyHistoryLoading = false;
+      render();
+    }).catch(() => {
+      state.flyHistory = { snapshots: [], error: true };
+      state.flyHistoryLoading = false;
+      render();
+    });
+  }
+  const live = DESK.flybys || {};
+  const snap = flySnapshot();
+  const shown = flyRows(snap);
+  const chips = [
+    ["flagged", "Flagged"],
+    ["military", "Military"],
+    ["close", "Close"],
+    ["emergency", "Emergency"],
+    ["all", "All in this refresh"]
+  ].map(([id, label]) => `<button type="button" data-fly-filter="${id}" class="${state.flyFilter === id ? "on" : ""}">${label}</button>`).join("");
+  const cards = shown.filter((row) => (row.flags || []).length || state.flyFilter !== "flagged").map((row) => {
+    const name = row.withheld ? "tail withheld" : (row.flight || row.r || row.hex || "aircraft");
+    const kind = row.desc || row.t || "type n/a";
+    const flags = (row.flags || []).map((flag) => `<span class="meta">${esc(flag)}</span>`).join(" ");
+    const trace = row.hex ? ` <a href="https://globe.adsbexchange.com/?icao=${esc(row.hex)}&lat=35.802&lon=-86.907&zoom=8" target="_blank" rel="noopener">Open day's trace</a>` : "";
+    return `<article class="card"><div class="head"><span class="sev sev-${(row.severity || "standby").toLowerCase()}">${esc(row.severity || "STANDBY")}</span><span class="meta">${esc((snap.label || live.label || ""))}</span></div><h3 class="trend-name">${esc(name)}</h3><p class="meta">${esc(kind)} · ${esc(flyAlt(row.alt))} · ${esc(flyHead(row.track))} · ${esc(String(row.distanceNm ?? ""))} nm</p><p>${flags}</p>${row.flags && row.flags.length ? `<p class="meta">${trace}</p>` : ""}</article>`;
+  }).join("");
+  const rest = ((snap.aircraft) || []).filter((row) => !(row.flags || []).length);
+  const table = rest.map((row) => `<tr><td class="trend-name">${esc(row.withheld ? "tail withheld" : (row.flight || row.hex || ""))}</td><td>${esc(row.t || "")}</td><td>${esc(flyAlt(row.alt))}</td><td>${esc(String(row.distanceNm ?? ""))} nm</td></tr>`).join("");
+  const days = {};
+  (((state.flyHistory || {}).snapshots) || []).forEach((item) => {
+    days[item.dayLabel || item.day || "Earlier"] = days[item.dayLabel || item.day || "Earlier"] || [];
+    days[item.dayLabel || item.day || "Earlier"].push(item);
+  });
+  const times = Object.keys(days).map((day) => `<span class="meta">${esc(day)}</span>` + days[day].map((item) => `<button type="button" data-fly-when="${esc(item.at)}" class="${state.flyWhen === item.at ? "on" : ""}">${esc(item.label || "")}</button>`).join("")).join(" ");
+  const source = (snap.source || live.source || "");
+  const credit = source === "adsb.fi"
+    ? `Data © adsb.lol contributors. This snapshot came from <a href="https://adsb.fi/" target="_blank" rel="noopener">adsb.fi</a>.`
+    : `Data © adsb.lol contributors.`;
+  host.innerHTML = `<p class="note-plain">Now ${esc(String(live.count || 0))} · last hour ${esc(String(live.lastHour ?? "—"))} · flagged ${esc(String(live.flagged || 0))}. As of ${esc(live.label || "")}.</p>
+    <p class="meta">Live</p>
+    <iframe class="fly-map" title="Live aircraft near 37179" src="https://globe.adsbexchange.com/?lat=35.802&lon=-86.907&zoom=9" loading="lazy" referrerpolicy="no-referrer"></iframe>
+    <p class="note-plain">${credit} ${live.fallbackNote ? esc(live.fallbackNote) : ""} ${live.gap ? esc(live.gap) : ""}</p>
+    <div class="chips">${chips}</div>
+    ${cards || `<p class="empty">Nothing in this filter.</p>`}
+    ${table ? `<button type="button" class="more" data-more="fly-rest">${state.more["fly-rest"] ? "Hide" : "Show"} the rest of this refresh · ${rest.length}</button>${state.more["fly-rest"] ? `<table class="fly-table"><tbody>${table}</tbody></table>` : ""}` : ""}
+    <h3 class="group">Lookback</h3>
+    <p class="note-plain">${esc((state.flyHistory && state.flyHistory.note) || "Samples only exist when the desk refreshes, about 3 AM to 11 AM CT.")}</p>
+    <div class="fly-scroll">${times || `<span class="meta">${state.flyHistoryLoading ? "Loading past refreshes…" : "No stored refreshes yet."}</span>`}</div>`;
+}
+function renderPhenomena() {
+  const host = document.getElementById("phenomena");
+  if (!host) return;
+  const doc = DESK.phenomena || {};
+  const tabs = [["world", "Worldwide"], ["local", "Local · 37179"]].map(([id, label]) => `<button type="button" data-phen-tab="${id}" class="${state.phenTab === id ? "on" : ""}">${label}</button>`).join("");
+  const uso = `<button type="button" data-phen-uso="1" class="${state.phenUso ? "on" : ""}">USO / water</button>`;
+  let rows = (doc.items || []).filter((row) => (state.phenTab === "local" ? row.scope === "local" : row.scope !== "local"));
+  if (state.phenUso) rows = rows.filter((row) => row.uso);
+  const cards = rows.map((row) => {
+    const url = safeUrl(row.url);
+    const title = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(row.title || "")}</a>` : esc(row.title || "");
+    const resolved = row.resolved ? `<p class="meta">resolved as ${esc(row.resolved)}</p>` : "";
+    return `<article class="card"><div class="head"><span class="sev sev-${(row.severity || "standby").toLowerCase()}">${esc(row.tier || "")}</span><time>${esc(row.label || "")}</time></div><h3>${title}</h3><p class="meta">${esc(row.source || "")}${row.uso ? " · USO" : ""}</p>${row.note ? `<p>${esc(row.note)}</p>` : ""}${resolved}</article>`;
+  }).join("");
+  const emptyLocal = state.phenTab === "local" && !(doc.items || []).some((row) => row.scope === "local");
+  const links = (doc.links || []).map((link) => {
+    const url = safeUrl(link.url);
+    return url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(link.title || "link")}</a>` : "";
+  }).filter(Boolean).join(" · ");
+  const gaps = (doc.gaps || []).map((gap) => `<p class="meta">${esc(gap)}</p>`).join("");
+  host.innerHTML = `<p class="note-plain">${esc(doc.note || "")}</p><div class="chips">${tabs}${uso}</div>${emptyLocal ? `<p class="empty">No structured local reports. This tab is news from Middle Tennessee when an outlet writes it.</p>` : ""}${cards || (emptyLocal ? "" : `<p class="empty">Nothing in this filter.</p>`)}${links ? `<p class="meta">Outbound only, not fetched: ${links}</p>` : ""}${gaps}`;
+}
 function render() {
   claimed = new Set();
   const items = allItems();
@@ -2225,6 +2344,8 @@ function render() {
   renderChanged();
   renderBoards();
   renderRadar();
+  renderFlybys();
+  renderPhenomena();
   renderLookback();
   renderMap();
   renderChips(items);
@@ -2284,6 +2405,30 @@ function boot() {
     btn.setAttribute("aria-selected", on ? "true" : "false");
   });
   document.getElementById("app").addEventListener("click", (event) => {
+    const flyFilter = event.target.closest("[data-fly-filter]");
+    if (flyFilter) {
+      state.flyFilter = flyFilter.dataset.flyFilter || "flagged";
+      render();
+      return;
+    }
+    const flyWhen = event.target.closest("[data-fly-when]");
+    if (flyWhen) {
+      const at = flyWhen.dataset.flyWhen || "";
+      state.flyWhen = state.flyWhen === at ? "" : at;
+      render();
+      return;
+    }
+    const phenTab = event.target.closest("[data-phen-tab]");
+    if (phenTab) {
+      state.phenTab = phenTab.dataset.phenTab || "world";
+      render();
+      return;
+    }
+    if (event.target.closest("[data-phen-uso]")) {
+      state.phenUso = !state.phenUso;
+      render();
+      return;
+    }
     const trendTab = event.target.closest("[data-trend-tab]");
     if (trendTab) {
       state.trendTab = trendTab.dataset.trendTab || "x-us";

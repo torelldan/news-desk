@@ -184,6 +184,7 @@ _TERM_STOP = {
     "market", "markets", "york", "journal", "post", "street",
     "weight", "loss", "criminal", "court", "coffee", "code", "dunkin",
     "bloom", "victory", "mutant", "home", "office", "fleet", "intelligence", "lady",
+    "power", "outage",
 }
 
 
@@ -626,6 +627,8 @@ def catalog_from_desk(parts: dict | None) -> list[dict]:
         add("Rising topics", item.get("topic") or "Rising", item.get("topic") or "")
     for item in parts.get("storms") or []:
         add("Storms", item.get("kind") or "Storm", f"{item.get('title') or ''} {item.get('note') or ''}")
+    for item in parts.get("phenomena") or []:
+        add("Phenomena", item.get("scope") or item.get("tier") or "Report", f"{item.get('title') or ''} {item.get('note') or ''}")
     return rows
 
 
