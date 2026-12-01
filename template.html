@@ -264,9 +264,21 @@
   .fly-map { width: 100%; height: auto; display: block; border: 1px solid var(--line); background: #000; touch-action: manipulation; }
   .fly-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 8px 0 0; color: var(--bright); font-size: 12px; }
   .fly-legend span { display: inline-flex; align-items: center; gap: 5px; }
-  .fly-legend svg { width: 16px; height: 16px; flex: 0 0 16px; }
+  .fly-legend svg, .fly-row-mark svg { width: 16px; height: 16px; flex: 0 0 16px; }
+  .fly-row-mark { display: inline-block; width: 16px; height: 16px; margin-right: 6px; vertical-align: -3px; }
   .fly-mark.dim { opacity: 0.16; }
   .fly-hit { cursor: pointer; }
+  .fly-ring { opacity: 0; pointer-events: none; }
+  .fly-hit.fly-hot .fly-ring, .fly-hit.fly-picked .fly-ring { opacity: 1; }
+  .fly-hit.fly-hot .fly-mark { transform-box: fill-box; transform-origin: center; transform: scale(1.7); }
+  .fly-list .fly-hot { outline: 2px solid var(--green); background: #102013; }
+  @media (min-width: 801px) {
+    .fly-split { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 14px; align-items: stretch; height: min(70vh, 640px); }
+    .fly-radar, .fly-board { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+    .fly-map-frame { flex: 1 1 auto; min-height: 0; }
+    .fly-map { width: 100%; height: 100%; }
+    .fly-list { flex: 1 1 auto; min-height: 0; overflow: auto; border: 1px solid var(--line); padding: 8px; }
+  }
   .fly-asof { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; align-items: baseline; margin: 0 0 8px; color: var(--bright); letter-spacing: 0.04em; }
   .fly-asof.past { background: var(--green); color: #000; padding: 4px 8px; }
   .fly-callout {
@@ -454,7 +466,7 @@
 <div id="tip" role="tooltip"></div>
 <script>
 /*__DATA__*/
-const state = { q: "", tag: "", tab: "ledger", range: "all", field: "", focus: "", open: {}, more: {}, assetsOff: [], trendTab: "x-us", trendOpen: "", flyFilter: "flagged", flyWhen: "", flyPick: "", phenTab: "world", phenUso: false, flyHistory: null, flyHistoryLoading: false };
+const state = { q: "", tag: "", tab: "ledger", range: "all", field: "", focus: "", open: {}, more: {}, assetsOff: [], trendTab: "x-us", trendOpen: "", flyFilter: "flagged", flyWhen: "", flyPick: "", flyHover: "", phenTab: "world", phenUso: false, flyHistory: null, flyHistoryLoading: false };
 
 function ageHours(item) {
   let stamp = Date.parse(item && item.published || "");
@@ -2298,8 +2310,9 @@ function flyMap(aircraft) {
     const kind = flyKind(row);
     const dim = flyMatches(row, filter) ? "" : " dim";
     const name = row.withheld ? "tail withheld" : (row.flight || row.r || row.hex || "aircraft");
-    const picked = state.flyPick === row.hex ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="8" fill="none" stroke="#d6ffc8" stroke-width="1.2"/>` : "";
-    return `<g class="fly-hit" data-fly-dot="${esc(row.hex)}" role="button" tabindex="0" aria-label="${esc(name)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="12" fill="transparent"/>${picked}<g class="fly-mark${dim}">${flyGlyph(kind, Number(x.toFixed(1)), Number(y.toFixed(1)))}</g></g>`;
+    const picked = state.flyPick === row.hex ? " fly-picked" : "";
+    const xf = x.toFixed(1), yf = y.toFixed(1);
+    return `<g class="fly-hit${picked}" data-fly-dot="${esc(row.hex)}" role="button" tabindex="0" aria-label="${esc(name)}"><circle cx="${xf}" cy="${yf}" r="12" fill="transparent"/><circle class="fly-ring" cx="${xf}" cy="${yf}" r="8" fill="none" stroke="#d6ffc8" stroke-width="1.2"/><g class="fly-mark${dim}">${flyGlyph(kind, Number(xf), Number(yf))}</g></g>`;
   }).join("");
   return `<svg class="fly-map" viewBox="0 0 320 320" role="img" aria-label="Aircraft stored for this refresh"><rect data-fly-dismiss="1" width="320" height="320" fill="#000"/>${ring(43)}${ring(22)}${label(43, "43 nmi")}${label(22, "22 nmi")}<g aria-hidden="true">${flyGlyph("home", cx, cy)}</g>${dots}</svg>`;
 }
@@ -2371,19 +2384,21 @@ function renderFlybys() {
     ["emergency", "Emergency"],
     ["all", "All in this refresh"]
   ].map(([id, label]) => `<button type="button" data-fly-filter="${id}" class="fly-chip${filter === id ? " on" : ""}" aria-pressed="${filter === id ? "true" : "false"}">${label} ${counts[id]}</button>`).join("");
+  const mark = (row) => `<span class="fly-row-mark" aria-hidden="true"><svg viewBox="0 0 16 16">${flyGlyph(flyKind(row), 8, 8)}</svg></span>`;
   const card = (row) => {
     const name = row.withheld ? "tail withheld" : (row.flight || row.r || row.hex || "aircraft");
     const kind = row.desc || row.t || "type n/a";
     const flags = (row.flags || []).map((flag) => `<span class="meta">${esc(flag)}</span>`).join(" ");
     const trace = row.hex ? ` <a href="https://globe.adsb.fi/?icao=${esc(row.hex)}&lat=35.802&lon=-86.907&zoom=8" target="_blank" rel="noopener">Open live globe for this tail</a>` : "";
     const on = state.flyPick === row.hex ? " fly-on" : "";
-    return `<article class="card${on}" data-fly-row="${esc(row.hex)}"><div class="head"><span class="sev sev-${(row.severity || "standby").toLowerCase()}">${esc(row.severity || "STANDBY")}</span><span class="meta">${esc(asof)}</span></div><h3 class="trend-name">${esc(name)}</h3><p class="meta">${esc(kind)} · ${esc(flyAlt(row.alt))} · ${esc(flyHead(row.track))} · ${esc(String(row.distanceNm ?? ""))} nmi</p><p>${flags}</p>${row.flags && row.flags.length ? `<p class="meta">${trace}</p>` : ""}</article>`;
+    return `<article class="card${on}" data-fly-row="${esc(row.hex)}"><div class="head"><span class="sev sev-${(row.severity || "standby").toLowerCase()}">${esc(row.severity || "STANDBY")}</span><span class="meta">${esc(asof)}</span></div><h3 class="trend-name">${mark(row)}${esc(name)}</h3><p class="meta">${esc(kind)} · ${esc(flyAlt(row.alt))} · ${esc(flyHead(row.track))} · ${esc(String(row.distanceNm ?? ""))} nmi</p><p>${flags}</p>${row.flags && row.flags.length ? `<p class="meta">${trace}</p>` : ""}</article>`;
   };
   const cards = shown.map(card).join("");
   const rest = filter === "flagged" ? aircraft.filter((row) => !(row.flags || []).length) : [];
   const table = rest.map((row) => {
     const on = state.flyPick === row.hex ? " fly-on" : "";
-    return `<tr class="${on.trim()}" data-fly-row="${esc(row.hex)}"><td class="trend-name">${esc(row.withheld ? "tail withheld" : (row.flight || row.hex || ""))}</td><td>${esc(row.t || "")}</td><td>${esc(flyAlt(row.alt))}</td><td>${esc(String(row.distanceNm ?? ""))} nmi</td></tr>`;
+    const name = row.withheld ? "tail withheld" : (row.flight || row.hex || "");
+    return `<tr class="${on.trim()}" data-fly-row="${esc(row.hex)}"><td class="trend-name">${mark(row)}${esc(name)}</td><td>${esc(row.t || "")}</td><td>${esc(flyAlt(row.alt))}</td><td>${esc(String(row.distanceNm ?? ""))} nmi</td></tr>`;
   }).join("");
   const picked = aircraft.find((row) => row.hex && row.hex === state.flyPick);
   const days = {};
@@ -2405,19 +2420,68 @@ function renderFlybys() {
     ? `Data © adsb.lol contributors. This snapshot came from <a href="https://adsb.fi/" target="_blank" rel="noopener">adsb.fi</a>.`
     : `Data © adsb.lol contributors.`;
   const windowBit = !viewingPast && live.windowLabel ? ` · ${esc(live.windowLabel)} ${esc(String(live.lastHour ?? ""))}` : "";
+  state.flyHover = "";
+  host.dataset.flyAsof = asof;
   host.innerHTML = `<p class="fly-asof ${viewingPast ? "past" : "latest"}"><span>${viewingPast ? "Past sample" : "Latest refresh"}</span><span>As of ${esc(asof)}</span></p>
     <p class="note-plain">${esc(String(aircraft.length))} aircraft${windowBit} · flagged ${esc(String(counts.flagged))}.</p>
-    ${flyMap(aircraft)}
-    ${flyLegend()}
-    ${flyCallout(picked, asof)}
-    <p class="meta"><a href="https://globe.adsb.fi/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">Open live map</a> · <a href="https://globe.adsbexchange.com/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">adsbexchange</a></p>
-    <p class="note-plain">${credit} ${live.fallbackNote ? esc(live.fallbackNote) : ""} ${live.gap ? esc(live.gap) : ""}</p>
-    <div class="chips">${chips}</div>
-    ${cards || `<p class="empty">Nothing in this filter.</p>`}
-    ${rest.length ? `<button type="button" class="more" data-more="fly-rest">${state.more["fly-rest"] ? "Hide" : "Show"} the rest of this refresh · ${rest.length}</button>${state.more["fly-rest"] ? `<table class="fly-table"><tbody>${table}</tbody></table>` : ""}` : ""}
+    <div class="fly-split">
+      <div class="fly-radar">
+        <div class="fly-map-frame">${flyMap(aircraft)}</div>
+        ${flyLegend()}
+        <p class="meta"><a href="https://globe.adsb.fi/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">Open live map</a> · <a href="https://globe.adsbexchange.com/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">adsbexchange</a></p>
+        <p class="note-plain">${credit} ${live.fallbackNote ? esc(live.fallbackNote) : ""} ${live.gap ? esc(live.gap) : ""}</p>
+      </div>
+      <div class="fly-board">
+        <div class="chips">${chips}</div>
+        <div class="fly-list">
+          ${cards || `<p class="empty">Nothing in this filter.</p>`}
+          ${rest.length ? `<button type="button" class="more" data-more="fly-rest">${state.more["fly-rest"] ? "Hide" : "Show"} the rest of this refresh · ${rest.length}</button>${state.more["fly-rest"] ? `<table class="fly-table"><tbody>${table}</tbody></table>` : ""}` : ""}
+        </div>
+      </div>
+    </div>
+    <div id="fly-callout-slot">${flyCallout(picked, asof)}</div>
     <h3 class="group">Lookback</h3>
     <p class="note-plain">${esc((state.flyHistory && state.flyHistory.note) || live.historyNote || "A sample is saved only when the desk refreshes.")} The filled time is the sample on the map.</p>
     <div class="fly-scroll">${times || `<span class="meta">${state.flyHistoryLoading ? "Loading past refreshes…" : "No stored refreshes yet."}</span>`}</div>`;
+}
+function flyScrollRow(row) {
+  if (!row) return;
+  const scroller = row.closest(".fly-list");
+  if (scroller && scroller.scrollHeight > scroller.clientHeight + 4) {
+    const rowBox = row.getBoundingClientRect();
+    const box = scroller.getBoundingClientRect();
+    if (rowBox.top < box.top) scroller.scrollTop -= box.top - rowBox.top;
+    else if (rowBox.bottom > box.bottom) scroller.scrollTop += rowBox.bottom - box.bottom;
+    return;
+  }
+  if (row.scrollIntoView) row.scrollIntoView({ block: "center", inline: "nearest" });
+}
+function flyPaintCallout(hex) {
+  const slot = document.getElementById("fly-callout-slot");
+  if (!slot) return;
+  if (!hex) { slot.innerHTML = ""; return; }
+  const row = (((flySnapshot() || {}).aircraft) || []).find((item) => item.hex === hex);
+  slot.innerHTML = flyCallout(row, (document.getElementById("flybys") || {}).dataset.flyAsof || "");
+}
+function flyApplyHover() {
+  document.querySelectorAll("#flybys .fly-hot").forEach((el) => el.classList.remove("fly-hot"));
+  const hex = state.flyHover;
+  if (!hex) {
+    flyPaintCallout(state.flyPick);
+    return;
+  }
+  const dot = document.querySelector(`#flybys [data-fly-dot="${CSS.escape(hex)}"]`);
+  if (dot) dot.classList.add("fly-hot");
+  document.querySelectorAll(`#flybys [data-fly-row="${CSS.escape(hex)}"]`).forEach((row) => {
+    row.classList.add("fly-hot");
+    flyScrollRow(row);
+  });
+  flyPaintCallout(hex);
+}
+function flyHoverHex(node) {
+  const hit = node && node.closest && node.closest("[data-fly-dot], [data-fly-row]");
+  if (!hit || !document.getElementById("flybys").contains(hit)) return "";
+  return hit.getAttribute("data-fly-dot") || hit.getAttribute("data-fly-row") || "";
 }
 function renderPhenomena() {
   const host = document.getElementById("phenomena");
@@ -2522,6 +2586,21 @@ function boot() {
     btn.classList.toggle("on", on);
     btn.setAttribute("aria-selected", on ? "true" : "false");
   });
+  const flyHost = document.getElementById("flybys");
+  flyHost.addEventListener("pointerover", (event) => {
+    if (event.pointerType === "touch") return;
+    const hex = flyHoverHex(event.target);
+    if (!hex || hex === state.flyHover) return;
+    state.flyHover = hex;
+    flyApplyHover();
+  });
+  flyHost.addEventListener("pointerout", (event) => {
+    if (!state.flyHover) return;
+    const next = flyHoverHex(event.relatedTarget);
+    if (next === state.flyHover) return;
+    state.flyHover = "";
+    flyApplyHover();
+  });
   document.getElementById("app").addEventListener("keydown", (event) => {
     if (event.key !== "Enter" && event.key !== " ") return;
     const dot = event.target.closest && event.target.closest("[data-fly-dot]");
@@ -2533,13 +2612,11 @@ function boot() {
     const dot = event.target.closest && event.target.closest("[data-fly-dot]");
     if (dot) {
       const hex = dot.getAttribute("data-fly-dot") || "";
+      state.flyHover = "";
       state.flyPick = state.flyPick === hex ? "" : hex;
       if (state.flyPick) flyReveal(hex);
       render();
-      if (state.flyPick) {
-        const row = document.querySelector(`[data-fly-row="${hex}"]`);
-        if (row && row.scrollIntoView) row.scrollIntoView({ block: "center", inline: "nearest" });
-      }
+      if (state.flyPick) flyScrollRow(document.querySelector(`[data-fly-row="${hex}"]`));
       return;
     }
     let clearedPick = false;
