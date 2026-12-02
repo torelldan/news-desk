@@ -268,7 +268,9 @@
   .fly-zoom button { width: 40px; height: 40px; min-width: 40px; min-height: 40px; padding: 0; background: #000; color: var(--bright); border: 1px solid var(--green); font: inherit; font-size: 18px; line-height: 1; }
   .fly-compass { position: absolute; top: 8px; left: 8px; width: 64px; height: 64px; z-index: 3; pointer-events: none; background: #000; border: 1px solid var(--line); }
   .fly-cardinal, .fly-cardinal text { pointer-events: none; }
-  .fly-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 8px 0 0; color: var(--bright); font-size: 12px; }
+  .fly-legend { display: flex; flex-direction: column; gap: 8px; margin: 8px 0 0; color: var(--bright); font-size: 12px; }
+  .fly-legend-group { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+  .fly-legend-h { color: var(--dim); letter-spacing: 0.08em; text-transform: uppercase; font-size: 11px; }
   .fly-legend span { display: inline-flex; align-items: center; gap: 5px; }
   .fly-legend svg, .fly-row-mark svg { width: 16px; height: 16px; flex: 0 0 16px; }
   .fly-row-mark { display: inline-block; width: 16px; height: 16px; margin-right: 6px; vertical-align: -3px; }
@@ -2281,7 +2283,8 @@ function renderBoards() {
 function flyGlyph(kind, cx, cy) {
   const crisp = `vector-effect="non-scaling-stroke"`;
   if (kind === "home") return `<path d="M${cx} ${cy - 6} V${cy + 6} M${cx - 6} ${cy} H${cx + 6}" stroke="#d6ffc8" stroke-width="1.6" fill="none" ${crisp}/>`;
-  if (kind === "base") return `<polygon points="${cx},${cy - 5.2} ${cx + 4.4},${cy + 3.6} ${cx - 4.4},${cy + 3.6}" fill="none" stroke="#7dff6b" stroke-width="1.3" ${crisp}/>`;
+  if (kind === "airport") return `<polygon points="${cx},${cy - 5.2} ${cx + 4.4},${cy + 3.6} ${cx - 4.4},${cy + 3.6}" fill="none" stroke="#7dff6b" stroke-width="1.3" ${crisp}/>`;
+  if (kind === "base") return `<polygon points="${cx},${cy - 5.2} ${cx + 1.29},${cy - 1.78} ${cx + 4.95},${cy - 1.61} ${cx + 2.09},${cy + 0.68} ${cx + 3.06},${cy + 4.21} ${cx},${cy + 2.2} ${cx - 3.06},${cy + 4.21} ${cx - 2.09},${cy + 0.68} ${cx - 4.95},${cy - 1.61} ${cx - 1.29},${cy - 1.78}" fill="#d6ffc8"/>`;
   if (kind === "military") return `<polygon points="${cx},${cy - 5.2} ${cx + 5.2},${cy} ${cx},${cy + 5.2} ${cx - 5.2},${cy}" fill="#39ff14"/>`;
   if (kind === "emergency") return `<rect x="${cx - 4.2}" y="${cy - 4.2}" width="8.4" height="8.4" fill="#d6ffc8"/>`;
   if (kind === "withheld") return `<circle cx="${cx}" cy="${cy}" r="4.2" fill="none" stroke="#39ff14" stroke-width="1.5" ${crisp}/>`;
@@ -2305,24 +2308,30 @@ function flyMatches(row, filter) {
   return flags.length > 0;
 }
 const FLY_BASES = [
-  { label: "BNA", lat: 36.124475, lon: -86.678181, dx: -2, dy: -11, anchor: "middle" },
-  { label: "Smyrna", lat: 36.008970, lon: -86.520090, dx: 8, dy: -1, anchor: "start" },
-  { label: "Arnold", lat: 35.392465, lon: -86.085777, dx: 7, dy: 9, anchor: "start" },
-  { label: "Campbell", lat: 36.567653, lon: -87.481458, dx: -8, dy: -3, anchor: "end" },
-  { label: "Redstone", lat: 34.678661, lon: -86.684791, dx: 0, dy: 12, anchor: "middle" },
-  { label: "Godman", lat: 37.90710, lon: -85.97210, dx: -8, dy: 3, anchor: "end" },
-  { label: "Birmingham", lat: 33.56288, lon: -86.75071, dx: 0, dy: 12, anchor: "middle" },
-  { label: "McGhee Tyson", lat: 35.81100, lon: -83.99400, dx: 0, dy: -16, anchor: "middle" },
-  { label: "Millington", lat: 35.356667, lon: -89.870278, dx: 8, dy: -2, anchor: "start" },
-  { label: "Columbus", lat: 33.64380, lon: -88.44380, dx: -8, dy: 3, anchor: "end" },
-  { label: "Louisville", lat: 38.17060, lon: -85.73508, dx: 8, dy: -2, anchor: "start" },
-  { label: "Memphis", lat: 35.04384, lon: -89.97634, dx: 8, dy: 10, anchor: "start" },
-  { label: "Dobbins", lat: 33.91540, lon: -84.51630, dx: 8, dy: 4, anchor: "start" }
+  { kind: "airport", label: "BNA", lat: 36.124475, lon: -86.678181, dx: -2, dy: -11, anchor: "middle" },
+  { kind: "airport", label: "Smyrna", lat: 36.008970, lon: -86.520090, dx: 8, dy: -1, anchor: "start" },
+  { kind: "base", label: "Arnold", lat: 35.392465, lon: -86.085777, dx: 7, dy: 9, anchor: "start" },
+  { kind: "base", label: "Campbell", lat: 36.567653, lon: -87.481458, dx: -8, dy: -3, anchor: "end" },
+  { kind: "base", label: "Redstone", lat: 34.678661, lon: -86.684791, dx: 0, dy: 12, anchor: "middle" },
+  { kind: "base", label: "Godman", lat: 37.90710, lon: -85.97210, dx: -8, dy: 3, anchor: "end" },
+  { kind: "base", label: "Birmingham", lat: 33.56288, lon: -86.75071, dx: 0, dy: 12, anchor: "middle" },
+  { kind: "base", label: "McGhee Tyson", lat: 35.81100, lon: -83.99400, dx: 0, dy: -16, anchor: "middle" },
+  { kind: "base", label: "Millington", lat: 35.356667, lon: -89.870278, dx: 8, dy: -2, anchor: "start" },
+  { kind: "base", label: "Columbus", lat: 33.64380, lon: -88.44380, dx: -8, dy: 3, anchor: "end" },
+  { kind: "base", label: "Louisville", lat: 38.17060, lon: -85.73508, dx: 8, dy: -2, anchor: "start" },
+  { kind: "base", label: "Memphis", lat: 35.04384, lon: -89.97634, dx: 8, dy: 10, anchor: "start" },
+  { kind: "base", label: "Dobbins", lat: 33.91540, lon: -84.51630, dx: 8, dy: 4, anchor: "start" }
 ];
 function flyLegend() {
-  const items = [["flagged", "Flagged"], ["military", "Military"], ["emergency", "Emergency"], ["withheld", "Tail withheld"], ["other", "Other"], ["home", "Home"], ["base", "Airport / base"]];
-  const marks = items.map(([kind, label]) => `<span><svg viewBox="0 0 16 16" aria-hidden="true">${flyGlyph(kind, 8, 8)}</svg>${label}</span>`).join("");
-  return `<div class="fly-legend" aria-label="Map legend">${marks}</div><p class="note-plain">22 nmi is about 25 mi. 43 nmi is about 50 mi. 200 nmi is about 230 mi. Aircraft shown are the 43 nmi sample.</p>`;
+  const groups = [
+    ["Aircraft", [["flagged", "Flagged"], ["military", "Military aircraft"], ["emergency", "Emergency"], ["withheld", "Tail withheld"], ["other", "Other"]]],
+    ["Places", [["home", "Home"], ["airport", "Airport"], ["base", "Military base"]]]
+  ];
+  const body = groups.map(([heading, items]) => {
+    const marks = items.map(([kind, label]) => `<span><svg viewBox="0 0 16 16" aria-hidden="true">${flyGlyph(kind, 8, 8)}</svg>${label}</span>`).join("");
+    return `<div class="fly-legend-group"><span class="fly-legend-h">${heading}</span>${marks}</div>`;
+  }).join("");
+  return `<div class="fly-legend" aria-label="Map legend">${body}</div><p class="note-plain">22 nmi is about 25 mi. 43 nmi is about 50 mi. 200 nmi is about 230 mi. Aircraft shown are the 43 nmi sample.</p>`;
 }
 const FLY_WORLD = 320;
 const FLY_MIN_W = 320 / 9.5;
@@ -2385,7 +2394,7 @@ function flyMap(aircraft) {
   const bases = FLY_BASES.map((mark) => {
     const x = cx + (mark.lon - homeLon) * 60 * cos * nmScale;
     const y = cy - (mark.lat - homeLat) * 60 * nmScale;
-    return flyPin(x, y, `${flyGlyph("base", 0, 0)}<text x="${mark.dx}" y="${mark.dy}" fill="#7dff6b" font-size="9" font-family="IBM Plex Mono, ui-monospace, monospace" text-anchor="${mark.anchor}">${esc(mark.label)}</text>`, "fly-base");
+    return flyPin(x, y, `${flyGlyph(mark.kind, 0, 0)}<text x="${mark.dx}" y="${mark.dy}" fill="#7dff6b" font-size="9" font-family="IBM Plex Mono, ui-monospace, monospace" text-anchor="${mark.anchor}">${esc(mark.label)}</text>`, "fly-base");
   }).join("");
   const dots = (aircraft || []).map((row) => {
     if (typeof row.lat !== "number" || typeof row.lon !== "number") return "";
@@ -2471,7 +2480,7 @@ function renderFlybys() {
   };
   const chips = [
     ["flagged", "Flagged"],
-    ["military", "Military"],
+    ["military", "Military aircraft"],
     ["close", "Close"],
     ["emergency", "Emergency"],
     ["all", "All in this refresh"]
