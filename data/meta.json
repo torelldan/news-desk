@@ -1,10 +1,12 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Current war coverage is on the board: Russia kills 6 in Ukraine attack; U.K. summons Russian diplomat after embassy damaged - NBC News. Global: Trump Removes Longtime Sanctions on Azerbaijan - The New York Times. Rising topic: ukraine war (3 outlets this window).",
-  "checkedAt": "2026-12-02T00:47:25-06:00",
-  "checkedLabel": "Dec 2, 2026 12:47 AM CT",
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: NATO: Russia, Ukraine, US troop levels on agenda at summit - DW.com. Rising topic: Supreme Court (also showing up off X).",
+  "checkedAt": "2026-12-02T08:59:34-06:00",
+  "checkedLabel": "Dec 2, 2026 8:59 AM CT",
   "errors": [
-    "European storm: 0 headlines for this check."
+    "European storm: 0 headlines for this check.",
+    "Sentry: curl: (22) The requested URL returned error: 500\n",
+    "CNEOS close approaches: curl: (22) The requested URL returned error: 500\n"
   ],
   "retainDays": 120,
   "spikes": {
@@ -18,8 +20,8 @@
             "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5"
           },
           {
-            "source": "Bloomberg",
-            "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg",
+            "source": "Bloomberg.com",
+            "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg.com",
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5"
           },
           {
@@ -42,14 +44,14 @@
       {
         "links": [
           {
-            "source": "The Real Economy Blog",
-            "title": "Market Minute: RSM’s Federal Reserve outlook for 2027 - The Real Economy Blog",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmJNY2Z6ckJzdTdRNEVzM1pocFRYX0RxaXVEQ0ZGeGs2VVFlUVBoTjJvQ01TQjhYMzRyeWRFcU9OTkg5b19kVUxUb2E3SVNic1RENkdvTGZDZF9LMXR2djZ0bkxOdFZISzhwcFF2UTN0RVFFckNNUUx0WjVrVVdsdlctT1NmTnpSdXc?oc=5"
-          },
-          {
             "source": "ABC News - Breaking News, Latest News and Videos",
             "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
             "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5"
+          },
+          {
+            "source": "The Real Economy Blog",
+            "title": "Market Minute: RSM’s Federal Reserve outlook for 2027 - The Real Economy Blog",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmJNY2Z6ckJzdTdRNEVzM1pocFRYX0RxaXVEQ0ZGeGs2VVFlUVBoTjJvQ01TQjhYMzRyeWRFcU9OTkg5b19kVUxUb2E3SVNic1RENkdvTGZDZF9LMXR2djZ0bkxOdFZISzhwcFF2UTN0RVFFckNNUUx0WjVrVVdsdlctT1NmTnpSdXc?oc=5"
           },
           {
             "source": "Federal Reserve Bank of Boston",
@@ -60,7 +62,7 @@
         "outlets": 3,
         "region": "USA",
         "state": "RISING",
-        "title": "Market Minute: RSM’s Federal Reserve outlook for 2027 - The Real Economy Blog",
+        "title": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
         "topic": "Federal Reserve"
       },
       {
@@ -110,40 +112,11 @@
             "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZF9WbHVnNnVDeDd5RDRmSDNyZ3BIZzZqaHBUVUxDRzhfeW5uVmptRkJ1Z29Kd193UG1xWWNqMzEzS0dRSUFxb2FIR3g2SmMwRkVNVExydE9GVXU4b2VOWVllYm15R21HWWJid1kydzhnNVFkS3BuQlNWUUpra25UaXZBNUQ3OE5JR000aWJoQjBXb3UtNGROOWQ4OFh6eWIxX2M3Mk9jYU01dDJTNWpnRGZkUzRXNkptMFhaaE9EQ1hQaHgyei13?oc=5"
           }
         ],
-        "outlets": 9,
+        "outlets": 8,
         "region": "Europe",
         "state": "RISING",
         "title": "Eurozone Inflation Slows More Than Expected; ECB Rate Hike Remains on Track - Morningstar",
         "topic": "inflation"
-      },
-      {
-        "links": [
-          {
-            "source": "The Economic Times",
-            "title": "Japan’s Nikkei rises as tech stocks rally; Nvidia hearing in focus - The Economic Times",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmNEVUZNamhtdXZvWDlFSGlhbFJxako4Y2pSTEZHN2dVTjdnSWJTdnJEZk92X3gxWVdQREVaczEtQ1c5YUVhTEZVdW1kZEltWkkwWlVXQmVyZ0JXNDU5RXpiSnNRNml2MlNyQjJIdk42N0FBSm84SDM2d2QtdjE0NUs0ZVRqSFlKcVdwZ09qM1dOaFRDWFBSRjcyYXlELTVRdU1RbGJ5bDZUZnRFQ0QtN2pTN0xFNUx3N2NlQW1FWFBmQkdlalhCTDhhdkkxTEswR0cyWnA0b0TSAd4BQVVfeXFMTlUtTHNoYW43Wml1TWprZFJseWp6a2NjOG1DdFFmU1F5OUh5TnVMY2tWQ2hVaktkNW5VNWdtc3JwaEhfd3RzaUFBbjRtYlpTVE40eGdwYW5odFk0QjViRlo2N3doRkdXRTFoZ09wVURJcTdlaklUZWUweWR3emdQd1VMS0E4MDFzX18yRUh6b3BJZGZuV2QwOGl5Z0NaOFU2dTBGUzRkNUNremtzbVFMcTZXLU55eEVVS2hIODdWbXE5dVZ0RDhhaUxaZkFLR2VkLTdBOC1TdUpfVGY0NDNR?oc=5"
-          },
-          {
-            "source": "FXStreet",
-            "title": "Trump comments on Nvidia leading APAC chip rally - FXStreet",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3NjRVdLX0JzdWc3U0gza1Jzam5IdkFhZmQ3V0luVWg2dktmeThDRnRydkZwV3pBV0Jtb1F4dTRtQWhmM3FNM29VRENBX3ZMbEFPVWdMdHRDRUtBRTA0Uk5ITUV5NG56R3BUeVlOSmt6eHpuSmJ1STFCU2FyaVRwVzdUNjZKdTY3RmpWTnhnbjJKVnFvcnNjT2o5bw?oc=5"
-          },
-          {
-            "source": "BigGo Finance",
-            "title": "Nikkei Battles Toward 60,000 Mark; Next Week Brings Triple Test of BOJ's Ueda Presser, Nvidia CEO Testimony, U.S. Jobs Report - BigGo Finance",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sLWZWVENpN2pyd3h0TURSZkJ0X0hNX25BNzExU2dmN3BDYkhTYWo3Y3dtWlVDUUkzLXJJb2RCV2pPZzZ2RTVxbGZWVEVUVlItX2FhS0ZsY1k4TWtsdlM0Z0FkN3l2THlWeXBZUzNpZGVwSFBwZEE?oc=5"
-          },
-          {
-            "source": "Briefs Finance",
-            "title": "JGBs Rally as Nikkei Soars After Nvidia Leadership Return - Briefs Finance",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSkdsMEM2Z2E2SkgxWkx4dS1fbXBNQ2FxUEZuRi1tcEM3d0tqNmRWbS1LZjh5QjlHWXo3dVNnR3RaRExVYUJubXBKUlY4NDVOREdCbXdVZk5VTXJreGRpcG52YmRLNVRwX3ZrWlo1RnlyTjkyR3czVk0wOTlyS3ZXMTFsSHItdjlqZjdCTkxpQQ?oc=5"
-          }
-        ],
-        "outlets": 4,
-        "region": "Japan",
-        "state": "RISING",
-        "title": "Japan’s Nikkei rises as tech stocks rally; Nvidia hearing in focus - The Economic Times",
-        "topic": "Nvidia"
       },
       {
         "links": [
@@ -173,6 +146,30 @@
         "state": "RISING",
         "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations - CNBC",
         "topic": "inflation"
+      },
+      {
+        "links": [
+          {
+            "source": "The Economic Times",
+            "title": "Japan’s Nikkei rises as tech stocks rally; Nvidia hearing in focus - The Economic Times",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmNEVUZNamhtdXZvWDlFSGlhbFJxako4Y2pSTEZHN2dVTjdnSWJTdnJEZk92X3gxWVdQREVaczEtQ1c5YUVhTEZVdW1kZEltWkkwWlVXQmVyZ0JXNDU5RXpiSnNRNml2MlNyQjJIdk42N0FBSm84SDM2d2QtdjE0NUs0ZVRqSFlKcVdwZ09qM1dOaFRDWFBSRjcyYXlELTVRdU1RbGJ5bDZUZnRFQ0QtN2pTN0xFNUx3N2NlQW1FWFBmQkdlalhCTDhhdkkxTEswR0cyWnA0b0TSAd4BQVVfeXFMTlUtTHNoYW43Wml1TWprZFJseWp6a2NjOG1DdFFmU1F5OUh5TnVMY2tWQ2hVaktkNW5VNWdtc3JwaEhfd3RzaUFBbjRtYlpTVE40eGdwYW5odFk0QjViRlo2N3doRkdXRTFoZ09wVURJcTdlaklUZWUweWR3emdQd1VMS0E4MDFzX18yRUh6b3BJZGZuV2QwOGl5Z0NaOFU2dTBGUzRkNUNremtzbVFMcTZXLU55eEVVS2hIODdWbXE5dVZ0RDhhaUxaZkFLR2VkLTdBOC1TdUpfVGY0NDNR?oc=5"
+          },
+          {
+            "source": "FXStreet",
+            "title": "Trump comments on Nvidia leading APAC chip rally - FXStreet",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3NjRVdLX0JzdWc3U0gza1Jzam5IdkFhZmQ3V0luVWg2dktmeThDRnRydkZwV3pBV0Jtb1F4dTRtQWhmM3FNM29VRENBX3ZMbEFPVWdMdHRDRUtBRTA0Uk5ITUV5NG56R3BUeVlOSmt6eHpuSmJ1STFCU2FyaVRwVzdUNjZKdTY3RmpWTnhnbjJKVnFvcnNjT2o5bw?oc=5"
+          },
+          {
+            "source": "BigGo Finance",
+            "title": "Nikkei Battles Toward 60,000 Mark; Next Week Brings Triple Test of BOJ's Ueda Presser, Nvidia CEO Testimony, U.S. Jobs Report - BigGo Finance",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sLWZWVENpN2pyd3h0TURSZkJ0X0hNX25BNzExU2dmN3BDYkhTYWo3Y3dtWlVDUUkzLXJJb2RCV2pPZzZ2RTVxbGZWVEVUVlItX2FhS0ZsY1k4TWtsdlM0Z0FkN3l2THlWeXBZUzNpZGVwSFBwZEE?oc=5"
+          }
+        ],
+        "outlets": 3,
+        "region": "Japan",
+        "state": "RISING",
+        "title": "Japan’s Nikkei rises as tech stocks rally; Nvidia hearing in focus - The Economic Times",
+        "topic": "Nvidia"
       }
     ],
     "podcasts": [
@@ -254,7 +251,7 @@
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
-    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board. The endpoint answered and none of the names matched."
+    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board."
   },
   "x": {
     "detail": "",
