@@ -1,7 +1,8 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "1 ended road projects hidden."
+    "1 ended road projects hidden.",
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
@@ -10,10 +11,10 @@
       "date": "2026-12-01",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 1, 2026 3:40 PM CT",
+      "label": "Dec 1, 2026 8:20 PM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-01T15:40:17-06:00",
+      "published": "2026-12-01T20:20:54-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -26,24 +27,25 @@
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
     },
     {
-      "action": "no action needed",
+      "action": "Read the source. No kit change unless you are in the named area.",
       "confidence": "reported",
       "date": "2026-12-01",
-      "id": "local-tema:fd58518bbcba1603",
-      "kind": "tema",
-      "label": "Dec 1, 2026",
+      "id": "local-road:941207b60f0aa38f",
+      "kind": "road",
+      "label": "2026-12-01",
       "lane": "local",
-      "note": "TEMA news release, Dec 1, 2026. Tennessee. Not a Williamson County / 37179 notice.",
-      "published": "2026-12-01T12:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TEMA",
+      "note": "Scheduled Road Work",
+      "published": "2026-12-01T20:20:54-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "TDOT SmartWay",
       "sourceCount": 1,
       "tags": [
-        "tennessee"
+        "tennessee",
+        "williamson"
       ],
-      "title": "Tennessee Receives $4.16 Million to Strengthen Response to Drone Threats",
-      "url": "https://www.tn.gov/tema/news/2026/12/1/tennessee-receives--4-16-million-to-strengthen-response-to-drone-threats.html"
+      "title": "Interstate 65 SB in Williamson County - near MILE MARKER 67.6 Scheduled Road Work reported at 12/01/2026 8:13 PM (CT). SB 3 right lanes (of 4 lanes) blocked, right shoulder blocked",
+      "url": "https://smartway.tn.gov/"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
