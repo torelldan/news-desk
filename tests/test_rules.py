@@ -1208,6 +1208,19 @@ def test_flybys_and_phenomena():
         {"at": "2026-12-01T13:33:40-06:00", "label": "1:33 PM CT", "dayLabel": "Tue Dec 1"},
     ])
     assert "3 AM" not in note and "1:38 PM" in note and "1:33 PM" in note
+    far_mil = flybys.shape_far({"hex": "milfar", "flight": "RCH900", "lat": 37.47, "lon": -86.907, "alt_baro": 1200, "dbFlags": 1, "squawk": "1200"}, set())
+    assert far_mil and far_mil["far"] and "military" in far_mil["flags"] and "low" not in far_mil["flags"] and far_mil["severity"] == "STANDBY"
+    assert far_mil["distanceNm"] > 43 and far_mil["distanceNm"] <= 200
+    far_em = flybys.shape_far({"hex": "emfar", "lat": 38.2, "lon": -86.907, "alt_baro": 900, "squawk": "7700"}, set())
+    assert far_em["severity"] == "ALERT" and "emergency" in far_em["flags"] and "low" not in far_em["flags"]
+    assert flybys.shape_far({"hex": "civil", "lat": 37.47, "lon": -86.907, "alt_baro": 5000, "squawk": "1200"}, set()) is None
+    assert flybys.shape_far({"hex": "inside", "lat": 36.1, "lon": -86.907, "alt_baro": 20000, "dbFlags": 1}, set()) is None
+    assert flybys.shape_far({"hex": "milfar", "lat": 37.47, "lon": -86.907, "dbFlags": 1}, {"milfar"}) is None
+    merged = flybys.collect_far(
+        [{"hex": "milfar", "lat": 37.47, "lon": -86.907, "alt_baro": 8000, "squawk": "7700"}],
+        [{"hex": "milfar", "lat": 37.47, "lon": -86.907, "alt_baro": 8000, "squawk": "7700"}],
+    )
+    assert len(merged) == 1 and "military" in merged[0]["flags"] and "emergency" in merged[0]["flags"]
     assert phenomena.is_uso("Unidentified submerged object near a UAP report")
     assert phenomena.is_uso("United Service Organizations holiday show") is False
     assert phenomena.is_uso("USO concert", "unidentified flying object nearby")

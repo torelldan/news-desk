@@ -2331,7 +2331,7 @@ function flyLegend() {
     const marks = items.map(([kind, label]) => `<span><svg viewBox="0 0 16 16" aria-hidden="true">${flyGlyph(kind, 8, 8)}</svg>${label}</span>`).join("");
     return `<div class="fly-legend-group"><span class="fly-legend-h">${heading}</span>${marks}</div>`;
   }).join("");
-  return `<div class="fly-legend" aria-label="Map legend">${body}</div><p class="note-plain">22 nmi is about 25 mi. 43 nmi is about 50 mi. 200 nmi is about 230 mi. Aircraft shown are the 43 nmi sample.</p>`;
+  return `<div class="fly-legend" aria-label="Map legend">${body}</div><p class="note-plain">Within 43 nmi, every aircraft. From 43 to 200 nmi, military aircraft and emergency squawks only. 22 nmi is about 25 mi. 43 nmi is about 50 mi. 200 nmi is about 230 mi.</p>`;
 }
 const FLY_WORLD = 320;
 const FLY_MIN_W = 320 / 9.5;
@@ -2489,13 +2489,14 @@ function renderFlybys() {
   const card = (row) => {
     const name = row.withheld ? "tail withheld" : (row.flight || row.r || row.hex || "aircraft");
     const kind = row.desc || row.t || "type n/a";
-    const flags = (row.flags || []).map((flag) => `<span class="meta">${esc(flag)}</span>`).join(" ");
+    const flags = (row.flags || []).map((flag) => `<span class="meta">${esc(flag)}</span>`).join(" ") + (row.far ? ` <span class="meta">Beyond 43 nmi</span>` : "");
     const trace = row.hex ? ` <a href="https://globe.adsb.fi/?icao=${esc(row.hex)}&lat=35.802&lon=-86.907&zoom=8" target="_blank" rel="noopener">Open live globe for this tail</a>` : "";
     const on = state.flyPick === row.hex ? " fly-on" : "";
     return `<article class="card${on}" data-fly-row="${esc(row.hex)}"><div class="head"><span class="sev sev-${(row.severity || "standby").toLowerCase()}">${esc(row.severity || "STANDBY")}</span><span class="meta">${esc(asof)}</span></div><h3 class="trend-name">${mark(row)}${esc(name)}</h3><p class="meta">${esc(kind)} · ${esc(flyAlt(row.alt))} · ${esc(flyHead(row.track))} · ${esc(String(row.distanceNm ?? ""))} nmi</p><p>${flags}</p>${row.flags && row.flags.length ? `<p class="meta">${trace}</p>` : ""}</article>`;
   };
-  const cards = shown.map(card).join("");
-  const rest = filter === "flagged" ? aircraft.filter((row) => !(row.flags || []).length) : [];
+  const cards = shown.filter((row) => !row.far).map(card).join("");
+  const farCards = shown.filter((row) => row.far).map(card).join("");
+  const rest = filter === "flagged" ? aircraft.filter((row) => !row.far && !(row.flags || []).length) : [];
   const table = rest.map((row) => {
     const on = state.flyPick === row.hex ? " fly-on" : "";
     const name = row.withheld ? "tail withheld" : (row.flight || row.hex || "");
@@ -2526,21 +2527,24 @@ function renderFlybys() {
     ? `Data © adsb.lol contributors. This snapshot came from <a href="https://adsb.fi/" target="_blank" rel="noopener">adsb.fi</a>.`
     : `Data © adsb.lol contributors.`;
   const windowBit = !viewingPast && live.windowLabel ? ` · ${esc(live.windowLabel)} ${esc(String(live.lastHour ?? ""))}` : "";
+  const nearCount = aircraft.filter((row) => !row.far).length;
+  const farCount = aircraft.filter((row) => row.far).length;
   state.flyHover = "";
   host.dataset.flyAsof = asof;
   host.innerHTML = `<p class="fly-asof ${viewingPast ? "past" : "latest"}"><span>${viewingPast ? "Past sample" : "Latest refresh"}</span><span>As of ${esc(asof)}</span></p>
-    <p class="note-plain">${esc(String(aircraft.length))} aircraft${windowBit} · flagged ${esc(String(counts.flagged))}.</p>
+    <p class="note-plain">Within 43 nmi ${esc(String(nearCount))}${windowBit} · flagged ${esc(String(aircraft.filter((row) => !row.far && (row.flags || []).length).length))}. Beyond 43 nmi ${esc(String(farCount))}, military and emergency only.</p>
     <div class="fly-split">
       <div class="fly-radar">
         <div class="fly-map-frame">${flyMap(aircraft)}${flyCompass()}${flyZoomControls()}</div>
         ${flyLegend()}
         <p class="meta"><a href="https://globe.adsb.fi/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">Open live map</a> · <a href="https://globe.adsbexchange.com/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">adsbexchange</a></p>
-        <p class="note-plain">${credit} ${live.fallbackNote ? esc(live.fallbackNote) : ""} ${live.gap ? esc(live.gap) : ""}</p>
+        <p class="note-plain">${credit} ${live.fallbackNote ? esc(live.fallbackNote) : ""} ${live.gap ? esc(live.gap) : ""} ${live.farError ? esc(live.farError) : ""}</p>
       </div>
       <div class="fly-board">
         <div class="chips">${chips}</div>
         <div class="fly-list">
           ${cards || `<p class="empty">Nothing in this filter.</p>`}
+          ${farCards ? `<h3 class="group">Beyond 43 nmi</h3><p class="meta">Military aircraft and emergency squawks, out to 200 nmi.</p>${farCards}` : ""}
           ${rest.length ? `<button type="button" class="more" data-more="fly-rest">${state.more["fly-rest"] ? "Hide" : "Show"} the rest of this refresh · ${rest.length}</button>${state.more["fly-rest"] ? `<table class="fly-table"><tbody>${table}</tbody></table>` : ""}` : ""}
         </div>
       </div>
