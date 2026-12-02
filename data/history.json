@@ -14127,7 +14127,7 @@
     },
     {
       "date": "2026-12-02",
-      "label": "Dec 2, 2026 11:50 AM CT",
+      "label": "Dec 2, 2026 12:12 PM CT",
       "outlooks": [
         {
           "id": "quake:4e5c7c7ccdba572e",
@@ -14170,6 +14170,11 @@
           "severity": "ACTION"
         },
         {
+          "id": "gdacs:7bbec0dc0644657a",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "gdacs:c3c9fc1dadb93331",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14190,11 +14195,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:539c64830f6dcd03",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "who:5f55a69471a9b14a",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
@@ -14210,6 +14210,16 @@
           "severity": "ALERT"
         },
         {
+          "id": "headline:09dcdc84c9a9ac83",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
+        },
+        {
+          "id": "headline:98065bad87da4f29",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
+        },
+        {
           "id": "cyber:42933e6ec2f958c3",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
@@ -14218,11 +14228,6 @@
           "id": "cyber:66e6a80a2553f362",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
-        },
-        {
-          "id": "headline:a1a48d8e3c6771a7",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
         },
         {
           "id": "cyber:4bae3c17b167259a",
@@ -14236,11 +14241,6 @@
         },
         {
           "id": "cyber:395f1c696ef9eda8",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:3fd69d5fc3c0363d",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14295,7 +14295,7 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:0004c081ce20a9f9",
+          "id": "headline:f71449c0eddfb42b",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14310,13 +14310,8 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:b768c3a8fa063659",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:754bb4d744c853db",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:3bfc5dd9e73bf3da",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
@@ -14335,11 +14330,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:2c71a9b51798f9b2",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:6a199e5223933b9d",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14352,6 +14342,11 @@
         {
           "id": "headline:74347b2f994480f3",
           "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:0b1904f4a3a3e12e",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
@@ -14430,7 +14425,7 @@
           "severity": "STANDBY"
         },
         {
-          "id": "global:314c004a80315492",
+          "id": "headline:60a4fa3cacaed5fb",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14490,6 +14485,12 @@
           "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th."
         },
         {
+          "id": "gdacs:7bbec0dc0644657a",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Panama"
+        },
+        {
           "id": "gdacs:c3c9fc1dadb93331",
           "kind": "gdacs",
           "severity": "STANDBY",
@@ -14514,12 +14515,6 @@
           "title": "Earthquake in Russia"
         },
         {
-          "id": "gdacs:539c64830f6dcd03",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in Vanuatu"
-        },
-        {
           "id": "who:5f55a69471a9b14a",
           "kind": "who",
           "severity": "ALERT",
@@ -14538,6 +14533,18 @@
           "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat"
         },
         {
+          "id": "headline:09dcdc84c9a9ac83",
+          "kind": "cyber",
+          "severity": "ALERT",
+          "title": "Greek agency says Chinese group may be behind cyberattack on government ministries - Reuters"
+        },
+        {
+          "id": "headline:98065bad87da4f29",
+          "kind": "cyber",
+          "severity": "ALERT",
+          "title": "Canadian government detects suspected AI-assisted cyberattack - NPR"
+        },
+        {
           "id": "cyber:42933e6ec2f958c3",
           "kind": "cyber",
           "severity": "ALERT",
@@ -14548,12 +14555,6 @@
           "kind": "cyber",
           "severity": "ALERT",
           "title": "CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
-        },
-        {
-          "id": "headline:a1a48d8e3c6771a7",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Air Force's cloud computing platform hacked in latest cyberattack on federal assets - WRAL"
         },
         {
           "id": "cyber:4bae3c17b167259a",
@@ -14572,12 +14573,6 @@
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "CVE-2026-103406 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability"
-        },
-        {
-          "id": "headline:3fd69d5fc3c0363d",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "The US Government Is Under AI Cyberattack - Forbes"
         },
         {
           "id": "cyber:9fd17317be83aa05",
@@ -14640,10 +14635,10 @@
           "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade - CNBC"
         },
         {
-          "id": "headline:0004c081ce20a9f9",
-          "kind": "war-ukraine",
+          "id": "headline:f71449c0eddfb42b",
+          "kind": "israel",
           "severity": "STANDBY",
-          "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack - BBC"
+          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu - The New York Times"
         },
         {
           "id": "headline:1e2af601586d3e84",
@@ -14658,16 +14653,10 @@
           "title": "Watch Rubio to Join NATO Foreign Ministers Meeting in Brussels - Bloomberg.com"
         },
         {
-          "id": "headline:b768c3a8fa063659",
-          "kind": "israel",
-          "severity": "STANDBY",
-          "title": "Israeli opposition leader says bloc ready to form new government - PBS"
-        },
-        {
-          "id": "headline:754bb4d744c853db",
+          "id": "headline:3bfc5dd9e73bf3da",
           "kind": "usgov",
           "severity": "STANDBY",
-          "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress - PBS"
+          "title": "Knicks won’t visit White House, Donald Trump in December to celebrate title: Sources - The Athletic - The New York Times"
         },
         {
           "id": "headline:4b82e1bec7cb7f7c",
@@ -14688,12 +14677,6 @@
           "title": "Iran Update, November 29, 2026 - Institute for the Study of War"
         },
         {
-          "id": "headline:2c71a9b51798f9b2",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify - CNBC"
-        },
-        {
           "id": "headline:6a199e5223933b9d",
           "kind": "war-iran",
           "severity": "STANDBY",
@@ -14710,6 +14693,12 @@
           "kind": "climate",
           "severity": "STANDBY",
           "title": "Five takeaways from the failed climate talks COP31 - BBC"
+        },
+        {
+          "id": "headline:0b1904f4a3a3e12e",
+          "kind": "war-ukraine",
+          "severity": "STANDBY",
+          "title": "Russia pummels Ukraine, missile hits Poland, after Putin threat - Yahoo"
         },
         {
           "id": "neo:9749a6dc23f6448c",
@@ -14802,10 +14791,10 @@
           "title": "Summit's China-licensed lung cancer drug rivals Keytruda in late-stage trial - Reuters"
         },
         {
-          "id": "global:314c004a80315492",
+          "id": "headline:60a4fa3cacaed5fb",
           "kind": "global",
           "severity": "STANDBY",
-          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96"
+          "title": "Daily Memo: Kim to Travel to China, Niger Imposes Sanctions on Chinese Firm - Geopolitical Futures"
         },
         {
           "id": "headline:b5136211d2067020",
@@ -14818,7 +14807,7 @@
         {
           "category": "economic",
           "name": "Supreme Court",
-          "volume": 70440
+          "volume": 72012
         },
         {
           "category": "ukraine-war",
