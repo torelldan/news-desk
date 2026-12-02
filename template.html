@@ -261,7 +261,11 @@
   .assets { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(160px, 100%), 1fr)); gap: 8px; }
   .spark { width: 100%; height: 36px; }
   .note-plain { color: var(--dim); font-size: 12px; }
-  .fly-map { width: 100%; height: auto; display: block; border: 1px solid var(--line); background: #000; touch-action: manipulation; }
+  .fly-map-frame { position: relative; }
+  .fly-map { width: 100%; height: auto; display: block; border: 1px solid var(--line); background: #000; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+  .fly-map.fly-panning { cursor: grabbing; }
+  .fly-zoom { position: absolute; top: 8px; right: 8px; z-index: 3; display: flex; flex-direction: column; gap: 6px; }
+  .fly-zoom button { width: 40px; height: 40px; min-width: 40px; min-height: 40px; padding: 0; background: #000; color: var(--bright); border: 1px solid var(--green); font: inherit; font-size: 18px; line-height: 1; }
   .fly-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 8px 0 0; color: var(--bright); font-size: 12px; }
   .fly-legend span { display: inline-flex; align-items: center; gap: 5px; }
   .fly-legend svg, .fly-row-mark svg { width: 16px; height: 16px; flex: 0 0 16px; }
@@ -471,7 +475,7 @@
 <div id="tip" role="tooltip"></div>
 <script>
 /*__DATA__*/
-const state = { q: "", tag: "", tab: "ledger", range: "all", field: "", focus: "", open: {}, more: {}, assetsOff: [], trendTab: "x-us", trendOpen: "", flyFilter: "flagged", flyWhen: "", flyPick: "", flyHover: "", phenTab: "world", phenUso: false, flyHistory: null, flyHistoryLoading: false };
+const state = { q: "", tag: "", tab: "ledger", range: "all", field: "", focus: "", open: {}, more: {}, assetsOff: [], trendTab: "x-us", trendOpen: "", flyFilter: "flagged", flyWhen: "", flyPick: "", flyHover: "", flyView: { x: 0, y: 0, w: 320 }, phenTab: "world", phenUso: false, flyHistory: null, flyHistoryLoading: false };
 
 function ageHours(item) {
   let stamp = Date.parse(item && item.published || "");
@@ -2273,11 +2277,12 @@ function renderBoards() {
   renderLabs();
 }
 function flyGlyph(kind, cx, cy) {
-  if (kind === "home") return `<path d="M${cx} ${cy - 6} V${cy + 6} M${cx - 6} ${cy} H${cx + 6}" stroke="#d6ffc8" stroke-width="1.6" fill="none"/>`;
-  if (kind === "base") return `<polygon points="${cx},${cy - 5.2} ${cx + 4.4},${cy + 3.6} ${cx - 4.4},${cy + 3.6}" fill="none" stroke="#7dff6b" stroke-width="1.3"/>`;
+  const crisp = `vector-effect="non-scaling-stroke"`;
+  if (kind === "home") return `<path d="M${cx} ${cy - 6} V${cy + 6} M${cx - 6} ${cy} H${cx + 6}" stroke="#d6ffc8" stroke-width="1.6" fill="none" ${crisp}/>`;
+  if (kind === "base") return `<polygon points="${cx},${cy - 5.2} ${cx + 4.4},${cy + 3.6} ${cx - 4.4},${cy + 3.6}" fill="none" stroke="#7dff6b" stroke-width="1.3" ${crisp}/>`;
   if (kind === "military") return `<polygon points="${cx},${cy - 5.2} ${cx + 5.2},${cy} ${cx},${cy + 5.2} ${cx - 5.2},${cy}" fill="#39ff14"/>`;
   if (kind === "emergency") return `<rect x="${cx - 4.2}" y="${cy - 4.2}" width="8.4" height="8.4" fill="#d6ffc8"/>`;
-  if (kind === "withheld") return `<circle cx="${cx}" cy="${cy}" r="4.2" fill="none" stroke="#39ff14" stroke-width="1.5"/>`;
+  if (kind === "withheld") return `<circle cx="${cx}" cy="${cy}" r="4.2" fill="none" stroke="#39ff14" stroke-width="1.5" ${crisp}/>`;
   if (kind === "flagged") return `<circle cx="${cx}" cy="${cy}" r="4.2" fill="#39ff14"/>`;
   return `<circle cx="${cx}" cy="${cy}" r="2.8" fill="#1f7a32"/>`;
 }
@@ -2317,17 +2322,68 @@ function flyLegend() {
   const marks = items.map(([kind, label]) => `<span><svg viewBox="0 0 16 16" aria-hidden="true">${flyGlyph(kind, 8, 8)}</svg>${label}</span>`).join("");
   return `<div class="fly-legend" aria-label="Map legend">${marks}</div><p class="note-plain">22 nmi is about 25 mi. 43 nmi is about 50 mi. 200 nmi is about 230 mi. Aircraft shown are the 43 nmi sample.</p>`;
 }
+const FLY_WORLD = 320;
+const FLY_MIN_W = 320 / 9.5;
+function flyClampView(view) {
+  const w = Math.min(FLY_WORLD, Math.max(FLY_MIN_W, view.w));
+  const keep = Math.min(w * 0.4, 64);
+  return {
+    x: Math.min(Math.max(view.x, -w + keep), FLY_WORLD - keep),
+    y: Math.min(Math.max(view.y, -w + keep), FLY_WORLD - keep),
+    w
+  };
+}
+function flyPin(x, y, inner, extraClass, extraAttrs) {
+  const k = ((state.flyView && state.flyView.w) || FLY_WORLD) / FLY_WORLD;
+  const xf = Number(x).toFixed(1);
+  const yf = Number(y).toFixed(1);
+  return `<g class="fly-pin${extraClass ? " " + extraClass : ""}" data-x="${xf}" data-y="${yf}" transform="translate(${xf} ${yf}) scale(${k})" ${extraAttrs || ""}>${inner}</g>`;
+}
+function flyApplyView() {
+  const svg = document.querySelector("#flybys .fly-map");
+  if (!svg) return;
+  state.flyView = flyClampView(state.flyView || { x: 0, y: 0, w: FLY_WORLD });
+  const view = state.flyView;
+  svg.setAttribute("viewBox", `${view.x} ${view.y} ${view.w} ${view.w}`);
+  const k = view.w / FLY_WORLD;
+  svg.querySelectorAll(".fly-pin").forEach((node) => {
+    node.setAttribute("transform", `translate(${node.getAttribute("data-x")} ${node.getAttribute("data-y")}) scale(${k})`);
+  });
+}
+function flySvgBox(svg) {
+  const rect = svg.getBoundingClientRect();
+  const w = (state.flyView && state.flyView.w) || FLY_WORLD;
+  const scale = Math.min(rect.width / w, rect.height / w) || 1;
+  const drawn = w * scale;
+  return { left: rect.left + (rect.width - drawn) / 2, top: rect.top + (rect.height - drawn) / 2, width: drawn, height: drawn };
+}
+function flyZoomAt(clientX, clientY, factor) {
+  const svg = document.querySelector("#flybys .fly-map");
+  if (!svg || !factor) return;
+  const box = flySvgBox(svg);
+  if (!box.width) return;
+  const view = state.flyView;
+  const u = (clientX - box.left) / box.width;
+  const v = (clientY - box.top) / box.height;
+  const wx = view.x + u * view.w;
+  const wy = view.y + v * view.w;
+  const nextW = Math.min(FLY_WORLD, Math.max(FLY_MIN_W, view.w / factor));
+  state.flyView = flyClampView({ x: wx - u * nextW, y: wy - v * nextW, w: nextW });
+  flyApplyView();
+}
 function flyMap(aircraft) {
   const homeLat = 35.802, homeLon = -86.907;
   const cx = 160, cy = 160, nmScale = 136 / 200;
   const cos = Math.cos(homeLat * Math.PI / 180);
   const filter = state.flyFilter || "flagged";
-  const ring = (nm, stroke, width) => `<circle cx="${cx}" cy="${cy}" r="${(nm * nmScale).toFixed(1)}" fill="none" stroke="${stroke}" stroke-width="${width}"/>`;
-  const ringLabel = (x, y, text, anchor) => `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" fill="#7dff6b" font-size="8" font-family="IBM Plex Mono, ui-monospace, monospace" text-anchor="${anchor}">${text}</text>`;
+  const view = flyClampView(state.flyView || { x: 0, y: 0, w: FLY_WORLD });
+  state.flyView = view;
+  const ring = (nm, stroke, width) => `<circle cx="${cx}" cy="${cy}" r="${(nm * nmScale).toFixed(1)}" fill="none" stroke="${stroke}" stroke-width="${width}" vector-effect="non-scaling-stroke"/>`;
+  const ringLabel = (x, y, text, anchor) => flyPin(x, y, `<text x="0" y="0" fill="#7dff6b" font-size="8" font-family="IBM Plex Mono, ui-monospace, monospace" text-anchor="${anchor}">${text}</text>`);
   const bases = FLY_BASES.map((mark) => {
     const x = cx + (mark.lon - homeLon) * 60 * cos * nmScale;
     const y = cy - (mark.lat - homeLat) * 60 * nmScale;
-    return `<g class="fly-base">${flyGlyph("base", Number(x.toFixed(1)), Number(y.toFixed(1)))}<text x="${(x + mark.dx).toFixed(1)}" y="${(y + mark.dy).toFixed(1)}" fill="#7dff6b" font-size="9" font-family="IBM Plex Mono, ui-monospace, monospace" text-anchor="${mark.anchor}">${esc(mark.label)}</text></g>`;
+    return flyPin(x, y, `${flyGlyph("base", 0, 0)}<text x="${mark.dx}" y="${mark.dy}" fill="#7dff6b" font-size="9" font-family="IBM Plex Mono, ui-monospace, monospace" text-anchor="${mark.anchor}">${esc(mark.label)}</text>`, "fly-base");
   }).join("");
   const dots = (aircraft || []).map((row) => {
     if (typeof row.lat !== "number" || typeof row.lon !== "number") return "";
@@ -2337,11 +2393,13 @@ function flyMap(aircraft) {
     const dim = flyMatches(row, filter) ? "" : " dim";
     const name = row.withheld ? "tail withheld" : (row.flight || row.r || row.hex || "aircraft");
     const picked = state.flyPick === row.hex ? " fly-picked" : "";
-    const xf = x.toFixed(1), yf = y.toFixed(1);
-    return `<g class="fly-hit${picked}" data-fly-dot="${esc(row.hex)}" role="button" tabindex="0" aria-label="${esc(name)}"><circle cx="${xf}" cy="${yf}" r="12" fill="transparent"/><circle class="fly-ring" cx="${xf}" cy="${yf}" r="8" fill="none" stroke="#d6ffc8" stroke-width="1.2"/><g class="fly-mark${dim}">${flyGlyph(kind, Number(xf), Number(yf))}</g></g>`;
+    return flyPin(x, y, `<circle cx="0" cy="0" r="14" fill="transparent"/><circle class="fly-ring" cx="0" cy="0" r="8" fill="none" stroke="#d6ffc8" stroke-width="1.2" vector-effect="non-scaling-stroke"/><g class="fly-mark${dim}">${flyGlyph(kind, 0, 0)}</g>`, `fly-hit${picked}`, `data-fly-dot="${esc(row.hex)}" role="button" tabindex="0" aria-label="${esc(name)}"`);
   }).join("");
   const r22 = 22 * nmScale, r43 = 43 * nmScale, r200 = 200 * nmScale;
-  return `<svg class="fly-map" viewBox="0 0 320 320" role="img" aria-label="Aircraft stored for this refresh, with airports and bases out to 200 nmi"><rect data-fly-dismiss="1" width="320" height="320" fill="#000"/>${ring(200, "#1f7a32", "1.3")}${ring(43, "#7dff6b", "1")}${ring(22, "#14521f", "1")}${ringLabel(cx, cy - r200 + 11, "200 nmi", "middle")}${ringLabel(cx, cy + r43 + 9, "43 nmi", "middle")}${ringLabel(cx - r22 - 2, cy - r22 - 2, "22 nmi", "end")}${bases}<g aria-hidden="true">${flyGlyph("home", cx, cy)}</g>${dots}</svg>`;
+  return `<svg class="fly-map" viewBox="${view.x} ${view.y} ${view.w} ${view.w}" role="img" aria-label="Aircraft stored for this refresh, with airports and bases out to 200 nmi"><rect data-fly-dismiss="1" width="320" height="320" fill="#000"/>${ring(200, "#1f7a32", "1.3")}${ring(43, "#7dff6b", "1")}${ring(22, "#14521f", "1")}${ringLabel(cx, cy - r200 + 11, "200 nmi", "middle")}${ringLabel(cx, cy + r43 + 9, "43 nmi", "middle")}${ringLabel(cx - r22 - 2, cy - r22 - 2, "22 nmi", "end")}${bases}${flyPin(cx, cy, flyGlyph("home", 0, 0))}${dots}</svg>`;
+}
+function flyZoomControls() {
+  return `<div class="fly-zoom" role="group" aria-label="Map zoom"><button type="button" data-fly-zoom="in" aria-label="Zoom in">+</button><button type="button" data-fly-zoom="out" aria-label="Zoom out">−</button><button type="button" data-fly-zoom="reset" aria-label="Fit 200 nmi">200</button></div>`;
 }
 function flyCallout(row, when) {
   if (!row) return "";
@@ -2458,7 +2516,7 @@ function renderFlybys() {
     <p class="note-plain">${esc(String(aircraft.length))} aircraft${windowBit} · flagged ${esc(String(counts.flagged))}.</p>
     <div class="fly-split">
       <div class="fly-radar">
-        <div class="fly-map-frame">${flyMap(aircraft)}</div>
+        <div class="fly-map-frame">${flyMap(aircraft)}${flyZoomControls()}</div>
         ${flyLegend()}
         <p class="meta"><a href="https://globe.adsb.fi/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">Open live map</a> · <a href="https://globe.adsbexchange.com/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">adsbexchange</a></p>
         <p class="note-plain">${credit} ${live.fallbackNote ? esc(live.fallbackNote) : ""} ${live.gap ? esc(live.gap) : ""}</p>
@@ -2619,6 +2677,93 @@ function boot() {
     btn.setAttribute("aria-selected", on ? "true" : "false");
   });
   const flyHost = document.getElementById("flybys");
+  const flyPointers = new Map();
+  let flyDrag = null;
+  let flyLastTap = { t: 0, x: 0, y: 0 };
+  let flyEatClick = false;
+  flyHost.addEventListener("wheel", (event) => {
+    if (!(event.target.closest && event.target.closest(".fly-map"))) return;
+    event.preventDefault();
+    let factor = Math.exp(-event.deltaY * 0.0016);
+    factor = Math.min(1.35, Math.max(1 / 1.35, factor));
+    flyZoomAt(event.clientX, event.clientY, factor);
+  }, { passive: false });
+  flyHost.addEventListener("pointerdown", (event) => {
+    const svg = event.target.closest && event.target.closest(".fly-map");
+    if (!svg || (event.target.closest && event.target.closest(".fly-zoom"))) return;
+    flyPointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    try { svg.setPointerCapture(event.pointerId); } catch (err) { /* pointer already released */ }
+    if (flyPointers.size >= 2) {
+      const pts = [...flyPointers.values()];
+      flyDrag = { kind: "pinch", dist: Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1, moved: false };
+    } else {
+      flyDrag = { kind: "pan", id: event.pointerId, x: event.clientX, y: event.clientY, view: { ...state.flyView }, moved: false };
+    }
+  });
+  flyHost.addEventListener("pointermove", (event) => {
+    if (!flyPointers.has(event.pointerId) || !flyDrag) return;
+    flyPointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    const svg = document.querySelector("#flybys .fly-map");
+    if (!svg) return;
+    if (flyPointers.size >= 2) {
+      const pts = [...flyPointers.values()];
+      const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1;
+      const factor = dist / (flyDrag.dist || dist);
+      flyDrag.dist = dist;
+      flyDrag.moved = true;
+      flyZoomAt((pts[0].x + pts[1].x) / 2, (pts[0].y + pts[1].y) / 2, factor);
+      return;
+    }
+    if (flyDrag.kind !== "pan") return;
+    const box = flySvgBox(svg);
+    const dx = event.clientX - flyDrag.x;
+    const dy = event.clientY - flyDrag.y;
+    if (!flyDrag.moved && Math.hypot(dx, dy) < 8) return;
+    flyDrag.moved = true;
+    svg.classList.add("fly-panning");
+    state.flyView = flyClampView({
+      x: flyDrag.view.x - dx / box.width * flyDrag.view.w,
+      y: flyDrag.view.y - dy / box.height * flyDrag.view.w,
+      w: flyDrag.view.w
+    });
+    flyApplyView();
+  });
+  function flyEndPointer(event) {
+    const had = flyPointers.has(event.pointerId);
+    flyPointers.delete(event.pointerId);
+    if (!had) return;
+    const svg = document.querySelector("#flybys .fly-map");
+    if (svg) svg.classList.remove("fly-panning");
+    if (flyPointers.size === 1) {
+      const left = [...flyPointers.values()][0];
+      flyDrag = { kind: "pan", x: left.x, y: left.y, view: { ...state.flyView }, moved: true };
+      return;
+    }
+    if (flyPointers.size > 1) return;
+    const moved = flyDrag && flyDrag.moved;
+    flyDrag = null;
+    if (moved) {
+      flyEatClick = true;
+      setTimeout(() => { flyEatClick = false; }, 400);
+      return;
+    }
+    const now = Date.now();
+    if (now - flyLastTap.t < 350 && Math.hypot(event.clientX - flyLastTap.x, event.clientY - flyLastTap.y) < 28) {
+      flyZoomAt(event.clientX, event.clientY, 1.7);
+      flyLastTap = { t: 0, x: 0, y: 0 };
+      flyEatClick = true;
+      return;
+    }
+    flyLastTap = { t: now, x: event.clientX, y: event.clientY };
+  }
+  flyHost.addEventListener("pointerup", flyEndPointer);
+  flyHost.addEventListener("pointercancel", flyEndPointer);
+  flyHost.addEventListener("click", (event) => {
+    if (!flyEatClick) return;
+    flyEatClick = false;
+    event.preventDefault();
+    event.stopPropagation();
+  }, true);
   flyHost.addEventListener("change", (event) => {
     const menu = event.target.closest && event.target.closest("#fly-when");
     if (!menu) return;
@@ -2651,6 +2796,19 @@ function boot() {
     dot.click();
   });
   document.getElementById("app").addEventListener("click", (event) => {
+    const zoomBtn = event.target.closest && event.target.closest("[data-fly-zoom]");
+    if (zoomBtn) {
+      const mode = zoomBtn.getAttribute("data-fly-zoom") || "";
+      if (mode === "reset") {
+        state.flyView = { x: 0, y: 0, w: FLY_WORLD };
+        flyApplyView();
+      } else {
+        const svg = document.querySelector("#flybys .fly-map");
+        const box = svg ? flySvgBox(svg) : null;
+        if (box) flyZoomAt(box.left + box.width / 2, box.top + box.height / 2, mode === "in" ? 1.4 : 1 / 1.4);
+      }
+      return;
+    }
     const dot = event.target.closest && event.target.closest("[data-fly-dot]");
     if (dot) {
       const hex = dot.getAttribute("data-fly-dot") || "";
