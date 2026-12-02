@@ -298,16 +298,20 @@
   }
   .fly-callout p { margin: 3px 0; }
   .fly-callout strong { color: var(--green); font-weight: 600; }
-  .fly-scroll { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 8px; }
-  .fly-scroll button {
-    flex: 0 0 auto;
-    white-space: nowrap;
+  .fly-when-label { display: block; margin: 0 0 4px; color: var(--dim); font-size: 12px; letter-spacing: 0.06em; }
+  .fly-when {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 0 8px;
     background: #000;
-    border: 1px solid var(--dim);
-    color: var(--dim);
-    padding: 7px 10px;
+    color: var(--bright);
+    border: 1px solid var(--green);
+    padding: 8px 10px;
+    font: inherit;
+    font-size: 16px;
+    color-scheme: dark;
   }
-  .fly-scroll button.on,
   .chips button.fly-chip.on { background: var(--green); color: #000; border-color: var(--green); }
   .fly-on { outline: 2px solid var(--green); background: #102013; }
   .fly-table { width: 100%; border-collapse: collapse; font-size: 12px; }
@@ -2433,11 +2437,16 @@ function renderFlybys() {
     days[day].push(item);
   });
   const viewedAt = viewingPast ? state.flyWhen : (live.at || "");
-  const times = Object.keys(days).map((day) => `<span class="meta">${esc(day)}</span>` + days[day].map((item) => {
-    const on = item.at === viewedAt;
-    const text = `${item.at === live.at ? "Latest · " : ""}${item.label || ""}`;
-    return `<button type="button" data-fly-when="${esc(item.at)}" class="${on ? "on" : ""}" aria-pressed="${on ? "true" : "false"}">${esc(text)}</button>`;
-  }).join("")).join(" ");
+  const times = Object.keys(days).map((day) => {
+    const options = days[day].map((item) => {
+      const text = `${item.at === live.at ? "Latest · " : ""}${item.label || ""}`;
+      return `<option value="${esc(item.at)}"${item.at === viewedAt ? " selected" : ""}>${esc(text)}</option>`;
+    }).join("");
+    return `<optgroup label="${esc(day)}">${options}</optgroup>`;
+  }).join("");
+  const lookback = times
+    ? `<label class="fly-when-label" for="fly-when">Lookback sample</label><select id="fly-when" class="fly-when">${times}</select>`
+    : `<p class="meta">${state.flyHistoryLoading ? "Loading past refreshes…" : "No stored refreshes yet."}</p>`;
   const source = (snap.source || live.source || "");
   const credit = source === "adsb.fi"
     ? `Data © adsb.lol contributors. This snapshot came from <a href="https://adsb.fi/" target="_blank" rel="noopener">adsb.fi</a>.`
@@ -2464,8 +2473,8 @@ function renderFlybys() {
     </div>
     <div id="fly-callout-slot">${flyCallout(picked, asof)}</div>
     <h3 class="group">Lookback</h3>
-    <p class="note-plain">${esc((state.flyHistory && state.flyHistory.note) || live.historyNote || "A sample is saved only when the desk refreshes.")} The filled time is the sample on the map.</p>
-    <div class="fly-scroll">${times || `<span class="meta">${state.flyHistoryLoading ? "Loading past refreshes…" : "No stored refreshes yet."}</span>`}</div>`;
+    <p class="note-plain">${esc((state.flyHistory && state.flyHistory.note) || live.historyNote || "A sample is saved only when the desk refreshes.")} The time in the menu is the sample on the map.</p>
+    ${lookback}`;
 }
 function flyScrollRow(row) {
   if (!row) return;
@@ -2610,6 +2619,16 @@ function boot() {
     btn.setAttribute("aria-selected", on ? "true" : "false");
   });
   const flyHost = document.getElementById("flybys");
+  flyHost.addEventListener("change", (event) => {
+    const menu = event.target.closest && event.target.closest("#fly-when");
+    if (!menu) return;
+    const at = menu.value || "";
+    const liveAt = (DESK.flybys || {}).at || "";
+    state.flyWhen = at === liveAt ? "" : at;
+    const still = (((flySnapshot() || {}).aircraft) || []).some((row) => row.hex === state.flyPick);
+    if (!still) state.flyPick = "";
+    render();
+  });
   flyHost.addEventListener("pointerover", (event) => {
     if (event.pointerType === "touch") return;
     const hex = flyHoverHex(event.target);
@@ -2642,6 +2661,7 @@ function boot() {
       if (state.flyPick) flyScrollRow(document.querySelector(`[data-fly-row="${hex}"]`));
       return;
     }
+    if (event.target.closest && event.target.closest("#fly-when")) return;
     let clearedPick = false;
     if (state.flyPick && !(event.target.closest && event.target.closest(".fly-callout")) && !(event.target.closest && event.target.closest("a"))) {
       state.flyPick = "";
@@ -2650,16 +2670,6 @@ function boot() {
     const flyFilter = event.target.closest("[data-fly-filter]");
     if (flyFilter) {
       state.flyFilter = flyFilter.dataset.flyFilter || "flagged";
-      render();
-      return;
-    }
-    const flyWhen = event.target.closest("[data-fly-when]");
-    if (flyWhen) {
-      const at = flyWhen.dataset.flyWhen || "";
-      const liveAt = (DESK.flybys || {}).at || "";
-      state.flyWhen = at === liveAt ? "" : at;
-      const still = (((flySnapshot() || {}).aircraft) || []).some((row) => row.hex === state.flyPick);
-      if (!still) state.flyPick = "";
       render();
       return;
     }
