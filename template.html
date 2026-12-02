@@ -266,6 +266,8 @@
   .fly-map.fly-panning { cursor: grabbing; }
   .fly-zoom { position: absolute; top: 8px; right: 8px; z-index: 3; display: flex; flex-direction: column; gap: 6px; }
   .fly-zoom button { width: 40px; height: 40px; min-width: 40px; min-height: 40px; padding: 0; background: #000; color: var(--bright); border: 1px solid var(--green); font: inherit; font-size: 18px; line-height: 1; }
+  .fly-compass { position: absolute; top: 8px; left: 8px; width: 64px; height: 64px; z-index: 3; pointer-events: none; background: #000; border: 1px solid var(--line); }
+  .fly-cardinal, .fly-cardinal text { pointer-events: none; }
   .fly-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 8px 0 0; color: var(--bright); font-size: 12px; }
   .fly-legend span { display: inline-flex; align-items: center; gap: 5px; }
   .fly-legend svg, .fly-row-mark svg { width: 16px; height: 16px; flex: 0 0 16px; }
@@ -2396,7 +2398,12 @@ function flyMap(aircraft) {
     return flyPin(x, y, `<circle cx="0" cy="0" r="14" fill="transparent"/><circle class="fly-ring" cx="0" cy="0" r="8" fill="none" stroke="#d6ffc8" stroke-width="1.2" vector-effect="non-scaling-stroke"/><g class="fly-mark${dim}">${flyGlyph(kind, 0, 0)}</g>`, `fly-hit${picked}`, `data-fly-dot="${esc(row.hex)}" role="button" tabindex="0" aria-label="${esc(name)}"`);
   }).join("");
   const r22 = 22 * nmScale, r43 = 43 * nmScale, r200 = 200 * nmScale;
-  return `<svg class="fly-map" viewBox="${view.x} ${view.y} ${view.w} ${view.w}" role="img" aria-label="Aircraft stored for this refresh, with airports and bases out to 200 nmi"><rect data-fly-dismiss="1" width="320" height="320" fill="#000"/>${ring(200, "#1f7a32", "1.3")}${ring(43, "#7dff6b", "1")}${ring(22, "#14521f", "1")}${ringLabel(cx, cy - r200 + 11, "200 nmi", "middle")}${ringLabel(cx, cy + r43 + 9, "43 nmi", "middle")}${ringLabel(cx - r22 - 2, cy - r22 - 2, "22 nmi", "end")}${bases}${flyPin(cx, cy, flyGlyph("home", 0, 0))}${dots}</svg>`;
+  const cardinal = (x, y, letter, tx, ty, anchor) => flyPin(x, y, `<text x="${tx}" y="${ty}" fill="#1f7a32" font-size="8" font-family="IBM Plex Mono, ui-monospace, monospace" text-anchor="${anchor}">${letter}</text>`, "fly-cardinal");
+  const ticks = cardinal(cx, cy - r200, "N", 0, -8, "middle") + cardinal(cx + r200, cy, "E", 7, 3, "start") + cardinal(cx, cy + r200, "S", 0, 12, "middle") + cardinal(cx - r200, cy, "W", -7, 3, "end");
+  return `<svg class="fly-map" viewBox="${view.x} ${view.y} ${view.w} ${view.w}" role="img" aria-label="Aircraft stored for this refresh, with airports and bases out to 200 nmi. North is up."><rect data-fly-dismiss="1" width="320" height="320" fill="#000"/>${ring(200, "#1f7a32", "1.3")}${ring(43, "#7dff6b", "1")}${ring(22, "#14521f", "1")}${ticks}${ringLabel(cx, cy - r200 + 11, "200 nmi", "middle")}${ringLabel(cx, cy + r43 + 9, "43 nmi", "middle")}${ringLabel(cx - r22 - 2, cy - r22 - 2, "22 nmi", "end")}${bases}${flyPin(cx, cy, flyGlyph("home", 0, 0))}${dots}</svg>`;
+}
+function flyCompass() {
+  return `<svg class="fly-compass" viewBox="0 0 64 64" role="img" aria-label="Compass, north up" pointer-events="none"><polygon points="32,16 35.2,28 32,25 28.8,28" fill="#7dff6b"/><text x="32" y="13" text-anchor="middle" fill="#d6ffc8" font-size="11" font-family="IBM Plex Mono, ui-monospace, monospace">N</text><text x="56" y="35" text-anchor="middle" fill="#1f7a32" font-size="10" font-family="IBM Plex Mono, ui-monospace, monospace">E</text><text x="32" y="58" text-anchor="middle" fill="#1f7a32" font-size="10" font-family="IBM Plex Mono, ui-monospace, monospace">S</text><text x="8" y="35" text-anchor="middle" fill="#1f7a32" font-size="10" font-family="IBM Plex Mono, ui-monospace, monospace">W</text></svg>`;
 }
 function flyZoomControls() {
   return `<div class="fly-zoom" role="group" aria-label="Map zoom"><button type="button" data-fly-zoom="in" aria-label="Zoom in">+</button><button type="button" data-fly-zoom="out" aria-label="Zoom out">−</button><button type="button" data-fly-zoom="reset" aria-label="Fit 200 nmi">200</button></div>`;
@@ -2516,7 +2523,7 @@ function renderFlybys() {
     <p class="note-plain">${esc(String(aircraft.length))} aircraft${windowBit} · flagged ${esc(String(counts.flagged))}.</p>
     <div class="fly-split">
       <div class="fly-radar">
-        <div class="fly-map-frame">${flyMap(aircraft)}${flyZoomControls()}</div>
+        <div class="fly-map-frame">${flyMap(aircraft)}${flyCompass()}${flyZoomControls()}</div>
         ${flyLegend()}
         <p class="meta"><a href="https://globe.adsb.fi/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">Open live map</a> · <a href="https://globe.adsbexchange.com/?lat=35.802&lon=-86.907&zoom=9" target="_blank" rel="noopener">adsbexchange</a></p>
         <p class="note-plain">${credit} ${live.fallbackNote ? esc(live.fallbackNote) : ""} ${live.gap ? esc(live.gap) : ""}</p>
