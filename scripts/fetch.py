@@ -1084,6 +1084,8 @@ def main() -> int:
     try:
         import flybys
         flybys_doc, flybys_history = flybys.refresh(now, load_json(DATA / "flybys-history.json", {"snapshots": []}))
+        if flybys_doc.get("farError"):
+            errors.append(flybys_doc["farError"])
     except Exception as err:
         errors.append(f"Flybys: {err}")
         flybys_doc, flybys_history = {"aircraft": [], "gap": str(err), "count": 0, "flagged": 0, "source": ""}, {"snapshots": [], "note": ""}

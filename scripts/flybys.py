@@ -1,7 +1,8 @@
-"""Aircraft within 43 nm of Thompson's Station, on the existing desk refresh.
+"""Aircraft near Thompson's Station, on the existing desk refresh.
 
-adsb.lol is the source. adsb.fi is only the live fallback, never stored as history
-beyond the one snapshot that was actually shown. Traces are not pulled.
+The 43 nm sample is every aircraft. From 43 to 200 nm, only military aircraft
+and emergency squawks are kept. adsb.lol is the source. adsb.fi is only the
+live fallback for the close sample, never stored as history. Traces are not pulled.
 """
 from __future__ import annotations
 
@@ -16,9 +17,12 @@ HOME_LAT = 35.802
 HOME_LON = -86.907
 RADIUS_NM = 43
 CLOSE_NM = 22
+FAR_NM = 200
 LOW_FT = 3000
 LOL = "https://api.adsb.lol/v2/point/35.802/-86.907/43"
 FI = "https://opendata.adsb.fi/api/v3/lat/35.802/lon/-86.907/dist/43"
+MIL = "https://api.adsb.lol/v2/mil"
+SQK = "https://api.adsb.lol/v2/sqk/"
 # Approach and pattern circles. Trainers and Nashville arrivals sit inside these.
 ZONES = (
     ("BNA", 36.126, -86.678, 15),
@@ -175,6 +179,101 @@ def _get_json(url: str) -> dict:
         return json.loads(resp.read().decode("utf-8", "replace"))
 
 
+def _is_emergency(raw: dict) -> bool:
+    squawk = str(raw.get("squawk") or "").strip()
+    emergency = str(raw.get("emergency") or "").lower()
+    if squawk in EMERGENCY_SQUAWK:
+        return True
+    return emergency in {"general", "lifeguard", "minfuel", "nordo", "unlawful", "downed"}
+
+
+def shape_far(raw: dict, close_hexes: set[str] | None = None, force_military: bool = False) -> dict | None:
+    """Military or emergency aircraft outside the 43 nm sample and inside 200 nm.
+
+    Low altitude is not flagged. Those aircraft are over other airports.
+    """
+    lat, lon = _num(raw.get("lat")), _num(raw.get("lon"))
+    if lat is None or lon is None:
+        return None
+    distance = haversine_nm(lat, lon, HOME_LAT, HOME_LON)
+    if distance <= RADIUS_NM + 0.5 or distance > FAR_NM:
+        return None
+    hexid = str(raw.get("hex") or "").lower()
+    if not hexid or hexid in (close_hexes or set()):
+        return None
+    bits = int(raw.get("dbFlags") or 0)
+    military = force_military or bool(bits & 1)
+    emergency = _is_emergency(raw)
+    if not military and not emergency:
+        return None
+    flags = []
+    if military:
+        flags.append("military")
+    if emergency:
+        flags.append("emergency")
+    withheld = bool(bits & 8)
+    return {
+        "hex": hexid,
+        "flight": "" if withheld else (raw.get("flight") or "").strip(),
+        "r": "" if withheld else (raw.get("r") or ""),
+        "t": raw.get("t") or "",
+        "desc": (raw.get("desc") or "")[:80],
+        "alt": raw.get("alt_baro"),
+        "track": raw.get("track"),
+        "lat": round(lat, 4),
+        "lon": round(lon, 4),
+        "squawk": "" if withheld else str(raw.get("squawk") or ""),
+        "distanceNm": round(distance, 1),
+        "close": False,
+        "flags": flags,
+        "severity": "ALERT" if emergency else "STANDBY",
+        "withheld": withheld,
+        "far": True,
+    }
+
+
+def collect_far(mil_rows: list[dict] | None, squawk_rows: list[dict] | None, close_hexes: set[str] | None = None) -> list[dict]:
+    """One row per hex. A military aircraft that is also an emergency keeps both flags."""
+    found: dict[str, dict] = {}
+    for raw in mil_rows or []:
+        shaped = shape_far(raw, close_hexes, force_military=True)
+        if shaped:
+            found[shaped["hex"]] = shaped
+    for raw in squawk_rows or []:
+        shaped = shape_far(raw, close_hexes, force_military=False)
+        if not shaped:
+            continue
+        prior = found.get(shaped["hex"])
+        if not prior:
+            found[shaped["hex"]] = shaped
+            continue
+        for flag in shaped["flags"]:
+            if flag not in prior["flags"]:
+                prior["flags"].append(flag)
+        if "emergency" in prior["flags"]:
+            prior["severity"] = "ALERT"
+    rows = list(found.values())
+    rows.sort(key=lambda row: row["distanceNm"])
+    return rows
+
+
+def fetch_far(close_hexes: set[str] | None = None) -> tuple[list[dict], str]:
+    """Military feed plus the three emergency squawks. Failure returns no far aircraft."""
+    try:
+        mil_rows = _get_json(MIL).get("ac") or []
+    except Exception as err:
+        return [], f"Flybys beyond 43 nmi: {str(err).splitlines()[0][:180]}"
+    squawk_rows = []
+    squawk_err = ""
+    for code in ("7500", "7600", "7700"):
+        try:
+            squawk_rows.extend(_get_json(SQK + code).get("ac") or [])
+        except Exception as err:
+            squawk_err = str(err).splitlines()[0][:140]
+    note = f"Flybys emergency squawk: {squawk_err}" if squawk_err else ""
+    return collect_far(mil_rows, squawk_rows, close_hexes), note
+
+
 def fetch_raw() -> tuple[list[dict], str, str]:
     """adsb.lol first. adsb.fi only if that request fails. One request either way."""
     try:
@@ -320,7 +419,19 @@ def refresh(now: datetime, history: dict | None) -> tuple[dict, dict]:
         gap = current["gap"]
         source = ""
     # adsb.fi is a live fallback only. Do not keep it in the history file.
-    if source == "adsb.lol" and (current.get("aircraft") or not gap):
+    close_rows = list(current.get("aircraft") or [])
+    close_hexes = {row.get("hex") for row in close_rows if row.get("hex")}
+    far_rows, far_error = fetch_far(close_hexes)
+    if far_error:
+        current["farError"] = far_error
+    current["nearCount"] = len(close_rows)
+    current["farCount"] = len(far_rows)
+    combined = close_rows + far_rows
+    combined.sort(key=lambda row: (row["severity"] != "ALERT", not row["flags"], row.get("distanceNm") or 0))
+    current["aircraft"] = combined
+    current["count"] = len(combined)
+    current["flagged"] = sum(1 for row in combined if row.get("flags"))
+    if source == "adsb.lol" and (close_rows or not gap):
         snapshots.insert(0, {
             "at": current["at"],
             "label": current["label"],
@@ -328,7 +439,7 @@ def refresh(now: datetime, history: dict | None) -> tuple[dict, dict]:
             "dayLabel": current["dayLabel"],
             "source": current.get("source") or "",
             "radiusNm": RADIUS_NM,
-            "aircraft": current.get("aircraft") or [],
+            "aircraft": combined,
         })
     snapshots = prune_history(snapshots, now)
     count, label = window_fields(now, snapshots, {row.get("hex") for row in current.get("aircraft") or [] if row.get("hex")})
