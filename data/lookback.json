@@ -1,6 +1,14 @@
 {
   "calls": [],
-  "escalated": [],
+  "escalated": [
+    {
+      "note": "STANDBY → ALERT since 2026-11-26",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions"
+    }
+  ],
   "fizzled": [
     {
       "note": "On the board 2026-11-26 at ALERT, absent now.",
@@ -67,13 +75,6 @@
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Greek agency says Chinese group may be behind cyberattack on government ministries - Reuters"
-    },
-    {
-      "note": "New since 2026-11-26 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
       "title": "Canadian government detects suspected AI-assisted cyberattack - NPR"
     },
     {
@@ -88,7 +89,7 @@
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit - Bloomberg.com"
+      "title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit - Bloomberg"
     },
     {
       "note": "New since 2026-11-26 · now ALERT",
@@ -96,6 +97,13 @@
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Trump Removes Longtime Sanctions on Azerbaijan - The New York Times"
+    },
+    {
+      "note": "New since 2026-11-26 · now ALERT",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Russia proposes local ceasefire to repair Zaporizhzhia nuclear plant power line - Reuters"
     }
   ],
   "note": "Compared with the stored board on 2026-11-26.",
