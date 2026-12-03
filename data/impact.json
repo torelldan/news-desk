@@ -5,7 +5,7 @@
       "assetId": "dxy",
       "category": "climate",
       "days": 30,
-      "eventDays": 0,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -89,7 +89,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -131,7 +131,7 @@
       "assetId": "dxy",
       "category": "climate",
       "days": 90,
-      "eventDays": 0,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -215,7 +215,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -257,7 +257,7 @@
       "assetId": "gold",
       "category": "climate",
       "days": 30,
-      "eventDays": 0,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -341,7 +341,7 @@
       "assetId": "gold",
       "category": "israel",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -383,7 +383,7 @@
       "assetId": "gold",
       "category": "climate",
       "days": 90,
-      "eventDays": 0,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -467,7 +467,7 @@
       "assetId": "gold",
       "category": "israel",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -509,7 +509,7 @@
       "assetId": "silver",
       "category": "climate",
       "days": 30,
-      "eventDays": 0,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -593,7 +593,7 @@
       "assetId": "silver",
       "category": "israel",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -635,7 +635,7 @@
       "assetId": "silver",
       "category": "climate",
       "days": 90,
-      "eventDays": 0,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -719,7 +719,7 @@
       "assetId": "silver",
       "category": "israel",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -775,7 +775,7 @@
       "assetId": "btc",
       "category": "cyber",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -859,7 +859,7 @@
       "assetId": "btc",
       "category": "outbreak",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -901,7 +901,7 @@
       "assetId": "btc",
       "category": "cyber",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -985,7 +985,7 @@
       "assetId": "btc",
       "category": "outbreak",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1027,7 +1027,7 @@
       "assetId": "eth",
       "category": "cyber",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1111,7 +1111,7 @@
       "assetId": "eth",
       "category": "outbreak",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1153,7 +1153,7 @@
       "assetId": "eth",
       "category": "cyber",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1237,7 +1237,7 @@
       "assetId": "eth",
       "category": "outbreak",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1263,25 +1263,25 @@
   ],
   "drivers": {
     "copperGold": {
-      "ratio": 0.001541,
+      "ratio": 0.001505,
       "yield10": 5.076
     },
     "correlations": [
       {
-        "d30": 0.03,
+        "d30": 0.02,
         "d90": -0.29,
         "driver": "DXY",
         "metal": "Gold"
       },
       {
-        "d30": 0.17,
+        "d30": 0.16,
         "d90": -0.04,
         "driver": "10Y",
         "metal": "Gold"
       },
       {
         "d30": 0.18,
-        "d90": -0.06,
+        "d90": -0.07,
         "driver": "Real 10Y",
         "metal": "Gold"
       },
@@ -1292,50 +1292,50 @@
         "metal": "Gold"
       },
       {
-        "d30": -0.34,
-        "d90": -0.35,
+        "d30": -0.3,
+        "d90": -0.32,
         "driver": "VIX",
         "metal": "Gold"
       },
       {
-        "d30": 0.71,
+        "d30": 0.72,
         "d90": 0.57,
         "driver": "Copper",
         "metal": "Gold"
       },
       {
-        "d30": 0.14,
+        "d30": 0.13,
         "d90": -0.19,
         "driver": "DXY",
         "metal": "Silver"
       },
       {
-        "d30": 0.29,
-        "d90": 0.05,
+        "d30": 0.3,
+        "d90": 0.04,
         "driver": "10Y",
         "metal": "Silver"
       },
       {
         "d30": 0.3,
-        "d90": 0.0,
+        "d90": -0.0,
         "driver": "Real 10Y",
         "metal": "Silver"
       },
       {
-        "d30": 0.58,
-        "d90": 0.52,
+        "d30": 0.62,
+        "d90": 0.54,
         "driver": "S&P",
         "metal": "Silver"
       },
       {
-        "d30": -0.4,
-        "d90": -0.39,
+        "d30": -0.35,
+        "d90": -0.36,
         "driver": "VIX",
         "metal": "Silver"
       },
       {
-        "d30": 0.82,
-        "d90": 0.7,
+        "d30": 0.8,
+        "d90": 0.69,
         "driver": "Copper",
         "metal": "Silver"
       }
@@ -1540,29 +1540,26 @@
     ],
     "funds": {
       "dff": 3.89,
-      "zqf": 4.18,
-      "zqh": 4.43
+      "zqf": 4.17,
+      "zqh": 4.41
     },
     "gaps": [],
     "oil": {
-      "brent": 92.4,
+      "brent": 91.25,
       "energyStrikes": 0,
-      "wti": 86.87
+      "wti": 85.59
     },
     "rows": [
       {
         "changes": {
-          "1M": -6.98,
-          "1W": 3.67,
-          "1Y": -13.62,
-          "3M": -16.36
+          "1M": -4.53,
+          "1W": 6.39,
+          "1Y": -10.87,
+          "3M": -17.14
         },
-        "level": 3692.5,
+        "level": 3761.8,
         "name": "Gold",
         "spark": [
-          {
-            "price": 4150.0
-          },
           {
             "price": 4060.3999
           },
@@ -1648,24 +1645,24 @@
             "price": 3627.7
           },
           {
-            "price": 3692.5
+            "price": 3679.5
+          },
+          {
+            "price": 3761.8
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": -9.69,
-          "1W": 12.38,
-          "1Y": -21.59,
-          "3M": -29.23
+          "1M": -6.04,
+          "1W": 16.32,
+          "1Y": -19.65,
+          "3M": -30.43
         },
-        "level": 45.805,
+        "level": 46.59,
         "name": "Silver",
         "spark": [
-          {
-            "price": 57.422
-          },
           {
             "price": 54.764
           },
@@ -1751,19 +1748,22 @@
             "price": 42.798
           },
           {
-            "price": 45.805
+            "price": 44.237
+          },
+          {
+            "price": 46.59
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": 3.02,
-          "1W": 1.23,
-          "1Y": 5.62,
-          "3M": 6.01
+          "1M": 2.93,
+          "1W": 1.14,
+          "1Y": 5.53,
+          "3M": 5.91
         },
-        "level": 104.947,
+        "level": 104.852,
         "name": "DXY",
         "spark": [
           {
@@ -1854,7 +1854,7 @@
             "price": 104.84
           },
           {
-            "price": 104.947
+            "price": 104.852
           }
         ],
         "unit": "%"
@@ -2170,17 +2170,14 @@
       },
       {
         "changes": {
-          "1M": -11.76,
-          "1W": -35.03,
-          "1Y": 16.48,
-          "3M": 26.5
+          "1M": 22.52,
+          "1W": -24.07,
+          "1Y": 32.06,
+          "3M": 33.01
         },
-        "level": 18.38,
+        "level": 20.35,
         "name": "VIX",
         "spark": [
-          {
-            "price": 19.03
-          },
           {
             "price": 19.45
           },
@@ -2267,23 +2264,23 @@
           },
           {
             "price": 18.38
+          },
+          {
+            "price": 20.35
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": -13.05,
-          "1W": 6.1,
-          "1Y": 9.02,
-          "3M": -12.48
+          "1M": -11.23,
+          "1W": 6.18,
+          "1Y": 9.71,
+          "3M": -13.91
         },
-        "level": 5.6895,
+        "level": 5.662,
         "name": "Copper",
         "spark": [
-          {
-            "price": 6.543
-          },
           {
             "price": 6.3625
           },
@@ -2369,24 +2366,24 @@
             "price": 5.504
           },
           {
-            "price": 5.6895
+            "price": 5.589
+          },
+          {
+            "price": 5.662
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": 3.0,
-          "1W": -7.75,
-          "1Y": 10.16,
-          "3M": 18.19
+          "1M": 1.61,
+          "1W": -8.54,
+          "1Y": 10.92,
+          "3M": 19.11
         },
-        "level": 80.6135,
+        "level": 80.7426,
         "name": "Gold/silver",
         "spark": [
-          {
-            "price": 72.272
-          },
           {
             "price": 74.1436
           },
@@ -2472,7 +2469,10 @@
             "price": 84.7633
           },
           {
-            "price": 80.6135
+            "price": 83.177
+          },
+          {
+            "price": 80.7426
           }
         ],
         "unit": "%"
@@ -2491,20 +2491,20 @@
       },
       {
         "name": "GOLDBEES",
-        "price": 102.61,
-        "volume": 34923783
+        "price": 103.63,
+        "volume": 34076742
       }
     ]
   },
   "events": [
     {
       "category": "hurricane",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "id": "storm:9f0cf7b61579bc1c",
       "moves": [
         {
           "id": "dxy",
-          "m1": 0.32,
+          "m1": 0.11,
           "name": "DXY",
           "p1": null,
           "p3": null,
@@ -2512,7 +2512,7 @@
         },
         {
           "id": "gold",
-          "m1": -1.04,
+          "m1": 1.43,
           "name": "Gold",
           "p1": null,
           "p3": null,
@@ -2520,7 +2520,7 @@
         },
         {
           "id": "silver",
-          "m1": -0.28,
+          "m1": 3.36,
           "name": "Silver",
           "p1": null,
           "p3": null,
@@ -2528,7 +2528,7 @@
         },
         {
           "id": "btc",
-          "m1": -0.65,
+          "m1": -2.42,
           "name": "BTC",
           "p1": null,
           "p3": null,
@@ -2536,7 +2536,7 @@
         },
         {
           "id": "eth",
-          "m1": -1.54,
+          "m1": -1.58,
           "name": "ETH",
           "p1": null,
           "p3": null,
@@ -2549,12 +2549,12 @@
     },
     {
       "category": "hurricane",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "id": "storm:bb432672452e0376",
       "moves": [
         {
           "id": "dxy",
-          "m1": 0.32,
+          "m1": 0.11,
           "name": "DXY",
           "p1": null,
           "p3": null,
@@ -2562,7 +2562,7 @@
         },
         {
           "id": "gold",
-          "m1": -1.04,
+          "m1": 1.43,
           "name": "Gold",
           "p1": null,
           "p3": null,
@@ -2570,7 +2570,7 @@
         },
         {
           "id": "silver",
-          "m1": -0.28,
+          "m1": 3.36,
           "name": "Silver",
           "p1": null,
           "p3": null,
@@ -2578,7 +2578,7 @@
         },
         {
           "id": "btc",
-          "m1": -0.65,
+          "m1": -2.42,
           "name": "BTC",
           "p1": null,
           "p3": null,
@@ -2586,7 +2586,7 @@
         },
         {
           "id": "eth",
-          "m1": -1.54,
+          "m1": -1.58,
           "name": "ETH",
           "p1": null,
           "p3": null,
@@ -2599,8 +2599,8 @@
     }
   ],
   "explainer": [
-    "Gold -6.98% with DXY 3.02% and yields up. Association, not proof: stronger dollar / higher rates.",
-    "Gold/silver ratio 80.6 (1-month change 3.0%) and copper -13.05%. Association, not proof: industrial worry is hitting silver harder."
+    "Gold -4.53% with DXY 2.93% and yields up. Association, not proof: stronger dollar / higher rates.",
+    "Gold/silver ratio 80.7. 1-month change 1.61%."
   ],
   "infra": [],
   "infraGaps": [],
