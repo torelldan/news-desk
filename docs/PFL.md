@@ -54,7 +54,7 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-  T1(["Timer: 8 tries a day,<br/>09:07 to 16:53 UTC"]) --> C{"Today's Chicago date already has<br/>a 'Refresh desk YYYY-MM-DD' commit?"}
+  T1(["Timer: morning tries, plus<br/>8:30, noon, and 6:00 PM Chicago"]) --> C{"Latest refresh older than the<br/>Chicago slot that already started?"}
   T2(["Manual: Run workflow<br/>on the Actions page"]) --> F
   C -->|yes| SKIP(["Skip: no other step runs"])
   C -->|no| F["Fetch all sources<br/>(scripts/fetch.py on Python 3.12)"]
@@ -79,18 +79,17 @@ flowchart LR
 
 ### 2.2 Timer schedule
 
-The workflow lists eight cron entries. GitHub treats them as "no earlier than"; on this repo they often start hours late.
+The workflow lists the morning tries plus 8:30 AM, noon, and 6:00 PM Chicago. Each later slot is written twice, once for standard time and once for daylight time, with a retry about 25 minutes later. GitHub treats cron as "no earlier than"; on this repo runs often start late. A scheduled run fetches only when the latest refresh is older than the Chicago slot that has already started (3:00 AM, 8:30 AM, noon, or 6:00 PM).
 
-| UTC | Central (winter, CST) | Central (summer, CDT) |
-|---|---|---|
-| 09:07 | 3:07 AM | 4:07 AM |
-| 10:17 | 4:17 AM | 5:17 AM |
-| 11:23 | 5:23 AM | 6:23 AM |
-| 12:37 | 6:37 AM | 7:37 AM |
-| 13:15 | 7:15 AM | 8:15 AM |
-| 14:41 | 8:41 AM | 9:41 AM |
-| 15:47 | 9:47 AM | 10:47 AM |
-| 16:53 | 10:53 AM | 11:53 AM |
+| UTC | Central (winter, CST) | Central (summer, CDT) | Role |
+|---|---|---|---|
+| 09:07–16:53 | 3:07–10:53 AM | 4:07–11:53 AM | Morning tries, eight times |
+| 13:30 and 13:55 | 7:30 and 7:55 AM | 8:30 and 8:55 AM | 8:30 AM in summer; morning in winter |
+| 14:30 and 14:55 | 8:30 and 8:55 AM | 9:30 and 9:55 AM | 8:30 AM in winter; later retry in summer |
+| 17:00 and 17:25 | 11:00 and 11:25 AM | 12:00 and 12:25 PM | Noon in summer |
+| 18:00 and 18:25 | 12:00 and 12:25 PM | 1:00 and 1:25 PM | Noon in winter |
+| 23:00 and 23:25 | 5:00 and 5:25 PM | 6:00 and 6:25 PM | 6:00 PM in summer |
+| 00:00 and 00:25 | 6:00 and 6:25 PM | 7:00 and 7:25 PM | 6:00 PM in winter |
 
 ### 2.3 Step table
 
@@ -98,7 +97,7 @@ The workflow lists eight cron entries. GitHub treats them as "no earlier than"; 
 |---|---|---|---|---|
 | 1 | **Trigger** (`schedule` or `workflow_dispatch`) | the cron times, or Daniel clicking **Run workflow** | a job run | Late timer: the run happens later or not at all; refresh manually. Runs never overlap (`concurrency: refresh-desk`, queued, not cancelled). |
 | 2 | **Checkout** | `main`, last 30 commits | the repo on the runner | Rare; the job fails and the site is unchanged |
-| 3 | **Skip if today already refreshed** (timer runs only) | commit subjects, Chicago date | `SKIP_REFRESH=1` or nothing | If it wrongly skips, a manual run still goes through (the guard does not apply to manual runs) |
+| 3 | **Skip if this Chicago slot already refreshed** (timer runs only) | latest `Refresh desk` commit time, Chicago slot | `SKIP_REFRESH=1` or nothing | If it wrongly skips, a manual run still goes through (the guard does not apply to manual runs) |
 | 4 | **Setup Python** 3.12 | — | Python | Job fails; site unchanged |
 | 5 | **Fetch sources** (`python3 scripts/fetch.py`, with secret `X_BEARER_TOKEN`) | dozens of public endpoints, previous `data/` | fresh lists in memory | Per source: keep the cached data and record "Source down". If **all** content fetches fail: exit 1, job fails, `data/` untouched. Missing or rejected X token: X offline, the rest continues. |
 | 6 | **Rules** (inside fetch.py, using boards.py and citizen.py) | fetched items, `history.json` | severities, so-what lines, clusters, triggers, What changed, brief | Each sub-step is wrapped; a failure writes an `n/a` row or a gap |

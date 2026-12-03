@@ -6,12 +6,38 @@ import hashlib
 import json
 import re
 import urllib.parse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 from zoneinfo import ZoneInfo
 
 CT = ZoneInfo("America/Chicago")
+# Scheduled desk slots in America/Chicago. The 3:00 AM start is the morning
+# catch-up; the later three are the day's extra refreshes. A slot is due when
+# the latest refresh commit is older than that slot's start.
+REFRESH_SLOTS = ((3, 0), (8, 30), (12, 0), (18, 0))
+
+
+def refresh_slot_start(now: datetime) -> datetime:
+    """Most recent slot start that has already passed, in America/Chicago."""
+    ct = now.astimezone(CT)
+    day = ct.date()
+    passed = []
+    for hour, minute in REFRESH_SLOTS:
+        start = datetime(day.year, day.month, day.day, hour, minute, tzinfo=CT)
+        if start <= ct:
+            passed.append(start)
+    if passed:
+        return passed[-1]
+    yesterday = day - timedelta(days=1)
+    return datetime(yesterday.year, yesterday.month, yesterday.day, 18, 0, tzinfo=CT)
+
+
+def scheduled_refresh_due(now: datetime, latest: datetime | None) -> bool:
+    """Whether a scheduled run should fetch. A manual run does not call this."""
+    if latest is None:
+        return True
+    return latest.astimezone(CT) < refresh_slot_start(now)
 
 NOTE_MARKERS = (
     "you might enjoy",
