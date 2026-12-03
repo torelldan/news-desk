@@ -23,7 +23,7 @@ Times on the page are **America/Chicago**.
 - `data/meta.json` — last check time (CT), X status, and source errors.
 - `data/seen.json` — ids from the last run, used to compute What Changed.
 - `data/huberman_notes.json` — official Huberman descriptions already fetched, so the next run does not re-download them.
-- `.github/workflows/refresh.yml` — hourly morning tries (09:07–16:53 UTC) that skip once today is refreshed, plus **Run workflow**.
+- `.github/workflows/refresh.yml` — morning tries plus 8:30 AM, noon, and 6:00 PM Chicago, each slot once, plus **Run workflow**.
 - `docs/` — KDD, PFL, and one-pager.
 
 ## What gets collected
@@ -106,7 +106,7 @@ https://github.com/torelldan/news-desk/actions/workflows/refresh.yml
 
 That page does not start the job by itself. Click **Run workflow**, keep the branch on `main`, and click the green **Run workflow** button. A manual run always goes through.
 
-The job also has eight scheduled tries each morning: **09:07, 10:17, 11:23, 12:37, 13:15, 14:41, 15:47, and 16:53 UTC** (3:07–10:53 AM CT in winter, 4:07–11:53 AM CT in summer). GitHub delivers scheduled runs late on this repo, sometimes by hours, so these are extra attempts, not a guarantee. A scheduled try checks the last 30 commits for `Refresh desk YYYY-MM-DD` with today's Chicago date and skips if it is there. Only one scheduled refresh lands per day; for a fresh morning desk, a manual run is the reliable path.
+The job still tries through the morning (09:07–16:53 UTC, which is 3:07–10:53 AM CT in winter and 4:07–11:53 AM CT in summer) and also aims for **8:30 AM, noon, and 6:00 PM Chicago**. Each of those later times is listed twice, once for standard time and once for daylight time, plus a retry about 25 minutes later. GitHub delivers scheduled runs late, so these are attempts, not a guarantee. A scheduled run fetches only when the latest `Refresh desk` commit is older than the Chicago slot that has already started (3:00 AM, 8:30 AM, noon, or 6:00 PM). Each slot therefore lands once. A manual run is never skipped.
 
 The job fetches sources, writes `data/`, runs `build.py`, and commits `data/` plus `index.html` to `main` as `Refresh desk YYYY-MM-DD` when something changed. That push is what republishes GitHub Pages, usually live 3–5 minutes later. If nothing changed, no commit is made.
 

@@ -569,10 +569,50 @@ def test_tema_news_releases_parse():
     assert "workflow_dispatch:" in page
     assert 'cron: "7 9 * * *"' in page
     assert 'cron: "53 16 * * *"' in page
+    assert 'cron: "30 14 * * *"' in page
+    assert 'cron: "0 18 * * *"' in page
+    assert 'cron: "0 0 * * *"' in page
+    assert "github.event_name == 'schedule'" in page
     template = open("template.html", encoding="utf-8").read()
     assert "function leadItem" in template
     assert "function changeStatus" in template
     assert "board[0]" not in template.split("function paintSections")[1].split("function marketBullets")[0]
+
+
+def test_refresh_slots_cst_and_cdt():
+    import desklib as dlib
+    from datetime import datetime
+    ct = dlib.CT
+
+    def at(text):
+        return datetime.fromisoformat(text).astimezone(ct)
+
+    # Winter, CST (UTC-6). A 5:16 AM refresh fills the morning slot.
+    morning = at("2026-01-15T05:16:00-06:00")
+    assert dlib.refresh_slot_start(at("2026-01-15T07:00:00-06:00")).hour == 3
+    assert dlib.scheduled_refresh_due(at("2026-01-15T07:00:00-06:00"), morning) is False
+    assert dlib.scheduled_refresh_due(at("2026-01-15T08:35:00-06:00"), morning) is True
+    eight = at("2026-01-15T08:36:00-06:00")
+    assert dlib.scheduled_refresh_due(at("2026-01-15T08:55:00-06:00"), eight) is False
+    assert dlib.scheduled_refresh_due(at("2026-01-15T12:10:00-06:00"), eight) is True
+    noon = at("2026-01-15T12:05:00-06:00")
+    assert dlib.scheduled_refresh_due(at("2026-01-15T12:40:00-06:00"), noon) is False
+    assert dlib.scheduled_refresh_due(at("2026-01-15T18:20:00-06:00"), noon) is True
+    six = at("2026-01-15T18:10:00-06:00")
+    assert dlib.scheduled_refresh_due(at("2026-01-15T19:00:00-06:00"), six) is False
+    assert dlib.scheduled_refresh_due(at("2026-01-16T02:30:00-06:00"), six) is False
+    assert dlib.scheduled_refresh_due(at("2026-01-16T03:10:00-06:00"), six) is True
+    assert dlib.scheduled_refresh_due(at("2026-01-15T08:35:00-06:00"), None) is True
+
+    # Summer, CDT (UTC-5). 13:30 UTC is 8:30 AM; 18:00 UTC is 1:00 PM, still the noon slot.
+    early = at("2026-07-15T04:20:00-05:00")
+    assert dlib.scheduled_refresh_due(at("2026-07-15T09:00:00-05:00"), early) is True
+    midday = at("2026-07-15T08:40:00-05:00")
+    assert dlib.refresh_slot_start(at("2026-07-15T11:40:00-05:00")).hour == 8
+    assert dlib.scheduled_refresh_due(at("2026-07-15T11:40:00-05:00"), midday) is False
+    assert dlib.scheduled_refresh_due(at("2026-07-15T12:10:00-05:00"), midday) is True
+    assert dlib.scheduled_refresh_due(at("2026-07-15T18:05:00-05:00"), at("2026-07-15T12:10:00-05:00")) is True
+    assert dlib.scheduled_refresh_due(at("2026-07-15T19:00:00-05:00"), at("2026-07-15T18:05:00-05:00")) is False
 
 
 def test_storm_watch_severity_and_european_names():
@@ -1302,6 +1342,7 @@ if __name__ == "__main__":
     test_conflict_kind_requires_the_headline()
     test_same_story_prefers_the_newest_outlet()
     test_tema_news_releases_parse()
+    test_refresh_slots_cst_and_cdt()
     test_storm_watch_severity_and_european_names()
     test_material_updates_clusters_and_returning_items()
     test_tema_county_age_and_local_relevance()
