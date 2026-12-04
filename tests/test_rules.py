@@ -569,9 +569,12 @@ def test_tema_news_releases_parse():
     assert "workflow_dispatch:" in page
     assert 'cron: "7 9 * * *"' in page
     assert 'cron: "53 16 * * *"' in page
-    assert 'cron: "30 14 * * *"' in page
-    assert 'cron: "0 18 * * *"' in page
-    assert 'cron: "0 0 * * *"' in page
+    assert 'cron: "37 14 * * *"' in page
+    assert 'cron: "7 18 * * *"' in page
+    assert 'cron: "7 0 * * *"' in page
+    assert 'cron: "15 13 * * *"' not in page
+    assert 'cron: "0 18 * * *"' not in page
+    assert 'cron: "30 14 * * *"' not in page
     assert "github.event_name == 'schedule'" in page
     template = open("template.html", encoding="utf-8").read()
     assert "function leadItem" in template

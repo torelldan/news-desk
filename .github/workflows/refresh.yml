@@ -3,34 +3,35 @@ name: Refresh desk
 on:
   workflow_dispatch:
   schedule:
-    # GitHub delivers schedule events late. Morning tries stay hourly so the
-    # early refresh still lands once. The later crons are 8:30 AM, noon, and
-    # 6:00 PM Chicago, once for CST and once for CDT, plus a retry about 25
-    # minutes later. The slot check below lets each of those times run once.
+    # GitHub delivers schedule events late, and drops crons that land on
+    # :00, :15, :30, and :45. Minutes here stay a few minutes off those marks.
+    # Morning tries still cover the early slot. The later crons are 8:30 AM,
+    # noon, and 6:00 PM Chicago, once for CST and once for CDT, plus one later
+    # retry. Each is at or after its slot start, so the slot check still fetches.
     # workflow_dispatch is not in this list, so a manual run always fetches.
     - cron: "7 9 * * *"
-    - cron: "17 10 * * *"
+    - cron: "22 10 * * *"
     - cron: "23 11 * * *"
     - cron: "37 12 * * *"
-    - cron: "15 13 * * *"
+    - cron: "22 13 * * *"
     - cron: "41 14 * * *"
-    - cron: "47 15 * * *"
+    - cron: "52 15 * * *"
     - cron: "53 16 * * *"
-    # 8:30 AM Chicago. 13:30 UTC is 8:30 CDT; 14:30 UTC is 8:30 CST.
-    - cron: "30 13 * * *"
-    - cron: "55 13 * * *"
-    - cron: "30 14 * * *"
-    - cron: "55 14 * * *"
-    # Noon. 17:00 UTC is noon CDT; 18:00 UTC is noon CST.
-    - cron: "0 17 * * *"
-    - cron: "25 17 * * *"
-    - cron: "0 18 * * *"
-    - cron: "25 18 * * *"
-    # 6:00 PM. 23:00 UTC is 6:00 PM CDT; 00:00 UTC is 6:00 PM CST.
-    - cron: "0 23 * * *"
-    - cron: "25 23 * * *"
-    - cron: "0 0 * * *"
-    - cron: "25 0 * * *"
+    # 8:30 AM Chicago. 13:37 UTC is 8:37 CDT; 14:37 UTC is 8:37 CST.
+    - cron: "37 13 * * *"
+    - cron: "52 13 * * *"
+    - cron: "37 14 * * *"
+    - cron: "52 14 * * *"
+    # Noon. 17:07 UTC is 12:07 PM CDT; 18:07 UTC is 12:07 PM CST.
+    - cron: "7 17 * * *"
+    - cron: "37 17 * * *"
+    - cron: "7 18 * * *"
+    - cron: "37 18 * * *"
+    # 6:00 PM. 23:07 UTC is 6:07 PM CDT; 00:07 UTC is 6:07 PM CST.
+    - cron: "7 23 * * *"
+    - cron: "37 23 * * *"
+    - cron: "7 0 * * *"
+    - cron: "37 0 * * *"
 
 permissions:
   contents: write
