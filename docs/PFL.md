@@ -79,17 +79,17 @@ flowchart LR
 
 ### 2.2 Timer schedule
 
-The workflow lists the morning tries plus 8:30 AM, noon, and 6:00 PM Chicago. Each later slot is written twice, once for standard time and once for daylight time, with a retry about 25 minutes later. GitHub treats cron as "no earlier than"; on this repo runs often start late. A scheduled run fetches only when the latest refresh is older than the Chicago slot that has already started (3:00 AM, 8:30 AM, noon, or 6:00 PM).
+The workflow lists the morning tries plus 8:30 AM, noon, and 6:00 PM Chicago. Each later slot is written twice, once for standard time and once for daylight time, with one later retry. The minutes stay off :00, :15, :30, and :45. GitHub treats cron as "no earlier than"; on this repo runs often start late. A scheduled run fetches only when the latest refresh is older than the Chicago slot that has already started (3:00 AM, 8:30 AM, noon, or 6:00 PM).
 
 | UTC | Central (winter, CST) | Central (summer, CDT) | Role |
 |---|---|---|---|
-| 09:07–16:53 | 3:07–10:53 AM | 4:07–11:53 AM | Morning tries, eight times |
-| 13:30 and 13:55 | 7:30 and 7:55 AM | 8:30 and 8:55 AM | 8:30 AM in summer; morning in winter |
-| 14:30 and 14:55 | 8:30 and 8:55 AM | 9:30 and 9:55 AM | 8:30 AM in winter; later retry in summer |
-| 17:00 and 17:25 | 11:00 and 11:25 AM | 12:00 and 12:25 PM | Noon in summer |
-| 18:00 and 18:25 | 12:00 and 12:25 PM | 1:00 and 1:25 PM | Noon in winter |
-| 23:00 and 23:25 | 5:00 and 5:25 PM | 6:00 and 6:25 PM | 6:00 PM in summer |
-| 00:00 and 00:25 | 6:00 and 6:25 PM | 7:00 and 7:25 PM | 6:00 PM in winter |
+| 09:07, 10:22, 11:23, 12:37, 13:22, 14:41, 15:52, 16:53 | 3:07–10:53 AM | 4:07–11:53 AM | Morning tries, eight times |
+| 13:37 and 13:52 | 7:37 and 7:52 AM | 8:37 and 8:52 AM | 8:30 AM in summer; morning in winter |
+| 14:37 and 14:52 | 8:37 and 8:52 AM | 9:37 and 9:52 AM | 8:30 AM in winter; later retry in summer |
+| 17:07 and 17:37 | 11:07 and 11:37 AM | 12:07 and 12:37 PM | Noon in summer |
+| 18:07 and 18:37 | 12:07 and 12:37 PM | 1:07 and 1:37 PM | Noon in winter |
+| 23:07 and 23:37 | 5:07 and 5:37 PM | 6:07 and 6:37 PM | 6:00 PM in summer |
+| 00:07 and 00:37 | 6:07 and 6:37 PM | 7:07 and 7:37 PM | 6:00 PM in winter |
 
 ### 2.3 Step table
 
