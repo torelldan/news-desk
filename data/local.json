@@ -1,6 +1,7 @@
 {
   "gaps": [
-    "Power_TN row hidden (2025-10-06, affected 0, served 0)."
+    "Power_TN row hidden (2025-10-06, affected 0, served 0).",
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
@@ -9,10 +10,10 @@
       "date": "2026-12-04",
       "id": "local-nws:f2c460a594c92c34",
       "kind": "nws",
-      "label": "Dec 4, 2026 9:23 AM CT",
+      "label": "Dec 4, 2026 1:47 PM CT",
       "lane": "local",
       "note": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...A portion of Middle Tennessee, including the following\ncounties, Bedford, Cannon, Cheatham, Clay, Coffee, Cumberland,\nDavidson, De Kalb, Dickson, Fentress, Giles, Grundy, Hickman,\nHouston, Humphreys, Jackson, Lawrence, Lewis, Macon, Marshall,\nMaury, Montgomery, Overton, Perry, Pickett, Putnam, Robertson,\nRutherford, Smith, Stew",
-      "published": "2026-12-04T09:23:53-06:00",
+      "published": "2026-12-04T13:47:47-06:00",
       "severity": "ACTION",
       "soWhat": "Flood Watch issued December 4 at 8:32AM CST until December 7 at 12:00AM CST by NWS Nashville TN covers * WHAT. What to do: stay off those roads.",
       "source": "NWS",
@@ -41,26 +42,6 @@
       ],
       "title": "TDOT Williamson roads",
       "url": "https://smartway.tn.gov/"
-    },
-    {
-      "action": "no action needed",
-      "confidence": "reported",
-      "date": "2026-12-01",
-      "id": "local-tema:fd58518bbcba1603",
-      "kind": "tema",
-      "label": "Dec 1, 2026",
-      "lane": "local",
-      "note": "TEMA news release, Dec 1, 2026. Tennessee. Not a Williamson County / 37179 notice.",
-      "published": "2026-12-01T12:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TEMA",
-      "sourceCount": 1,
-      "tags": [
-        "tennessee"
-      ],
-      "title": "Tennessee Receives $4.16 Million to Strengthen Response to Drone Threats",
-      "url": "https://www.tn.gov/tema/news/2026/12/1/tennessee-receives--4-16-million-to-strengthen-response-to-drone-threats.html"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
