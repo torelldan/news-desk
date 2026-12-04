@@ -2,16 +2,11 @@
   "series": [
     {
       "asOf": "2026-12-03",
-      "changePct": 0.22,
+      "changePct": 0.01,
       "id": "dxy",
-      "level": 105.066,
+      "level": 105.053,
       "name": "DXY",
       "points": [
-        {
-          "date": "2026-07-15",
-          "price": 100.5,
-          "volume": 0
-        },
         {
           "date": "2026-07-16",
           "price": 100.73,
@@ -504,7 +499,12 @@
         },
         {
           "date": "2026-12-03",
-          "price": 105.066,
+          "price": 105.04,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 105.053,
           "volume": 0
         }
       ],
@@ -512,16 +512,11 @@
     },
     {
       "asOf": "2026-12-03",
-      "changePct": 2.43,
+      "changePct": -1.04,
       "id": "gold",
-      "level": 3768.8,
+      "level": 3731.6001,
       "name": "Gold",
       "points": [
-        {
-          "date": "2026-07-15",
-          "price": 4051.8,
-          "volume": 113034
-        },
         {
           "date": "2026-07-16",
           "price": 3992.1001,
@@ -1010,28 +1005,28 @@
         {
           "date": "2026-12-02",
           "price": 3679.5,
-          "volume": 144623
+          "volume": 131884
         },
         {
           "date": "2026-12-03",
-          "price": 3768.8,
-          "volume": 194897
+          "price": 3770.8999,
+          "volume": 131884
+        },
+        {
+          "date": "2026-12-03",
+          "price": 3731.6001,
+          "volume": 17889
         }
       ],
       "source": "https://finance.yahoo.com/quote/GC%3DF"
     },
     {
       "asOf": "2026-12-03",
-      "changePct": 4.86,
+      "changePct": -1.81,
       "id": "silver",
-      "level": 46.385,
+      "level": 45.095,
       "name": "Silver",
       "points": [
-        {
-          "date": "2026-07-15",
-          "price": 57.11,
-          "volume": 568
-        },
         {
           "date": "2026-07-16",
           "price": 55.898,
@@ -1520,21 +1515,26 @@
         {
           "date": "2026-12-02",
           "price": 44.237,
-          "volume": 690
+          "volume": 116
         },
         {
           "date": "2026-12-03",
-          "price": 46.385,
-          "volume": 66933
+          "price": 45.926,
+          "volume": 116
+        },
+        {
+          "date": "2026-12-03",
+          "price": 45.095,
+          "volume": 8801
         }
       ],
       "source": "https://finance.yahoo.com/quote/SI%3DF"
     },
     {
       "asOf": "2026-12-03",
-      "changePct": -11.6,
+      "changePct": -11.57,
       "id": "btc",
-      "level": 51836.94,
+      "level": 51852.45,
       "name": "BTC",
       "points": [
         {
@@ -1899,16 +1899,16 @@
         },
         {
           "date": "2026-12-03",
-          "price": 51836.94
+          "price": 51852.45
         }
       ],
       "source": "https://www.coingecko.com/en/coins/bitcoin"
     },
     {
       "asOf": "2026-12-03",
-      "changePct": -4.14,
+      "changePct": -3.33,
       "id": "eth",
-      "level": 1577.84,
+      "level": 1591.15,
       "name": "ETH",
       "points": [
         {
@@ -2273,7 +2273,7 @@
         },
         {
           "date": "2026-12-03",
-          "price": 1577.84
+          "price": 1591.15
         }
       ],
       "source": "https://www.coingecko.com/en/coins/ethereum"
