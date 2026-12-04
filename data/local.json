@@ -4,25 +4,25 @@
   ],
   "items": [
     {
-      "action": "no action needed",
+      "action": "Top off fuel and water. Recheck this item on the next refresh.",
       "confidence": "reported",
       "date": "2026-12-04",
-      "id": "local-nws-none",
+      "id": "local-nws:f2c460a594c92c34",
       "kind": "nws",
-      "label": "Dec 4, 2026 6:18 AM CT",
+      "label": "Dec 4, 2026 9:23 AM CT",
       "lane": "local",
-      "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-04T06:18:16-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
+      "note": "* WHAT...Flooding caused by excessive rainfall is possible.\n\n* WHERE...A portion of Middle Tennessee, including the following\ncounties, Bedford, Cannon, Cheatham, Clay, Coffee, Cumberland,\nDavidson, De Kalb, Dickson, Fentress, Giles, Grundy, Hickman,\nHouston, Humphreys, Jackson, Lawrence, Lewis, Macon, Marshall,\nMaury, Montgomery, Overton, Perry, Pickett, Putnam, Robertson,\nRutherford, Smith, Stew",
+      "published": "2026-12-04T09:23:53-06:00",
+      "severity": "ACTION",
+      "soWhat": "Flood Watch issued December 4 at 8:32AM CST until December 7 at 12:00AM CST by NWS Nashville TN covers * WHAT. What to do: stay off those roads.",
       "source": "NWS",
       "sourceCount": 1,
       "tags": [
         "tennessee",
         "williamson"
       ],
-      "title": "No active NWS alert for Thompson's Station (37179)",
-      "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
+      "title": "Flood Watch issued December 4 at 8:32AM CST until December 7 at 12:00AM CST by NWS Nashville TN",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ffed3b459d9898cfd8e8fcd0e5044c48256ac65c.001.1"
     },
     {
       "confidence": "rumor",
