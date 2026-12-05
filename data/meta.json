@@ -1,14 +1,39 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION Flood Watch. Global: Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official - AP News. Rising topic: ukraine war (3 outlets this window). Local: Flood Watch issued December 4 at 5:28PM CST until December 7 at 12:00AM CST by NWS Nashville TN.",
-  "checkedAt": "2026-12-04T18:07:00-06:00",
-  "checkedLabel": "Dec 4, 2026 6:07 PM CT",
+  "brief": "Open risk: ACTION Flood Watch. Global: Europe pushes for Ukraine peace talks as Russia fuels new controversy - France 24. Rising topic: trump iran war (US daily list 2000+). Local: Flood Watch issued December 5 at 6:35AM CST until December 7 at 12:00AM CST by NWS Nashville TN.",
+  "checkedAt": "2026-12-05T07:43:51-06:00",
+  "checkedLabel": "Dec 5, 2026 7:43 AM CT",
   "errors": [
     "European storm: 0 headlines for this check."
   ],
   "retainDays": 120,
   "spikes": {
-    "labs": [],
+    "labs": [
+      {
+        "field": "ai",
+        "links": [
+          {
+            "source": "WSJ",
+            "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5"
+          },
+          {
+            "source": "OpenAI",
+            "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+            "url": "https://openai.com/business/customer-stories/intuit"
+          },
+          {
+            "source": "OpenAI",
+            "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5"
+          }
+        ],
+        "outlets": 2,
+        "state": "EVENT",
+        "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ",
+        "topic": "OpenAI"
+      }
+    ],
     "markets": [
       {
         "links": [
@@ -33,7 +58,7 @@
             "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUlJSVJJaXBWUE9kOW5wTTJLQ2tMd3Y4aHhpWXdEelI5dDlFYnJrdzd3QWVSM3hYNHZYQ081dm02LXUzMUdrWjlETVU4N3RHLWFET1E4Rl9GYlJySFhNSGZkaTJhcFVrQy1WSjJINUQ0ak1oSGJTYzZ2d1VnR3NtUEVZZXFLbWpDdDcxbmVoX1EwVDJ0VS01TmZXRVdPRkU?oc=5"
           }
         ],
-        "outlets": 8,
+        "outlets": 7,
         "region": "USA",
         "state": "RISING",
         "title": "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the central bank’s policy meeting next week, at which officials are expected to raise interest rates. Read - Facebook",
@@ -120,6 +145,30 @@
         "state": "RISING",
         "title": "ECB's Lane sees no sign of unmoored inflation expectations - Yahoo Finance",
         "topic": "inflation"
+      },
+      {
+        "links": [
+          {
+            "source": "China Labour Bulletin",
+            "title": "Nasdaq and S&P 500 open lower as Nvidia leads losses on filing delay - China Labour Bulletin",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzFzQnUtblFPWjFRR2d6SFZpbnJUX3RYRVB6RE40VVh0ei1PWFJFRnNzdHA4eE5wOXFXLXJka2RMb3pmYnZQZWhIRVpDZHlBRVNVRVNSQU1sWlpMOHZfT2RjUkZDdjJZSzE4TWczRlhCcjVDdWtUaWpVQUNCZ20xX1pHNlhGSFF3ekZZZ0QwakdUeVdjR1ltalpkbnlTbUU?oc=5"
+          },
+          {
+            "source": "Kiripost",
+            "title": "Asian Stocks Are Mixed as the Nvidia Inquiry Widens in the US - Kiripost",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnllc0Jjazgxb21zcFhoX0ZEWHRxT2Z0Vk15TDdlOGF2X3dJZDVNSDlHWHVIendiUHlIb0dsejYxRk11bHpaV0p0M0puYWtOX3VhcXhwdGUydXJlVU4wZkFWLTIwbE14WUtUYVF5SEU5akl1a21tdVRVV3RkYlcyNm1DV1Q4VFl1VWZ4bFNDTEp1ZTlv?oc=5"
+          },
+          {
+            "source": "Share Talk",
+            "title": "FTSE 100 outlook subdued amid Nvidia scrutiny and Buffett’s death - Share Talk",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNEx5OVpFSk5kVldrc1pUazVYQ00xLUhNMVVzNjBmZnNDOC02Zjc0em56d1RFSTF6SVNZT2NPZWo5ajhTWVpLR2Vnb1NHZ1ptbUxhS3ZtaUVja1Z0WHBSM1c3WFh5dFBnbVhlYmtzQkkyM3Zmdl9RaDh3THBmSl9tYTZDT2dMejY5bUgtRmI2TkxYMGNsN1Zj?oc=5"
+          }
+        ],
+        "outlets": 3,
+        "region": "Asia",
+        "state": "RISING",
+        "title": "Nasdaq and S&P 500 open lower as Nvidia leads losses on filing delay - China Labour Bulletin",
+        "topic": "Nvidia"
       },
       {
         "links": [
@@ -221,9 +270,9 @@
       }
     ]
   },
-  "today": "2026-12-04",
+  "today": "2026-12-05",
   "trends": {
-    "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
+    "google": "Google Trends US daily list answered (10 topics). 1 of 10 Google trends matched today's board.",
     "mode": "trends",
     "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board. The endpoint answered and none of the names matched."
   },

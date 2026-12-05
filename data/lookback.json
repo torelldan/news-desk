@@ -1,82 +1,104 @@
 {
-  "calls": [],
-  "escalated": [],
+  "calls": [
+    {
+      "note": "The stored outlook said higher, and the item left the board.",
+      "related": 0,
+      "relatedSources": [],
+      "title": "headline:585c48c3bdfff5e0",
+      "verdict": "wrong"
+    }
+  ],
+  "escalated": [
+    {
+      "note": "STANDBY → ALERT since 2026-11-28",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Polish gunman who killed 6 people in Krakow has 'ultranationalistic' views, authorities say - Dayton Daily News"
+    },
+    {
+      "note": "STANDBY → ALERT since 2026-11-28",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Europe pushes for Ukraine peace talks as Russia fuels new controversy - France 24"
+    }
+  ],
   "fizzled": [
     {
-      "note": "On the board 2026-11-27 at ALERT, absent now.",
+      "note": "On the board 2026-11-28 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Wind Advisory"
+    },
+    {
+      "note": "On the board 2026-11-28 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Influenza A(H5N1) - United States of America"
     },
     {
-      "note": "On the board 2026-11-27 at ALERT, absent now.",
+      "note": "On the board 2026-11-28 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Air Force's cloud computing platform hacked in latest cyberattack on federal assets - WRAL"
+    },
+    {
+      "note": "On the board 2026-11-28 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access"
     },
     {
-      "note": "On the board 2026-11-27 at ALERT, absent now.",
-      "related": 1,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "sourceCount": 1,
-      "title": "CVE-2025-41450 Danfoss AK-SM 800A Series Improper Authentication Vulnerability"
-    },
-    {
-      "note": "On the board 2026-11-27 at ALERT, absent now.",
+      "note": "On the board 2026-11-28 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "The US Government Is Under AI Cyberattack - Forbes"
+      "title": "One dead, two injured in Poland’s second school attack in two days - DD News"
     },
     {
-      "note": "On the board 2026-11-27 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "An unclassified CIA system was breached in a cyberattack, AP source says - Federal News Network"
-    },
-    {
-      "note": "On the board 2026-11-27 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Solomon Islands signs treaty with Australia that checks China's influence in the South Pacific - AP News"
-    },
-    {
-      "note": "On the board 2026-11-27 at ALERT, absent now.",
+      "note": "On the board 2026-11-28 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "ICC judge Kimberly Prost tries war crimes. She’s a target of US sanctions - Al Jazeera"
     },
     {
-      "note": "ALERT → STANDBY since 2026-11-27",
+      "note": "On the board 2026-11-28 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
-      "severity": "STANDBY",
-      "title": "CVE-2026-103406 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability"
+      "severity": "ALERT",
+      "title": "Was Japan’s Leader Snubbed at China’s Big Summit? A Visual Evaluation. - The New York Times"
     },
     {
-      "note": "ALERT → STANDBY since 2026-11-27",
+      "note": "On the board 2026-11-28 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
-      "severity": "STANDBY",
-      "title": "CVE-2026-133469 Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability"
+      "severity": "ALERT",
+      "title": "IAEA working with Russia, Ukraine on ceasefire to repair power link at Zaporizhzhia nuclear plant - Reuters"
     },
     {
-      "note": "ALERT → STANDBY since 2026-11-27",
+      "note": "On the board 2026-11-28 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Rough seas on southern Black Sea coast, disruption in Burgas after cable cut - BurgasMedia"
+    },
+    {
+      "note": "ALERT → STANDBY since 2026-11-28",
       "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
-      "title": "At least 6 killed, several injured in shooting at Polish market square: Police - ABC News - Breaking News, Latest News and Videos"
+      "title": "CVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
     }
   ],
   "newSince": [
     {
-      "note": "New since 2026-11-27 · now ACTION",
+      "note": "New since 2026-11-28 · now ACTION",
       "related": 1,
       "relatedSources": [],
       "severity": "ACTION",
@@ -84,62 +106,55 @@
       "title": "The Atlantic hurricane season runs from June 1st through November 30th."
     },
     {
-      "note": "New since 2026-11-27 · now ACTION",
+      "note": "New since 2026-11-28 · now ACTION",
       "related": 0,
       "relatedSources": [],
       "severity": "ACTION",
       "title": "Flood Watch"
     },
     {
-      "note": "New since 2026-11-27 · now ALERT",
+      "note": "New since 2026-11-28 · now ALERT",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Dense Fog Advisory"
+    },
+    {
+      "note": "New since 2026-11-28 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks"
     },
     {
-      "note": "New since 2026-11-27 · now ALERT",
+      "note": "New since 2026-11-28 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
     },
     {
-      "note": "New since 2026-11-27 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official - AP News"
-    },
-    {
-      "note": "New since 2026-11-27 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Ukrainian allies push new sanctions on Russia's shadow fleet - DW.com"
-    },
-    {
-      "note": "New since 2026-11-27 · now ALERT",
+      "note": "New since 2026-11-28 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "United States and Russia Block Mandate for Autonomous Weapons Treaty Negotiations - American Society of International Law"
     },
     {
-      "note": "New since 2026-11-27 · now ALERT",
+      "note": "New since 2026-11-28 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - AP News"
+      "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters"
     },
     {
-      "note": "New since 2026-11-27 · now ALERT",
+      "note": "New since 2026-11-28 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Local protesters speak out against Putin, Xi possibly attending G20 summit in Doral - WSVN"
+      "title": "Tinubu invited to US: Donald Trump invite Nigeria for G20 summit, South Africa excluded - BBC"
     }
   ],
-  "note": "Compared with the stored board on 2026-11-27.",
-  "since": "2026-11-27"
+  "note": "Compared with the stored board on 2026-11-28.",
+  "since": "2026-11-28"
 }

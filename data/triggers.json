@@ -1,51 +1,5 @@
 {
-  "checklist": [
-    "fuel",
-    "water",
-    "cash",
-    "meds"
-  ],
-  "items": [
-    {
-      "action": "no action needed",
-      "checklist": [
-        "fuel",
-        "water",
-        "cash",
-        "meds"
-      ],
-      "confidence": "reported",
-      "id": "btc-drop",
-      "kind": "trigger",
-      "lane": "desk",
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "Desk threshold",
-      "sourceCount": 1,
-      "title": "BTC -12.7% on the day (threshold -10%)",
-      "url": "https://www.coingecko.com/en/coins/bitcoin",
-      "why": "Daily move from the stored crypto series."
-    },
-    {
-      "action": "no action needed",
-      "checklist": [
-        "fuel",
-        "water",
-        "cash",
-        "meds"
-      ],
-      "confidence": "reported",
-      "id": "eth-drop",
-      "kind": "trigger",
-      "lane": "desk",
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "Desk threshold",
-      "sourceCount": 1,
-      "title": "ETH -10.27% on the day (threshold -10%)",
-      "url": "https://www.coingecko.com/en/coins/ethereum",
-      "why": "Daily move from the stored crypto series."
-    }
-  ],
+  "checklist": [],
+  "items": [],
   "note": "Thresholds: Gulf tropical system, outbreak naming the US, quake M7+, Tennessee tornado or hurricane warning, gold +3% day, silver +5% day, BTC or ETH -10% day."
 }
