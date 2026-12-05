@@ -1,7 +1,6 @@
 {
   "gaps": [
-    "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
+    "Power_TN row hidden (2025-10-06, affected 0, served 0)."
   ],
   "items": [
     {
@@ -10,10 +9,10 @@
       "date": "2026-12-05",
       "id": "local-nws:7d028d200c8f53d3",
       "kind": "nws",
-      "label": "Dec 5, 2026 11:53 AM CT",
+      "label": "Dec 5, 2026 12:50 PM CT",
       "lane": "local",
       "note": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Middle Tennessee, including the following\ncounties, Bedford, Cannon, Cheatham, Clay, Coffee, Cumberland,\nDavidson, De Kalb, Dickson, Fentress, Giles, Grundy, Hickman,\nHouston, Humphreys, Jackson, Lawrence, Lewis, Macon, Marshall,\nMaury, Montgomery, Overton, Perry, Pickett, Putnam, Robertson,\nRutherford",
-      "published": "2026-12-05T11:53:24-06:00",
+      "published": "2026-12-05T12:50:22-06:00",
       "severity": "ACTION",
       "soWhat": "Flood Watch issued December 5 at 6:35AM CST until December 7 at 12:00AM CST by NWS Nashville TN covers * WHAT. What to do: stay off those roads.",
       "source": "NWS",
@@ -34,7 +33,7 @@
       "label": "2026-12-05",
       "lane": "local",
       "note": "Other Maintenance",
-      "published": "2026-12-05T11:53:24-06:00",
+      "published": "2026-12-05T12:50:22-06:00",
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "TDOT SmartWay",
@@ -55,7 +54,7 @@
       "label": "2026-12-05",
       "lane": "local",
       "note": "Other Maintenance",
-      "published": "2026-12-05T11:53:24-06:00",
+      "published": "2026-12-05T12:50:22-06:00",
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "TDOT SmartWay",
@@ -66,6 +65,47 @@
       ],
       "title": "State Route 100 WB and EB in Williamson County - between LOG MILE 7 and LOG MILE 5 Other Maintenance will result in lane closures on Sat from 8:00 AM to 11:30 AM (CT).",
       "url": "https://smartway.tn.gov/"
+    },
+    {
+      "action": "no action needed",
+      "confidence": "reported",
+      "date": "2026-12-05",
+      "id": "local-tema:0cbafb547cfdac09",
+      "kind": "tema",
+      "label": "Dec 5, 2026",
+      "lane": "local",
+      "note": "TEMA news release, Dec 5, 2026. Tennessee. Not a Williamson County / 37179 notice.",
+      "published": "2026-12-05T12:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "TEMA",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee"
+      ],
+      "title": "TEMA Urges Tennesseans to Prepare for Severe Weather Expected Sunday, Dec. 6",
+      "url": "https://www.tn.gov/tema/news/2026/12/5/tema-urges-tennesseans-to-prepare-for-severe-weather--expected-sunday--dec--6.html"
+    },
+    {
+      "action": "no action needed",
+      "confidence": "reported",
+      "date": "2026-12-04",
+      "id": "local-tema:45bca9510d6f9405",
+      "kind": "tema",
+      "label": "Dec 4, 2026",
+      "lane": "local",
+      "note": "TEMA news release, Dec 4, 2026. Polk County. Not a Williamson County / 37179 notice.",
+      "published": "2026-12-04T12:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "TEMA",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee",
+        "polk"
+      ],
+      "title": "TEMA Extends Multi-Agency Resource Center Hours in Polk County",
+      "url": "https://www.tn.gov/tema/news/2026/12/4/tema-extends-multi-agency-resource-center-hours-in--polk-county.html"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
