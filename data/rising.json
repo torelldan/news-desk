@@ -1,87 +1,54 @@
 {
-  "changes": [
-    {
-      "change": "updated",
-      "date": "2026-12-05",
-      "note": "",
-      "section": "Rising situations",
-      "severity": "ALERT",
-      "title": "attack is FADING"
-    }
-  ],
+  "changes": [],
   "gaps": [],
   "items": [
     {
       "links": [
         {
+          "date": "2026-12-05",
+          "source": "NWS",
+          "title": "Flood Watch",
+          "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bde7e89beabcce46371e55432526dc18e5e8282.001.1"
+        }
+      ],
+      "reasons": "US daily list 50000+",
+      "score": 3,
+      "sourceCount": 1,
+      "state": "RISING",
+      "topic": "flood watch"
+    },
+    {
+      "links": [
+        {
           "date": "2026-12-04",
-          "source": "Dayton Daily News",
-          "title": "Polish gunman who killed 6 people in Krakow has 'ultranationalistic' views, authorities say - Dayton Daily News",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdk5HQVVUbkV5Ym85c3lkQVVjMmJlQ1p6MjFGR0FyY2lnVi0tYmw5YlNXZ1ppY0haZ3M1NV9HZF9iSExvUmdGWTB4cFNISXBlN0FwcU1lTWt1LUVKMzI2SHBhUkMtckVqSjdVWE44aGlKbWcwSWs3WkE4RWljMDhtWkVaMGlQb2RoYWtGRjJDQTNrUTY3eERHb3plVHQ2aGlIRHBVd2JtUWZiVnYtb25HR1Z5a0NBa3JVSFV2SGJEMGk3b3d1dXZIQU1wRFZWcmRYNTdrOEhvaHBtRTRsRlZwWkRrODNfak02c01BdUtkN1ZWTzZFX1ZSZHRhaWFSRTltbVE?oc=5"
+          "source": "Institute for the Study of War",
+          "title": "Iran Update, December 4, 2026 - Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc1ROdmV1Ymt0WHZjSXdhR2VLUlNoNGdraWVmWFZEUUhxeXFiV0pMdUk5TzNBSUExV1FxdXBlYzZub29vMW9NbGh2aU9VZ0lPMGV2TUk0dFpVR0RtcGZyWFFubm9WVTFPeGNsa2FpRUFLTEE1Zm1ZSDYxXzBvTTd1QWdvaGU?oc=5"
+        },
+        {
+          "date": "2026-12-04",
+          "source": "NPR",
+          "title": "Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWhOanFMYmw1Z1VuZF9fNjRvMTBnT3Z1N3VPNGVuM3RDQlIxcE9sbFJNRnZGemVQWTdxRUpwWk1lSHg5NlpjcFRWSjBWbmxibmprc1FROWRhbHFSTjJTSlVEWFgyWG1RY294bXpWUVN1S2V5WnBud1dfV3FIQng1NGNEN3AzQ2lod05fZWZSNE5DZ2Q1UlVMUHVtVHl4cUxJUzhIQkpJSW9ZSVhGNEVrUmdiWE5WTXVSYmR2ZzVocUw4dw?oc=5"
         },
         {
           "date": "2026-12-03",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "title": "4 killed, 23 injured in Russian drone attacks on Kyiv, including shopping center - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWJxSHc3WmRWbE52LTdCWUZQZWlwVDBSOEhYM3NLWGxUQTlUTkI0UzZnNlFSa3pTM1BFYTZKQUkyNHQ2bDNjajZJLWJPYzdmN2IxVkNZM3RucDQtcExFRkYxNy1nX2ctcWFFcDdFWUN6Qy1pbXcyNFQtckp0a2JjeWI2ZVhJYjk2Y0xJQVN3RkdObGhUZmtHN1dNUERwb0tJ0gGmAUFVX3lxTFBiYWExVVZwRTRKNjh4NF9qQWY5dVpIVHBvZFJ5YXdkbDZTcmZpdWV5ZmNqNUFZMjRyTW9LUk5FVlpFNFlfZkhNUlYwN0NQcmk5MU9xUzY5MFFVbmJBX0JaaklHQjBPZXRjZU5uaUF6ZGRpWmRsclhhaVZZbWRSYVRxNTlGaVVfZHdyZjdEdzBNRXZQLTdmX294SGVWLXAxbzhDaktkX3c?oc=5"
+          "source": "The Long War Journal",
+          "title": "Iran’s war within: Regime survival and the Iranian resistance - The Long War Journal",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVy1xaUc1TU51ZlkzQzBiSkdYLVlSdEhRUE1oQ0pLWnZfc3pHNy1EdG9CMjctWXE2MzN0eTVNbURQbE9rOHQxc3ROMldnU1d4LVpDdUFmbGd2VlFDVnhZSUcyTkYtZXF6YWZleUU5dy1JZjI3VHA5TFdEdkQ2ZjR3N2phREdaR2Fad1pWcmtGR0FWenVWNGpzU29XQVhEdHR2b0QtdndqZDdYdlB5OTdvdQ?oc=5"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "CNBC",
+          "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zN3liQzBTVHRPdUNpWkllWFZfVDJMcTNaQ29JUnh4RnMyNXg2eUR4RU1sdTNSaWp6VlJ1NGFzbFBkNmc5T2d4ekw1T0ZhX0ttUGZ2ZWFkQUJ2dTYyUkEyY2VmYTlsR0pEbmU4?oc=5"
         }
       ],
-      "reasons": "",
-      "score": 0,
-      "sourceCount": 2,
-      "spark": [
-        {
-          "price": 4
-        },
-        {
-          "price": 4
-        },
-        {
-          "price": 4
-        },
-        {
-          "price": 4
-        },
-        {
-          "price": 6
-        },
-        {
-          "price": 5
-        },
-        {
-          "price": 5
-        },
-        {
-          "price": 5
-        },
-        {
-          "price": 1
-        },
-        {
-          "price": 2
-        },
-        {
-          "price": 3
-        },
-        {
-          "price": 2
-        },
-        {
-          "price": 1
-        },
-        {
-          "price": 2
-        }
-      ],
-      "state": "FADING",
-      "topic": "attack"
-    },
-    {
-      "links": [],
-      "reasons": "US daily list 2000+",
-      "score": 3,
+      "reasons": "4 outlets this window",
+      "score": 4,
+      "sourceCount": 4,
       "state": "RISING",
-      "topic": "trump iran war"
+      "topic": "iran war"
     },
     {
       "links": [
@@ -120,37 +87,37 @@
       "links": [
         {
           "date": "2026-12-04",
-          "source": "Manara Magazine",
-          "title": "Why a Democratic Congress Will Struggle to End the War with Iran - Manara Magazine",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kRzREUWRNQ2xkUGVmZklENXo5SVEyUUJGM3V6YWg3WHRueFU4Y1lxN2o2YzdzbWlqRUFQLUJqU3hDT3RlRUVzUDRuNkhSbDJLMHlja2RuZllOZEkza1NvaWdwd1U4Qkh0V1pOalIxMWQ3WjRrV1hIblpua3Z5WkE?oc=5"
+          "source": "Just Security",
+          "title": "Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed - Just Security",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRzg1eG80YlZRSk1FdjBnWWNncEZuVGx1Rm5lbXNERWRadE9oTzJQMXNVdEkyMDh5TE9SWWxTcm1nRXkzY2hXZ1BpdTdxaWZFSmJDd2IzRlZXZFRXRW5jZ3dzWkZoUjNDRHZGbTdPMlg4Q1ByYU1GdGpDb2RJZw?oc=5"
         },
         {
-          "date": "2026-12-04",
-          "source": "NPR",
-          "title": "Internal Army report raises questions about U.S. preparedness at Iran war's start - NPR",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWhOanFMYmw1Z1VuZF9fNjRvMTBnT3Z1N3VPNGVuM3RDQlIxcE9sbFJNRnZGemVQWTdxRUpwWk1lSHg5NlpjcFRWSjBWbmxibmprc1FROWRhbHFSTjJTSlVEWFgyWG1RY294bXpWUVN1S2V5WnBud1dfV3FIQng1NGNEN3AzQ2lod05fZWZSNE5DZ2Q1UlVMUHVtVHl4cUxJUzhIQkpJSW9ZSVhGNEVrUmdiWE5WTXVSYmR2ZzVocUw4dw?oc=5"
+          "date": "2026-12-02",
+          "source": "PBS",
+          "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say - PBS",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRG1WTlhwLW5yVTluSm92TUlyc0taMW9PejZJSllYNXpjOUpoa0JwX09tMWFucUtrZjdIX1ZBQ2xfMGRwT2VSTDFsM1YtQWpWUTlWRE1XOVVVT1VvX2xmR0YxeVM2SnFkZ0dnRGFSZm5zcC1ObGtfRlhJSFJoMzNJdklidjIzRTI1S1l5dkUxWElaUEF0QmVKZlRHZHRjVkhoeE9ORTNlcEZqVHJCcUZ4c3hXTmRlU281dFRfeWxZVUVnM015UmF3SXc0bTR2ZU3SAdQBQVVfeXFMUFJtc0dRcWFkWDBrR0FycnE0SFBadEQxbFZUZ1JuOWhqQ2VVa2V5X3hLblpZTm4yUmFOZ3JIbHRycWdEZzJ0V2NUeWtUcEowWHpkb21CRm14LWRXQ3pZT1lGQ2RTdjNhLUlvWnBuTmc0YjJhR0FTZTBoOGRXQ19vU2xKc25BZF9kLWFBek9KUHRwbFFxek8tbHlzeGw5MmpIWjRMSndGZ0kxakU2M2E2aWlOa25qeVhENEppWkR6cjFadkJTRGVNU01JRzM2QnlBVTlKLVE?oc=5"
         },
         {
-          "date": "2026-12-03",
-          "source": "The Long War Journal",
-          "title": "Iran’s war within: Regime survival and the Iranian resistance - The Long War Journal",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVy1xaUc1TU51ZlkzQzBiSkdYLVlSdEhRUE1oQ0pLWnZfc3pHNy1EdG9CMjctWXE2MzN0eTVNbURQbE9rOHQxc3ROMldnU1d4LVpDdUFmbGd2VlFDVnhZSUcyTkYtZXF6YWZleUU5dy1JZjI3VHA5TFdEdkQ2ZjR3N2phREdaR2Fad1pWcmtGR0FWenVWNGpzU29XQVhEdHR2b0QtdndqZDdYdlB5OTdvdQ?oc=5"
-        },
-        {
-          "date": "2026-11-29",
-          "source": "Institute for the Study of War",
-          "title": "Iran Update, November 29, 2026 - Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdk56dnh3NlhYVlZ2UFNaVXEtMmEtOGlVWEN1SDg1UUVGaDg2WDIwcUUtWWhuRzAtbTBidnUzMXlyZDk2Yk1adEFRMDEzeGxQLW9mSmlsUnlCSFJsT2o2VHVHalpFMkZ4NjJDRGJMNUQycTJpeE1HOUQ0b3YtbUVTbklSclY1Zw?oc=5"
+          "date": "2026-11-30",
+          "source": "Yale School of Public Health",
+          "title": "Counting the taken: 38,601 of Ukraine’s children moved to Russia and occupied Crimea - Yale School of Public Health",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSk0zNFJRbVp6VzdQdVhiNHJ2SUk5ZFJoWnFzRk90V2xWYlR6c2lUaWMybmxOWlk5djhENmdCUFFfNDVQME1sYlBocWpybVg2QzdzTEtncGU3cDh2dE9HeENheTRwSXdwMkRqRFNfcTMyUXFPbnBGZXFJc1o0Y1JwOEtncU9QOThEMmZuVHU4YWE1VWxYaTBWdkJxUHZrMXVLSGFVV2FsNHJRMFMwWVBQOC02REhsU3Nq?oc=5"
         }
       ],
-      "reasons": "4 outlets this window",
-      "score": 4,
-      "sourceCount": 4,
+      "reasons": "3 outlets this window",
+      "score": 3,
+      "sourceCount": 3,
       "state": "RISING",
-      "topic": "iran war"
+      "topic": "ukraine war"
     },
     {
       "links": [
+        {
+          "date": "2026-12-04",
+          "source": "AP",
+          "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkx4eEZWVG5rNThNSEpqeTdwWEw2YWNVdkl5RTJ6a1RvZzM4bkhkaVk0NV9CV0ZoSUF5czA1Zk9ack81UzdMVnpFZTRvRDR3WWVNMzJuX3kydDltY1M2aEUtc0FJNnpIOV8wblhsZWxTajVobFZFb0lFOFFnazhRY0JBX2dlZDl3WG5WNzdQSTdYczVkbklfTDA2SQ?oc=5"
+        },
         {
           "date": "2026-12-05",
           "source": "France 24",
@@ -159,25 +126,19 @@
         },
         {
           "date": "2026-12-04",
-          "source": "AP",
-          "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - AP News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkx4eEZWVG5rNThNSEpqeTdwWEw2YWNVdkl5RTJ6a1RvZzM4bkhkaVk0NV9CV0ZoSUF5czA1Zk9ack81UzdMVnpFZTRvRDR3WWVNMzJuX3kydDltY1M2aEUtc0FJNnpIOV8wblhsZWxTajVobFZFb0lFOFFnazhRY0JBX2dlZDl3WG5WNzdQSTdYczVkbklfTDA2SQ?oc=5"
+          "source": "DW.com",
+          "title": "Ukrainian allies push new sanctions on Russia's shadow fleet - DW.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlBHbWh3YlN4amhfV0dhbDZrUFgzQl9mUVdtaHZXc251S19SN1FWdVB5alhHaFJyX0Y1THFKU25nRlJHQjJhRUFGT2trcnYzbHctRjF4YzZSUnJnMVFrd25tdm0tSDI3cW82RnNqcGFJd1JSd0hqcnNzbUwyckNWSEFQa25ENGZJdk9XTS11bHRXWW9UR0NXeGRIZGw?oc=5"
         },
         {
           "date": "2026-12-04",
-          "source": "American Society of International Law",
-          "title": "United States and Russia Block Mandate for Autonomous Weapons Treaty Negotiations - American Society of International Law",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUNhREhKSVlvSmo1NDNYWERJbFh2WW9KSmxobGxjaHFSeno4eTc5UTA2dWZLYlhhMlpjQzhFVHdVdHdiZXI4a2VKckVnX1FXUjQ2XzBtMUEwaXdSVTZvN210NWxYMkEyN25jR21fUW1vdWpFNWNTNkJYT0VyQjNtTDNsdm8zQjZMaC1ndHpGUkNGMW1EbjRPa1ZEaHZHVWp0c3hXTzdYSQ?oc=5"
-        },
-        {
-          "date": "2026-12-04",
-          "source": "Reuters",
-          "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5"
+          "source": "BBC",
+          "title": "Tinubu invited to US: Donald Trump invite Nigeria for G20 summit, South Africa excluded - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XeGdHVERVOG5PdEhTdTRxaGdvSEE2bHpvbUVyUkpQZ3BnaElrb19FMGVqUFB4YXowdXlkeG9DRUtKc0ROXy1oNlh1Y3EzR2F1RkJfRWt6NkZZYm1reXfSAWNBVV95cUxNd19WMzVzUmg5YTRVOXQwQ3kxRWNnSEVTMDlnb2Q1VndlVXRxdjBfMlFwVVVqMVRtWDBBTnpjVVdyVDFNQ0tSRktpS2JZSzBvOVJlY0pZVXEwMTRyWVMwQThTT1E?oc=5"
         }
       ],
-      "reasons": "7 outlets this window",
-      "score": 7,
+      "reasons": "8 outlets this window",
+      "score": 8,
       "sourceCount": 4,
       "state": "RISING",
       "topic": "global"
