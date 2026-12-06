@@ -15024,7 +15024,7 @@
     },
     {
       "date": "2026-12-05",
-      "label": "Dec 5, 2026 12:50 PM CT",
+      "label": "Dec 5, 2026 6:32 PM CT",
       "outlooks": [
         {
           "id": "quake:4e5c7c7ccdba572e",
@@ -15067,12 +15067,12 @@
           "severity": "ACTION"
         },
         {
-          "id": "nws:c2e91173ebecfe1f",
+          "id": "nws:2379df672d1d48af",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ACTION"
         },
         {
-          "id": "nws:f08d40f1a3165260",
+          "id": "nws:2c6bc0d3feb0a0b4",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -15082,7 +15082,27 @@
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:362f5f2020ee091d",
+          "id": "gdacs:953c150a83e2a712",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:96f93bd9cb76fa57",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:a5901036731dc386",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:835a7706fdc961bf",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:99e120b66caf3de8",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -15093,21 +15113,6 @@
         },
         {
           "id": "gdacs:93b268ef5a1ac931",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:23ed16269eee4135",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:7e9188c9241e0023",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:8649b152e8c6af26",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -15202,12 +15207,17 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:3a36fd5025b8d557",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:f2e41bbac9a554c7",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:9bb6fbf72e24e39e",
+          "id": "headline:1d3e41e434251eb6",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -15302,14 +15312,14 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:4d0453bb9fcd14d4",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "ALERT"
-        },
-        {
           "id": "headline:5c3dd5ac33e60e5d",
           "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
           "severity": "STANDBY"
+        },
+        {
+          "id": "headline:4d0453bb9fcd14d4",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
         },
         {
           "id": "headline:8a23d5d723a87af4",
@@ -15317,19 +15327,19 @@
           "severity": "ALERT"
         },
         {
-          "id": "headline:ba2fb71cdbc6b70d",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:49c875510da5171f",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "ALERT"
-        },
-        {
           "id": "headline:8138bab772def371",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
+        },
+        {
+          "id": "headline:198d8850aa8bccb0",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
+        },
+        {
+          "id": "headline:ba2fb71cdbc6b70d",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
         },
         {
           "id": "headline:2d50052ab564320e",
@@ -15339,7 +15349,7 @@
         {
           "id": "headline:7efac4c4e5474087",
           "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "ALERT"
+          "severity": "STANDBY"
         }
       ],
       "threats": [
@@ -15392,13 +15402,13 @@
           "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th."
         },
         {
-          "id": "nws:c2e91173ebecfe1f",
+          "id": "nws:2379df672d1d48af",
           "kind": "nws",
           "severity": "ACTION",
           "title": "Flood Watch"
         },
         {
-          "id": "nws:f08d40f1a3165260",
+          "id": "nws:2c6bc0d3feb0a0b4",
           "kind": "nws",
           "severity": "STANDBY",
           "title": "High Wind Watch"
@@ -15410,7 +15420,31 @@
           "title": "Flood Advisory"
         },
         {
-          "id": "gdacs:362f5f2020ee091d",
+          "id": "gdacs:953c150a83e2a712",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Flood in Indonesia"
+        },
+        {
+          "id": "gdacs:96f93bd9cb76fa57",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Peru"
+        },
+        {
+          "id": "gdacs:a5901036731dc386",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Japan"
+        },
+        {
+          "id": "gdacs:835a7706fdc961bf",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in South Of Kermadec Islands"
+        },
+        {
+          "id": "gdacs:99e120b66caf3de8",
           "kind": "gdacs",
           "severity": "STANDBY",
           "title": "Earthquake in Russia"
@@ -15426,24 +15460,6 @@
           "kind": "gdacs",
           "severity": "STANDBY",
           "title": "Earthquake in Chile"
-        },
-        {
-          "id": "gdacs:23ed16269eee4135",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in México"
-        },
-        {
-          "id": "gdacs:7e9188c9241e0023",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in South Sandwich Islands Region"
-        },
-        {
-          "id": "gdacs:8649b152e8c6af26",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in Ecuador"
         },
         {
           "id": "who:efe00775e1898580",
@@ -15554,16 +15570,22 @@
           "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu - The New York Times"
         },
         {
+          "id": "headline:3a36fd5025b8d557",
+          "kind": "israel",
+          "severity": "STANDBY",
+          "title": "December 6 deadline looms for Israel’s government: Where do things stand? - Al Jazeera"
+        },
+        {
           "id": "headline:f2e41bbac9a554c7",
           "kind": "war-iran",
           "severity": "STANDBY",
           "title": "Iran Update, December 4, 2026 - Institute for the Study of War"
         },
         {
-          "id": "headline:9bb6fbf72e24e39e",
+          "id": "headline:1d3e41e434251eb6",
           "kind": "war-iran",
           "severity": "STANDBY",
-          "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times"
+          "title": "Trump strongly defends war with Iran even after midterms drubbing - The Guardian"
         },
         {
           "id": "headline:2f811aef0a99a4ef",
@@ -15674,16 +15696,16 @@
           "title": "Doomsday Clock"
         },
         {
-          "id": "headline:4d0453bb9fcd14d4",
-          "kind": "global",
-          "severity": "ALERT",
-          "title": "Europe pushes for Ukraine peace talks as Russia fuels new controversy - France 24"
-        },
-        {
           "id": "headline:5c3dd5ac33e60e5d",
           "kind": "global",
           "severity": "STANDBY",
           "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - AP News"
+        },
+        {
+          "id": "headline:4d0453bb9fcd14d4",
+          "kind": "global",
+          "severity": "ALERT",
+          "title": "US, Europe and Ukraine say they’re ready for peace talks with Russia - NewsNation"
         },
         {
           "id": "headline:8a23d5d723a87af4",
@@ -15692,22 +15714,22 @@
           "title": "Ukrainian allies push new sanctions on Russia's shadow fleet - DW.com"
         },
         {
-          "id": "headline:ba2fb71cdbc6b70d",
+          "id": "headline:8138bab772def371",
           "kind": "global",
-          "severity": "STANDBY",
-          "title": "‘Paralysed’ Security Council stalls UN chief election - UN News"
+          "severity": "ALERT",
+          "title": "United States and Russia Block Mandate for Autonomous Weapons Treaty Negotiations - American Society of International Law"
         },
         {
-          "id": "headline:49c875510da5171f",
+          "id": "headline:198d8850aa8bccb0",
           "kind": "global",
           "severity": "ALERT",
           "title": "Tinubu invited to US: Donald Trump invite Nigeria for G20 summit, South Africa excluded - BBC"
         },
         {
-          "id": "headline:8138bab772def371",
+          "id": "headline:ba2fb71cdbc6b70d",
           "kind": "global",
-          "severity": "ALERT",
-          "title": "United States and Russia Block Mandate for Autonomous Weapons Treaty Negotiations - American Society of International Law"
+          "severity": "STANDBY",
+          "title": "‘Paralysed’ Security Council stalls UN chief election - UN News"
         },
         {
           "id": "headline:2d50052ab564320e",
@@ -15718,16 +15740,11 @@
         {
           "id": "headline:7efac4c4e5474087",
           "kind": "global",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "title": "China fights US-backed bid to bring UN ocean treaty headquarters to Chile - South China Morning Post"
         }
       ],
       "trends": [
-        {
-          "category": "outbreak",
-          "name": "measles",
-          "volume": "500+"
-        },
         {
           "category": "iran-war",
           "name": "iran war",
