@@ -19,7 +19,7 @@
       "assetId": "dxy",
       "category": "climate",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -61,7 +61,7 @@
       "assetId": "dxy",
       "category": "earthquake",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -117,7 +117,7 @@
       "assetId": "dxy",
       "category": "flood",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -171,9 +171,23 @@
     {
       "asset": "DXY",
       "assetId": "dxy",
+      "category": "tornado",
+      "days": 30,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored DXY days beside tornado events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "DXY",
+      "assetId": "dxy",
       "category": "war",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -201,7 +215,7 @@
       "assetId": "dxy",
       "category": "climate",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -243,7 +257,7 @@
       "assetId": "dxy",
       "category": "earthquake",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -299,7 +313,7 @@
       "assetId": "dxy",
       "category": "flood",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -353,9 +367,23 @@
     {
       "asset": "DXY",
       "assetId": "dxy",
+      "category": "tornado",
+      "days": 90,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored DXY days beside tornado events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "DXY",
+      "assetId": "dxy",
       "category": "war",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -383,7 +411,7 @@
       "assetId": "gold",
       "category": "climate",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -425,7 +453,7 @@
       "assetId": "gold",
       "category": "earthquake",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -481,7 +509,7 @@
       "assetId": "gold",
       "category": "flood",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -535,9 +563,23 @@
     {
       "asset": "Gold",
       "assetId": "gold",
+      "category": "tornado",
+      "days": 30,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Gold days beside tornado events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "Gold",
+      "assetId": "gold",
       "category": "war",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -565,7 +607,7 @@
       "assetId": "gold",
       "category": "climate",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -607,7 +649,7 @@
       "assetId": "gold",
       "category": "earthquake",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -663,7 +705,7 @@
       "assetId": "gold",
       "category": "flood",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -717,9 +759,23 @@
     {
       "asset": "Gold",
       "assetId": "gold",
+      "category": "tornado",
+      "days": 90,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Gold days beside tornado events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "Gold",
+      "assetId": "gold",
       "category": "war",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -747,7 +803,7 @@
       "assetId": "silver",
       "category": "climate",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -789,7 +845,7 @@
       "assetId": "silver",
       "category": "earthquake",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -845,7 +901,7 @@
       "assetId": "silver",
       "category": "flood",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -899,9 +955,23 @@
     {
       "asset": "Silver",
       "assetId": "silver",
+      "category": "tornado",
+      "days": 30,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Silver days beside tornado events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "Silver",
+      "assetId": "silver",
       "category": "war",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -929,7 +999,7 @@
       "assetId": "silver",
       "category": "climate",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -971,7 +1041,7 @@
       "assetId": "silver",
       "category": "earthquake",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1027,7 +1097,7 @@
       "assetId": "silver",
       "category": "flood",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1081,9 +1151,23 @@
     {
       "asset": "Silver",
       "assetId": "silver",
+      "category": "tornado",
+      "days": 90,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Silver days beside tornado events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "Silver",
+      "assetId": "silver",
       "category": "war",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1209,7 +1293,7 @@
       "assetId": "btc",
       "category": "flood",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1257,6 +1341,20 @@
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored BTC days beside outbreak events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "BTC",
+      "assetId": "btc",
+      "category": "tornado",
+      "days": 30,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored BTC days beside tornado events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -1391,7 +1489,7 @@
       "assetId": "btc",
       "category": "flood",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1439,6 +1537,20 @@
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored BTC days beside outbreak events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "BTC",
+      "assetId": "btc",
+      "category": "tornado",
+      "days": 90,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored BTC days beside tornado events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1573,7 +1685,7 @@
       "assetId": "eth",
       "category": "flood",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1621,6 +1733,20 @@
         "call": "n/a",
         "confidence": "n/a",
         "text": "Not enough stored ETH days beside outbreak events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "ETH",
+      "assetId": "eth",
+      "category": "tornado",
+      "days": 30,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored ETH days beside tornado events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -1755,7 +1881,7 @@
       "assetId": "eth",
       "category": "flood",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1809,6 +1935,20 @@
     {
       "asset": "ETH",
       "assetId": "eth",
+      "category": "tornado",
+      "days": 90,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored ETH days beside tornado events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "ETH",
+      "assetId": "eth",
       "category": "war",
       "days": 90,
       "eventDays": 5,
@@ -1823,7 +1963,7 @@
   ],
   "drivers": {
     "copperGold": {
-      "ratio": 0.001474,
+      "ratio": 0.001495,
       "yield10": 5.022
     },
     "correlations": [
@@ -1858,20 +1998,20 @@
         "metal": "Gold"
       },
       {
-        "d30": 0.69,
+        "d30": 0.7,
         "d90": 0.57,
         "driver": "Copper",
         "metal": "Gold"
       },
       {
-        "d30": 0.13,
+        "d30": 0.12,
         "d90": -0.18,
         "driver": "DXY",
         "metal": "Silver"
       },
       {
-        "d30": 0.22,
-        "d90": 0.04,
+        "d30": 0.21,
+        "d90": 0.03,
         "driver": "10Y",
         "metal": "Silver"
       },
@@ -1882,14 +2022,14 @@
         "metal": "Silver"
       },
       {
-        "d30": 0.59,
+        "d30": 0.58,
         "d90": 0.54,
         "driver": "S&P",
         "metal": "Silver"
       },
       {
         "d30": -0.38,
-        "d90": -0.39,
+        "d90": -0.38,
         "driver": "VIX",
         "metal": "Silver"
       },
@@ -2215,12 +2355,12 @@
       },
       {
         "changes": {
-          "1M": -12.35,
-          "1W": 5.83,
-          "1Y": -21.13,
-          "3M": -30.83
+          "1M": -11.51,
+          "1W": 6.85,
+          "1Y": -20.37,
+          "3M": -30.17
         },
-        "level": 45.683,
+        "level": 46.123,
         "name": "Silver",
         "spark": [
           {
@@ -2311,7 +2451,7 @@
             "price": 45.926
           },
           {
-            "price": 45.683
+            "price": 46.123
           }
         ],
         "unit": "%"
@@ -2833,12 +2973,12 @@
       },
       {
         "changes": {
-          "1M": -12.88,
-          "1W": 1.11,
-          "1Y": 5.09,
-          "3M": -15.45
+          "1M": -11.67,
+          "1W": 2.51,
+          "1Y": 6.55,
+          "3M": -14.27
         },
-        "level": 5.578,
+        "level": 5.6555,
         "name": "Copper",
         "spark": [
           {
@@ -2929,19 +3069,19 @@
             "price": 5.618
           },
           {
-            "price": 5.578
+            "price": 5.6555
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": 5.98,
-          "1W": -1.78,
-          "1Y": 13.33,
-          "3M": 22.19
+          "1M": 4.96,
+          "1W": -2.71,
+          "1Y": 12.25,
+          "3M": 21.02
         },
-        "level": 82.8164,
+        "level": 82.0263,
         "name": "Gold/silver",
         "spark": [
           {
@@ -3032,7 +3172,7 @@
             "price": 82.1082
           },
           {
-            "price": 82.8164
+            "price": 82.0263
           }
         ],
         "unit": "%"
@@ -3059,12 +3199,12 @@
   "events": [
     {
       "category": "hurricane",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "id": "storm:9f0cf7b61579bc1c",
       "moves": [
         {
           "id": "dxy",
-          "m1": -0.13,
+          "m1": 0.0,
           "name": "DXY",
           "p1": null,
           "p3": null,
@@ -3072,7 +3212,7 @@
         },
         {
           "id": "gold",
-          "m1": 0.33,
+          "m1": 0.0,
           "name": "Gold",
           "p1": null,
           "p3": null,
@@ -3080,7 +3220,7 @@
         },
         {
           "id": "silver",
-          "m1": -0.53,
+          "m1": 0.0,
           "name": "Silver",
           "p1": null,
           "p3": null,
@@ -3088,7 +3228,7 @@
         },
         {
           "id": "btc",
-          "m1": -13.75,
+          "m1": -1.13,
           "name": "BTC",
           "p1": null,
           "p3": null,
@@ -3096,7 +3236,7 @@
         },
         {
           "id": "eth",
-          "m1": -10.99,
+          "m1": -0.67,
           "name": "ETH",
           "p1": null,
           "p3": null,
@@ -3109,12 +3249,12 @@
     },
     {
       "category": "hurricane",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "id": "storm:bb432672452e0376",
       "moves": [
         {
           "id": "dxy",
-          "m1": -0.13,
+          "m1": 0.0,
           "name": "DXY",
           "p1": null,
           "p3": null,
@@ -3122,7 +3262,7 @@
         },
         {
           "id": "gold",
-          "m1": 0.33,
+          "m1": 0.0,
           "name": "Gold",
           "p1": null,
           "p3": null,
@@ -3130,7 +3270,7 @@
         },
         {
           "id": "silver",
-          "m1": -0.53,
+          "m1": 0.0,
           "name": "Silver",
           "p1": null,
           "p3": null,
@@ -3138,7 +3278,7 @@
         },
         {
           "id": "btc",
-          "m1": -13.75,
+          "m1": -1.13,
           "name": "BTC",
           "p1": null,
           "p3": null,
@@ -3146,7 +3286,7 @@
         },
         {
           "id": "eth",
-          "m1": -10.99,
+          "m1": -0.67,
           "name": "ETH",
           "p1": null,
           "p3": null,
@@ -3159,12 +3299,12 @@
     },
     {
       "category": "flood",
-      "date": "2026-12-05",
-      "id": "nws:2379df672d1d48af",
+      "date": "2026-12-06",
+      "id": "nws:07e525fdcf4ddac5",
       "moves": [
         {
           "id": "dxy",
-          "m1": -0.13,
+          "m1": 0.0,
           "name": "DXY",
           "p1": null,
           "p3": null,
@@ -3172,7 +3312,7 @@
         },
         {
           "id": "gold",
-          "m1": 0.33,
+          "m1": 0.0,
           "name": "Gold",
           "p1": null,
           "p3": null,
@@ -3180,7 +3320,7 @@
         },
         {
           "id": "silver",
-          "m1": -0.53,
+          "m1": 0.0,
           "name": "Silver",
           "p1": null,
           "p3": null,
@@ -3188,7 +3328,7 @@
         },
         {
           "id": "btc",
-          "m1": -13.75,
+          "m1": -1.13,
           "name": "BTC",
           "p1": null,
           "p3": null,
@@ -3196,7 +3336,57 @@
         },
         {
           "id": "eth",
-          "m1": -10.99,
+          "m1": -0.67,
+          "name": "ETH",
+          "p1": null,
+          "p3": null,
+          "source": "https://www.coingecko.com/en/coins/ethereum"
+        }
+      ],
+      "severity": "ACTION",
+      "title": "Flash Flood Warning",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b014c4fcb542460db8422733c876890d500c270.001.1"
+    },
+    {
+      "category": "flood",
+      "date": "2026-12-06",
+      "id": "nws:476af7e6f7602adb",
+      "moves": [
+        {
+          "id": "dxy",
+          "m1": 0.0,
+          "name": "DXY",
+          "p1": null,
+          "p3": null,
+          "source": "https://finance.yahoo.com/quote/DX-Y.NYB"
+        },
+        {
+          "id": "gold",
+          "m1": 0.0,
+          "name": "Gold",
+          "p1": null,
+          "p3": null,
+          "source": "https://finance.yahoo.com/quote/GC%3DF"
+        },
+        {
+          "id": "silver",
+          "m1": 0.0,
+          "name": "Silver",
+          "p1": null,
+          "p3": null,
+          "source": "https://finance.yahoo.com/quote/SI%3DF"
+        },
+        {
+          "id": "btc",
+          "m1": -1.13,
+          "name": "BTC",
+          "p1": null,
+          "p3": null,
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "id": "eth",
+          "m1": -0.67,
           "name": "ETH",
           "p1": null,
           "p3": null,
@@ -3205,12 +3395,62 @@
       ],
       "severity": "ACTION",
       "title": "Flood Watch",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ae5075a33d2db4bfc0f0437296748c455b4c995f.001.1"
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b3e5c3989e34e322539ec28eac7cdea580bba67.001.1"
+    },
+    {
+      "category": "tornado",
+      "date": "2026-12-06",
+      "id": "nws:ccc879397376dad7",
+      "moves": [
+        {
+          "id": "dxy",
+          "m1": 0.0,
+          "name": "DXY",
+          "p1": null,
+          "p3": null,
+          "source": "https://finance.yahoo.com/quote/DX-Y.NYB"
+        },
+        {
+          "id": "gold",
+          "m1": 0.0,
+          "name": "Gold",
+          "p1": null,
+          "p3": null,
+          "source": "https://finance.yahoo.com/quote/GC%3DF"
+        },
+        {
+          "id": "silver",
+          "m1": 0.0,
+          "name": "Silver",
+          "p1": null,
+          "p3": null,
+          "source": "https://finance.yahoo.com/quote/SI%3DF"
+        },
+        {
+          "id": "btc",
+          "m1": -1.13,
+          "name": "BTC",
+          "p1": null,
+          "p3": null,
+          "source": "https://www.coingecko.com/en/coins/bitcoin"
+        },
+        {
+          "id": "eth",
+          "m1": -0.67,
+          "name": "ETH",
+          "p1": null,
+          "p3": null,
+          "source": "https://www.coingecko.com/en/coins/ethereum"
+        }
+      ],
+      "severity": "CRITICAL",
+      "title": "Tornado Warning",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c78e2ab5dc3bd3028238ec6aedf68c7e13a5b2a1.001.1"
     }
   ],
   "explainer": [
     "Gold -7.11% with DXY 3.34% and yields up. Association, not proof: stronger dollar / higher rates.",
-    "Gold/silver ratio 82.8 (1-month change 5.98%) and copper -12.88%. Association, not proof: industrial worry is hitting silver harder."
+    "Gold/silver ratio 82.0 (1-month change 4.96%) and copper -11.67%. Association, not proof: industrial worry is hitting silver harder."
   ],
   "infra": [],
   "infraGaps": [],
