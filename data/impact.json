@@ -3396,56 +3396,6 @@
       "severity": "ACTION",
       "title": "Flood Watch",
       "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b3e5c3989e34e322539ec28eac7cdea580bba67.001.1"
-    },
-    {
-      "category": "tornado",
-      "date": "2026-12-06",
-      "id": "nws:ccc879397376dad7",
-      "moves": [
-        {
-          "id": "dxy",
-          "m1": 0.0,
-          "name": "DXY",
-          "p1": null,
-          "p3": null,
-          "source": "https://finance.yahoo.com/quote/DX-Y.NYB"
-        },
-        {
-          "id": "gold",
-          "m1": 0.0,
-          "name": "Gold",
-          "p1": null,
-          "p3": null,
-          "source": "https://finance.yahoo.com/quote/GC%3DF"
-        },
-        {
-          "id": "silver",
-          "m1": 0.0,
-          "name": "Silver",
-          "p1": null,
-          "p3": null,
-          "source": "https://finance.yahoo.com/quote/SI%3DF"
-        },
-        {
-          "id": "btc",
-          "m1": -1.13,
-          "name": "BTC",
-          "p1": null,
-          "p3": null,
-          "source": "https://www.coingecko.com/en/coins/bitcoin"
-        },
-        {
-          "id": "eth",
-          "m1": -0.67,
-          "name": "ETH",
-          "p1": null,
-          "p3": null,
-          "source": "https://www.coingecko.com/en/coins/ethereum"
-        }
-      ],
-      "severity": "CRITICAL",
-      "title": "Tornado Warning",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c78e2ab5dc3bd3028238ec6aedf68c7e13a5b2a1.001.1"
     }
   ],
   "explainer": [

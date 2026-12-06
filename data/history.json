@@ -15415,7 +15415,7 @@
     },
     {
       "date": "2026-12-06",
-      "label": "Dec 6, 2026 11:46 AM CT",
+      "label": "Dec 6, 2026 12:46 PM CT",
       "outlooks": [
         {
           "id": "quake:4e5c7c7ccdba572e",
@@ -15468,17 +15468,17 @@
           "severity": "ACTION"
         },
         {
-          "id": "nws:ccc879397376dad7",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "CRITICAL"
-        },
-        {
-          "id": "nws:8719369fb730e230",
+          "id": "nws:5ad879fbf3bf3cd1",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "nws:1ee5646487a0410e",
+          "id": "nws:431e40eea15fb7d7",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "nws:abba081014f78ab6",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -15493,12 +15493,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:69ea268e22a3b09b",
+          "id": "gdacs:7ca22bf5db4be61a",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:dafcc579734a6769",
+          "id": "gdacs:69ea268e22a3b09b",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -15648,13 +15648,13 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:8ae095ed75b23e55",
+          "id": "headline:0c0bcdb01b7ad02b",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:0c0bcdb01b7ad02b",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:4149497a420ec827",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -15723,11 +15723,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:c6172ed14b3cf9ed",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "ALERT"
-        },
-        {
           "id": "headline:d6ff75e4c92f299c",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -15738,13 +15733,13 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:8db777414b0605f4",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:8138bab772def371",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
         },
         {
-          "id": "headline:8138bab772def371",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:faf56da94f5a822e",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
         }
       ],
@@ -15810,22 +15805,22 @@
           "title": "Flood Watch"
         },
         {
-          "id": "nws:ccc879397376dad7",
+          "id": "nws:5ad879fbf3bf3cd1",
           "kind": "nws",
-          "severity": "CRITICAL",
-          "title": "Tornado Warning"
+          "severity": "STANDBY",
+          "title": "Tornado Watch"
         },
         {
-          "id": "nws:8719369fb730e230",
+          "id": "nws:431e40eea15fb7d7",
           "kind": "nws",
           "severity": "STANDBY",
           "title": "Severe Thunderstorm Warning"
         },
         {
-          "id": "nws:1ee5646487a0410e",
+          "id": "nws:abba081014f78ab6",
           "kind": "nws",
           "severity": "STANDBY",
-          "title": "Tornado Watch"
+          "title": "Special Weather Statement"
         },
         {
           "id": "nws:81cfcdfac86915c4",
@@ -15840,16 +15835,16 @@
           "title": "Flood in Indonesia"
         },
         {
+          "id": "gdacs:7ca22bf5db4be61a",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Indonesia"
+        },
+        {
           "id": "gdacs:69ea268e22a3b09b",
           "kind": "gdacs",
           "severity": "STANDBY",
           "title": "Earthquake in Antarctic Peninsula"
-        },
-        {
-          "id": "gdacs:dafcc579734a6769",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in Indonesia"
         },
         {
           "id": "gdacs:401ae1443abec218",
@@ -16026,16 +16021,16 @@
           "title": "Iran’s war within: Regime survival and the Iranian resistance - The Long War Journal"
         },
         {
-          "id": "headline:8ae095ed75b23e55",
-          "kind": "usgov",
-          "severity": "STANDBY",
-          "title": "Rubio vows ‘accountability’ if China received Nvidia chips - NBC News"
-        },
-        {
           "id": "headline:0c0bcdb01b7ad02b",
           "kind": "usgov",
           "severity": "STANDBY",
           "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably - Pew Research Center"
+        },
+        {
+          "id": "headline:4149497a420ec827",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Secretary Rubio Family Photo with NATO Foreign Ministers - C-SPAN"
         },
         {
           "id": "headline:4b82e1bec7cb7f7c",
@@ -16101,25 +16096,19 @@
           "id": "headline:fbee2293a0c7d1ee",
           "kind": "global",
           "severity": "ALERT",
-          "title": "Ukraine peace talks plan includes path to ease sanctions on Russia - POLITICO.eu"
+          "title": "France, Baltic states urge Russia to agree to immediate ceasefire in Ukraine - سانا"
         },
         {
           "id": "headline:b4256e2ad5bb7c4e",
           "kind": "global",
           "severity": "STANDBY",
-          "title": "China-North Korea Relations Reach New Milestone After Xi-Kim Summit, Pyongyang Says - Modern Diplomacy"
+          "title": "North Korea says China summit concludes most significant year in bilateral ties - Reuters"
         },
         {
           "id": "headline:5c3dd5ac33e60e5d",
           "kind": "global",
           "severity": "STANDBY",
           "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - AP News"
-        },
-        {
-          "id": "headline:c6172ed14b3cf9ed",
-          "kind": "global",
-          "severity": "ALERT",
-          "title": "Zelensky Urges Trump to Change Tactics on Putin and Force Peace Talks - Kyiv Post"
         },
         {
           "id": "headline:d6ff75e4c92f299c",
@@ -16134,16 +16123,16 @@
           "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters"
         },
         {
-          "id": "headline:8db777414b0605f4",
-          "kind": "global",
-          "severity": "ALERT",
-          "title": "Trump says he does not think Putin will attend G20 summit - Reuters"
-        },
-        {
           "id": "headline:8138bab772def371",
           "kind": "global",
           "severity": "ALERT",
           "title": "United States and Russia Block Mandate for Autonomous Weapons Treaty Negotiations - American Society of International Law"
+        },
+        {
+          "id": "headline:faf56da94f5a822e",
+          "kind": "global",
+          "severity": "ALERT",
+          "title": "Trump says he does not think Putin will attend G20 summit - Reuters"
         }
       ],
       "trends": [
@@ -16163,9 +16152,7 @@
           "volume": null
         }
       ],
-      "triggers": [
-        "tn-warning"
-      ]
+      "triggers": []
     }
   ]
 }

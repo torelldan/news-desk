@@ -1,31 +1,5 @@
 {
-  "checklist": [
-    "fuel",
-    "water",
-    "cash",
-    "meds"
-  ],
-  "items": [
-    {
-      "action": "Run the short checklist: fuel, water, cash, meds.",
-      "checklist": [
-        "fuel",
-        "water",
-        "cash",
-        "meds"
-      ],
-      "confidence": "reported",
-      "id": "tn-warning",
-      "kind": "trigger",
-      "lane": "desk",
-      "severity": "CRITICAL",
-      "soWhat": "What to do: fuel, water, cash, and meds, because this threshold is a local hazard.",
-      "source": "Desk threshold",
-      "sourceCount": 1,
-      "title": "Tornado or hurricane warning for Tennessee",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c78e2ab5dc3bd3028238ec6aedf68c7e13a5b2a1.001.1",
-      "why": "Tornado Warning Bledsoe, TN; Rhea, TN; Sequatchie, TN. Elsewhere in Tennessee, not Williamson County or an adjacent county."
-    }
-  ],
+  "checklist": [],
+  "items": [],
   "note": "Thresholds: Gulf tropical system, outbreak naming the US, quake M7+, Tennessee tornado or hurricane warning, gold +3% day, silver +5% day, BTC or ETH -10% day."
 }
