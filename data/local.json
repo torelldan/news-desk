@@ -5,46 +5,25 @@
   ],
   "items": [
     {
-      "action": "Top off fuel and water. Recheck this item on the next refresh.",
+      "action": "no action needed",
       "confidence": "reported",
       "date": "2026-12-06",
-      "id": "local-nws:b27a42dce5538a83",
+      "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 6, 2026 12:46 PM CT",
+      "label": "Dec 6, 2026 6:03 PM CT",
       "lane": "local",
-      "note": "FFWOHX\n\nThe National Weather Service in Nashville has issued a\n\n* Flash Flood Warning for...\nNorthwestern Bedford County in Middle Tennessee...\nDavidson County in Middle Tennessee...\nSouthwestern Macon County in Middle Tennessee...\nNortheastern Marshall County in Middle Tennessee...\nCentral Maury County in Middle Tennessee...\nRutherford County in Middle Tennessee...\nNorthwestern Smith County in Mi",
-      "published": "2026-12-06T12:46:58-06:00",
-      "severity": "ACTION",
-      "soWhat": "Flash Flood Warning issued December 6 at 11:41AM CST until December 6 at 1:45PM CST by NWS Nashville TN. What to do: stay off flooded roads.",
+      "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
+      "published": "2026-12-06T18:03:37-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
       "source": "NWS",
       "sourceCount": 1,
       "tags": [
         "tennessee",
         "williamson"
       ],
-      "title": "Flash Flood Warning issued December 6 at 11:41AM CST until December 6 at 1:45PM CST by NWS Nashville TN",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b014c4fcb542460db8422733c876890d500c270.001.1"
-    },
-    {
-      "action": "Top off fuel and water. Recheck this item on the next refresh.",
-      "confidence": "reported",
-      "date": "2026-12-06",
-      "id": "local-nws:7500c3e17ef19f29",
-      "kind": "nws",
-      "label": "Dec 6, 2026 12:46 PM CT",
-      "lane": "local",
-      "note": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of Middle Tennessee, including the following\ncounties, Bedford, Cannon, Cheatham, Clay, Coffee, Cumberland,\nDavidson, De Kalb, Dickson, Fentress, Giles, Grundy, Hickman,\nHouston, Humphreys, Jackson, Lawrence, Lewis, Macon, Marshall,\nMaury, Montgomery, Overton, Perry, Pickett, Putnam, Robertson,\nRutherford",
-      "published": "2026-12-06T12:46:58-06:00",
-      "severity": "ACTION",
-      "soWhat": "Flood Watch issued December 6 at 2:06AM CST until December 7 at 12:00AM CST by NWS Nashville TN covers * WHAT. What to do: stay off those roads.",
-      "source": "NWS",
-      "sourceCount": 1,
-      "tags": [
-        "tennessee",
-        "williamson"
-      ],
-      "title": "Flood Watch issued December 6 at 2:06AM CST until December 7 at 12:00AM CST by NWS Nashville TN",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b3e5c3989e34e322539ec28eac7cdea580bba67.001.1"
+      "title": "No active NWS alert for Thompson's Station (37179)",
+      "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
     },
     {
       "action": "no action needed",
