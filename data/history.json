@@ -15647,7 +15647,7 @@
     },
     {
       "date": "2026-12-07",
-      "label": "Dec 7, 2026 4:43 PM CT",
+      "label": "Dec 7, 2026 6:36 PM CT",
       "outlooks": [
         {
           "id": "quake:036fc9031938872c",
@@ -15890,6 +15890,11 @@
           "severity": "STANDBY"
         },
         {
+          "id": "neo:18ecceb89e7cd50f",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "neo:7ac419f4f34d5f74",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
@@ -15910,12 +15915,7 @@
           "severity": "STANDBY"
         },
         {
-          "id": "neo:d545dfda650a0803",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "neo:79eabae8e2725546",
+          "id": "neo:131cf2512da642b9",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -15940,6 +15940,16 @@
           "severity": "ALERT"
         },
         {
+          "id": "headline:2ac9dba4223a182b",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:0960b3482ccea7da",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:e3060ebe200b5853",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
@@ -15950,17 +15960,7 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:dc995a2856cff645",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:e56adf8189575496",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:5a4f7746f369495c",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         }
@@ -16255,6 +16255,12 @@
           "title": "Close approach 2026 XV1"
         },
         {
+          "id": "neo:18ecceb89e7cd50f",
+          "kind": "neo",
+          "severity": "STANDBY",
+          "title": "Close approach 2026 XL2"
+        },
+        {
           "id": "neo:7ac419f4f34d5f74",
           "kind": "neo",
           "severity": "STANDBY",
@@ -16279,16 +16285,10 @@
           "title": "Close approach 2026 WD5"
         },
         {
-          "id": "neo:d545dfda650a0803",
+          "id": "neo:131cf2512da642b9",
           "kind": "neo",
           "severity": "STANDBY",
-          "title": "Close approach 2010 VQ"
-        },
-        {
-          "id": "neo:79eabae8e2725546",
-          "kind": "neo",
-          "severity": "STANDBY",
-          "title": "Close approach 2026 XP"
+          "title": "Close approach 2026 XH2"
         },
         {
           "id": "clock:bulletin",
@@ -16300,7 +16300,7 @@
           "id": "headline:952d4067d8dbb12f",
           "kind": "global",
           "severity": "ALERT",
-          "title": "ICC states adopt resolution for trying to mitigate or delay US sanctions - Reuters"
+          "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters"
         },
         {
           "id": "headline:41fc6d0bb8ca909f",
@@ -16315,6 +16315,18 @@
           "title": "Ukraine peace talks ‘stuck’ due to Russia, Rutte says - POLITICO.eu"
         },
         {
+          "id": "headline:2ac9dba4223a182b",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Amid final preps for G20 in Doral, a closer look at the event and the 1994 summit that drew world leaders to Miami - WSVN"
+        },
+        {
+          "id": "headline:0960b3482ccea7da",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Security Council, 10283rd Meeting (AM) Myanmar - UN Meetings Coverage and Press Releases"
+        },
+        {
           "id": "headline:e3060ebe200b5853",
           "kind": "global",
           "severity": "ALERT",
@@ -16327,22 +16339,10 @@
           "title": "NATO's eastern positions not up for discussion in any peace talks, Rutte says - Reuters"
         },
         {
-          "id": "headline:dc995a2856cff645",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Convening Without Concessions: What the Shenzhen Summit Really Achieved - The Jerusalem Strategic Tribune"
-        },
-        {
           "id": "headline:e56adf8189575496",
           "kind": "global",
           "severity": "STANDBY",
           "title": "Plastics treaty chair seeks common ground as countries remain divided over plastic production limits - AP News"
-        },
-        {
-          "id": "headline:5a4f7746f369495c",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "UN water talks seek momentum after climate summit divisions - Reuters"
         }
       ],
       "trends": [

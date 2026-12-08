@@ -939,15 +939,16 @@
       "note": "",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
       "published": "2026-12-04T20:25:51-06:00",
-      "related": 3,
+      "related": 4,
       "relatedSources": [
         "PBS",
+        "CBS News",
         "Al Jazeera"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "Dayton Daily News",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "sourceId": "headline",
       "tags": [
         "headline",
@@ -1004,8 +1005,9 @@
       "note": "",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
       "published": "2026-12-06T23:40:00-06:00",
-      "related": 3,
+      "related": 4,
       "relatedSources": [
+        "NPR",
         "The New York Times",
         "CSIS | Center for Strategic and International Studies",
         "PBS"
@@ -1013,7 +1015,7 @@
       "severity": "STANDBY",
       "soWhat": "",
       "source": "Time Magazine",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "sourceId": "headline",
       "tags": [
         "headline",
@@ -1039,15 +1041,14 @@
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
       "published": "2026-12-06T20:25:09-06:00",
-      "related": 2,
+      "related": 1,
       "relatedSources": [
-        "NPR",
         "Carnegie Endowment for International Peace"
       ],
       "severity": "STANDBY",
       "soWhat": "",
       "source": "Atlantic Council",
-      "sourceCount": 3,
+      "sourceCount": 2,
       "sourceId": "headline",
       "tags": [
         "headline",
@@ -1200,18 +1201,16 @@
       "note": "",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
       "published": "2026-12-04T08:48:58-06:00",
-      "related": 5,
+      "related": 3,
       "relatedSources": [
-        "Forbes",
         "The Economist",
         "The Guardian",
-        "Reuters",
-        "CNBC"
+        "Reuters"
       ],
       "severity": "STANDBY",
       "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
       "source": "Just Security",
-      "sourceCount": 6,
+      "sourceCount": 4,
       "sourceId": "headline",
       "tags": [
         "headline",
@@ -1425,12 +1424,12 @@
       "guest": "",
       "id": "neo:99dbb9747661f19f",
       "kind": "neo",
-      "label": "Dec 7, 2026 4:43 PM CT",
+      "label": "Dec 7, 2026 6:36 PM CT",
       "lane": "threat",
       "lunar": 0.51,
       "note": "Miss distance about 121,394 miles (0.5 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-07T16:43:50-06:00",
+      "published": "2026-12-07T18:36:16-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1454,12 +1453,12 @@
       "guest": "",
       "id": "neo:1acbc77636c8a90f",
       "kind": "neo",
-      "label": "Dec 7, 2026 4:43 PM CT",
+      "label": "Dec 7, 2026 6:36 PM CT",
       "lane": "threat",
       "lunar": 0.75,
       "note": "Miss distance about 179,498 miles (0.8 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-07T16:43:50-06:00",
+      "published": "2026-12-07T18:36:16-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1481,14 +1480,43 @@
       "confidence": "reported",
       "date": "2026-12-07",
       "guest": "",
+      "id": "neo:18ecceb89e7cd50f",
+      "kind": "neo",
+      "label": "Dec 7, 2026 6:36 PM CT",
+      "lane": "threat",
+      "lunar": 1.26,
+      "note": "Miss distance about 300,217 miles (1.3 lunar distances). No Torino or Palermo impact risk on this flyby.",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-07T18:36:16-06:00",
+      "severity": "STANDBY",
+      "soWhat": "no action needed",
+      "source": "NASA/JPL CNEOS",
+      "sourceCount": 1,
+      "sourceId": "neo",
+      "tags": [
+        "neo",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Close approach 2026 XL2",
+      "url": "https://cneos.jpl.nasa.gov/ca/",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-07",
+      "guest": "",
       "id": "neo:7ac419f4f34d5f74",
       "kind": "neo",
-      "label": "Dec 7, 2026 4:43 PM CT",
+      "label": "Dec 7, 2026 6:36 PM CT",
       "lane": "threat",
       "lunar": 1.64,
       "note": "Miss distance about 392,222 miles (1.6 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-07T16:43:50-06:00",
+      "published": "2026-12-07T18:36:16-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1512,12 +1540,12 @@
       "guest": "",
       "id": "neo:1095427f35282423",
       "kind": "neo",
-      "label": "Dec 7, 2026 4:43 PM CT",
+      "label": "Dec 7, 2026 6:36 PM CT",
       "lane": "threat",
       "lunar": 3.52,
       "note": "Miss distance about 840,032 miles (3.5 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-07T16:43:50-06:00",
+      "published": "2026-12-07T18:36:16-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1541,12 +1569,12 @@
       "guest": "",
       "id": "neo:7b85606f3b77e4fb",
       "kind": "neo",
-      "label": "Dec 7, 2026 4:43 PM CT",
+      "label": "Dec 7, 2026 6:36 PM CT",
       "lane": "threat",
       "lunar": 3.71,
       "note": "Miss distance about 885,670 miles (3.7 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-07T16:43:50-06:00",
+      "published": "2026-12-07T18:36:16-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1570,12 +1598,12 @@
       "guest": "",
       "id": "neo:1464469a2adde0f7",
       "kind": "neo",
-      "label": "Dec 7, 2026 4:43 PM CT",
+      "label": "Dec 7, 2026 6:36 PM CT",
       "lane": "threat",
       "lunar": 3.89,
       "note": "Miss distance about 927,864 miles (3.9 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-07T16:43:50-06:00",
+      "published": "2026-12-07T18:36:16-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1597,43 +1625,14 @@
       "confidence": "reported",
       "date": "2026-12-07",
       "guest": "",
-      "id": "neo:d545dfda650a0803",
+      "id": "neo:131cf2512da642b9",
       "kind": "neo",
-      "label": "Dec 7, 2026 4:43 PM CT",
+      "label": "Dec 7, 2026 6:36 PM CT",
       "lane": "threat",
-      "lunar": 4.56,
-      "note": "Miss distance about 1,089,112 miles (4.6 lunar distances). No Torino or Palermo impact risk on this flyby.",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-07T16:43:50-06:00",
-      "severity": "STANDBY",
-      "soWhat": "no action needed",
-      "source": "NASA/JPL CNEOS",
-      "sourceCount": 1,
-      "sourceId": "neo",
-      "tags": [
-        "neo",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Close approach 2010 VQ",
-      "url": "https://cneos.jpl.nasa.gov/ca/",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-07",
-      "guest": "",
-      "id": "neo:79eabae8e2725546",
-      "kind": "neo",
-      "label": "Dec 7, 2026 4:43 PM CT",
-      "lane": "threat",
-      "lunar": 4.61,
-      "note": "Miss distance about 1,101,906 miles (4.6 lunar distances). No Torino or Palermo impact risk on this flyby.",
+      "lunar": 4.07,
+      "note": "Miss distance about 973,059 miles (4.1 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-07T16:43:50-06:00",
+      "published": "2026-12-07T18:36:16-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1644,7 +1643,7 @@
         "standby"
       ],
       "timeKnown": true,
-      "title": "Close approach 2026 XP",
+      "title": "Close approach 2026 XH2",
       "url": "https://cneos.jpl.nasa.gov/ca/",
       "weekday": "Mon"
     },
@@ -1657,11 +1656,11 @@
       "guest": "",
       "id": "clock:bulletin",
       "kind": "clock",
-      "label": "Dec 7, 2026 4:43 PM CT",
+      "label": "Dec 7, 2026 6:36 PM CT",
       "lane": "threat",
       "note": "The official setting is published by the Bulletin. This row is only the link.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-07T16:43:50-06:00",
+      "published": "2026-12-07T18:36:16-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "Bulletin of the Atomic Scientists",
@@ -1685,9 +1684,14 @@
       "guest": "",
       "id": "headline:952d4067d8dbb12f",
       "kind": "global",
-      "label": "Dec 7, 2026 11:38 AM CT",
+      "label": "Dec 7, 2026 5:20 PM CT",
       "lane": "news",
       "links": [
+        {
+          "source": "Reuters",
+          "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw?oc=5"
+        },
         {
           "source": "Reuters",
           "title": "ICC states adopt resolution for trying to mitigate or delay US sanctions - Reuters",
@@ -1709,7 +1713,7 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHh0RmZ3a2IyQWdyVE1XZlVRS3A2cVIxQzVCUzVEdS1MR2lHMDZ4ZjJNLVh6TG0zS1BGSldONFdCcjFJN0liMzVVcWpRNnkxampWRWJSQ2pHRU04R3o4dzFad3MxLWY1eVpXNnJZSXV4ZGVRZ2VCdXRlVWtadkJObExmTHI?oc=5"
         },
         {
-          "source": "AP News",
+          "source": "AP",
           "title": "ICC is willing to talk to the US about sanctions but will not concede independence - AP News",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVGRXWVQ0cVNQWFRZcjRqNUNYQWRfeldva2NLWkxNMFFxZG5UWXhYcVp2N3EzYktuMmg5TF9KLVF2Mmg5T1NKVUFRNkZ0TU1qYXZKLVF0RnpBQm1oQWxNU3V5a3N0SGtwZVVoQzJrbnN5eV9fLXlvZ2h5T0FZT1JJR1N5RWpPRGFZQzlocTFidVFVZUNVSGFRSlNUVndWMVk?oc=5"
         },
@@ -1721,27 +1725,26 @@
       ],
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-07T11:38:53-06:00",
-      "related": 5,
+      "published": "2026-12-07T17:20:15-06:00",
+      "related": 4,
       "relatedSources": [
         "The Hill",
         "Democracy Defenders Action",
         "The New York Times",
-        "AP News",
         "AP"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "Reuters",
-      "sourceCount": 6,
+      "sourceCount": 5,
       "sourceId": "global",
       "tags": [
         "global",
         "alert"
       ],
       "timeKnown": true,
-      "title": "ICC states adopt resolution for trying to mitigate or delay US sanctions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVJnZDRqSWp4ZlNBUHFuaXFaeklDdEQtZDA3dFdhT0ZTYWlGcXhTMUJLNFRhUmM1b0tFbDVSRHUxdm44MDNSeEt5eG1PbWZOMTNBUkF0SlJNbHA2QWVzQ01Ta1UwQXllWDRpbTF1aHAwUjFyVWMxVi1rREtaVmFRWDhDRFFBUTYwV0VBYXFESm96NER4QmxiSVpPQ1d6SDVDcV8tVVctdXBDcjB5b1B1VmxkMA?oc=5",
+      "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw?oc=5",
       "weekday": "Mon"
     },
     {
@@ -1753,18 +1756,13 @@
       "guest": "",
       "id": "headline:41fc6d0bb8ca909f",
       "kind": "global",
-      "label": "Dec 6, 2026 11:13 PM CT",
+      "label": "Dec 6, 2026 11:25 PM CT",
       "lane": "news",
       "links": [
         {
           "source": "AP",
           "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida - AP News",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmloSjM0SWZnWXZ5b0hsT2RSWHdtenVNUGd3TUQ1NjFFa3RyR3lVenJ5Qk1GTW5jMHdSWEtGaEdNVXQ3V0VQTnJGV3ktU2RzNm5POFpLMHNPVXJRdFJ6ZDJHcHlvLV8yY3hPSGloTGVqakduT1ZtdEctWUJkb05BUDlXTERVTEtDWkpYZVJEY1VER3RtRkZ4RHJxejQ?oc=5"
-        },
-        {
-          "source": "Macomb Daily",
-          "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida - Macomb Daily",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3kzMXRSU2NnYUJWNkJralU3QmY1RVVwQmsyODFnZ3Y5Yk9xT1FjcnF3RDJQU2tIQ2FTODJSUnJYU2l2SjFBOGlzdWVqQ2NzY3l6SmJHSEVMWEJrZGZvUXFQeGtvdkFJWGRPR3otWl9XMGdTdklpUDNfZURRSmlsbTZ1ejc?oc=5"
         },
         {
           "source": "Newsweek",
@@ -1777,6 +1775,11 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDJUY2N1clpabGtZLVVlNThqMW84ZWxlWkxkSkR5eTRiMkZTM0ZQbzlnN1p2aS1nYl9tQlVqWC1WRkdfQ20zRU9leXNGbDBHQk5QcEpvSGVvOWNBb2dJQ1RSeFA1czJneVBPVDUtRmxDZXliSl9qQ3dEaHMxeEw0QUVvWE0zSno0QWZMeml1bEFmemUyVnBtQTJVMm4tcVhVM2tWcEpaLW9KTnAtblVXcW0wZ9IBuAFBVV95cUxPOGZvWnYtRGZtQkcteGR3V2NjcndJd0w2T1ZTUHkzNlNqNkdrT0ZFYmZUSnNZZ193TzlhLW80b3dqS3pQZzRZanE5eEhLWmFrYWJ3RTcxZjl2UFBmeTlldklKOG9EakhLQmlxRmNLSDNqa3JrWmtOUDV1S29hTzg1ZkF5Y0ctODBpWDhIVFZfeDVwRWVUUnRaZ2Izb1JTWV9KSHQyMjJCbkpiVk9ldkV5U051bXJEVExi?oc=5"
         },
         {
+          "source": "EUalive",
+          "title": "Which non-member countries did Trump invite to the 2026 G20 Summit in Miami? - EUalive",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZU1sOU9PbUZMaDlIMWJlV1hPcC1PN3djN1NyMzhGUE1HVTFyOHc0NGgwSUgxM09RZGgxYmNQWUVMajY1dXVGQXZUV3pWbmlkZWQ2OWxBQktXNFZXMldMNGJsaWFCbXBKenlUTFFQQTFJZk1vaDBXUTJqSGtQbEsyM3hCM25nWTdRQUtCVzdKSGh1enVUWWNCWkhIT3Q?oc=5"
+        },
+        {
           "source": "AP",
           "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official - AP News",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGhBM3BreGxvbERyZmpFUVhWWVc1R08tVm43S29yemh4SXg1RzNGU1NXbDBTQ0ZjNWRYcHAycUM2Z3VQeC1uS1BlaW0yelphb0hRSE5SWHd2ZkxhZ29uOTYxdWtRcW1Od2ZISU5DVUt1bklVVDEtbHFMZXg4cWRjVA?oc=5"
@@ -1784,12 +1787,12 @@
       ],
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-06T23:13:00-06:00",
+      "published": "2026-12-06T23:25:58-06:00",
       "related": 3,
       "relatedSources": [
-        "Macomb Daily",
         "Newsweek",
-        "ABC News - Breaking News, Latest News and Videos"
+        "ABC News - Breaking News, Latest News and Videos",
+        "EUalive"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
@@ -1872,6 +1875,76 @@
       "confidence": "reported",
       "date": "2026-12-07",
       "guest": "",
+      "id": "headline:2ac9dba4223a182b",
+      "kind": "global",
+      "label": "Dec 7, 2026 9:04 AM CT",
+      "lane": "news",
+      "links": [
+        {
+          "source": "WSVN",
+          "title": "Amid final preps for G20 in Doral, a closer look at the event and the 1994 summit that drew world leaders to Miami - WSVN",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uMGJ2bmY2dVZrR2ladGttMzlud2Nabk1YNDJuUXZ1NFRwNkVVeTFaOUZaMmM2RU85NlZSX3FLVTFhLXhuS0QyNzV3RlNsRV9LY0hsaXN3S3V5bnVBbzM1ODBtTHhablplYml5SE1uQQ?oc=5"
+        }
+      ],
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-07T09:04:09-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "WSVN",
+      "sourceCount": 1,
+      "sourceId": "global",
+      "tags": [
+        "global",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Amid final preps for G20 in Doral, a closer look at the event and the 1994 summit that drew world leaders to Miami - WSVN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uMGJ2bmY2dVZrR2ladGttMzlud2Nabk1YNDJuUXZ1NFRwNkVVeTFaOUZaMmM2RU85NlZSX3FLVTFhLXhuS0QyNzV3RlNsRV9LY0hsaXN3S3V5bnVBbzM1ODBtTHhablplYml5SE1uQQ?oc=5",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-07",
+      "guest": "",
+      "id": "headline:0960b3482ccea7da",
+      "kind": "global",
+      "label": "Dec 7, 2026 10:43 AM CT",
+      "lane": "news",
+      "links": [
+        {
+          "source": "UN Meetings Coverage and Press Releases",
+          "title": "Security Council, 10283rd Meeting (AM) Myanmar - UN Meetings Coverage and Press Releases",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzMUpEUTlwN0diZnRnTW5paVlRaEUzbkVFamJJOHUtRGg1OGVGSnNqNEdZUW01UkpwNHpCNHcxeEg3SGNTaFk4VlBoaHo?oc=5"
+        }
+      ],
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-07T10:43:09-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "UN Meetings Coverage and Press Releases",
+      "sourceCount": 1,
+      "sourceId": "global",
+      "tags": [
+        "global",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Security Council, 10283rd Meeting (AM) Myanmar - UN Meetings Coverage and Press Releases",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzMUpEUTlwN0diZnRnTW5paVlRaEUzbkVFamJJOHUtRGg1OGVGSnNqNEdZUW01UkpwNHpCNHcxeEg3SGNTaFk4VlBoaHo?oc=5",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-07",
+      "guest": "",
       "id": "headline:e3060ebe200b5853",
       "kind": "global",
       "label": "Dec 7, 2026 7:29 AM CT",
@@ -1940,41 +2013,6 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-07",
-      "guest": "",
-      "id": "headline:dc995a2856cff645",
-      "kind": "global",
-      "label": "Dec 7, 2026 7:10 AM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "The Jerusalem Strategic Tribune",
-          "title": "Convening Without Concessions: What the Shenzhen Summit Really Achieved - The Jerusalem Strategic Tribune",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0JJNXo5Tm4tVjRhdUlpaUZseWxndEZQMVF2ZjEyaVAxeGpJM0RKSEZjeTF1ek5yNjZDZnIzXzZkQVBMTExmS1A5dk51bVlwRkROQllZY2M1NWM1TFBSVk5kRzg1ZGVnWW1QeS01VHhCSUJuRE9ZRkNkRFBtRlQ0SWJQQUtWa2RJeXBWek5fYWw4RWFjTGx0Vw?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-07T07:10:51-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "The Jerusalem Strategic Tribune",
-      "sourceCount": 1,
-      "sourceId": "global",
-      "tags": [
-        "global",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Convening Without Concessions: What the Shenzhen Summit Really Achieved - The Jerusalem Strategic Tribune",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0JJNXo5Tm4tVjRhdUlpaUZseWxndEZQMVF2ZjEyaVAxeGpJM0RKSEZjeTF1ek5yNjZDZnIzXzZkQVBMTExmS1A5dk51bVlwRkROQllZY2M1NWM1TFBSVk5kRzg1ZGVnWW1QeS01VHhCSUJuRE9ZRkNkRFBtRlQ0SWJQQUtWa2RJeXBWek5fYWw4RWFjTGx0Vw?oc=5",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
       "date": "2026-12-05",
       "guest": "",
       "id": "headline:e56adf8189575496",
@@ -2004,41 +2042,6 @@
       "title": "Plastics treaty chair seeks common ground as countries remain divided over plastic production limits - AP News",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdTR6OEtYUXlpcUxUUUhqcG53cmd1Snl1ei1EeDdzS1pNZE9hcmlVYjdQNTJod0ktcF9wSkU5SWFaSmgtakpubkpvd2JJVlVBM21uTU82ZkdWQnRvRDhmY0xkTW5XS2wyOU8wSmYtYl8zcFpsWHZ6MUdVaDBFMDgwWHlaV3lfRENSUVRRNk5RZHdyTndCWXIzMktFNks4MUZPQjNyT1BPcmlFM0E0S0RJMDR3?oc=5",
       "weekday": "Sat"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-07",
-      "guest": "",
-      "id": "headline:5a4f7746f369495c",
-      "kind": "global",
-      "label": "Dec 7, 2026 2:26 PM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "Reuters",
-          "title": "UN water talks seek momentum after climate summit divisions - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVrUzZMVzFhY2ZNb0I0VEVKZ0U3ZzgxYU5ETjhlNVIxWEhQQlhKUUN6cHJoV2c1c01wQWJsdlpKdUpUNkQtVERXN0hfeVlfMVkxbTBPbUNVaW91ZUtpaUp1M0xrTEt1SEpyeXFtNXhUaXl4VFN4b1JXRDRFcnNwSGpkMXRmb1Y0Wml6UnRXc2VQc0JrLVJ5LVNpZmJDQmZ6VThiQlRKSWt6VjNBNzFHRkMtbXEwc2M?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-07T14:26:14-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Reuters",
-      "sourceCount": 1,
-      "sourceId": "global",
-      "tags": [
-        "global",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "UN water talks seek momentum after climate summit divisions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVrUzZMVzFhY2ZNb0I0VEVKZ0U3ZzgxYU5ETjhlNVIxWEhQQlhKUUN6cHJoV2c1c01wQWJsdlpKdUpUNkQtVERXN0hfeVlfMVkxbTBPbUNVaW91ZUtpaUp1M0xrTEt1SEpyeXFtNXhUaXl4VFN4b1JXRDRFcnNwSGpkMXRmb1Y0Wml6UnRXc2VQc0JrLVJ5LVNpZmJDQmZ6VThiQlRKSWt6VjNBNzFHRkMtbXEwc2M?oc=5",
-      "weekday": "Mon"
     },
     {
       "date": "2026-12-03",
