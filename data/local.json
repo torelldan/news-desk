@@ -1,19 +1,20 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "2 ended road projects hidden."
+    "2 ended road projects hidden.",
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
       "action": "no action needed",
       "confidence": "reported",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 7, 2026 6:36 PM CT",
+      "label": "Dec 8, 2026 4:46 AM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-07T18:36:16-06:00",
+      "published": "2026-12-08T04:46:54-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -24,67 +25,6 @@
       ],
       "title": "No active NWS alert for Thompson's Station (37179)",
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
-    },
-    {
-      "action": "no action needed",
-      "confidence": "reported",
-      "date": "2026-12-06",
-      "id": "local-tema:b3040d6e4a65938f",
-      "kind": "tema",
-      "label": "Dec 6, 2026",
-      "lane": "local",
-      "note": "TEMA news release, Dec 6, 2026. Tennessee. Not a Williamson County / 37179 notice.",
-      "published": "2026-12-06T12:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TEMA",
-      "sourceCount": 1,
-      "tags": [
-        "tennessee"
-      ],
-      "title": "TEMA Activates the State Emergency Operations Center Ahead of Statewide Storms",
-      "url": "https://www.tn.gov/tema/news/2026/12/6/tema-activates-the-state-emergency-operations-center-ahead-of-statewide-storms.html"
-    },
-    {
-      "action": "no action needed",
-      "confidence": "reported",
-      "date": "2026-12-05",
-      "id": "local-tema:0cbafb547cfdac09",
-      "kind": "tema",
-      "label": "Dec 5, 2026",
-      "lane": "local",
-      "note": "TEMA news release, Dec 5, 2026. Tennessee. Not a Williamson County / 37179 notice.",
-      "published": "2026-12-05T12:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TEMA",
-      "sourceCount": 1,
-      "tags": [
-        "tennessee"
-      ],
-      "title": "TEMA Urges Tennesseans to Prepare for Severe Weather Expected Sunday, Dec. 6",
-      "url": "https://www.tn.gov/tema/news/2026/12/5/tema-urges-tennesseans-to-prepare-for-severe-weather--expected-sunday--dec--6.html"
-    },
-    {
-      "action": "no action needed",
-      "confidence": "reported",
-      "date": "2026-12-04",
-      "id": "local-tema:45bca9510d6f9405",
-      "kind": "tema",
-      "label": "Dec 4, 2026",
-      "lane": "local",
-      "note": "TEMA news release, Dec 4, 2026. Polk County. Not a Williamson County / 37179 notice.",
-      "published": "2026-12-04T12:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TEMA",
-      "sourceCount": 1,
-      "tags": [
-        "tennessee",
-        "polk"
-      ],
-      "title": "TEMA Extends Multi-Agency Resource Center Hours in Polk County",
-      "url": "https://www.tn.gov/tema/news/2026/12/4/tema-extends-multi-agency-resource-center-hours-in--polk-county.html"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
