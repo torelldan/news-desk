@@ -1,28 +1,49 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters. Rising topic: Senate (also showing up off X).",
-  "checkedAt": "2026-12-09T05:01:44-06:00",
-  "checkedLabel": "Dec 9, 2026 5:01 AM CT",
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: New US sanctions on Iran’s oil trade: What are they, whom do they target? - Al Jazeera. Rising topic: us gov (4 outlets this window).",
+  "checkedAt": "2026-12-09T10:00:42-06:00",
+  "checkedLabel": "Dec 9, 2026 10:00 AM CT",
   "errors": [
-    "Climate summit: curl: (22) The requested URL returned error: 429\n",
+    "GDACS: curl: (28) Operation timed out after 40001 milliseconds with 0 bytes received\n",
     "Attack: 0 headlines for this check.",
-    "European storm: 0 headlines for this check."
+    "European storm: 0 headlines for this check.",
+    "Flybys emergency squawk: <urlopen error _ssl.c:994: The handshake operation timed out>"
   ],
   "retainDays": 120,
   "spikes": {
-    "labs": [],
+    "labs": [
+      {
+        "field": "ai",
+        "links": [
+          {
+            "source": "Google Cloud",
+            "title": "Whats new with the Gemini agent - Google Cloud",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDA4cXkzajMyekJXaXJtaDF3VkZSYUtYVkVoMG5SZWk1VWpjVk91UERfLUVLY1ZCdmNBZktDSnNfcWFzc0R0OTd6RGp4NEhfc0lVYVBkZ1Z4YXBIMmRBdlBjdTJ4cEw4eUtVM1IxTUQ1dTV0Q2E5bUtGLXlmYllpR25nT05Db2M1?oc=5"
+          },
+          {
+            "source": "Google AI blog",
+            "title": "Introducing mid-conversation instructions in the Gemini API",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+          }
+        ],
+        "outlets": 2,
+        "state": "EVENT",
+        "title": "Whats new with the Gemini agent - Google Cloud",
+        "topic": "Gemini"
+      }
+    ],
     "markets": [
       {
         "links": [
           {
+            "source": "The Tribune-Democrat",
+            "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday - The Tribune-Democrat",
+            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPX0ZTVWtyM08wV2dRQmZIUURSbXBZQ3VxbWRXUE83X3FnVU9RTUJuMlE0OUxZUzUyQXZfaVJRd1dKVU5GclNRLXhUaEw2RmhDWkdabzM5anlfZk84ejFKcERiREtmREFZZnAwbzlmYlRkVEdTUTFQSVZQWGJueG5JTGdBR2FFRDBRMlpMZWpqa1VhTDVqX3BnQXlVYlNnUU9UeWc0bVFsamFHTjVxckVBcTF6WHFla29ndFhsRDFTbDhfSlBvZGpzajJoNnBVRzJTLXFhUTZnZU1icElGdDdOZzJXRUE5NUtGT0pUOHlBeUNNSFlRNVlLX00wVUwwR2t6N0l0bEN3?oc=5"
+          },
+          {
             "source": "India News Network",
             "title": "Federal Reserve Holds Interest Rates Steady Amid Inflation Concerns - India News Network",
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM0o0aTdwQmtCMWlqaEJHN0pGUkRUa3ZIZ2VqVWtYaV9vdG5UR2t4aGN6ejVQYUJ1QUpTVmtXOTRXcDVGbkVCeGdhSDlCemJjeWtkRzd4dkJ2UzEzWklQT2hlbl9Rc2l1YUpMa0hRdWJZSGhZNzdTYXJ0akJUZ0M1M1l4a2pjakVoLXJSSWhMWjRDbWhoM0RKc2RaYnVzamRGUHhSbE5WZUdOZE1udE9heXJR?oc=5"
-          },
-          {
-            "source": "ABC News - Breaking News, Latest News and Videos",
-            "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates - ABC News - Breaking News, Latest News and Videos",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEJuVnNoUXpWLTFSSWNSX3g3WFgtN0VnR3NYeTNnUHFQelp0NzZfMzFzNjNwRjdZbGZ2bG50MzJuazdtalEtOE9GVDVEWFBwZDVJeDAyci1YVTBETmZnUXQ5c3JHbXdhYlJRX3E3aHNheFl3UzNIR1hyeW1aNERFYVk4S2o3YUVndzg5RkxScTVIVU5MWE5VQjFtMUpiMmdNamxGLUVrdWtnMUtYZHY3VTFYWdIBuAFBVV95cUxOdTVjTUF1b3NMci1kZzlxay1yekxlZG9BVGdoY1VuUkVnUjhwekRPM1l4RXRiY1VmUnBSbXdXVkh6YTRmbzhoVVBEa2xtR2ZlNFVyWmEzNnluV0p2Y0VLeWM0QWNHNFkzNkZPbUYyeFlMWTZJS2xOUW9NbzFENWhnV1dWZlk5dWxkQ0tFSG5fVjBVSmdLX3VWSkZ3bHhYaE9CLU9UMU12T05GOVdYbXVfb1NISW5hendT?oc=5"
           },
           {
             "source": "Ticker News",
@@ -30,44 +51,44 @@
             "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTRnekp3c0otYnBkYURqNDNXR053T1I3UGdyRHZWejVDYzRqNEkteUVnOEY1VkEwenpEWnhJRFR3SWVmZlNFVEdVcUpkb3BrU3JGZHFjTHlhMGhibzh3aDV5OG13Y3F3d0RMOWlLUTVKd2dEMUFsczlCTXk5YUQ5cFNqWEZrZm0yY3hXVERR?oc=5"
           },
           {
-            "source": "NBC News",
-            "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5"
+            "source": "Daily Bruin",
+            "title": "Interested in interest rates: UCLA students win Federal Reserve economics contest - Daily Bruin",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVU01UVFYNG5TT0FIYmRFQWtxVVo5MWJXTFRScTZ2NlB1TmZzdkREdERaQ2R6ZWVNR0p0U1QweW0tQTFxSEJMV3EzS21Ib2x2aVBiMXUxLVFCSTNnRm9EMEs2cGNIWE15bWxKaEFON0FFdTJwRjlSWGM1OXMxYzNNVVNSRHd1a1pYRE9GY3ZySTFKV08zeDBjZ1hBUTNUZ2cxWjh4TW01UXQ1R0x3emZJemZlbm8zZw?oc=5"
           }
         ],
         "outlets": 11,
         "region": "USA",
         "state": "RISING",
-        "title": "Federal Reserve Holds Interest Rates Steady Amid Inflation Concerns - India News Network",
+        "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday - The Tribune-Democrat",
         "topic": "Federal Reserve"
       },
       {
         "links": [
           {
+            "source": "CBS News",
+            "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5"
+          },
+          {
+            "source": "USA Today",
+            "title": "Trump urges Fed to lower interest rates to boost economy - USA Today",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRndGLTZHMTdrUWJDU05WVHZKVkdtUlBfbnhuWUhNUEpqTkh4TzhXMkQwaU5rQVNoWEVQdGZiV0h0NW5mSGxzUksza0RFUk9HM3ZlOWE1NzBaS0U2N3djZ19vUVNwR0tfczlDcEdTcG9JZ1VvVlMzQzZCX2pfaVh0NnFrUnFIVnNjRDN0U3lidE5wVG1rWU5YNmpGNE5KU0pVQU04eUctbmo?oc=5"
+          },
+          {
+            "source": "NBC News",
+            "title": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut - NBC News",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5"
+          },
+          {
             "source": "The Tribune-Democrat",
             "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Tribune-Democrat",
             "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRUdITlFzNnVVdk9lY2pwQkU5NHpjN1R2NGdreTM5V1pmRTdENWpjNGM0bkJHS3BNTXgyS3FROGRUU2FhV2xCZDVjdkdlZTU0Nk9lUUFnTW1ZLW5DSkJ5b1dicW92OVlfdmphT2FibVhuN3gxSVpyeUhtNC1keHROMTZsOXVDeU1oemlzV0VzSlVUdnBSOGVfWDMyZHRLamRXbDhpX0JQVUZGNkZMZFZaVEpfRnZPOVZvc3JlRjRkdjhVc2JnbjVqa0JONHVydnBvWmd1VkxpNkwxSThzeEljd2ZnSHFKTm9taXFFRFp3N1lpYTMwX3plU0gzU1JiZw?oc=5"
-          },
-          {
-            "source": "Ticker News",
-            "title": "U.S. Fed interest rate decision looms, global markets brace - Ticker News",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5"
-          },
-          {
-            "source": "Investopedia",
-            "title": "Will the Fed Raise Interest Rates This Week? - Investopedia",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk5SlM2ZE4weHhEejNFWUlLWU5uYUR1dVozVlVGTl9hWi1nclkxWFVubVhlZ1JVb1lqc3U1OWxIN0hDSUJfZTN0OE1QMVhmTlVJUTBpSUR2bzQ0TVB3ek9CdVVKTTNHZXBVczJxeDVMcjFHd0ZDNlVCa25aWTdTNG1lbnB5RUktektwa1FMSGZxcGwtQkp0cjd3bTJrNWxpeGFmUEExZUZCYlU?oc=5"
-          },
-          {
-            "source": "CNBC",
-            "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder - CNBC",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5"
           }
         ],
-        "outlets": 5,
+        "outlets": 7,
         "region": "USA",
         "state": "RISING",
-        "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - The Tribune-Democrat",
+        "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
         "topic": "interest rates"
       },
       {
@@ -97,6 +118,11 @@
       {
         "links": [
           {
+            "source": "The Globe and Mail",
+            "title": "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead - The Globe and Mail",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSll2QXhUZkFpa2NZTnFNaVkxNUNENlJnRzFVOWo1LVpuUkVWNGR0SXVkQ1BLNXA4YjNsN0o4NjUwNVhBV3R1SmtZb1NnTllicVJRTVBkM1YycWlvV2JROV9EVVhzMlc3N2tPWkVlbVdNNkg1bndmQ0hWem9WUXJjbkkxcTBMSXlTYjlTeElmbnpycE9Gd291TTdTVkZzNU0?oc=5"
+          },
+          {
             "source": "Global News",
             "title": "Bank of Canada has ‘bad and worse’ options on interest rates, experts say - Global News",
             "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KUXZNT0hkMkhQRS00SXV6VV9lbzdTcEoyZHcwQUYzcEV6S2g1N0o3MGpTaVVLNlJLS2NDeDQ5Z3M3YUxoR0tETTg3RHFJWEVPOHJJbk1RR0FHTWZacnc4cUstRFAzVDFiOWM3akV3?oc=5"
@@ -110,42 +136,13 @@
             "source": "Global News",
             "title": "Bank of Canada seems set to hike interest rates Wednesday, economists say - Global News",
             "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSN25KZDFobmowd09fbzg0bDdMaGZteXphTmZBS0JjYjZiSW1VREtqUEhCdTRYOXdieGpaYTBGTzhOb1lZeUVjRDFuMFZKYWU5S01QaWJ0R29kdDMyVml5N1lteXpacGlKc0NQNGU2SDJhcnlWRTdGaWNRNmE?oc=5"
-          },
-          {
-            "source": "CBC",
-            "title": "All signs point to Bank of Canada raising interest rates this week - CBC",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeXJCbENPRmJ5bm9TOHVmajlsV1BobVp6UkNhdE9vUXBEU1QxbG90am9Fd2hxN3dIb1dTc2g1cWtxWkxoc2dCTjRBSnMtLVYwS3JBVWthMG1XUEFlaFJnMFpqT1FRc29xU1I3WFEtUllYaHQzcDRDTHhwR2NZVk9XdVZmUFpPOEU?oc=5"
           }
         ],
-        "outlets": 4,
+        "outlets": 5,
         "region": "North America",
         "state": "RISING",
-        "title": "Bank of Canada has ‘bad and worse’ options on interest rates, experts say - Global News",
+        "title": "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead - The Globe and Mail",
         "topic": "interest rates"
-      },
-      {
-        "links": [
-          {
-            "source": "Bloomberg.com",
-            "title": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide - Bloomberg.com",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0xJblJRV1ZwTGJGN2V6eDZIWEhNODRWRS1YVU05VW9rWVFuc1FJVUcxem1tR2dPdUpmalVVOGkzdzVfM21mdy05LTIydFBCWWY4RWJjb0QtSENFRzhKRFBYNzhIY0JYNzFSNkcxM0VydHYxNWRxNUlXckdHaEl3ekI1UEtFZWcybi1MLUlidWxlUzh5VXFENHAwUjQ4bGNQNDVVaTZZbDBSc2E4bkFmZ1pkNWFmWDF5VmtyMXpibTBFZw?oc=5"
-          },
-          {
-            "source": "Mortgage Professional America",
-            "title": "Bank of Canada rate hike expected as inflation fears persist - Mortgage Professional America",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHpsN1lBTWFjNUhFb0pFeXVOQXlMaWU3d3NvSlVCdnR6djB4YS1IdDV3Q2c3ZzZMOVZoQU1zWmI3ZC1oNVJrQ0piMzJBMkRwNVB5RG5aQ25jdWViSFpzOVZaeE1EMW52OUUyWWZhcXZVbnU2emVMengtWkU1N0IwTlJRUmR1akg1ZDVpYzd0RnVMcFlxeERzQ0Z4QmxaQVJwLUxlbFFTVGhxR3VTYllPWGwxRi1VdXZuYnYxWUJjVnJjSEZyLUE?oc=5"
-          },
-          {
-            "source": "Bloomberg",
-            "title": "Bank of Canada’s New Forecast Model Risks Overstating Inflation, Economists Warn - Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUJobGZ2RDlDbElEZkQ5NU1JYVNQOVBqeEZqdFotS3pKTWIwMldXRXhCRlFmb3BFT21JNjJxanJMN0s4RjBHc3pJbWV5N3VWUVhYSE1EUWJmZUNqYzdhNm1NR0xsMEd0dGFVVUdSR0lqSFdWSWxpNGRRNmczenY0akw2UmQtN0RlSy1IMlRnU01hbm9GVkwzdDBSXzhXRVZzc2FXcVMyTkE4UVVTSHVKTC15REdhdXZqMzJRV2FrYUY?oc=5"
-          }
-        ],
-        "outlets": 3,
-        "region": "North America",
-        "state": "RISING",
-        "title": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide - Bloomberg.com",
-        "topic": "inflation"
       },
       {
         "links": [
@@ -280,7 +277,7 @@
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
-    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board."
+    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board. The endpoint answered and none of the names matched."
   },
   "x": {
     "detail": "",
