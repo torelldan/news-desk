@@ -1,8 +1,7 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "2 ended road projects hidden.",
-    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
+    "2 ended road projects hidden."
   ],
   "items": [
     {
@@ -11,10 +10,10 @@
       "date": "2026-12-09",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 9, 2026 10:00 AM CT",
+      "label": "Dec 9, 2026 5:31 PM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-09T10:00:42-06:00",
+      "published": "2026-12-09T17:31:20-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -25,6 +24,26 @@
       ],
       "title": "No active NWS alert for Thompson's Station (37179)",
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
+    },
+    {
+      "action": "no action needed",
+      "confidence": "reported",
+      "date": "2026-12-06",
+      "id": "local-tema:b3040d6e4a65938f",
+      "kind": "tema",
+      "label": "Dec 6, 2026",
+      "lane": "local",
+      "note": "TEMA news release, Dec 6, 2026. Tennessee. Not a Williamson County / 37179 notice.",
+      "published": "2026-12-06T12:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "TEMA",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee"
+      ],
+      "title": "TEMA Activates the State Emergency Operations Center Ahead of Statewide Storms",
+      "url": "https://www.tn.gov/tema/news/2026/12/6/tema-activates-the-state-emergency-operations-center-ahead-of-statewide-storms.html"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
