@@ -1,0 +1,218 @@
+{
+  "checkedAt": "2026-12-09T19:00:33-06:00",
+  "fed": {
+    "low": 4.0,
+    "high": 4.25,
+    "asOf": "2026-12-09",
+    "source": "FOMC statement, Dec 9, 2026",
+    "label": "4.00\u20134.25%",
+    "via": "fallback"
+  },
+  "inflation": {
+    "note": "Add FRED key to enable"
+  },
+  "nextCpi": {
+    "id": "cpi-2026-12-10",
+    "date": "2026-12-10",
+    "time": "08:30",
+    "tz": "America/New_York",
+    "label": "CPI release",
+    "at": "2026-12-10T08:30-05:00",
+    "labelTime": "Thu Dec 10, 8:30 AM ET"
+  },
+  "nextFomc": {
+    "id": "fomc-2027-01-27",
+    "date": "2027-01-27",
+    "time": "14:00",
+    "tz": "America/New_York",
+    "label": "FOMC decision",
+    "at": "2027-01-27T14:00-05:00",
+    "labelTime": "Wed Jan 27, 2:00 PM ET"
+  },
+  "calendarNote": "CPI lists only the Dec 10, 2026 8:30 AM ET release. The BLS schedule page did not answer, so later CPI dates are left off. FOMC dates are the decision day (the second day) from federalreserve.gov/monetarypolicy/fomccalendars.htm. The 2:00 PM ET hour is the usual statement time; the Fed page lists the dates.",
+  "energy": [
+    {
+      "name": "WTI",
+      "symbol": "CL=F",
+      "level": 82.17,
+      "asOf": "2026-12-09",
+      "source": "https://finance.yahoo.com/quote/CL%3DF",
+      "day": -0.15,
+      "week": -5.54,
+      "month": -5.39,
+      "year": 39.56,
+      "ytd": 43.1
+    },
+    {
+      "name": "Brent",
+      "symbol": "BZ=F",
+      "level": 88.1,
+      "asOf": "2026-12-09",
+      "source": "https://finance.yahoo.com/quote/BZ%3DF",
+      "day": -2.92,
+      "week": -7.58,
+      "month": -4.83,
+      "year": 40.98,
+      "ytd": 44.78
+    },
+    {
+      "name": "Henry Hub",
+      "symbol": "NG=F",
+      "level": 3.68,
+      "asOf": "2026-12-09",
+      "source": "https://finance.yahoo.com/quote/NG%3DF",
+      "day": 2.22,
+      "week": 3.69,
+      "month": 14.45,
+      "year": -25.02,
+      "ytd": -0.08
+    },
+    {
+      "name": "RBOB gasoline",
+      "symbol": "RB=F",
+      "level": 2.49,
+      "asOf": "2026-12-09",
+      "source": "https://finance.yahoo.com/quote/RB%3DF",
+      "day": 0.0,
+      "week": -3.3,
+      "month": -6.07,
+      "year": 38.47,
+      "ytd": 46.0
+    }
+  ],
+  "eia": {
+    "note": "Add EIA key for weekly gasoline and crude stocks."
+  },
+  "indexes": [
+    {
+      "name": "Nasdaq",
+      "symbol": "^IXIC",
+      "level": 24063.38,
+      "asOf": "2026-12-09",
+      "source": "https://finance.yahoo.com/quote/%5EIXIC",
+      "day": 0.16,
+      "week": -2.53,
+      "month": -4.71,
+      "year": 2.2,
+      "ytd": 3.53
+    },
+    {
+      "name": "Dow",
+      "symbol": "^DJI",
+      "level": 50735.17,
+      "asOf": "2026-12-09",
+      "source": "https://finance.yahoo.com/quote/%5EDJI",
+      "day": -0.01,
+      "week": -1.02,
+      "month": -3.16,
+      "year": 6.28,
+      "ytd": 5.56
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "level": 7258.07,
+      "asOf": "2026-12-09",
+      "source": "https://finance.yahoo.com/quote/%5EGSPC",
+      "day": 0.01,
+      "week": -1.93,
+      "month": -3.87,
+      "year": 6.01,
+      "ytd": 6.03
+    },
+    {
+      "name": "VTI",
+      "symbol": "VTI",
+      "level": 357.97,
+      "asOf": "2026-12-09",
+      "source": "https://finance.yahoo.com/quote/VTI",
+      "day": 0.06,
+      "week": -1.83,
+      "month": -1.15,
+      "year": 5.98,
+      "ytd": 6.71
+    }
+  ],
+  "curve": {
+    "asOf": "2026-12-09",
+    "y2": 4.78,
+    "y10": 4.92,
+    "curve": 0.14,
+    "y2YtdBp": 131.0,
+    "y10YtdBp": 73.0,
+    "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+  },
+  "reads": {
+    "inflation": "Oil is down 5.5% this week.",
+    "rates": "The 10-year yield is only 0.14 points above the 2-year.",
+    "oil": "Oil is down 5.5% this week.",
+    "stocks": "Stocks are down this week: Nasdaq -2.5%, Dow -1.0%."
+  },
+  "recap": "A weekly recap appears after another saved check.",
+  "tape": [
+    {
+      "date": "2026-12-09",
+      "wti": 82.17,
+      "nasdaq": 24063.38
+    }
+  ],
+  "kids": {
+    "names": "Clara and Giovanna",
+    "notes": [
+      "$5,000 a year is the per-child contribution limit. Review it each January.",
+      "Donated SpaceX shares cannot be sold for 5 years, or until the end of the year the child turns 17, whichever comes first."
+    ],
+    "markets": [
+      {
+        "name": "S&P 500",
+        "symbol": "^GSPC",
+        "level": 7258.07,
+        "asOf": "2026-12-09",
+        "source": "https://finance.yahoo.com/quote/%5EGSPC",
+        "day": 0.01,
+        "week": -1.93,
+        "month": -3.87,
+        "year": 6.01,
+        "ytd": 6.03
+      },
+      {
+        "name": "VTI",
+        "symbol": "VTI",
+        "level": 357.97,
+        "asOf": "2026-12-09",
+        "source": "https://finance.yahoo.com/quote/VTI",
+        "day": 0.06,
+        "week": -1.83,
+        "month": -1.15,
+        "year": 5.98,
+        "ytd": 6.71
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Musk says SpaceX shares could reach Trump Accounts within a week - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zRHpqMDZZQUx1YUJBVUJQMmlJM3ZNRXhhZld5SHJKYk5UdUpZb0NKUFJDOEVGekwyeFFkMFl3dXJoSk1kemVyZnM3bWMxRUFkRVVrVTZqeUJmUW5PcVhYdF9hcWVUZmU5bFh3M1IyTGVYZ3PSAXhBVV95cUxOME5EckhNOGhFVUdkTURsUkpQWWNWNjlickpVLTRTWWVlbjM4QzBLNWtkZ2gwOFhlc1NmcUVaTjNLNWpMWkhuWWRjZFl0bnkxOGZaZy01ajRpZjMxb3ZLR1otb1RNejNha1Y1YXpuWUJMeF9USGFETWs?oc=5"
+      },
+      {
+        "title": "Bozeman billionaire uses Trump Accounts to give $1K to 22,081 Montana children - Bozeman Daily Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZUJDdWhuelhtMUZUek5USHA2OXlKa3BPSWRqd1RZRGRxbUZCbk9ZY3M0TzhVb09EMXFueWNON2FjLUhyQ1JLQk1IT3dEUnJBVS14OUpCNGRxTVRDX0c4MzMzc0dTZUo2LWJ6QVIxMXZHRjczemk1TEt0b0RPZ2lLeVVnZjItOUwydF9peGtFMVZfM3h0YUlJTTF6V01TS3g3NldYaEJ2S21iT3Y3MFdmYlNMSmRtZDl0LU55U0pweDFPdGtzY0hoRWJva1JUaWxOZmJ3N1h6VWRLMXBMalJrWGRtU3dWTDJOOGV2TFBTc011WkJPd1p4YnRndG44TTk5SmprbEJ4QQ?oc=5"
+      },
+      {
+        "title": "Thinking about taking a hard pass on a Trump Account? You are not alone and here's why (Opinion) - The Denver Post",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoTGNKZ3hZZTFHNXpBU1VodDhJbHN6V3RLeUhRRWZlVUROWExJSGlwS0NGZGRPMVpwMTM1d1NEOW5HS3lIYmtzbTg5NVlmT3k2Y3ZOd0wwYXJSUFljWGdJWi10UkUwZ012d3NzX0QyS2dQWkNhVDIyeTN0OVZwQQ?oc=5"
+      },
+      {
+        "title": "Trump Accounts have billions in funding. So why aren\u2019t parents claiming them? - The Hill",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwSmpUWEhxQ3JPU0ZfLVJSYXBfV1lyai1PQWxqTDQ4d0dSbFdvNXFjdGRkWHdXNnVRRTI5ellXclJKekFPdzJlX0xjaVVlbXhUUml4NDJfRnloaFh3LUdpc0huQWhvbFozX3M2MUkxMU8?oc=5"
+      },
+      {
+        "title": "SpaceX Shares (SPCX) Could Arrive in Kids\u2019 Trump Accounts in a \u201cWeek or So,\u201d Says Musk - TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU01SYVNZNVYzQ1k4MnhzaExzN2xNd21RelpQNVFpQngyRGpmazMxVFJHcjVlZEd5UDg4YTNTcnAxcFFTZW81QVBtZ1FvRDRtd1psb1lONWt1N0pxNFpQYVdIV0phMlNWZVpyTlUycW56NWpIVU5XaE5KaEhMd3VoRmpuSFpoRU95SVdRb0pvZVdtNDV1Z3B0akVmNFVRU3dfMnJ1emZpVlh1NzBVVmw4?oc=5"
+      },
+      {
+        "title": "Musk: SpaceX shares could reach kids\u2019 Trump Accounts \u2018within\u2019 a week - NewsNation",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOWdPcjNfNUhCdk9nZ1o0eXpyVnlHZ1ZSRnpsVFM2eVJqaHlKd2h3NnVrNE51ZXVIMnNQRE5pck1kb0QxMFJuNllIb01ycFdPUWZhZDB5OTc0cnBObkh6aVRLZGJ0NHJrT2ctdTRpbDU5NWh6ODg1aldueGdUcll3SldXTmloc0NKUzUw0gGQAUFVX3lxTE9ZNGVKZk8tbEx0ZHljSUlTUzZ5MS02SHZpVGlPdmM2bWpmVlNXaVFOQ0NZTkUxN1NhVlpETENkOFUydGk0T2dQajItT0VWS0wyc2Y2alRuYWUtemExM2Jzc0ZLdTAxUkdzLWFuQ0trMGRRY01KOW03LWNjd2d4TGtLNTAwTnpUY04zNmZ1dURhZQ?oc=5"
+      }
+    ]
+  }
+}

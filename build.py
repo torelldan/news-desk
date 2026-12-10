@@ -70,6 +70,8 @@ def main() -> None:
         "phenomena": load("phenomena.json", {"items": [], "gaps": [], "links": [], "note": ""}),
         "impact": load("impact.json", {"events": [], "correlations": [], "note": ""}),
         "macro": load("macro.json", {"regions": {}, "gaps": []}),
+        "money": load("money.json", {}),
+        "calendar": load("calendar.json", {}),
         "strikes": load("strikes.json", {"items": [], "counts": {}, "gaps": []}),
         "rising": load("rising.json", {"items": [], "gaps": []}),
         "history": load("history.json", {"days": []}),

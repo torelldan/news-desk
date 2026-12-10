@@ -582,6 +582,33 @@ def test_tema_news_releases_parse():
     assert "board[0]" not in template.split("function paintSections")[1].split("function marketBullets")[0]
 
 
+def test_money_desk_reads_and_fallback():
+    import moneydesk
+    from datetime import datetime
+    assert moneydesk.fed_fallback()["label"] == "4.00–4.25%"
+    assert moneydesk.yoy_percent([("2025-11-01", 100.0), ("2026-11-01", 102.9)]) == (2.9, "2026-11-01")
+    points = [
+        {"date": "2025-12-31", "price": 80},
+        {"date": "2026-12-02", "price": 70},
+        {"date": "2026-12-03", "price": 72},
+        {"date": "2026-12-04", "price": 74},
+        {"date": "2026-12-07", "price": 73},
+        {"date": "2026-12-08", "price": 71},
+        {"date": "2026-12-09", "price": 74.2},
+    ]
+    assert moneydesk.ytd_change(points, 2026) == -7.25
+    assert "core inflation stays near 2.9%" in moneydesk.inflation_read(2.9, -7.6)
+    assert "inverted" in moneydesk.rates_read(-0.2)
+    assert moneydesk.api_key("FRED_API_KEY_MISSING_FOR_TEST") == ""
+    macro = moneydesk.apply_usa_policy({"regions": {"usa": {"policy": "3.875% as of 2026-11"}}}, moneydesk.fed_fallback())
+    assert macro["regions"]["usa"]["policy"].startswith("4.00–4.25%")
+    nxt = moneydesk.next_event(
+        [{"date": "2026-12-10", "time": "08:30", "tz": "America/New_York", "label": "CPI release"}],
+        datetime.fromisoformat("2026-12-09T18:00:00-06:00"),
+    )
+    assert nxt["date"] == "2026-12-10"
+
+
 def test_refresh_slots_cst_and_cdt():
     import desklib as dlib
     from datetime import datetime
@@ -1345,6 +1372,7 @@ if __name__ == "__main__":
     test_conflict_kind_requires_the_headline()
     test_same_story_prefers_the_newest_outlet()
     test_tema_news_releases_parse()
+    test_money_desk_reads_and_fallback()
     test_refresh_slots_cst_and_cdt()
     test_storm_watch_severity_and_european_names()
     test_material_updates_clusters_and_returning_items()
