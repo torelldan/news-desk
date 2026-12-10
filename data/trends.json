@@ -1,32 +1,6 @@
 {
   "bySection": {
-    "03 Watchlist": {
-      "CHINA": [
-        {
-          "matched": "",
-          "name": "china",
-          "place": "US",
-          "source": "Google US",
-          "terms": [
-            "china"
-          ],
-          "volume": "500+"
-        }
-      ]
-    },
     "05 World threat board": {
-      "cyber": [
-        {
-          "matched": "",
-          "name": "Grant Hill",
-          "place": "US",
-          "source": "X US",
-          "terms": [
-            "hill"
-          ],
-          "volume": null
-        }
-      ],
       "diplomacy": [
         {
           "matched": "",
@@ -36,7 +10,51 @@
           "terms": [
             "rubio"
           ],
-          "volume": 239439
+          "volume": 252992
+        },
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
+        }
+      ],
+      "global": [
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
+        },
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
+        }
+      ],
+      "israel": [
+        {
+          "matched": "matches: Israel",
+          "name": "Prime Minister of Israel",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "israel"
+          ],
+          "volume": 5200
         }
       ],
       "usgov": [
@@ -48,7 +66,17 @@
           "terms": [
             "rubio"
           ],
-          "volume": 239439
+          "volume": 252992
+        },
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
         }
       ]
     },
@@ -56,59 +84,25 @@
       "ai": [
         {
           "matched": "",
-          "name": "Person of the Year",
-          "place": "US",
-          "source": "X US",
+          "name": "Claude Duet",
+          "place": "worldwide",
+          "source": "X worldwide",
           "terms": [
-            "person"
+            "claude"
           ],
-          "volume": 9148
-        },
-        {
-          "matched": "",
-          "name": "Dario Amodei",
-          "place": "US",
-          "source": "X US",
-          "terms": [
-            "dario amodei"
-          ],
-          "volume": 6325
+          "volume": 2526
         }
       ],
-      "technology": [
+      "biomedical": [
         {
           "matched": "",
-          "name": "Grant Hill",
-          "place": "US",
-          "source": "X US",
-          "terms": [
-            "hill"
-          ],
-          "volume": null
-        },
-        {
-          "matched": "",
-          "name": "china",
+          "name": "bangladesh vs south africa",
           "place": "US",
           "source": "Google US",
           "terms": [
-            "china"
+            "africa"
           ],
-          "volume": "500+"
-        }
-      ]
-    },
-    "08 World desk": {
-      "economy": [
-        {
-          "matched": "",
-          "name": "china",
-          "place": "US",
-          "source": "Google US",
-          "terms": [
-            "china"
-          ],
-          "volume": "500+"
+          "volume": "2000+"
         }
       ]
     },
@@ -116,31 +110,97 @@
       "Danny Jones": [
         {
           "matched": "",
-          "name": "fbi director kash patel",
+          "name": "Netanyahu",
           "place": "US",
-          "source": "Google US",
+          "source": "X US",
           "terms": [
-            "kash patel"
+            "netanyahu"
           ],
-          "volume": "200+"
+          "volume": 207206
+        },
+        {
+          "matched": "",
+          "name": "Special Agent",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "agent"
+          ],
+          "volume": 19783
+        },
+        {
+          "matched": "",
+          "name": "Netanyahu",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "netanyahu"
+          ],
+          "volume": 207206
         }
       ]
     },
-    "Situation log": {
-      "Carota Wealth": [
+    "Phenomena": {
+      "world": [
         {
           "matched": "",
-          "name": "economic calendar",
+          "name": "House Intelligence Committee",
           "place": "US",
-          "source": "Google US",
+          "source": "X US",
           "terms": [
-            "economic calendar"
+            "committee"
           ],
-          "volume": "500+"
+          "volume": 1384
+        }
+      ]
+    },
+    "Standing orders": {
+      "global": [
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
+        },
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
         }
       ]
     },
     "Weekly look-back": {
+      "escalated": [
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
+        },
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
+        }
+      ],
       "fizzled": [
         {
           "matched": "",
@@ -150,7 +210,17 @@
           "terms": [
             "rubio"
           ],
-          "volume": 239439
+          "volume": 252992
+        },
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
         }
       ],
       "newSince": [
@@ -162,7 +232,17 @@
           "terms": [
             "rubio"
           ],
-          "volume": 239439
+          "volume": 252992
+        },
+        {
+          "matched": "",
+          "name": "Rubio",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "rubio"
+          ],
+          "volume": 252992
         }
       ]
     }
@@ -174,326 +254,253 @@
     {
       "headlines": [
         {
-          "source": "WKYC",
-          "title": "Winning Powerball ticket hits jackpot worth $128 million: See where the lucky ticket was sold and check all the prizes hit in Ohio",
-          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-128-million-jackpot-wednesday-december-9-2026-ohio-lottery-winners-oregon/95-141cec3d-0612-4e5c-a4f3-9a936cd007dd"
+          "source": "Huntress",
+          "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+          "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
         },
         {
-          "source": "Bergen Record",
-          "title": "Another jackpot hit as Oregon lottery player wins $128M Powerball",
-          "url": "https://www.northjersey.com/story/news/nation/2026/12/10/oregon-lottery-player-wins-128-million-powerball-jackpot-on-dec-9/93170978007/"
+          "source": "Esri",
+          "title": "NemesIIS /ASP.Net on .NET Framework vulnerability",
+          "url": "https://www.esri.com/arcgis-blog/products/trust-arcgis/administration/nemesiis-asp-net-on-net-framework-vulnerability"
         },
         {
-          "source": "KSNT 27 News",
-          "title": "$1 million Powerball prize won in northeast Kansas",
-          "url": "https://www.ksnt.com/kansas-lottery/1-million-powerball-prize-won-in-northeast-kansas/"
+          "source": "Rapid7",
+          "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+          "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework/"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "128 million powerball prize",
+      "name": "cve-2026-105519",
       "place": "US",
-      "volume": "10000+"
+      "volume": "5000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Time Magazine",
+          "title": "A ‘Bewildering’ New COVID Variant Has Emerged. How Worried Should You Be About P.J.2.1?",
+          "url": "https://time.com/article/2026/12/10/new-covid-variant-pj21/"
+        },
+        {
+          "source": "NewYork-Presbyterian",
+          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21"
+        },
+        {
+          "source": "Fox News",
+          "title": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
+          "url": "https://www.foxnews.com/health/painful-razor-blade-sore-throats-mark-virus-variant-sweeping-across-america"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "new covid variant pj 2.1",
+      "place": "US",
+      "volume": "5000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "The Washington Post",
+          "title": "Two runners stop to help marathoner who collapsed near finish line",
+          "url": "https://www.washingtonpost.com/video/national/two-runners-stop-to-help-marathoner-who-collapsed-near-finish-line/2026/12/07/10013ccf-6bfa-459a-baa9-d87e1e6ccb89_video.html"
+        },
+        {
+          "source": "KCRA",
+          "title": "‘Powerful moment’: CIM runners carry man to finish line after he collapses 20 meters short",
+          "url": "https://www.kcra.com/article/sacramento-cim-runners-carry-man-finish-line/74635365"
+        },
+        {
+          "source": "capradio.org",
+          "title": "A moving moment from CIM in Sacramento garners attention of millions",
+          "url": "https://www.capradio.org/articles/2026/12/09/a-moving-moment-from-cim-in-sacramento-garners-attention-of-millions/"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "cim",
+      "place": "US",
+      "volume": "2000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Cricinfo",
+          "title": "Ball by Ball Commentary & Live Score - SA vs BAN, 1st T20I",
+          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/ball-by-ball-commentary"
+        },
+        {
+          "source": "The Citizen",
+          "title": "Second-string Proteas eager to continue winning run in T20 series against Bangladesh",
+          "url": "https://www.citizen.co.za/sport/cricket/second-string-proteas-t20-series-bangladesh/"
+        },
+        {
+          "source": "Robinhood",
+          "title": "December 10, 2026: Indonesia vs Cambodia Cricket Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/cricket/events/indonesia-vs-cambodia-dec-10-2026/"
+        }
+      ],
+      "hits": [
+        {
+          "section": "07 Frontier lab",
+          "sub": "biomedical",
+          "terms": [
+            "africa"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "bangladesh vs south africa",
+      "place": "US",
+      "volume": "2000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Yahoo Sports",
+          "title": "Confirmed Europa League lineups: Bayer Leverkusen vs. Beşiktaş",
+          "url": "https://sports.yahoo.com/soccer/articles/confirmed-europa-league-lineups-bayer-185900639.html"
+        },
+        {
+          "source": "beIN SPORTS",
+          "title": "Martinez: Besiktas represent important test of Europa League credentials",
+          "url": "https://www.beinsports.com/en-us/soccer/uefa-europa-league/articles/martinez-besiktas-represent-important-test-of-europa-league-credentials-2026-12-09"
+        },
+        {
+          "source": "Tu Futbolero",
+          "title": "Schick leads Leverkusen against Beşiktaş in Europa League",
+          "url": "https://www.tufutbolero.com/en/news/schick-leads-leverkusen-against-besiktas-in-europa-league-936289"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "uefa europa league",
+      "place": "US",
+      "volume": "1000+"
     },
     {
       "headlines": [
         {
           "source": "People.com",
-          "title": "Prince Harry Addresses Conspiracy Theory About Royal Institution’s Possible Role in Princess Diana’s Death (Exclusive)",
-          "url": "https://people.com/prince-harry-addresses-conspiracy-theory-royal-institution-possible-role-princess-diana-death-12352946"
+          "title": "Anthony Mackie Jokes He and Simu Liu Bonded Over Hating an Actor on ‘Doomsday’ Set",
+          "url": "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299"
+        },
+        {
+          "source": "Entertainment Weekly",
+          "title": "Anthony Mackie, Simu Liu bonded over how much they ‘hated’ actor on ‘Avengers: Doomsday’ set",
+          "url": "https://ew.com/anthony-mackie-simu-liu-hated-avengers-doomsday-actor-12363572"
         },
         {
           "source": "Yahoo",
-          "title": "Prince Harry says he doesn't believe Princess Diana 'was offed' but has questions about her death",
-          "url": "https://www.yahoo.com/entertainment/celebrity/article/prince-harry-says-he-doesnt-believe-princess-diana-was-offed-but-has-questions-about-her-death-143243906.html"
-        },
-        {
-          "source": "The Telegraph",
-          "title": "Prince Harry: I considered whether my family played role in Diana’s death",
-          "url": "https://www.telegraph.co.uk/royal-family/2026/12/08/prince-harry-wants-peace-with-his-family-in-next-decade/"
+          "title": "Who's the 'Avengers: Doomsday' actor cast members are complaining about?",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/whos-avengers-doomsday-actor-cast-174029939.html"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "prince harry, duke of sussex",
-      "place": "US",
-      "volume": "1000+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "Vogue",
-          "title": "Lily Collins and Ashley Park Say a Big, Ballgowned Au Revoir to “Emily in Paris”",
-          "url": "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09"
-        },
-        {
-          "source": "USA Today",
-          "title": "'Emily in Paris' cast arrive in style for Season 6 Netflix premiere",
-          "url": "https://www.usatoday.com/picture-gallery/entertainment/tv-streaming/2026/12/09/emily-in-paris-premiere-red-carpet-cast-photos/93160809007/"
-        },
-        {
-          "source": "Deadline",
-          "title": "‘Emily In Paris’ Season 6 NYC Premiere Red Carpet Photos",
-          "url": "https://deadline.com/gallery/emily-in-paris-season-6-premiere-red-carpet-photos-netflix/"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "lily collins",
-      "place": "US",
-      "volume": "1000+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "People.com",
-          "title": "Jack Osbourne Says His Daughter Maple, 4, Has Been ‘Crying’ at School About Her Late Grandpa Ozzy",
-          "url": "https://people.com/jack-osbourne-says-daughter-maple-has-been-crying-at-school-about-late-grandpa-ozzy-osbourne-12363040"
-        },
-        {
-          "source": "Realtor.com",
-          "title": "Jack Osbourne Opens Up About the Quiet At-Home Side of Ozzy Osbourne—and How It Shaped His Life With 5 Girls",
-          "url": "https://www.realtor.com/news/celebrity-real-estate/jack-osbourne-remembers-life-at-home-ozzy-osbourne/"
-        },
-        {
-          "source": "Parade Magazine",
-          "title": "Jack Osbourne Reveals His Late Dad Ozzy Is Still the First Name on His Favorite Contacts List",
-          "url": "https://parade.com/celebrities/jack-osbourne-reveals-his-late-dad-ozzy-is-still-the-first-name-on-his-favorite-contacts-list"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "jack osbourne",
-      "place": "US",
-      "volume": "1000+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "The New York Times",
-          "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-          "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-jump-30-091224983.html"
-        },
-        {
-          "source": "NBC News",
-          "title": "Megaspeed denies working with Chinese national charged with chip smuggling",
-          "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664"
-        }
-      ],
-      "hits": [
-        {
-          "section": "03 Watchlist",
-          "sub": "CHINA",
-          "terms": [
-            "china"
-          ]
-        },
-        {
-          "section": "07 Frontier lab",
-          "sub": "technology",
-          "terms": [
-            "china"
-          ]
-        },
-        {
-          "section": "08 World desk",
-          "sub": "economy",
-          "terms": [
-            "china"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "china",
+      "name": "kelsey grammer doomsday",
       "place": "US",
       "volume": "500+"
     },
     {
       "headlines": [
         {
-          "source": "The New York Times",
-          "title": "‘The Debut’ Review: A Show Can Save a Life",
-          "url": "https://www.nytimes.com/2026/12/10/movies/the-debut-review-a-show-can-save-a-life.html"
+          "source": "TAPinto",
+          "title": "Kean University Closes Union Campus Following Public Safety Threat",
+          "url": "https://www.tapinto.net/towns/union/articles/kean-university-closes-union-campus-following-public-safety-threat"
         },
         {
-          "source": "AP News",
-          "title": "Julianne Moore and Jesse Eisenberg on the joys, anxieties and mysterious compulsions of acting",
-          "url": "https://apnews.com/article/debut-julianne-moore-jesse-eisenberg-b8120cd687130e2b6d52cfe14321991d"
+          "source": "NJ.com",
+          "title": "Kean University suddenly shut down its main campus amid threat. Here’s what we know.",
+          "url": "https://www.nj.com/news/2026/12/kean-university-suddenly-shut-down-its-main-campus-amid-threat-heres-what-we-know.html"
         },
         {
-          "source": "WSJ",
-          "title": "Jesse Eisenberg Made His New Musical Comedy Out of Fear",
-          "url": "https://www.wsj.com/arts-culture/film/jesse-eisenberg-debut-ba2a8e12"
+          "source": "News12 | New Jersey",
+          "title": "Kean University Closes Main Campus After Public Safety Threat",
+          "url": "https://newjersey.news12.com/2026/12/10/kean-university-closes-main-campus-after-public-safety-threat/6ySbbIVbnIXWie7qYJGxcH"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "julianne moore",
+      "name": "kean university",
       "place": "US",
       "volume": "500+"
     },
     {
       "headlines": [
         {
-          "source": "Moomoo",
-          "title": "US Dollar Rises Early Thursday Before Jobless Claims, S&P Global Services Data",
-          "url": "https://www.moomoo.com/news/post/1006562931/us-dollar-rises-early-thursday-before-jobless-claims-s-p"
+          "source": "Record",
+          "title": "Ouça o relato do Benfica-OFI Creta na CM Rádio",
+          "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-benfica-ofi-creta-na-cm-radio"
         },
         {
-          "source": "Seeking Alpha",
-          "title": "Thursday’s Economic Calendar",
-          "url": "https://seekingalpha.com/news/4680738-thursdays-economic-calendar"
+          "source": "SAPO",
+          "title": "Marco Silva e a titularidade de Trubin: «Vimos de dois jogos sem sofrer golos...»",
+          "url": "https://sapo.pt/artigo/marco-silva-e-a-titularidade-de-trubin-vimos-de-dois-jogos-sem-sofrer-golos-6b1afb294ded98ad6736883b"
         },
         {
-          "source": "www.marketscreener.com",
-          "title": "US Dollar Rises Early Thursday Ahead of Jobless Claims, CPI",
-          "url": "https://www.marketscreener.com/news/us-dollar-rises-early-thursday-ahead-of-jobless-claims-cpi-ce7850dbd081f720"
+          "source": "Sport TV",
+          "title": "Ex-jogador de Marco Silva e do OFI Creta fala à SPORT TV",
+          "url": "https://www.sporttv.pt/noticias/906878/ex-jogador-de-marco-silva-e-do-ofi-creta-fala-a-sport-tv"
         }
       ],
-      "hits": [
-        {
-          "section": "Situation log",
-          "sub": "Carota Wealth",
-          "terms": [
-            "economic calendar"
-          ]
-        }
-      ],
+      "hits": [],
       "matched": "",
-      "name": "economic calendar",
-      "place": "US",
-      "volume": "500+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "CBS News",
-          "title": "Rep. Raskin accuses Kash Patel of cover-up after FBI crime database hit by cyberattack",
-          "url": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/"
-        },
-        {
-          "source": "The New York Times",
-          "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
-          "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html"
-        },
-        {
-          "source": "Politico",
-          "title": "Top Dem demands Kash Patel testify about FBI hacking incidents",
-          "url": "https://www.politico.com/live-updates/2026/12/10/congress/jamie-raskin-kash-patel-fbi-hacks-01203179"
-        }
-      ],
-      "hits": [
-        {
-          "section": "09 Intel briefs",
-          "sub": "Danny Jones",
-          "terms": [
-            "kash patel"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "fbi director kash patel",
+      "name": "benfica - ofi",
       "place": "US",
       "volume": "200+"
     },
     {
       "headlines": [
         {
-          "source": "247Sports",
-          "title": "Arkansas Offensive Coordinator Coaching Search Hot Board 2.0",
-          "url": "https://247sports.com/college/arkansas/longformarticle/arkansas-offensive-coordinator-hot-board-294068534/"
+          "source": "BBC",
+          "title": "League One: Leicester host Sheffield Wednesday as Bannan makes 500th Owls appearance",
+          "url": "https://www.bbc.com/sport/football/live/cq4gn20lpl3kt"
         },
         {
-          "source": "Whole Hog Sports",
-          "title": "Could Arkansas football turn to coaches with local ties for offensive coordinator?",
-          "url": "https://www.wholehogsports.com/news/2026/dec/08/could-arkansas-football-offensive-coordinator-search-feature-local-ties/"
+          "source": "AOL.com",
+          "title": "'Understated' Bannan set for 500th Sheff Wed game",
+          "url": "https://www.aol.com/articles/understated-bannan-set-500th-sheff-105144000.html"
         },
         {
-          "source": "Yahoo Sports",
-          "title": "Baylor's Jake Spavital emerges as top target for Arkansas offensive coordinator search",
-          "url": "https://sports.yahoo.com/college-football/articles/baylors-jake-spavital-emerges-top-142048513.html"
+          "source": "Robinhood",
+          "title": "December 15, 2026: Barnsley vs Milton Keynes Soccer Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/barnsley-vs-milton-keynes-dec-15-2026/"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "jake spavital",
+      "name": "leicester city vs sheffield wednesday",
       "place": "US",
       "volume": "200+"
     },
     {
       "headlines": [
         {
-          "source": "ScreenRant",
-          "title": "Hayley Atwell's 10/10 Tomb Raider Series On Netflix Can Be Binged In A Single Weekend",
-          "url": "https://screenrant.com/legend-of-the-tomb-raider-hayley-atwell-short-watch-netflix/"
+          "source": "Cumhuriyet",
+          "title": "Alexander Nübel'den Beşiktaş itirafı: 'Tam da bu yüzden buraya geldim'",
+          "url": "https://www.cumhuriyet.com.tr/spor/alexander-nubel-den-besiktas-itirafi-tam-da-bu-yuzden-buraya-geldim-2563798"
         },
         {
-          "source": "ScreenRant",
-          "title": "Hayley Atwell's Netflix Tomb Raider Series Delivers A Masterclass In Adventure",
-          "url": "https://screenrant.com/tomb-raider-legend-lara-croft-hayley-atwell-netflix-masterclass-adventure/"
+          "source": "Fanatik",
+          "title": "Beşiktaşlı Fabio Miretti: Geleceğim hakkında çok konuşmuyorum",
+          "url": "https://www.fanatik.com.tr/besiktas/besiktasli-fabio-miretti-gelecegim-hakkinda-cok-konusmuyorum-2647583"
         },
         {
-          "source": "The New York Times",
-          "title": "In ‘Much Ado,’ Tom Hiddleston and Hayley Atwell Will Make You Swoon",
-          "url": "https://www.nytimes.com/2026/11/19/theater/much-ado-about-nothing-review-hiddleston-atwell-broadway.html"
+          "source": "Haber Kenti",
+          "title": "Beşiktaş Leverkusen'i yenerse tur atlar mı? İşte tur ihtimalleri ve puan hesapları",
+          "url": "https://www.haberkenti.com/besiktas-leverkuseni-yenerse-tur-atlar-mi-iste-tur-ihtimalleri-ve-puan-hesaplari"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "hayley atwell",
+      "name": "leverkusen - beşiktaş",
       "place": "US",
       "volume": "200+"
     }
   ],
   "items": [
-    {
-      "category": "ukraine-war",
-      "confidence": "reported",
-      "date": "2026-12-10",
-      "id": "velocity:efd2da34e68ca58f",
-      "kind": "trend",
-      "lane": "news",
-      "look": "news",
-      "matched": "matches: Ukraine",
-      "name": "ukraine war",
-      "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-10T08:48:50-06:00",
-      "rise": "5 outlets this window",
-      "samples": [
-        {
-          "date": "2026-12-10",
-          "published": "2026-12-10T07:18:59-06:00",
-          "source": "NPR",
-          "text": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference - NPR",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3ZuQW0yRkNTT2Q0blZJZnR0WnZtaXotRzlEZEpCbFl4d1ZjUVlDcHRHN0VkR0ZRVTdoMzJJTDZnMjJ3SVFWZUZLMVI0aHVEeHF6WG4yd2RzOFNoWnhUTHhXMzdoNjlyMVZSM3FjRXI2WXA4YmpCRTVwdi1JZGxybG9abE4tMEUtMFJZ?oc=5"
-        },
-        {
-          "date": "2026-12-08",
-          "published": "2026-12-08T23:25:00-06:00",
-          "source": "POLITICO.eu",
-          "text": "Zelenskyy: Trump doesn’t want Ukraine to win - POLITICO.eu",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsUGxNZXF1VFM0TXE4RExOWVowTkNsMVVBclNqd2JHNVpzQWtEQ2hKOVRrREZJOXJES3V2eFptYklUYzlVTkZWb3ppNUZmRjFNbDZ6UHBuSXVjcU5PNno2V0w5Q3BNY2xFa1EtR2hSSHFOa3ZJTks5OXVGR2hXdw?oc=5"
-        },
-        {
-          "date": "2026-12-08",
-          "published": "2026-12-08T07:57:26-06:00",
-          "source": "Atlantic Council",
-          "text": "What I saw in Kyiv—and how Ukrainians want the war to end - Atlantic Council",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VzTmxmeHI0WWhoSlNLS2hmZ1d4WjBzMGlnVnFEd3l6MTBYZXI2YU1HV3ZBZVZEY09ST05yLUlTTXNHdlFfcE1nU2lTQm1BdkJ1bG02ZkhXOEFEUzR6ekE0OU8tU3UzRGdFVnMwaldSRUJoTml3MkhNOHA0cWljMG9XazJRdV9GZklPTjVFQjBBTHIzeEM0TTB3S2tJVVBpQlFF?oc=5"
-        }
-      ],
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "News velocity",
-      "sourceCount": 5,
-      "title": "ukraine war",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3ZuQW0yRkNTT2Q0blZJZnR0WnZtaXotRzlEZEpCbFl4d1ZjUVlDcHRHN0VkR0ZRVTdoMzJJTDZnMjJ3SVFWZUZLMVI0aHVEeHF6WG4yd2RzOFNoWnhUTHhXMzdoNjlyMVZSM3FjRXI2WXA4YmpCRTVwdi1JZGxybG9abE4tMEUtMFJZ?oc=5"
-    },
     {
       "category": "us-gov",
       "confidence": "reported",
@@ -504,12 +511,12 @@
       "look": "news",
       "name": "us gov",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-10T08:48:50-06:00",
+      "published": "2026-12-10T14:28:52-06:00",
       "rise": "4 outlets this window",
       "samples": [
         {
           "date": "2026-12-10",
-          "published": "2026-12-10T03:00:23-06:00",
+          "published": "2026-12-10T10:30:25-06:00",
           "source": "NBC News",
           "text": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
@@ -537,6 +544,49 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
     },
     {
+      "category": "ukraine-war",
+      "confidence": "reported",
+      "date": "2026-12-10",
+      "id": "velocity:efd2da34e68ca58f",
+      "kind": "trend",
+      "lane": "news",
+      "look": "news",
+      "matched": "matches: Ukraine",
+      "name": "ukraine war",
+      "note": "The same topic showed up across several outlets.",
+      "published": "2026-12-10T14:28:52-06:00",
+      "rise": "5 outlets this window",
+      "samples": [
+        {
+          "date": "2026-12-10",
+          "published": "2026-12-10T07:18:59-06:00",
+          "source": "NPR",
+          "text": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference - NPR",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3ZuQW0yRkNTT2Q0blZJZnR0WnZtaXotRzlEZEpCbFl4d1ZjUVlDcHRHN0VkR0ZRVTdoMzJJTDZnMjJ3SVFWZUZLMVI0aHVEeHF6WG4yd2RzOFNoWnhUTHhXMzdoNjlyMVZSM3FjRXI2WXA4YmpCRTVwdi1JZGxybG9abE4tMEUtMFJZ?oc=5"
+        },
+        {
+          "date": "2026-12-08",
+          "published": "2026-12-08T07:57:26-06:00",
+          "source": "Atlantic Council",
+          "text": "What I saw in Kyiv—and how Ukrainians want the war to end - Atlantic Council",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VzTmxmeHI0WWhoSlNLS2hmZ1d4WjBzMGlnVnFEd3l6MTBYZXI2YU1HV3ZBZVZEY09ST05yLUlTTXNHdlFfcE1nU2lTQm1BdkJ1bG02ZkhXOEFEUzR6ekE0OU8tU3UzRGdFVnMwaldSRUJoTml3MkhNOHA0cWljMG9XazJRdV9GZklPTjVFQjBBTHIzeEM0TTB3S2tJVVBpQlFF?oc=5"
+        },
+        {
+          "date": "2026-12-06",
+          "published": "2026-12-06T17:15:51-06:00",
+          "source": "The National News Desk",
+          "text": "G7 allies press Rubio on Ukraine and Iran as US-Europe tensions surface - The National News Desk",
+          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNelNFWmF3UmJaYU51eVQwTG9tSTJOS1JtZnRGQ1lGUkZWMzJKdExKWkxodHhVVjh3WDRUNHdrZTl6Z2I0Z2kxeG1lRGdmVUdFem9CYWk0MnFXMXpnbmhpeGJDUG1IdjV1YkYyNWtPNF83d1daTkdOeTVYVGM4TTdsQzlYNjItLS1IV2RFdHYxeTFROUYxaW9PTHhUWm43Q0hfUjQ2Q0VNSXJfY2lWWXJ4Y0o0Z1RDLTJBSTJDUFFZRExtTkVxQlo5eUJMN0dQLV8taFUyMWtjdVNVR2x6bFVzQmJQTkZvRFRRRFpaREFnNlRGWFZEN0JBemdWQlE2aTlwVTU3MEdFYUVmZVNwVk50UUtveGl0SFhCRWF5b1M3VGg1cjVRUC1ITDdmX3Z4Y2VRbnpkbU9zY25tWXRqMXZhbHFRR1ZjcXBkZWxJOWJwMUJYNzhDUGFfYXdJNGRZR19MNUJUN1lsRm5KeXVGaGZlelJ3bE1ndVltM0ZnS0FmbnRoUEVaTlhNRktvS0xKdEJjOVE?oc=5"
+        }
+      ],
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "News velocity",
+      "sourceCount": 5,
+      "title": "ukraine war",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3ZuQW0yRkNTT2Q0blZJZnR0WnZtaXotRzlEZEpCbFl4d1ZjUVlDcHRHN0VkR0ZRVTdoMzJJTDZnMjJ3SVFWZUZLMVI0aHVEeHF6WG4yd2RzOFNoWnhUTHhXMzdoNjlyMVZSM3FjRXI2WXA4YmpCRTVwdi1JZGxybG9abE4tMEUtMFJZ?oc=5"
+    },
+    {
       "category": "iran-war",
       "confidence": "reported",
       "date": "2026-12-10",
@@ -547,15 +597,22 @@
       "matched": "matches: Iran",
       "name": "iran war",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-10T08:48:50-06:00",
+      "published": "2026-12-10T14:28:52-06:00",
       "rise": "4 outlets this window",
       "samples": [
         {
           "date": "2026-12-09",
-          "published": "2026-12-09T17:04:01-06:00",
-          "source": "The New York Times",
-          "text": "Before Iran War, Top Commander Pushed for More Planning in Secret Message - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5"
+          "published": "2026-12-09T18:55:32-06:00",
+          "source": "Reuters",
+          "text": "US Democrats vowed to end the Iran war. Is now their time? - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1ZaakVnWGZ1TEdIbjZTaGx1d08yaUo3WDg2WUhhbThnUVNXNG9yOHRwLWx4RjFneHRIY0VMSHIzT1VmV3pEMmFtRXFPUnU3VHN3STFWWk11SlBQSGlrSkRqbGgzc25ybXNROFV0RkJpVGhJY3NCSldZM1lITEE5X0hod2lxZlZqUXRNellzWVdDX2l2TU9oOUZNc3NXM0s2NWUyRG91bFc?oc=5"
+        },
+        {
+          "date": "2026-12-09",
+          "published": "2026-12-09T05:00:00-06:00",
+          "source": "The New Yorker",
+          "text": "There’s Still No Endgame for the War in Iran - The New Yorker",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR25qOU9oMlQ2RG5kVGNxT1hzbXpwTXd6eDhqbXZ2RTI4M2YtWUtkSm55RHM1N1B1Yk9RWExQQlVXalJOUXFMYzJ6VUxRUzQ1VHFBbnpWOWxjRHdlY3BWaU13Umo2R0RoUkpCR1ZndTVCZ09seDVlU0daMVBDbEdUUzVrQkZGUVh0QmhYcVJSM0c?oc=5"
         },
         {
           "date": "2026-12-09",
@@ -563,13 +620,6 @@
           "source": "NPR",
           "text": "Iran-backed Houthi rebels strike skyscraper in Saudi capital - NPR",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVNZM0k2S19KRXNrTVB2dXphNFh5RExMQ2UxRHdXVjV5eWdEMi1EZlB5cnpVWWVQc0RaTkZvajNiS2VsY2l1YUVvWEkxN0lpa2hKZ3ZxdFNiX3N5WURuM3FrMkRRNkEwZ1ViN3VoT1UzZ0d0UkZFYlJJS3d0ckpzcDBMUkhUZUVITERV?oc=5"
-        },
-        {
-          "date": "2026-12-08",
-          "published": "2026-12-08T22:22:36-06:00",
-          "source": "Institute for the Study of War",
-          "text": "Iran Update, December 8, 2026 - Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3dpRGhEaDhINVRlaDZvTjQtTllqZkxxR2JiYmtSVWpGTUV1cF94Q1pKX3RqblNsU2NpdFJSTW9iNi1BMmlYRF9hZXkwclItRnhOdDJaZmtES0o2Z3dGWTZfeTJrS09vMWFuRDVkMGhBR1NtcEtWWW9fdDdSOG82SnhtbXk?oc=5"
         }
       ],
       "severity": "ALERT",
@@ -577,7 +627,7 @@
       "source": "News velocity",
       "sourceCount": 4,
       "title": "iran war",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1ZaakVnWGZ1TEdIbjZTaGx1d08yaUo3WDg2WUhhbThnUVNXNG9yOHRwLWx4RjFneHRIY0VMSHIzT1VmV3pEMmFtRXFPUnU3VHN3STFWWk11SlBQSGlrSkRqbGgzc25ybXNROFV0RkJpVGhJY3NCSldZM1lITEE5X0hod2lxZlZqUXRNellzWVdDX2l2TU9oOUZNc3NXM0s2NWUyRG91bFc?oc=5"
     },
     {
       "category": "global",
@@ -589,8 +639,8 @@
       "look": "news",
       "name": "global",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-10T08:48:50-06:00",
-      "rise": "7 outlets this window",
+      "published": "2026-12-10T14:28:52-06:00",
+      "rise": "5 outlets this window",
       "samples": [
         {
           "date": "2026-12-09",
@@ -600,285 +650,393 @@
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdGZPNVh4bXdvR0lBSUdNNHh6VmtfMDJvRUkyNGxraGN3NUpHUDRBOHVTY2ZmaHluUEpPWHdMX3hZc1l1MHVZZWFlMThCY1U2SU5sQkstQmY0Qzl5MDJ0Y1JOY3pkdW9LM0ZYLUNDbkVvbUllaVpZUE5TNHBoT2FGNmk1SHIzQjBZNFhDUWlUcHNVR1ZNTUM0Q1JyMUxhemMtNWFxVXNXSGVacW9yanZPVjBMQ3lhRTZzaVIwakd4MUlOM0h4Rm8wNVVTWFN3cHRLeC02M1BDTEtlNDdCbkE0SnROOWVtQkVCQzlGNEtn?oc=5"
         },
         {
+          "date": "2026-12-10",
+          "published": "2026-12-10T12:32:02-06:00",
+          "source": "Reuters",
+          "text": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5"
+        },
+        {
           "date": "2026-12-09",
           "published": "2026-12-09T20:09:51-06:00",
           "source": "Al Jazeera",
           "text": "Ukraine, US and Europe weigh peace talks with Russia - Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5"
-        },
-        {
-          "date": "2026-12-09",
-          "published": "2026-12-09T06:17:43-06:00",
-          "source": "Reuters",
-          "text": "EU should weigh sanctions to counter Russia's recruitment of foreign fighters, diplomatic service says - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFYtc29tNGVHd0Y3UjBxX1Q5c0VSYUR2dUtRTHBqY2tsSGFaZ0QzWHZLTGVsTUlTMXItenV4MlJ6VWZQeDVNVk9hSHk5NjNYeTVlU282M3lUOXhjbEtKWXFCbHFRQ2IwdjJpREtJSWljajluUExQcXZlVnU0UlBGNjV5cXp3ZmJkMXdNNW1MLUxfWU9oaHlCRS11SmVfUTl4elRGeVFWX3Z0eS1MRkE0dm1n?oc=5"
         }
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "News velocity",
-      "sourceCount": 7,
+      "sourceCount": 5,
       "title": "global",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdGZPNVh4bXdvR0lBSUdNNHh6VmtfMDJvRUkyNGxraGN3NUpHUDRBOHVTY2ZmaHluUEpPWHdMX3hZc1l1MHVZZWFlMThCY1U2SU5sQkstQmY0Qzl5MDJ0Y1JOY3pkdW9LM0ZYLUNDbkVvbUllaVpZUE5TNHBoT2FGNmk1SHIzQjBZNFhDUWlUcHNVR1ZNTUM0Q1JyMUxhemMtNWFxVXNXSGVacW9yanZPVjBMQ3lhRTZzaVIwakd4MUlOM0h4Rm8wNVVTWFN3cHRLeC02M1BDTEtlNDdCbkE0SnROOWVtQkVCQzlGNEtn?oc=5"
+    },
+    {
+      "category": "israel",
+      "id": "trend:3da4debf22eecdb1",
+      "kind": "trend",
+      "lane": "x",
+      "matched": "matches: Israel",
+      "name": "Gadi Eisenkot",
+      "note": "US trend · matches: Israel",
+      "place": "US",
+      "samples": [],
+      "severity": "STANDBY",
+      "source": "X trends",
+      "title": "Gadi Eisenkot",
+      "url": "https://x.com/search?q=Gadi%20Eisenkot&src=typed_query&f=live",
+      "volume": 26586
+    },
+    {
+      "category": "israel",
+      "id": "trend:5bc874227b53ce39",
+      "kind": "trend",
+      "lane": "x",
+      "matched": "matches: Israel",
+      "name": "Knesset",
+      "note": "US trend · matches: Israel",
+      "place": "US",
+      "samples": [],
+      "severity": "STANDBY",
+      "source": "X trends",
+      "title": "Knesset",
+      "url": "https://x.com/search?q=Knesset&src=typed_query&f=live",
+      "volume": 40442
+    },
+    {
+      "category": "israel",
+      "id": "trend:538958a779f51509",
+      "kind": "trend",
+      "lane": "x",
+      "matched": "matches: Israel",
+      "name": "Prime Minister of Israel",
+      "note": "US trend · matches: Israel",
+      "place": "US",
+      "samples": [],
+      "severity": "STANDBY",
+      "source": "X trends",
+      "title": "Prime Minister of Israel",
+      "url": "https://x.com/search?q=Prime%20Minister%20of%20Israel&src=typed_query&f=live",
+      "volume": 5200
     }
   ],
   "mode": "trends",
-  "note": "X trends by WOEID (US 23424977 and worldwide 1). The endpoint answered and none of the names matched.",
+  "note": "X trends by WOEID (US 23424977 and worldwide 1). 3 of 83 X trends matched today's board.",
   "raw": [
     {
       "place": "US",
-      "trend_name": "Good Thursday",
-      "tweet_count": 38275
+      "trend_name": "#Lovescape",
+      "tweet_count": null
     },
     {
       "place": "US",
       "trend_name": "Rubio",
-      "tweet_count": 239439
+      "tweet_count": 252992
     },
     {
       "place": "US",
-      "trend_name": "#FoolInLoveEP19",
-      "tweet_count": 121806
-    },
-    {
-      "place": "US",
-      "trend_name": "November CPI",
-      "tweet_count": 3839
-    },
-    {
-      "place": "US",
-      "trend_name": "Happy Friday Eve",
-      "tweet_count": 1004
-    },
-    {
-      "place": "US",
-      "trend_name": "La Granja VIP",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "0.1% in November",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "DJ Lagway",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Core CPI",
-      "tweet_count": 4811
-    },
-    {
-      "place": "US",
-      "trend_name": "#DisneyPartnersWithAbusers",
-      "tweet_count": 1302
-    },
-    {
-      "place": "US",
-      "trend_name": "#ThursdayThoughts",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "WANT SO BAD",
-      "tweet_count": 24131
-    },
-    {
-      "place": "US",
-      "trend_name": "I Don't Get It",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Zambia",
-      "tweet_count": 2959
-    },
-    {
-      "place": "US",
-      "trend_name": "Dario Amodei",
-      "tweet_count": 6325
-    },
-    {
-      "place": "US",
-      "trend_name": "#LADSCultistFandom",
-      "tweet_count": 1270
-    },
-    {
-      "place": "US",
-      "trend_name": "Person of the Year",
-      "tweet_count": 9148
-    },
-    {
-      "place": "US",
-      "trend_name": "#thursdayvibes",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "KOTOR",
-      "tweet_count": 9871
-    },
-    {
-      "place": "US",
-      "trend_name": "Headline CPI",
-      "tweet_count": 2275
-    },
-    {
-      "place": "US",
-      "trend_name": "Thirsty Thursday",
-      "tweet_count": 3233
-    },
-    {
-      "place": "US",
-      "trend_name": "Essence",
-      "tweet_count": 13309
-    },
-    {
-      "place": "US",
-      "trend_name": "Trio 2",
-      "tweet_count": 1195
-    },
-    {
-      "place": "US",
-      "trend_name": "El Palacio de Hierro",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "3.7% YoY",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "2.9% YoY",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Torreón",
-      "tweet_count": 1281
+      "trend_name": "Jake Dickert",
+      "tweet_count": 9598
     },
     {
       "place": "US",
       "trend_name": "Kelsey Grammer",
-      "tweet_count": 2519
+      "tweet_count": 6249
     },
     {
       "place": "US",
-      "trend_name": "Chihuahua",
-      "tweet_count": 5943
+      "trend_name": "Gadi Eisenkot",
+      "tweet_count": 26586
     },
     {
       "place": "US",
-      "trend_name": "Derechos Humanos",
-      "tweet_count": 25013
+      "trend_name": "The Game Awards",
+      "tweet_count": 74119
     },
     {
       "place": "US",
-      "trend_name": "Los Tucanes de Tijuana",
+      "trend_name": "Netanyahu",
+      "tweet_count": 207206
+    },
+    {
+      "place": "US",
+      "trend_name": "#PMSLive",
       "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "La Mansión",
-      "tweet_count": 31619
+      "trend_name": "Geraldo",
+      "tweet_count": 5073
     },
     {
       "place": "US",
-      "trend_name": "Toevid-19",
-      "tweet_count": 3091
+      "trend_name": "James Cameron",
+      "tweet_count": 3467
     },
     {
       "place": "US",
-      "trend_name": "0.1% MoM",
+      "trend_name": "Knesset",
+      "tweet_count": 40442
+    },
+    {
+      "place": "US",
+      "trend_name": "Lane Kiffin",
+      "tweet_count": 1376
+    },
+    {
+      "place": "US",
+      "trend_name": "James Wade",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Revan",
+      "tweet_count": 6201
+    },
+    {
+      "place": "US",
+      "trend_name": "Bibi",
+      "tweet_count": 79467
+    },
+    {
+      "place": "US",
+      "trend_name": "#PlayStationWrapUp2026",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Frasier",
+      "tweet_count": 2696
+    },
+    {
+      "place": "US",
+      "trend_name": "KOTOR",
+      "tweet_count": 15184
+    },
+    {
+      "place": "US",
+      "trend_name": "Special Agent",
+      "tweet_count": 19783
+    },
+    {
+      "place": "US",
+      "trend_name": "U.S. Cyber Command",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Lankford",
+      "tweet_count": 21850
+    },
+    {
+      "place": "US",
+      "trend_name": "Prime Minister of Israel",
+      "tweet_count": 5200
+    },
+    {
+      "place": "US",
+      "trend_name": "Essence",
+      "tweet_count": 16983
+    },
+    {
+      "place": "US",
+      "trend_name": "Fort Cherry",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Ezell",
+      "tweet_count": 1679
+    },
+    {
+      "place": "US",
+      "trend_name": "Kash",
+      "tweet_count": 48148
+    },
+    {
+      "place": "US",
+      "trend_name": "Duet",
+      "tweet_count": 10185
+    },
+    {
+      "place": "US",
+      "trend_name": "Walter Payton",
+      "tweet_count": 11709
+    },
+    {
+      "place": "US",
+      "trend_name": "Roland",
+      "tweet_count": 15270
+    },
+    {
+      "place": "US",
+      "trend_name": "Lagway",
+      "tweet_count": 2524
+    },
+    {
+      "place": "US",
+      "trend_name": "Dario",
+      "tweet_count": 40197
+    },
+    {
+      "place": "US",
+      "trend_name": "Bolles",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "James Krause",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Marsella",
+      "tweet_count": 1393
+    },
+    {
+      "place": "US",
+      "trend_name": "Dylan Stewart",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Olivia Dean",
+      "tweet_count": 8356
+    },
+    {
+      "place": "US",
+      "trend_name": "House Intelligence Committee",
+      "tweet_count": 1384
+    },
+    {
+      "place": "US",
+      "trend_name": "Platform One",
+      "tweet_count": 11615
+    },
+    {
+      "place": "US",
+      "trend_name": "Simms",
+      "tweet_count": 1385
+    },
+    {
+      "place": "US",
+      "trend_name": "GTA VI vs Zelda",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "#DOOMSweepstakes",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Kentwood",
       "tweet_count": null
     },
     {
       "place": "US",
       "trend_name": "Brandon Roy",
+      "tweet_count": 1117
+    },
+    {
+      "place": "US",
+      "trend_name": "Anthony Mackie",
+      "tweet_count": 7512
+    },
+    {
+      "place": "US",
+      "trend_name": "Eggers",
+      "tweet_count": 8113
+    },
+    {
+      "place": "US",
+      "trend_name": "MF DOOM",
+      "tweet_count": 2725
+    },
+    {
+      "place": "US",
+      "trend_name": "Person of the Year",
+      "tweet_count": 17555
+    },
+    {
+      "place": "US",
+      "trend_name": "Juventus",
+      "tweet_count": 10785
+    },
+    {
+      "place": "US",
+      "trend_name": "Melvin Gordon",
       "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Real Steel",
-      "tweet_count": 2072
+      "trend_name": "Sindarov",
+      "tweet_count": 7579
     },
     {
-      "place": "US",
-      "trend_name": "Fed's 2%",
-      "tweet_count": 1381
+      "place": "worldwide",
+      "trend_name": "Rubio",
+      "tweet_count": 252992
     },
     {
-      "place": "US",
-      "trend_name": "Nscale",
-      "tweet_count": 4877
-    },
-    {
-      "place": "US",
-      "trend_name": "Revan",
-      "tweet_count": 3903
-    },
-    {
-      "place": "US",
-      "trend_name": "Thankful Thursday",
-      "tweet_count": 1232
-    },
-    {
-      "place": "US",
-      "trend_name": "Cochise County",
-      "tweet_count": 3130
-    },
-    {
-      "place": "US",
-      "trend_name": "Cassidy",
-      "tweet_count": 16049
-    },
-    {
-      "place": "US",
-      "trend_name": "Game Awards",
-      "tweet_count": 65400
-    },
-    {
-      "place": "US",
-      "trend_name": "Grant Hill",
+      "place": "worldwide",
+      "trend_name": "#CrimenPolíticoEnVeracruz",
       "tweet_count": null
     },
     {
-      "place": "US",
-      "trend_name": "Aspyr",
+      "place": "worldwide",
+      "trend_name": "#Lovescape",
       "tweet_count": null
     },
     {
-      "place": "US",
-      "trend_name": "THE8 AT LV K11 HONGKONG",
-      "tweet_count": 10570
+      "place": "worldwide",
+      "trend_name": "Gadi Eisenkot",
+      "tweet_count": 26586
     },
     {
-      "place": "US",
-      "trend_name": "End the Fed",
-      "tweet_count": 21268
+      "place": "worldwide",
+      "trend_name": "#FonHIRSIZlarıParamıVersin",
+      "tweet_count": null
     },
     {
-      "place": "US",
-      "trend_name": "The ABA",
-      "tweet_count": 7795
+      "place": "worldwide",
+      "trend_name": "Jake Dickert",
+      "tweet_count": 9598
     },
     {
-      "place": "US",
-      "trend_name": "Osamason",
-      "tweet_count": 10465
-    },
-    {
-      "place": "US",
-      "trend_name": "Kayvon",
-      "tweet_count": 2807
+      "place": "worldwide",
+      "trend_name": "Netanyahu",
+      "tweet_count": 207206
     },
     {
       "place": "worldwide",
       "trend_name": "#FoolInLoveEP19",
-      "tweet_count": 121806
+      "tweet_count": 301204
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Tito Ramírez",
+      "tweet_count": 6258
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "#paofc",
+      "tweet_count": 3289
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "The Game Awards",
+      "tweet_count": 74119
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Knesset",
+      "tweet_count": 40442
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Derechos Humanos",
+      "tweet_count": 37948
     },
     {
       "place": "worldwide",
@@ -887,242 +1045,182 @@
     },
     {
       "place": "worldwide",
-      "trend_name": "#TeeTeeGraduationCelebration",
-      "tweet_count": 3344
+      "trend_name": "Sindarov",
+      "tweet_count": 7579
     },
     {
       "place": "worldwide",
-      "trend_name": "#好きシチュまとメーカー",
-      "tweet_count": 1034
+      "trend_name": "Europa League",
+      "tweet_count": 14022
     },
     {
       "place": "worldwide",
-      "trend_name": "#True5G",
-      "tweet_count": 2540
+      "trend_name": "طارق مجدي",
+      "tweet_count": null
     },
     {
       "place": "worldwide",
-      "trend_name": "#ScarletHeartUllaveeEP12",
-      "tweet_count": 22509
+      "trend_name": "Bibi",
+      "tweet_count": 79467
     },
     {
       "place": "worldwide",
-      "trend_name": "TFO X WALL SONG PART2",
-      "tweet_count": 19132
+      "trend_name": "Eamonn Holmes",
+      "tweet_count": 10938
     },
     {
       "place": "worldwide",
-      "trend_name": "WANT SO BAD",
-      "tweet_count": 24131
+      "trend_name": "Claude Duet",
+      "tweet_count": 2526
     },
     {
       "place": "worldwide",
-      "trend_name": "大好きオタク",
-      "tweet_count": 5845
+      "trend_name": "Kelsey Grammer",
+      "tweet_count": 6249
     },
     {
       "place": "worldwide",
-      "trend_name": "LOVE ON HIRE OLD FLAME",
-      "tweet_count": 13158
+      "trend_name": "زيزو",
+      "tweet_count": 1277
     },
     {
       "place": "worldwide",
-      "trend_name": "DEW DNA STAY LEAN",
-      "tweet_count": 24866
+      "trend_name": "بن شرقي",
+      "tweet_count": 1989
     },
     {
       "place": "worldwide",
-      "trend_name": "HER ROYAL MaGEHLEEsty",
-      "tweet_count": 22294
+      "trend_name": "Rıdvan",
+      "tweet_count": 3721
     },
     {
       "place": "worldwide",
-      "trend_name": "ボーナス",
-      "tweet_count": 117439
+      "trend_name": "James Cameron",
+      "tweet_count": 3467
     },
     {
       "place": "worldwide",
-      "trend_name": "ディズニークルーズ",
-      "tweet_count": 7705
+      "trend_name": "Regaip Kandili",
+      "tweet_count": 16655
     },
     {
       "place": "worldwide",
-      "trend_name": "BB20 REMEMBERED BY QT",
-      "tweet_count": 5878
+      "trend_name": "Gukesh",
+      "tweet_count": 5952
     },
     {
       "place": "worldwide",
-      "trend_name": "メンカラ",
-      "tweet_count": 6289
+      "trend_name": "Antorcha",
+      "tweet_count": 2555
     },
     {
       "place": "worldwide",
-      "trend_name": "Derechos Humanos",
-      "tweet_count": 25013
+      "trend_name": "Inés Fernández",
+      "tweet_count": 1600
     },
     {
       "place": "worldwide",
-      "trend_name": "スコアモード",
-      "tweet_count": 3035
+      "trend_name": "علي محمود",
+      "tweet_count": 1124
     },
     {
       "place": "worldwide",
-      "trend_name": "DESTINY MOMENTS X PNB",
-      "tweet_count": 62510
+      "trend_name": "Fabinho",
+      "tweet_count": 1674
     },
     {
       "place": "worldwide",
-      "trend_name": "QAZI THE PRIDE OF BB20",
-      "tweet_count": 4629
+      "trend_name": "غزل المحله",
+      "tweet_count": 1466
     },
     {
       "place": "worldwide",
-      "trend_name": "JAAB JANE EP7",
-      "tweet_count": 7281
+      "trend_name": "Hayırlı",
+      "tweet_count": 51056
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Olivia Dean",
+      "tweet_count": 8181
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Geraldo",
+      "tweet_count": 5073
     },
     {
       "place": "worldwide",
       "trend_name": "ランダムチャット",
-      "tweet_count": 16118
+      "tweet_count": 21725
     },
     {
       "place": "worldwide",
-      "trend_name": "珍プレー好プレー",
-      "tweet_count": 17241
+      "trend_name": "Revan",
+      "tweet_count": 6140
     },
     {
       "place": "worldwide",
-      "trend_name": "Camilo Santana",
-      "tweet_count": 27881
+      "trend_name": "רוב יהודי",
+      "tweet_count": 2219
     },
     {
       "place": "worldwide",
-      "trend_name": "랜덤채팅",
-      "tweet_count": 2636
+      "trend_name": "Mofokeng",
+      "tweet_count": 3509
     },
     {
       "place": "worldwide",
-      "trend_name": "ULTIMATE ENTERTAINER TOUQEER",
-      "tweet_count": 7715
+      "trend_name": "Jablonec'i 2-0",
+      "tweet_count": 2413
     },
     {
       "place": "worldwide",
-      "trend_name": "FUFULAND LIVE X JINGJING",
-      "tweet_count": 25946
+      "trend_name": "Thomas Reis",
+      "tweet_count": 1159
     },
     {
       "place": "worldwide",
-      "trend_name": "QAZI MADE BB20 ICONIC",
-      "tweet_count": 19222
+      "trend_name": "عمر الساعي",
+      "tweet_count": 1330
     },
     {
       "place": "worldwide",
-      "trend_name": "THE WALL SONG 6Y WT PNB",
-      "tweet_count": 6040
+      "trend_name": "Bayer Leverkusen - Beşiktaş",
+      "tweet_count": 4769
     },
     {
       "place": "worldwide",
-      "trend_name": "TROPHY BELONGS TO QAZI",
-      "tweet_count": 14584
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "イオンモール幕張新都心",
-      "tweet_count": 3776
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Ahmet Türk",
+      "trend_name": "Sam Johnstone",
       "tweet_count": null
     },
     {
       "place": "worldwide",
-      "trend_name": "WANNA GO MV OUT NOW",
-      "tweet_count": null
+      "trend_name": "Bioshock",
+      "tweet_count": 3090
     },
     {
       "place": "worldwide",
-      "trend_name": "QUILL PEN",
-      "tweet_count": 1734
+      "trend_name": "ELVISH X GODLIKE",
+      "tweet_count": 13834
     },
     {
       "place": "worldwide",
-      "trend_name": "ウェルテクス",
-      "tweet_count": 2979
+      "trend_name": "Lane Kiffin",
+      "tweet_count": 1376
     },
     {
       "place": "worldwide",
-      "trend_name": "高性能のヘッドフォン",
-      "tweet_count": 2401
+      "trend_name": "KOTOR",
+      "tweet_count": 15184
     },
     {
       "place": "worldwide",
-      "trend_name": "Core CPI",
-      "tweet_count": 4811
+      "trend_name": "Frasier",
+      "tweet_count": 2696
     },
     {
       "place": "worldwide",
-      "trend_name": "Hold On",
-      "tweet_count": 63155
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "まちあわせ",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "優先込み",
-      "tweet_count": 3587
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "HuweBEST LOOKING JEO",
-      "tweet_count": 4068
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Good Thursday",
-      "tweet_count": 38275
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "랜덤트친",
-      "tweet_count": 2728
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "NAMTAN AVOCADO LIVE",
-      "tweet_count": 6515
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "TOUQEER THE GLOBAL SENSATION",
-      "tweet_count": 6346
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "GENERATIONAL STAR QAZI",
-      "tweet_count": 9297
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Cyan",
-      "tweet_count": 28626
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "VOLCANO",
-      "tweet_count": 7548
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "THE ERA OF QAZI BEGINS",
-      "tweet_count": 16486
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "AAS AT MONDAYMOIST LIVE",
+      "trend_name": "ROG Xbox Ally",
       "tweet_count": null
     }
   ],
@@ -1135,24 +1233,24 @@
     {
       "headlines": [
         {
-          "source": "CNBC",
-          "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHNyYmFIcVQxcXJHbXRKT3dnV1FDUG1nbTRxajJ1RGtpVUVzRmp6djdjZlc4YTJJdHJBc19FSHVzWE0xQ2E5RHVEREUzeGltc3VMYWVxbENkLVp2QmVMRm5TTnBQbTEtVVJkMVdLR3IwazRzblc1YVRUYVRqcWRKSy130gGHAUFVX3lxTE1JbU9KVXpCZHJSYnZYbmtnR1RPSGVKdTJ6d0NEMjdPakN4dWpJRXZfV0tQbnh2T1lOaVQ1bVlGM2RTMFZNUmctczBIOTBKVVRHNTgyNTZDN3BnV2lCUFRkOUd3NVZFT3JqUWlfbnNkSUwxdGdhZUU5QUEwUTdrT1NYZ0U0UjRMcw?oc=5"
+          "source": "The Washington Post",
+          "title": "Rubio’s dreams for the White House and Cuba are on a collision course - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGpuTFFLUW1pbFYtVERvWkM0dnNRRlBWeWJyc21tYUQ0UDM0Y1NaakduOFNnTlAxT2twc1R1b2FWanhfNkF3X1daVDg4R1BDZzVmbUo4ZXJ3clZ6RkVvSEg3VjI1SnpMejByWjQwTmZHWW9JbnctN2ZJYk8xdm9Wbzg5N1BLSWFIOW83YlVmS2VzYmZYQTBScTZITWpiYWdxR0lpX3FvU1dCVEFkekltTkRR?oc=5"
         },
         {
-          "source": "The Hill",
-          "title": "Rubio denies prior knowledge of NSC report on Carlson, right-wing influencers - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWRudVRJSTV4bVVTQ1B2YTF2UWpyWXJmWUVvRlFodG1rTVBHS1BJQ3NpbHpGYjExQ00yVDVad1RHYUpvUWtEOXNMZEhsM0hQMTlyZzN3NUJ1SlZYaUVZUldUNjd5c2ltaUFIYTIxUkw0QVFqLVAyVUgzXzVqeFg0RXRYa3VJYThtOWY5RTNaTERnVXFCSWNUaGZxSdIBoAFBVV95cUxOUlB3MWZCSURaRnF1ZHkxSHI1b2QyeWY3TEIyTng4bUVhUEhzVTZGbE5JeU9lTUlwYnBxTlU3VGs2TTd5TVVQUmU4Q2dYeERFUGZvbzBqMGJIYzhfUUEtTVVyek14cUhNUlhXSGEyZTB5Q0tQbmVPQVJpOVJyYnBaREZRd0kzS3JzODNOZmxtY2Q0MjAwLVZhVHhLVExxTFNW?oc=5"
+          "source": "Politico",
+          "title": "Rubio slams Zelenskyy as ‘ungrateful,’ aligning with Trump on Ukraine - Politico",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNV9fdDV6dVJLdE9nRGtrX1hoV2VLZTFkT3JfemV1ZERxMDNVTmxvX0E0R3F1bC1TWXVwMktKUnZPR2taRFFJeEttRkNtTF9odDFEWFlPdWd6N1gwUG1NUV9ycENJOVZYbE55WGYwdHdUdVVnRDl1dUNYUEpCWmlqMHc2bkY5WkxXSDFtbWNHTFg2X0VX?oc=5"
         },
         {
-          "source": "CNN",
-          "title": "Rubio says he is ‘100% confident’ he did his job on Nvidia dangers, calling for a fulsome investigation - CNN",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOemlQXzllMlNRamc4NVZjNE1sdXI4MEZiYUJudUhuWmJNVzlvV1hxTUFjY2VZRUhFTkE3UDF6Y2FWVlY5VGJyeHdnbHpzZ0wtdHpUQUVxclVGamYyTGtGaVkzdU1xV1J0VDNCU21TbTdHN0ZtR0RVbmItUDljeW5IU0pUV1NIWGxYMVE?oc=5"
+          "source": "Yahoo",
+          "title": "Rubio says he is ‘100% confident’ he did his job on Nvidia dangers, calling for a fulsome investigation - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEdlc2R2SmVqYk1FbGFWWDBuaWRRQmhQMjZvcUhLT1paZGg5bmNxdDZ4QnV1NFNtUl90dW9xNjFNN1RaeGQxRTYwbW5HYzdWenctZ0twQ2JYSUxhZWNHZk1OQ2U2T0tQM3ZyZzMxMHRhR096ZjlKVnJDYXdxVEVpbGlSRFF3MFpoN1ZtNEVYOHdUUQ?oc=5"
         },
         {
           "source": "The New York Times",
-          "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQUdPdVBpVUdYRmZOQWF2RjVHcXRtQnVSNS1Gc2hfS2ZmRjd2NXprVzZEYjBmLXZtQkFqZk5TcVA5OXBSQzZ0ZTlvMjlmV256UmppN25zdVl0cVlFd1V1LTJOUUE5dXRhN2xWazdqZWxRRlNhdlRSdkhjRHYwc0tjZFNaeDVabnJpc1BTN093?oc=5"
+          "title": "Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’ - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxc25mNDZEUmMwb1EtYWR1N0VkUEt3VjR5b2YtVURMY205ZHpNQ3QzNlIwZWZpYlJ3M29JWkI0ckN1S2RCMW5YTjBNYXZmWC1WQkFOczRQTlpnbGVvYm12MGNRelVHbjN3RTVSZU5FWUVGY05EVmhUNC1R?oc=5"
         },
         {
           "source": "The Hill",
@@ -1161,6 +1259,13 @@
         }
       ],
       "hits": [
+        {
+          "section": "Standing orders",
+          "sub": "global",
+          "terms": [
+            "rubio"
+          ]
+        },
         {
           "section": "05 World threat board",
           "sub": "usgov",
@@ -1176,6 +1281,13 @@
           ]
         },
         {
+          "section": "05 World threat board",
+          "sub": "global",
+          "terms": [
+            "rubio"
+          ]
+        },
+        {
           "section": "Weekly look-back",
           "sub": "newSince",
           "terms": [
@@ -1184,7 +1296,7 @@
         },
         {
           "section": "Weekly look-back",
-          "sub": "fizzled",
+          "sub": "escalated",
           "terms": [
             "rubio"
           ]
@@ -1193,22 +1305,95 @@
       "matched": "",
       "name": "Rubio",
       "place": "US",
-      "volume": 239439
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#FoolInLoveEP19",
-      "place": "US",
-      "volume": 121806
+      "volume": 252992
     },
     {
       "headlines": [
         {
-          "source": "Polygon.com",
-          "title": "10 Game Awards Announcement Predictions, Ranked from Least to Most Likely - Polygon.com",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80c2dnbFE3WVR0S3F4MW1yN0MtTkE3Z3JDZXlidF84eGJUM0oxQ0pfVGZnTHA0emhVemdEMVdtTU42MlZaYmlLaEdxLXczUXplSXFnR1lzQXdJYUF6OThtLTViVFJ5c3NNbGhmWWNR?oc=5"
+          "source": "The New York Times",
+          "title": "Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dTN2NFhTN1dIV1NPazlrdW50YjE5NDJCdmROOE0yaFlhYjA3VlVvclkyY0hNa0xpRy1ubkNWNUk5YlQ3b1M5X2JFb3dtTkF2Qld1Y2dyMVpnclQ5dUltbDhxbnpDUEZHR3oyQzhoVi1rQXZCNUNNRm0xMFo?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Knesset begins vote, with Eisenkot on verge of ousting Netanyahu as prime minister – live - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5"
+        },
+        {
+          "source": "CNN",
+          "title": "Voting underway in crucial session that could oust Netanyahu: Live updates - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQndaQ1pQS01hNnl0UjBYaFNfWEpfdFo3TlloVzE4LVpFOHlKX3BsUWxGMFQ0b2dDcGlBOFdNdjJuUDFpUDQ2NTRHa2lGektibnNaTW45bGxtMlN1V2sxUWdHak0tZC05Z2dULURuNC1HbzZrMTJIOXRxMkVJaDNlZTc3enpSNlhfTWI4NnNxZkFzckdfQ2ZKS0hYcWRHRk9TQjZn?oc=5"
+        },
+        {
+          "source": "AP News",
+          "title": "Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister, ushers in new government: Live updates - AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTJqbm5fUWRQYl91Y29oUmpUakJHVUNTT3c4cUpMUmFaSnR1VnJ1QzhYaU90cDBxcGVIdm5EbmhEV3hycEt6NnV2V19VLW5hZndnNzhsS3o5Y2VpRnlRVTNiUkQtZ09jcVpDZ2hNUWpxbFhwRlZ5blUtbmFjNlpiYTlwRnV1NmNIZngwcGhVeElHTFcyZ1RWVHhCRQ?oc=5"
+        },
+        {
+          "source": "CBS News",
+          "title": "Gazans express faint hope for the future with Eisenkot set to replace Netanyahu as Israeli leader - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdmw4TS1fSXZjT05xZVBZV3dmOGlvcFp3Y0libS1XUmVXT3NTV0pTc1UwRzhiSXFLM2hscjNpejhfdm5jWDcyWGM5V2ZQYVV3QlFYSUdkZmx2aUw3N2pBM0J5alFCUXJFLW1NQ1Z1cE13Z3lyeXVlRXpiUlRyVFJBV3VPbmlJeE0wSVlZWmdnOTE?oc=5"
+        }
+      ],
+      "hits": [
+        {
+          "section": "09 Intel briefs",
+          "sub": "Danny Jones",
+          "terms": [
+            "netanyahu"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "Netanyahu",
+      "place": "US",
+      "volume": 207206
+    },
+    {
+      "headlines": [
+        {
+          "source": "AP News",
+          "title": "Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister, ushers in new government: Live updates - AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTJqbm5fUWRQYl91Y29oUmpUakJHVUNTT3c4cUpMUmFaSnR1VnJ1QzhYaU90cDBxcGVIdm5EbmhEV3hycEt6NnV2V19VLW5hZndnNzhsS3o5Y2VpRnlRVTNiUkQtZ09jcVpDZ2hNUWpxbFhwRlZ5blUtbmFjNlpiYTlwRnV1NmNIZngwcGhVeElHTFcyZ1RWVHhCRQ?oc=5"
+        },
+        {
+          "source": "Haaretz",
+          "title": "Analysis • Yes, anyone but Bibi - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa1Y3SWJzOWctYndLQTFDdlFzMDdEZm4xanlTYjYzY2oyQkZWS0NpOVZUaFVzVk9PdFpzMlNDSXZWRkR6eDZBcThnbVBKd3ZPdFdVLWxPOTlISkZiYS1EUDgtMlA3QUpybU5RSjFLRURVR3hfNGJaVE0wbVM4ejlpdW1ISnJTT1pyck1rU0xZNzVTeDJFZDhRSlVyay1BTEVMazllSmgxVFlYMm9VN011UE5HNmdMWmZScmtJLVhmY0w0TnB5Nks3SnJfdGV6emJ0NXI2MGVYWnMzM0lSM1VYMV94S1IyRGhQc2laaGhodzE4Qjg2Y3FUbFdn?oc=5"
+        },
+        {
+          "source": "The Jerusalem Post",
+          "title": "‘Is Bibi winning?’ Trump asks at Hanukkah reception ahead of Knesset vote on Eisenkot gov't - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tc3JwTzdwZDY1M2s1TFN1WHRvbzB4M215MEU5NnVwdllHbUJhZWFaVkZTX0hCSGNqcllwdHpENVd0dEdLRko3UHhHV0lOc0RvZk9CWlgzdVZGVXRINlpR?oc=5"
+        },
+        {
+          "source": "Politico",
+          "title": "Bibi on the brink - Politico",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQczlVaHJibENGSlNFWUI0UDZqUGtrcERIMmdBVEJhRWlaamI3TmluLWZ4WXVTN2JKTFdaZHd6WS04Q1l2X195cElmYk5FbncyRlJ0UlZfOWg1aEw3UWdVeVNGMXlGUUs4RnRKYzM1RWN5MHlpY0FVOFRORFU5MlZQZC1GaXZKbGZ5cFFR?oc=5"
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Bibi built bromance with India. Will Eisenkot keep the flame alive? - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdVVlUFBnbnk0d1FpZG0yQVl2dW5XckVqYjdIcm5pRW9USDFkLURBTzEzTVhaVEZIOWFRLUgzOG1aWmIwSGNEeXpSVnFBX1NFMGtSTG1lTnlkNV9QRGQ3Sm82cE5ERnFSelZzVVR0N0pKLXBHc0tTNGpDT2lrdzZDUTlWcFVXSEFhOEpKemxWeVJuRFVkeG1HdE1DcnZ4RUVyVUdtYTdSRVo5SkdkRFFpTlRDZUZjX2p5cmZkY0JfQTVwNWs5SDBTTndn?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Bibi",
+      "place": "US",
+      "volume": 79467
+    },
+    {
+      "headlines": [
+        {
+          "source": "IGN",
+          "title": "KOTOR Remake Suffers Big Leak Ahead of The Game Awards - IGN",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUzVyWktSRC1wdVkwZ0hUZ1M0ejVscVpmVTdGbGxfVWJfbHRBemQ2SFF5VV8wRmZrMG1YaVdfSnVtREVpUDdHWnpYNlNWMDViRjA0NHFiYXZzYXBOOWV2VDJBMTFyWWF5R0N5TGNuaGloa0RYQ2JFUmpWbHhETDM5QjdyaVBHTnVSN1JKUVVKZkZJSG9sTjlFWl9WZFNOZG1fV25qYXF5aFlZRzNLZmJLcnJsNXJ5SF9ZWUlWOXRVVk1YZXFNdXk0X3Z6Rm1xQUVWUG5QajR4Tk0zbVE?oc=5"
+        },
+        {
+          "source": "Engadget",
+          "title": "The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YZ0tFX0FVZ0l5REQ4X2p6Zk5CYWpLdFdZUXhRT3pkMW9TTGR2SVotZGJ2V2Z4QVJ4RlRmT2tkeWJRaGdiRjA0bHRGbjhfWUlWX3hIQktoVDNaXzFieXAwUG95Rl8zZ3Rfa002TWUxdEFDQQ?oc=5"
         },
         {
           "source": "VICE",
@@ -1224,341 +1409,271 @@
           "source": "Gematsu",
           "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026 - Gematsu",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0JWS1lETE5tZnVYZk1xU1NQV0JRQ29NTWhxa1kyRXNoTE5YMFNqUVhzOHV3ckRuMWJKcXVQb29tSUxzaDRyUnNLbWVlNVdRMjlqbDQ0UEhYdkdjdkV4T2E1eW5SY0l1dE1nZkNsQThzQjNwX2JycTNHOHZWNGVqY1Z4Zk54S2VLc2Z6eVdicWNBVjRvaVZVcEVSUWFua2lhbTBVUjNJelBqUkpzenNaaVdOd2FYUl9xU0xZ?oc=5"
-        },
-        {
-          "source": "Game Informer",
-          "title": "Every Indie Shown At Day Of The Devs: The Game Awards Edition 2026 - Game Informer",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZmRlcTkzaHdfc3M1ZElNNHcxTFpMMjlMSnJ2SkxVR2R0LVVSbjBSN2NySnZfWmg0YnVxWUpURnFfYVFXTHgzbFdCY0F4amFlNVB4dXdOWkJhOVRsa0lYc3FzM2VReVVqU1EwenNxNWdidnJ5YmNaMTBQcXMwSDUtamtFT05OcHdWaFE3WGJRMzIwX09RQ2ZMZHVKLUNkeE1Fb1k0U0d2RUFZNkFsX1BJbXdoTDlGaFFR?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Game Awards",
+      "name": "The Game Awards",
       "place": "US",
-      "volume": 65400
+      "volume": 74119
     },
     {
       "headlines": [
         {
-          "source": "TwinSpires",
-          "title": "Thursday Thoughts with Jason Beem Dec. 10, 2026 - TwinSpires",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb0Raa2pSWVlZU3NUM1JBbnJOWjVTaDFOWkU4dTNldU1XNmJPOHpnaHZrRmJiNFhCdGliOGl4Y2xEdnJ0MDJnLTFFR0RsNlRsbEl2OThxSGxSbTB3MUlfWjhfMzZvaG9DNzM4ZXpILUlfQXJhWkdIN0RvVFlLS2JDcWNKRURTa3V0TldvVTdn?oc=5"
+          "source": "Yahoo Finance",
+          "title": "Kash Patel’s Disclosure Shows a Big SOXL Buy the Day Trump Said “Great Time to Buy” - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOUt0d0t1VVcwazFKQlo0Qzd3bkh5RzBKSTNMMjVmSi1FMjh6WktwZjdlSTJ2OVZPTzRRdmVlTldoU08yVlVySXM0ZzhiSFRpLU40SjRGRFg4QWw2dVNtX1RhNnBpOXd3dEhwN2swMUF2SFB5U1EzcWkyYUJpNE9VZlpOZENKcmRVcVNjS1k2aENNYnJkMDVaeUQ1b3E?oc=5"
         },
         {
-          "source": "Politico",
-          "title": "Dems ride a reverse Beatlemania - Politico",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzVLWUFheWowTDdGbnpnNFc1dWFveVBFeVIteFJOOUhHY05kLU1fVmM2amE5WkJfTkRrYVF3RGY0RDhBelROWGpIRVNDR3JsNC1HbEFORzVZQl9VNlBNNVRQRzhZN0t3cXJLLUg5c0FNaVd3NDcxZjdja2Z2bk1maThqMVAyVGJPd3NGQklFbXNPOFdpdWlwbTRvR0dLZw?oc=5"
+          "source": "USA Today",
+          "title": "Donald Trump receives honorary FBI special agent title - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQTVBWlBvUC1Tak1vcHdlVEVUWnVFdUg0RW9ZZGFwYkxBZk9CMlJraXBQay1hWUZ5bnJ2VzFZTDBoWnpySXloMTB2Wml0dVFqMy03THRhTDdIbXl1Q2NkYXFpZ09fc08tMzFvQW1fRWpGVlFCcjJGTTFsQmd2dlhnWEJfanNzczFvV1Q3cm1ySUxTV05KZTdnUWhhQ0pzLTV2R0lkZUlZMjFDN1pnTjVOWnEtVlFDcEZiVTMyTDh6ekhkcmkwTUE?oc=5"
         },
         {
-          "source": "The Bristol Edition",
-          "title": "Good morning, Bristol! Thursday, Dec 10, 2026 - The Bristol Edition",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3RqSzNUeDNVX1RKME5BdmV0NXNMeEdfc0ZHN3gtTHJ1MXozZUNmdzFqRDU5OGpyejh1YUZiVWFwYmdYQTVDOWNTcUJWWElZNEZ3d3FESUdpQ2FtdzUyRmt6VW1hc2VGTzB5YmtHR3c5Y3hEc2h5ZElZZlNVWHZoZzZ1Um9kOHc?oc=5"
+          "source": "MS NOW",
+          "title": "CBS: Kash Patel invested $100K in fund on the same day Trump announced tariffs - MS NOW",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVEt3T2VuSDBRakp0UXdRUWtKdGFtUDdsTHJTWHZ5N3JMMHJIcXpWcGRoUWZCY0dna1RlX28xNlFrcEI3QzZMcV9ZS2NIQm1NeVZGaGZWbTlNTk43czU2d0gybFZKM1hDTHBUcEdYQVljZUNEOFlhaVJpcTVOOE4zWUpCZXkwUFRydUQyRTE2cnpZSFk2R1hENXZob05aeFMybEpVQ0tKamFiU2I3S3VKZlVwTHFBNlVxdDRMQmw2WFl2WmxzVzduYTdMNklXUVhxUmc?oc=5"
         },
         {
-          "source": "Cyclone Fanatic",
-          "title": "WILLIAMS: My assessment of Thursday’s toss-up Cy-Hawk game in Iowa City - Cyclone Fanatic",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEJ6S1Z0N2kzdXRndjF0eEJmTHhjMjVyNHhFVTRBMjg0N2NCblVXbXI3dHhrblE1a2hOOFowR0p2V3ZQc0EtUlplSjFMSEhEUXBYLVE4Tk9HYm94ZFR0bTZEVkVtTm1rZ1hrVERxY25uYkJ6WmhQcGxPQW94bmtYYy1mRDVFcFRSX29FNEZiS2t5OElURlJ1ekcxWVJQcV8tVXg2NUR5aHM?oc=5"
+          "source": "The Hill",
+          "title": "Marco Rubio dodges question about Kash Patel’s trip to Russia - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkFkXy04VmFpemx3THNreDliM2M5dWNjZkZnTlJ1ek5tZFdwMFVhYzBHLTV1R291REhDY0tMN2l3X1NwekN0MGhqR21nUlV0UC1TTXRkYVNrTUVaeGNiNFpBbTVpVWxwVmxORmExcURjVC1RYzdFZTB5YTNEd3RsdEY3cVA3NnFIUk5UbUFJYzNLTUJTR1JLNVhOcTd2MjRzcWV2Z2prdWbSAa4BQVVfeXFMUHNMcTQyX25DdjRyRzFMZzRlX3dBak9DdlRJcks4ejM0U3lfNWZ0bWxYZ05vR0loTFhxMHBrU2xYS2c4YXJ0d0NEbWdXQmpUR3hkX0NVRjdUOEZxY2h5eHk3TTVUaWNyTTBqck11RnZyYXhsS1dnc29lTVU5N1VfdE9RdmYtUlZOa1lMbVFmajcxRDZ5X3FJUnl0Z3NXa0dPVWVsblMzUmlhTDltQWNn?oc=5"
         },
         {
-          "source": "Sports Illustrated",
-          "title": "Best NFL Picks and Predictions Today (How to Bet Vikings vs. Patriots on Thursday Night Football in NFL Week 14) - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeklBSzdxbmI2ck5OTmNKZXdaaUt1dFF6NE1ReS1MWUZOM1VfeldtTTRZeFpIUEF6cVdOMGQ2MnFKVzBvdTRhdXE3TWUtTFFHYlppMHdZR2pBd2hCU0FLVlpxN1liTjV5M1lBb2tNXzNzVGQwZlp4NEl5MV9lMTVQeDI1V2h6N1lfRTFfM0pmX0JwQnR3THA3WGc0cEpzZ084a0tCOHdVX1NIZkVXV3c0UGV0Y0RGTEtZdURMb3MwaE1yd2luemxlM3NuUjNnVW4yV0tuNXh5SEQ?oc=5"
+          "source": "The New Republic",
+          "title": "Kash Patel Sucks Up to Trump and His Make-a-Wish Presidency - The New Republic",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ295Y3VicUFpaXZMY05LdlR6cVBhZ3ZIbGI5ZTNEbkRpLWtoS29qS2V1ZjNhYlJfdFBRdzZLNGpZWlRRNHhBeUxGbkdtMGs5Vm9laG1fVDAxRjA0WGoyTUk0RmRnQjF0VWVwYWhiOWZvc1VXUmxLRUhlTkdfeDF3ZWtGWHhEZmM1ZG1wMy12MA?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Good Thursday",
+      "name": "Kash",
       "place": "US",
-      "volume": 38275
+      "volume": 48148
     },
     {
       "headlines": [
         {
-          "source": "New York Post",
-          "title": "Billionaire Rick Caruso’s LA mansion catches fire — two years after Palisades inferno - New York Post",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjNOZFJwOEdxUEpiSTJDZHVMbHF1eDNhY1RuWktvZVR0WklmTGJxRjFRODlSM1N2YUN2ZDkyUjdFQy05WTcxNnRLeWxfV1pWVC1fRnFVNlhhaG55NDlMTlhTMkJfY2NZRmUyWTdXaFVLVGlRTG5WbE1fQ0h5UXBPeFptQUFncGxXcndmdUpzRWdFTENQbHBiSkxJc0JRQ2RVNC1wOG9hRGM1YTBNV2JQSkxPM0N4ekctZFFpY053?oc=5"
+          "source": "AP News",
+          "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu - AP News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5"
         },
         {
-          "source": "Nacionale",
-          "title": "When is the La Mansión VIP 2 final? Sunday, December 13, after HotSpanish extended the show a week - Nacionale",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ09LMjJtMGtoUGs4NGdPVXdRTjRINWt0d19paDlESFhqNzhXWXJwTVJqejFZM0ZlZDk0clktcFNDT2Z3MmdGenpTNnBnUXhFTk9pN0xBdjlMSnpkR21IUGVoeDZiYS1yN2NWVXM0TWdIRzNOX1pROU50TkNmRWJveTBTc2k0a0o1dkZXQjFhUi0yX0JTR01xWlJmY190OWh1dnc?oc=5"
+          "source": "The Guardian",
+          "title": "Knesset begins vote, with Eisenkot on verge of ousting Netanyahu as prime minister – live - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5"
         },
         {
-          "source": "Yahoo",
-          "title": "Billionaire Rick Caruso’s LA mansion catches fire — two years after Palisades inferno - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzAtUjdpQzU3aUtKWG9mVGM2WnZQTEZEdVlfUzgwTXkwSmlDYUFrUUVQZjdzeGFnWktlVUYtaGN5b1BCY1BkSURPUlNzWnZOT0ZrX2hBUEV6Q2ZCNzcwMTNMRmNDRldHNTV1UEJoR01NLUlCTXdET0hYOHpSbEJvZWlTRHN3dzhlbTJMMHY0T3FBY3hiaE1hZmJJQ3ZMQ00?oc=5"
-        },
-        {
-          "source": "ABC7 Los Angeles",
-          "title": "Los Angeles police swarm $88M Bel Air mega mansion after break-in; 3 arrested - ABC7 Los Angeles",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWlJbzhSbmFMRU9fa3UxZzQ0TDB4aDVpay1CdVJzOUZkcUhyczAweFpqNVA0WEh4V2VWWUlYMWd5V3dhVVJBZlpYV0pqUXhhcjM5NU1kbThoOWlfeW9OWnE5MFliYmFaRkJ6dWhIMzEyQXFLSnYtQTkwOUQxN3BLWnMtd2tHVGJHNmZGSjNQSEp5ZTFWamNEa0FNdEJRVzjSAaQBQVVfeXFMTkVCbFVKNUdzLXhSVUdoZlNqV0JPR2QwbVM4Vy1GLUFBWTNjcHBqZk9kT2VVSnR5UnV1MnFBa0NaRlJJLVh5Q2M3aHkySG5nS0R1ZVhZbFNhRlB4YzI4U19RcXc3TDdobHotNGNMQ0UzS3BGaTJZMTVTUjQzQUlDcnc5dXg3ZUhkZUJXYmVUbzhzRW9tNWVDZURTby15R1M2TzBONHg?oc=5"
-        },
-        {
-          "source": "Realtor.com",
-          "title": "Violent Home Invasion Rocks $17 Million L.A. Mansion Once Owned by a Famous DJ - Realtor.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLTVFRWxjMVBUUlNCSTZtNktwVDdjQjBnbkRlbktZaWVSSjV1RWljd1RTeEdNaktmbUpmVE1KX21PaXk3LTZKLW1idWRfcVEwbHpEWk5VclJoV2p4VXU1U2xlZDFSQTdBNGRxVy1HeHRtaU1tSm1kR05TTVFXSm1JUlFUMXc3T0Rw?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "La Mansión",
-      "place": "US",
-      "volume": 31619
-    },
-    {
-      "headlines": [
-        {
-          "source": "Fédération internationale pour les droits humains",
-          "title": "Human rights and finance: European states must face up to their responsibilities - Fédération internationale pour les droits humains",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNFNxZ0h4QTB5VDR3V0dULUFOdkhjZXYyUm54VWl3eUxwUFFRVkJnTVVBZ1FwZnRjdERwSzJQS215NUxnS0ZtVmtQMDRvdVZDckQ2QlVQS184TGRCeWRRRlFoczE4QmpEUzFsRURBSzhtOWlTdVhHdlpiUkFtckJWOExNdWg0eExQSzQ0Vnp1dGI2eDk3QWhadUo3X05aYnV1UXB3YVkyT2pIaHZYMW1CUGFaZw?oc=5"
-        },
-        {
-          "source": "Impacto Media",
-          "title": "On Human Rights Day, December 10, dignity is claimed by all - Impacto Media",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzBDX1gzMERVdzBRTjAwR2VXUmJCUjRGUzZvUGJFa2FTZkZsQ0drT3ZPMlVxZkNZdlFkS2I1aEhxcUwxbFZiaHNZOUR1NThGaDQyTnBDNW1ReDU0LWRSS3FwS0VGa28zQUh5WWcxNWlLU1ItMExselc0bmcwaUFnMElUM1dRX1Z4cGFnUmZ0Qk9lRzROS2x3NGQzSQ?oc=5"
-        },
-        {
-          "source": "Civil Rights Defenders",
-          "title": "Global civil society urges states to protect the ICC - Civil Rights Defenders",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOURUTGZ3OGxsdVhTN2tLcXVrSUtoQnR4TTdtYzRhdTVuU21kbnNKcDN0N1VMeWo4TXBBdFZDUTFvVVNzaHpWbGY4M3FOR05BdGZ3S3JzVW4yNUFvc0wwTkl0V2NMdlBuM0k0TFNlWVE0Q3oxaXhsUUoxdVpfd0E4MFpMS3lxbXM?oc=5"
-        },
-        {
-          "source": "coe.int",
-          "title": "Council of Europe body calls for equal access to rights for all minorities, including in education and language use in Ukraine - Portal - coe.int",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNEo5dzloZ1N0RHpzbnpOZGZWNVk0SFhsT2poejZvVDAxdXhyWmtNd05tQlZiUUJiT05Jb0VkVG1LUmpHTmVnYWdoTWR0eEs4aXU3SHRaeTBvejF2Wi1KQmNUN2tXcjhtbE5pYUpBMEFWVHI4Zkw4OThiNTJnN1BxeXhvMzVsUE1SY1laRnlZaTlxdkdaSTR0YVlOcUFiZDI1bVc4bjNBOWNieXZWbzh4eWFrSm1RaTU4R010WHlJazlwZlc4UXczaVBFbnFERDBHZ01xclNmWVZwNm5OeEhjc2tGUTdnb21DRGZ0QU9BX0w2dEE?oc=5"
-        },
-        {
-          "source": "Al-Haq",
-          "title": "Al-Haq Awarded Amnesty International’s Ambassador of Conscience Award - Al-Haq",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16X0d4SUZQZ25uY0FndVV5RnV1TmI2VVRuc0xuRFEzZlNuWGR6Q05XaUhLUFNWVlV4dUJkSW42SUZjemVBWGVfZmxpSXRybjNLcXVv?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Derechos Humanos",
-      "place": "US",
-      "volume": 25013
-    },
-    {
-      "headlines": [
-        {
-          "source": "Holler Country",
-          "title": "‘Be Her’ by Ella Langley - Lyrics & Meaning - Holler Country",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUVXNsV2l2RXlrd2JMcHRUZWlvNk5feTNxaldfcVpsTHJDYjBBV1RhUGVOQ3RTV0lzV1M4eHVzZHJkb0FzOEtxRV9CU29qZkt1Ukw3bzJrZk1qcERrQnFZQ1pOR09pZHVHZTE3QmZUZHl3N09yRVJ2Y19MV1U?oc=5"
-        },
-        {
-          "source": "WSJ",
-          "title": "‘Ghost Job’ Ads Are Getting So Bad That Lawmakers Want to Ban Them - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUR6MWdteWVfcHgwM0lTWTh1SHFFTTVmWkhqS0JpX0hmazJCYnQtSEw0Y1Y0WGdKTHhJOFVrbFpNN1U3Y2c1aXdtcG1uSy1abExtOGhHMTJfV1puRmtaZkYxQ3BocUtqc0dBZkY5WWZfQmswN3ljVl9mS1kyOVVIWmQ0Q1M1Z3hLVFJ0dERqemRtM0FHMVNxZ1Z1MjJxMTJqN1BjX2FoWDJzU1VWelNsRg?oc=5"
-        },
-        {
-          "source": "CDM Create Digital Music",
-          "title": "Y’all want the new Boards of Canada so bad you crashed Warp’s server - CDM Create Digital Music",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpeE5pWWpDR1VQalVlRFhqSGdCSWN2UzN0akcxZWlzMV9MLVh6SFpMcy1vWXNmdTM2SUZ6V3Z4LTYzdTVfbFhsdFRURzZSLW1pUWpZQVpIX2dTWDZsMlJub1NyN0pBS3lu?oc=5"
-        },
-        {
-          "source": "buzzmusic",
-          "title": "Divergent Step Away From Hard Rock and Into Heartbreak on “I Really Want To Love You (So Bad)” - buzzmusic",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMTJrTVl1SDNSWjNzVFVIY3BzOWExemotd085bzZzTEdxLUZFOFhpUEtCYUFzcDFSMVYtd005ZUh6NVU2R0pWeUV0TW1vaUJKVmVuaVB1SHRBaVF5MEhUWUNPYjF5V2V1VmxVTElMbmFHdkxZTmxKbEd5NVQ2UVlPZmhpeWRrRXpz?oc=5"
-        },
-        {
-          "source": "Kickin' the Tires",
-          "title": "Bayley Currey: ‘I Want to Win One of These Truck Races so Bad’ - Kickin' the Tires",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWTE1qT2RfVm1zTGJFbUdSSHZnUGx4WUNTdUN2UDV1ZldGRThobTNEbi1rVFFPX2c5SE05TXZpdThzX2hITnlCdUpZOVZzYkdtTWdGRl9NSnJ2TTdLMW1ablFXNlNna2VJUEFSd0pCUktrcUhZUDZUUE05dUhKWXM?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "WANT SO BAD",
-      "place": "US",
-      "volume": 24131
-    },
-    {
-      "headlines": [
-        {
-          "source": "AFP.com",
-          "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike - AFP.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw?oc=5"
-        },
-        {
-          "source": "Bloomberg.com",
-          "title": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5"
+          "source": "CNN",
+          "title": "Voting underway in crucial session that could oust Netanyahu: Live updates - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQndaQ1pQS01hNnl0UjBYaFNfWEpfdFo3TlloVzE4LVpFOHlKX3BsUWxGMFQ0b2dDcGlBOFdNdjJuUDFpUDQ2NTRHa2lGektibnNaTW45bGxtMlN1V2sxUWdHak0tZC05Z2dULURuNC1HbzZrMTJIOXRxMkVJaDNlZTc3enpSNlhfTWI4NnNxZkFzckdfQ2ZKS0hYcWRHRk9TQjZn?oc=5"
         },
         {
           "source": "Reuters",
-          "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5"
+          "title": "Netanyahu on brink as parliament meets for vote on new government - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5"
         },
         {
-          "source": "Yahoo Finance Singapore",
-          "title": "Singapore Shares End in Green Following US Fed Reserve Chair Comments - Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3FwVjRZN3gxcUxjX1ZJTm5BOElHUG1JQUxmWHR3VnFVQmQtc3hBX3RWbnhSMnhlMXlybnVIaTg3cEc2TXA1N25vXzBQWnVkN0U4djU1VW9vdVlhdkdZeFlhVXNLdk5TNkpidTl3blk0dmhja2dWUkllX2lRd052NVVfdDhrWlVoNGZSaGdB?oc=5"
-        },
-        {
-          "source": "Financial Times",
-          "title": "Kevin Warsh needs to end the ‘Fed put’ - Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2lWWG9ycTBzZkd3aUI2RmNCNUppRmZxNkxiS0lzdm9oRHpaNzViOGxlaktMblBWVkdESUtpUjRWVUNvRFJ4amdRb2tpUm42Y282ZnA0eUZIQkhHS3JndEh1TU4zaFhPSjZudDVMM2RkSlVia2Zxa212WXlCbGpWWEthb1E?oc=5"
+          "source": "The Times of Israel",
+          "title": "Eisenkot promises repair and hope for Israel as Knesset convenes to approve his government, oust Netanyahu - The Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40dF9JbnMwOXVCVW5lY1ExSGpuRnFRQ2ptNmY2LVhxQ0N2bnZpN1lFOEg2cFA5VWx1X3cwX2JTcDlRaTRleEdHY3RDSUM5bjBBYzVSSm52d2QwZkwwOG9FU1p2VGxzSWfSAWxBVV95cUxPeVFEUnBxWUVETDA1WXUyU2VrTFhUYnFRMkF0UW9mUnpxc01qbkpLLVhvTDVtbnppbHdDejBRTHl1ZU5LNlNfc2Fxd3V0UUR6VEhDVkljOXYyWmtHOU9qZUtMZUtIMkVGOHFWT3g?oc=5"
         }
       ],
       "hits": [],
-      "matched": "",
-      "name": "End the Fed",
+      "matched": "matches: Israel",
+      "name": "Knesset",
       "place": "US",
-      "volume": 21268
+      "volume": 40442
     },
     {
       "headlines": [
         {
           "source": "NBC News",
-          "title": "In parting shot, Sen. Bill Cassidy calls vote to convict Trump the ‘best’ of his life - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRW1HNDNQYjRVRG96MmF2RFo0RmlIZWV3TmN1SFJQRlhlX0MyUlhsdFZvNW1VMDR5NGJZRFdUeU1ZaHRoUlhvTkxINDRYU05NaEJqSDNmV0Z3bll2Q3lyYVhUbXQ3Vi1MLTNRZXJzVVIxMlI3bXNZUk83azB4d1hkeklIbnBYWFJfU0Nac2hpcFJSOUF6dDBsYVFRcG84UVZuSjlmdS1mSjlXa2s0?oc=5"
+          "title": "Anthropic CEO Dario Amodei named TIME's 2026 Person of the Year - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnRCRVB6VDRncGNwSVlndDFoY2pRal9IYnJmdnBrRmdpbGdYMFBValRlQl9NUV9vczVJTndiM2Z3aFZvdV95VTY0X3N4UTZ3X1FvdEdDOU1KbTU4dFhQUWtxcU1zUzU3Z1l0Rm9aRUhVcWZUc2M2TE9SeDNxbVVkTmhhUkl6RWlHMUd6X0U1VEsyTklXU0dEaUpaWjdVdXBPZkRzcWZDQnBLenRSakVR?oc=5"
         },
         {
-          "source": "CNN",
-          "title": "Sen. Cassidy says vote to convict Trump in impeachment trial was ‘best vote I ever took in my life’ - CNN",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3hjMUlVcW12TExVSkZtSzlReGFrVDlYLWhrdDVxcFdGbDI3UmdmdzdieHE3THV0bk10RG9ybkc4NFBoZTk1cWhUQTNlOGhPRFpmOWFUeDJkQkkzdXcxYm1FQVJOcXAyeGFZbk1JY3NEN3l3V1FuVDNULThTTkM2QzdlNzZhWGRUZkR4SUhsVFRFQXRPWFBRMExRMnlXRWFKSFo3WXdOZnVmZW5TV2s2dzBVVQ?oc=5"
+          "source": "Tom's Hardware",
+          "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI — over 700 works identified as torrented, with a further 20,000 a",
+          "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxOSEw5T1FTb0F2U2hlSUFaSzJVcFVIV0laemRqcDg0RE5UVWJ0MEd2MjBIQURoOGx2THl4cVgxUGJ4R25EY2c0c0NZczJiRmV5TFdwckd3NnpvSWVEUmNZekE2d0lSZmFMT0FKdDQwVGZsTGZVVm5ZR1ZhVE1iY1pST3dlSGF1NS1OUXo2WmNxeHF2LWFzVURhRy1xVklocVpvUlFvQU5FN1JfbEc4b1VwZUNNMlJFNXJFM2JSOGNEc3E0ZzlQbThlZ2Nhazl6bnloTV8xaHVXbDFoWXphTHVTMldYUFlNb01HSFNrdEVRbGlGUUpaeXp0Y0JlX1B2YWhpbGZwVXAxbkFCdUJFVjNPS2xweTJKVGpPTXV0ZG1UVmw2aTJDV1pWemJicDNfWm4zbVpFMmJtSE5Qam14Skl6cjkwZTBsNnl1VVhnbTRiTEM3VnN4Y2c5Zk0zcThuY0xDM1dtMDZwaXFFOEtUaXVtMXJJQkI1dWxrVVRZME5QRlVkQ25mZ1pheDBVSzFDWFZZY2pRenBUSFA5UXZscC1oZmZPOWJlcGFpV2xwbw?oc=5"
         },
         {
-          "source": "WWLTV.com",
-          "title": "Louisiana Sen. Bill Cassidy bids farewell to the U.S. Senate - WWLTV.com",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV0QzR2ZKUlcxb1VoR1Q3MjZwV3J4UTVkUVRzWWw2RUY1dG53cWZFNGhtN2pTeS1aeFgzR2lWaGpsaXBlNlk4LVlWMXR6NTdIZ2VDQjZ2T3BUOWRfRXlMd01fUWR5bVRiVW5VNDA1czAtUGtubmJHZWR2dy1vcEx2UFkyZXFuTXJTZUpTX3JNX3pQb3NmTU8zN2hLOEFPNGU3Y3NoWDY2ZjBQRmZiejJ0ZHFhVDA0MHRIUk9qSjBPWjdGTHJtS1BmSzBIbFd3WU9CTXdxREZ1b211a3F1QkpUZHdzX3NqQ3pNQ3p0TlpKV0d6Zw?oc=5"
+          "source": "TODAY.com",
+          "title": "EXCLUSIVE: TIME Names Anthropic CEO Dario Amodei 2026’s Person of the Year - TODAY.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNWk1WGFqMFB6eDVqbjdIOXQ2TExuSzEtNFlqZTNMX1ZuMlg5ck5SWUlQa2lEWW1sN3o3TlhvcmdobmZUSmg1M1VQNWVpREozSGppM1EtRW1yQlNFTks3NWZJcWRLNG9fVE1EbUtPbTE2LVRwMTUyd0VzSlZtbXJZYl9Idkg4QlhQdkpYVHNyRld1MjQ?oc=5"
         },
         {
-          "source": "Howl.Link",
-          "title": "⚖️ Bill Cassidy's Parting Shot: Trump Should Have Been Removed After January 6 - YouTube - Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HazNYc1ltUVdkZmZoWFY5NWlQLV9OS1IyTHg3UHJXcVRDX3NwaHE4R2hmME9IcXlGME9v?oc=5"
+          "source": "USA Today",
+          "title": "Dario Amodei named Time's Person of the Year - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2xDeTZxRk9aeWpld3htSTZyYnJxWU12N09zQ21pQzlHMU1ncTM1ZFczU1NhUHZnd3lGOUszMmZCem1mOWYtZnpLbS1FNVlVbzJxQmh3aUMtWEd5akJzZGphVzJwaWo5S3pvT1F6b0RSMmh5T1E1NFBHZWZJcnBkb3kwUFJCcTNYYnZla185bTdxOFVlQ3gzczc4RXhmNGM4QXFXa3l2ZFBoS2h2eUx0MTJn?oc=5"
         },
         {
-          "source": "FOX 8 Local First",
-          "title": "Cassidy calls vote to impeach Trump his ‘best vote’ in Senate farewell speech - FOX 8 Local First",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUtPTzc2ZU9JQVY0UkJPVDF1MWRrNlRLelVXYk5IWGxkVWUxeWVfM0tjYWN1MUtXb2JpcG1Dek9JdGpYdUR2NnhmRWVQVEpSS1Q5LUQ1bEY3REQ4YnEzU3k4b1NPaktyUGtZYTNOdHlqZ2hMVEdGNkpIUE9lNEFIMURTM21saHRNZFpEeTRUb0t6dmlfdzJpTy1mcm5zWlFRQWhOUGZ6THQ3UdIBvgFBVV95cUxNdDNKSm5NVTM1anRFRzlyRXgyZjhwSnBNNDYxNEw1U3VrV3NMQTRCRDVXS09uQWpkXzQyV0dsTUlaUHBsQjZnUGZ4R1Zoa0VNc1VBYVZSQi1GVVpFQmEtd0otbnRZMy1FUm1QaFd1cTE2b24tXzRFaVJ5Z1doWmFjWmFjeUQzWVFUQUR1MWotNkVjbjhyLU9xenM0WGhsT2xjeExQUzFQZkp0N0tLblRjVW5kd2J5RXNwSlB5eTVB?oc=5"
+          "source": "WLWT",
+          "title": "Anthropic CEO Dario Amodei named Time's 2026 Person of the Year - WLWT",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMFZsWVA1eTVUd0REREoySHlwN3dYUldjTmhscmtWNkcydmxLSXpndEkyQU1wNlBtRWMwY3JINW5jRGNRcEZpMm5wQnNveExSaFFnY0pxd0sxNExIMkZrUVhtUHhTdHVVVkltTVdBcDdnMFpzenJ6N2ZCT1NPY243WEszOEdpVkU?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Cassidy",
+      "name": "Dario",
       "place": "US",
-      "volume": 16049
+      "volume": 40197
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "matches: Israel",
+      "name": "Gadi Eisenkot",
+      "place": "US",
+      "volume": 26586
     },
     {
       "headlines": [
         {
-          "source": "The Atlanta Journal-Constitution",
-          "title": "Essence Festival is moving from New Orleans to Atlanta - The Atlanta Journal-Constitution",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclNFVjIybEpfTVh5NjJONnc1aWVZendLNm9iX3RUeEQ5N1pvbDRiNC1zTF9jbmFsS0lueGpBM0hicTRxYUxCaTdnbVlKREJYcUo3OEFpS0R0TkVHR1YxYVpkR0lFZXh6X25TbmhwNmFzb0dfMXV4dDRKaFBqWTlIYTdCUFpQSElhNUxCSTBUZnRLdw?oc=5"
+          "source": "The Galena Sentinel Times",
+          "title": "Diana Lankford - The Galena Sentinel Times",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtV0tzUzdXM2Q2VWNLUW44RDk5RVc1Wk5jdU1pX0lueWNuQ0pCZ0F1V21VT3RzUEJMdmo2RW5hUTFvTi1wTktEQWtrU0dzVmNabzVlLW0tZDZTRGtjQWxaYnI4bFQtME83X1pDenpEVXZwTHc?oc=5"
         },
         {
-          "source": "FOX 5 Atlanta",
-          "title": "Atlanta mayor expected to announce Essence Festival move to Georgia - FOX 5 Atlanta",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaUxWeHNibUdfc1BleU5TMjhDbzl3azVhRmR4N3VvT1Z5SlYxQzI4STU4Q3pwbWhkOUdxczlLblRvSXlkb2Q5RFMxM0FKMnhnR2ZPS19wbnItS1k5U1M2Uzdob29LSURtb3BuUFBiOWxjdlJUUUdpb0RjdWVhcy1iNE9WOHdZS3Z2Y2dtRGwweVnSAZYBQVVfeXFMUE9ZNkNseGVaV3pjU3JmVDJidWlfSGxMYjZHSjFUcWdaWWZCTnc1MW1EWEhnM2t5Qll4cDRhT2pNMGx6dlpYS0pMWnVzR1F1bENYSTY5Mm1lWkpSOGtEOC1UM2h1NTd5UDN6clhfeWViV1A3WHo3WXI1VFQ0NWxDYlRxVzBaYlpJVlp1cjNTcGxyaVhwOVhR?oc=5"
+          "source": "GilaValleyCentral",
+          "title": "Kelly, Gallego, Hoeven, Lankford Celebrate Unanimous Passage of Bill to Enhance and Expand Shadow Wolves Program - GilaValleyCentral",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORFBjdkJZbm1NanppNnhVUVJMMDFlVkE5ck5lZl83N3RCenEwekxlV2pOQlE3T2pJdTNQOERESzRzTWJUWDVsX0h2Ykl1akNZTG9xaWNRT1RTUUY0SzN4bE02emFvdExhU2lzbXRibUJGV1BHekR0RzloOFRuTFl5aVFoeFBMell5cXlGS0pnTnJOTWpCWGhvXzNOTF93eV9SZnpxZnh0d1Z3V016RjJfWEFLYVRvUGxrSDNVaW5CZk4yNU5TNkdMZDVQaXNwbE9jVXU0VDlfYw?oc=5"
         },
         {
-          "source": "Essence",
-          "title": "ESSENCE Festival Of Culture Begins A New Chapter In Atlanta - Essence",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTLTFPQmNMQldIdVRWR0tZQlp6Y3VzX1ppS0FyZFBwenNQY0lNbnhoUjU0SHp1N085WkstdjdBLVMyTHhZM0YtRmNYX0tMNEhQdDVQMk91YjNwU3ZRYnNUUkNobkhYbTdCb2gtUURWQzJfcTN5Nkk0?oc=5"
+          "source": "Howl.Link",
+          "title": "Lankford Says He Does Not Know Why the Farmland Ban Left the Farm Bill | The Daily Letter - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5aOUNXcVFWaGRxbVUzLWF2cHFyVUFpa2xYZ0ZjeUpHMjFBZVNUVC03VWlVaDMyWTVZNURV?oc=5"
         },
         {
-          "source": "The Atlanta Voice",
-          "title": "Essence Festival of Culture is coming to Atlanta in 2027 - The Atlanta Voice",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmZOb3czeWJpSUljdjI0ZkF2OU5Xb3dxZlNTRU1RSDFJWkpXUGVCQWZ4RlpMM2UyVmxtQ24zM0stXzFpZzlPRVF0Z3Qtc09OY2FxRzhXNmNHNTQ0WWxDSmFyVXBfa2JWNlVtVi1haVZxQVFWNE1BelhsVXNhM24wLXNpbkFXZ3Z5VF96bUhSZmM1WEd3REpTVVBLUWhVT0xSS21yV1p1VHQ4b01ZYjRLZklCRHE?oc=5"
+          "source": "The Hill",
+          "title": "GOP senator: ‘Government shutdown over the holidays is abhorrent’ - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlU5MHZNVkgtTnk0d29oVXdvanhmWEFfUG9PWFJHbFc1ZkRfZGlReUZpRExqSS1GOWJfb0g3aHNVczlsdkxVejhiTFhjbmVoV21oVkxXMlpOM1VPTXZLZ2cwdG96WVZpNEhoMXNTSFRFbDFwRC15YkVOdnBWZkttZnZqSFE0RVpSUktvM2ozSjZoc0xxWExCSlV4RS1fZWJJSExj0gGoAUFVX3lxTE1IUDlRMkhkYklYRVQ3NFlHTmdmOVJrNGl4aUVVNmlQWlJMUXNFYW1CYWlBLVhFaW9xNzVXSjMtSUVMdUJUWmJkaXpBZ1dPRVJaTF9CcUtuQlBZa0pnWXQ2eGgyNkdPWDRzblFnWGdVVjJWOHRzdmh0UGV2TWw5MG1NNzgxR0xZWVhsWmJ0bGhnLTJ3amNBNjBFV3NBci01aDAzc0FKc3JWZA?oc=5"
         },
         {
-          "source": "FOX 8 Local First",
-          "title": "Essence Festival moving to Atlanta in 2027 after years in New Orleans - FOX 8 Local First",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ea2hGTjcteVFoRHZvTnVYbWJwUnJRc2lmS0d5b2lLZ1JBR2JKMWRxQVZLVVJ6bVo4YlR1WURldXZmN2RuTy10dVZ6b0UwZkNtSnN3WFJjMlRMaHlpeW1NclFoTEo3Vi0zOGVsUjU5ZVc0MFdPU2pIQ25HaFdSZ9IBkgFBVV95cUxQY25YNV82LWgxZE5zTWZ1VXRLYVI4S0EtLWl3THhMc01NLVpkUHQxYWFKNEp4cWJYeWxjc2JOX2U5dlFIZHF1M1Qta1hSYVdPY2Y0VUkxSlFYc3ZZQ1VyckxwNVpVQkZMQklQZ3BRcE02MktkU3MyQWtCV29DWHRVZkg0bXNRemVodW9Ldk9VSk5GZw?oc=5"
+          "source": "Rappahannock Record",
+          "title": "Mary Louise W. Lankford - Rappahannock Record",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByX3ZlVWRwSjRuenpqeHlwUHA5VmtYQzVnMGJGZmVURHBsalc3S3dSakIyM3NrZVhPbzZEUzVtMGZNLS1mblZYYllGWkRJLXVPVnBWUnB3?oc=5"
         }
       ],
+      "hits": [],
+      "matched": "",
+      "name": "Lankford",
+      "place": "US",
+      "volume": 21850
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "09 Intel briefs",
+          "sub": "Danny Jones",
+          "terms": [
+            "agent"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "Special Agent",
+      "place": "US",
+      "volume": 19783
+    },
+    {
+      "headlines": [
+        {
+          "source": "Time Magazine",
+          "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQS11NWxuRlI4eHRLNUdpY0FWSmNJNXhEOHg0bk54Xzg3b0xWOW1uTHltaDhrTHpPQVFWc2lKcVdLZFVzMlBQX19hanlvRU1YYjRLX244ZjlKNklXSjk3QlNUSTBmdmxxZFRVYWtwQVA1bG5xN2hUVlR3YTVYTDFrVlc3QkFSX2c?oc=5"
+        },
+        {
+          "source": "The Independent",
+          "title": "Trump joins JFK and Eisenhower with new ‘special’ FBI title after losing Time honor - The Independent",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRHNjcDNtTTRUQ3lfYXJhZmQ3ckVWbnA2ODdXSEFZNVFiZ3Ixa2JBTHRxY241UUlLUWJjR0JXd2syS3ltWnN3S21fMlV2eDFYeU5Hd0cyNEdPRk5MSU1HbWNMTV9jR0FnYnBvbzk2bmtWb195LXZjcEpMemNKeXl6VTJKZlVxNExjTzBkdldiQlpydDJVbHpFV1hubkNyY0JlVHZJdDBUT2hwb055am9yN1hrZjItQlJRalNNWms1YklrR29i?oc=5"
+        },
+        {
+          "source": "USA Today",
+          "title": "Dario Amodei named Time's Person of the Year - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2xDeTZxRk9aeWpld3htSTZyYnJxWU12N09zQ21pQzlHMU1ncTM1ZFczU1NhUHZnd3lGOUszMmZCem1mOWYtZnpLbS1FNVlVbzJxQmh3aUMtWEd5akJzZGphVzJwaWo5S3pvT1F6b0RSMmh5T1E1NFBHZWZJcnBkb3kwUFJCcTNYYnZla185bTdxOFVlQ3gzczc4RXhmNGM4QXFXa3l2ZFBoS2h2eUx0MTJn?oc=5"
+        },
+        {
+          "source": "Time Magazine",
+          "title": "Dario Amodei: Person of the Year 2026 - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5"
+        },
+        {
+          "source": "The Hill",
+          "title": "Anthropic CEO named Time person of the year - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0RKSzdaMHJ0YmhGNUZGZ2lsUVlUSlFzX285SUZxdUtCMlpkek5NQWRvNWt3cGtKLTNsM2YxY2Zwd1RDc29tN2ROMXdPVW95UUJLaFFfVlRmZnFQNFNqMEtiU0FwSlRSNGxpRk9mSjdmc3BONUVvRVB1T3B5ZmJLVjBtT05qT0NYZHQ3V2xRQdIBlAFBVV95cUxOV1lZUmtwT1RWUTItQktEdk4tRktkcVZFRnRBb3N4ZEFQdnd5Z2o0NXMteWRGV2pLSXhKLUdoZWxnV2hDUEgwUERjRi1ITTZsRTM4aW5mN3BzTzUwUlVTVmNubk8zQUxjS3V2d1d3WWQwQWRmY3A1cGJySWZIdjdSdUlWcDRZcHhZcll4OFBTVUhCVnlS?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Person of the Year",
+      "place": "US",
+      "volume": 17555
+    },
+    {
+      "headlines": [],
       "hits": [],
       "matched": "",
       "name": "Essence",
       "place": "US",
-      "volume": 13309
+      "volume": 16983
     },
     {
       "headlines": [
         {
-          "source": "Complex",
-          "title": "The8 departs for Hong Kong. : SEVENTEEN - Complex",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3YV9JdGp1QlJpQ0lmYlVvMUpKdkRrRFE0dW40V2w0SjFiOEtiR1BwanVHTzZ5RmNGVzRMRlRwUHByT0VhNWJLZnNPUzBRbk83b19YXzVJX3JMdnZ3S1RxVmpwM2hzTDdWdnB2VGxNTQ?oc=5"
+          "source": "Thompson-Larson Funeral Home",
+          "title": "Obituary information for Roland D. Lade - Thompson-Larson Funeral Home",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43Q1hkQlBhbGRiQzA2UDAzNUtlVlZLUm5Yb3ZMS0xnVnpBTFdnMGpMTVZseUR1bGQzWXpvUV9tNkF5ZHdySl8wNlpiajZzUWhneGlVZkNrdXp0Q0dFVEVfckNoUWc1QkpBOWJBUlZxc3o1RWRHSzBTYg?oc=5"
         },
         {
-          "source": "The HK HUB",
-          "title": "BTS’s j-hope, Gong Yoo, Sophie Turner and More Celebrities Expected at LV The Place Hong Kong Opening on December 10 - The HK HUB",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYWNmZzFUTUZtRndzSS1lUFY1U2ZqcXBkMTBNQVpSZ3JHTW9SVUt6Y1lLT0VaR0hrNjlLdlh3aGhxSjU5YjZFLTZrN0ljdUhzbkJRcTlqdkJjdUd1OGp5Z09VUFJVQVc4Rl9DOWE0VXg2bUpxMndIR3ZNMjEza3hWbWpzV1BtazdIVUpjUUdWeGJBblpNYUEzNV84WjA2V0ExUXZNVUdCbVlwRFUwR0t6T3NNLUFTMW9UTzZ3dWJHV1gwTEItSmh2M3ZiWk9USnNV?oc=5"
+          "source": "WTAP",
+          "title": "Obituary: Samples, Teddy Roland “Ted” - WTAP",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3ZVgzR3hwS1ktQU1ISkJsUlpodUR5dGxSd3ZqVW9yWVRPN0QtNlctTTRvREhJTlNUY3gzVEt0MEh0QS1LU1p3LXJnVUo0T2lfS0pfSmZrVUQ1WkdVUEhWTlZ5WnBjZ2VrUVJIZVhvcmZmT0ZP0gGIAUFVX3lxTE9KeGJwMFMxbkVxZ28wbFJNMzdjZmtWX0FVbzE1WW5PQVpJUDJqaV9kalpaYkJNRUVvYUpOVk1Wa3JlV3JBbzFTcDV3RkVnZXZzYm02UEo5T2xHY0MtNHBKT0x4TUJxbzBnZG1VTUkxY3E4RUc3R1pwLVJONUh0WTRxdURxcXRWbnI?oc=5"
         },
         {
-          "source": "Lifestyle Asia Hong Kong",
-          "title": "The 8 vintage bags on our Vestiaire Collective wish list - Lifestyle Asia Hong Kong",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVR2RHBEZTlZbUExT1g4bnlZX2dzSExDQVNNUUEyekZZdVo2dklMbTJwOXZURE9LeTdMSUNKbGN4eEFFMFYwZk8tUjlndXNwaE83YTNmQ1lORnZ2bFZKa3JrTlpNbkNPSUtYeXN2QkI2TGxYRHJmajFkUDlzTnJ0bVZCeFcyUTJnY05tZ1Zka1NxM2FTSGdzNWRxal9hMk9sTVk4UkVNWQ?oc=5"
+          "source": "Roland Garros",
+          "title": "Interview – Matteo Berrettini: ‘Roland-Garros 2026 meant a lot to me’ - Roland-Garros 2027 - The official site - Roland Garros",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSzFYV3FXUEVIQ3Jpc2drOUlNaGYxS0RWTk1rYmx6Mm9sMWR3X1RtYVdHYlFUV3RrSXlNTDNRN2pKYmx4XzVqZGk1c1dsdlh0eXBORjNDVHMtekRCX2drbFNBeTdldmhqVkZsQmIySnZ1b0hEQktCOEFURzFPekhTc0c5SmNXVEx3Zk5iYmhuQnBVT2FiVHJYWWVTS2tOa1dJVGRYa29Pd04xWU91NEpqME5MeGZESk93TlNzV0ljY191ckFnOGREbWJ3?oc=5"
         },
         {
-          "source": "Travel and Leisure Asia",
-          "title": "The 8 Best Teppanyaki Restaurants In Hong Kong - Travel and Leisure Asia",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUlnbm92NzBuZ2drcVN4UFI5bWFsY2pmR0lTV05BYnZzVXpNN1JXTzJqRlVlTXpxYl9TWHBiM1FnSC1uaG5HenRFdjhIWmlxdjgzT2dQODBLeDFvV0k4RTVBM0NWMHlTYmU0V19WQm9UN2xmcWJnN0dOQUFGUTRiUFNNN1FTMklXbXM3WGRUdzZqSGRPeEowNWx30gGfAUFVX3lxTE1FS3hqZ0hIWjFrbTdLM0lzX1FWamVPYVJldGoxY3JuV2l1MmtnRTczekgteHYxOXFMTnBlZ0UzeEZKaEpwV29BcmdiUHAxMDZUcE1ETENmTDAxblJ2ZmYzOWdwTjNXcVFYSGNXTTM4NVZVLXpPanF1RVNwVHQ4dTloY0wtbEFPa0l0SE1UbUZNRUJBX3V3UXg3R0tiRDZJMA?oc=5"
+          "source": "AltWire",
+          "title": "Roland FANTOM-0 1.50: Effects and Update Cautions - AltWire",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52VlhfenZiUngxV0YweUthRktkczZ0bUw1cXRYZi1iNFZsdkdnUG1vM0ctMjRjRTc2Vy1YSUI4d29BQnB4TWdiN2tSRThYY1ppdkVjZmhqWU9EV3hX?oc=5"
+        },
+        {
+          "source": "Roland Berger",
+          "title": "AI in transportation customer service 2026 - Roland Berger",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcUJqQVRtNEtBcEl0RHlyYjNwa09CVC1ITXB5VG15WXFWNmlNbmF6SUdQdkdLR3VOQlZfcW1DSlJEMU9xMW1ka3dhLUt3OGMwRl9MUTRpdkpnT1p1SHNPaGYtaWtZS05ya3RJbkdnLWNwZFk3Sk8wUmdtU0VFZDRGQnhmSmpDaDZEU3p3ZXpMX1V1RXJrRmlWMk5qSDdwNlNpbzFKMg?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "THE8 AT LV K11 HONGKONG",
+      "name": "Roland",
       "place": "US",
-      "volume": 10570
+      "volume": 15270
     },
     {
       "headlines": [
         {
-          "source": "Stereogum",
-          "title": "OsamaSon Is On The 'Sonic The Hedgehog 4' Soundtrack: Listen - Stereogum",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMmcxTVRQd2IwMjMxSVdjWTE5N0dGV2hjbnBVQUYxeWNGOUlGMVN0SVNRdlpvMmlMZXNjWmp0ZlVYSVFYVW9WeEZnLWhvMmxJRThadG1FaWFweWtTTVg2UDNZRjZ0THZvTDFsYVBMbUZOMHBRTDZFeHB2WklnUDF3XzRQSEdqZElmcF93RThlVG82SkZ3T1JJdQ?oc=5"
-        },
-        {
-          "source": "CBS News",
-          "title": "Crowd crush during OsamaSon concert at NYC's Terminal 5 leaves multiple people injured - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sdGp4VTFxYml5Rnk5MzB1SW8yUy00b0NSbENWVGt6ZTBLTmJaR1JMem9FM3lzbHdIWERQdzRwZEExZFplNFJ2M2lhZ0RtQzJXcXdQLTV6TmR6ckhiRnhoNGJrRExOMjBaWHJkb3VMRmRCWDNqcjE5V29pSndvZw?oc=5"
-        },
-        {
-          "source": "Perfect Magazine",
-          "title": "Osamason and Morgan Maher on Friendship, Creative Chemistry and Her New Book, Everybody Loved Her, Everybody Wanted Her. - Perfect Magazine",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONmRzRnk1ZzdsalBnZlFOYTlZSUtQQnJZZUFfb013Z0lKSExqZ3FWOWdEZjRoaVVPOVhCbUxLSnNTcFM5NjdBUUdvSURJeG1pQnVpQ2hwNldrUUZHQmtzVk82NlRFT0ltX0k4S0o5cGczREgzcUQzOFJKTU5EcHhnbjNXck9WaHdvMXlmaVZQNG42eDJCeDJtOVdrNl9pNU9qLWtGd2RzRFdvY1Ezb3Z6N2hhQjBhc3BCMFlBQVRER1FWU25Xa2xDdXlIWlIyZkl6Y0ZrcGpmdVk3aFFtMWZtZw?oc=5"
-        },
-        {
-          "source": "NBC News",
-          "title": "At least four injured after rapper OsamaSon’s New York show - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZlVib1JSNUJVS0tHREhlNVZ6R0dpc3EtUzJJWllNR05uUlV2VnVVcERhN3VGZlh5ZW9QX0hHUXI4OUppYng0a2YyM2FsSzJ2NUwza2JrUlVpOHFRazdJV2hXUi1kaVhDVTlZQXVpYi1pSFgwMFFRbHJiSGhRZ2dIcjdMY0xFd2R1WUFFTENlMGVNZTBnanR4NEVheWFQUQ?oc=5"
-        },
-        {
-          "source": "NBC Bay Area",
-          "title": "At least four injured after rapper OsamaSon's New York show - NBC Bay Area",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUd1Njg2QlM5ZEMtakVkVlZWZXlrN2NxYnNUOHdKN0E3TFBSdTZ3QklMVUt3VWZzeG1Vb2U0MzV4NDRZSzZRdUstYlprQ2lTZ0UxVUNLd3JSZE1wVWpPY2VINUhqMkV3QzFvSHVsR3FLU1YtLVczc0FGc0tJUXAwNmZWOWJGd1E4RzZRaUtUV3RlNnFadEJydEowNDl4ZkpRYkl0aXVWXzTSAbABQVVfeXFMTXhLRFdjV3NxN1l5SFJNb2hBY082WHg5Y0VtampxNElSd2pSSTlJYXBEMEpiaGl1UGxFY0lLMDh3ek1PWk5hZ2lzci1SNDZNcE9UX0h0WU1tYjNRT2pzVkJRTnNOVDFDRnRGS2tVTy1xWXh1V1BFMFNOek96akt1SGZjUjVkQ2lpRno0V1gyWDlwc2ZvdnUyRDh3VjN4RjZGcmFBSVM0V01PXzgtZXBNWkc?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Osamason",
-      "place": "US",
-      "volume": 10465
-    },
-    {
-      "headlines": [
-        {
-          "source": "Pure Xbox",
-          "title": "Star Wars: KOTOR Remake Gets Re-Revealed, And It's Coming To Xbox Game Pass - Pure Xbox",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNVZCeVJ2YWR2YkRRNHhIekctTXRXdk5pZFJFamZlNl9JdDVkTHBiQjhzRHl3STNVaEI5dWdHMGFta08ydnpHZXhzOG5SVGxRekRfa0ItMndBNUJ1NWRjaG9qVEVISFFPZGxFeWVLdFp3RkMtNmMweDlBdkhienpXRkZDYnpTS2RfZkpEbGZDZW55NWItellrQjA2X1phbjZYT09fYV9IS3R6cWNJMEp3?oc=5"
+          "source": "IGN",
+          "title": "KOTOR Remake Suffers Big Leak Ahead of The Game Awards - IGN",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUzVyWktSRC1wdVkwZ0hUZ1M0ejVscVpmVTdGbGxfVWJfbHRBemQ2SFF5VV8wRmZrMG1YaVdfSnVtREVpUDdHWnpYNlNWMDViRjA0NHFiYXZzYXBOOWV2VDJBMTFyWWF5R0N5TGNuaGloa0RYQ2JFUmpWbHhETDM5QjdyaVBHTnVSN1JKUVVKZkZJSG9sTjlFWl9WZFNOZG1fV25qYXF5aFlZRzNLZmJLcnJsNXJ5SF9ZWUlWOXRVVk1YZXFNdXk0X3Z6Rm1xQUVWUG5QajR4Tk0zbVE?oc=5"
         },
         {
           "source": "MP1st",
-          "title": "Disney Leak Reveals Major Game Awards 2026 Announcements - MP1st",
+          "title": "Star Wars KOTOR Remake, Kingdom Hearts 4, and The Simpsons: Hit & Run Remake Trailers Registered Ahead of The Game Awards - MP1st",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORENobjNCZEdXemtDTTVYNDFGMHIyUER0MG5JeEVIdlFIak41MTU3RURwbC1zcmZoSnk1dXR1b3dsSzZ6TzgtNTBHcG0tS0NfRWVVUDhrU2VYbDU2VWJjalhidkR6SVp0ckVRNWZLLVhBbl9zYWtWMWwxZV9qU1ptZExCVWE?oc=5"
         },
         {
           "source": "PC Gamer",
-          "title": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices - PC Gamer",
+          "title": "Hell yeah: Leaked KOTOR remake trailer has some very familiar voices - PC Gamer",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX2t4dHpRM0x0ZTNsYUV0ZkVZLURRcnhXWFF2Qm5fTEcxb1VETzVYVm9Ba1htUEF4RTFyN0xneEk2NjBLa0NWaVUzaW9kNEt3ZE0zeXFZNE5LWjRUOGdLRHp5T210UWxpLVA0cnhDT3BCZk02ajdqVERtdzZFdFRzM3RyVU9kUUY0U0txSzVHTnhmQVZnZHU0bTdxS2RuMFVmVVhvLS05VkxaNHpVZ0k0YWhyamszQQ?oc=5"
         },
         {
-          "source": "VideoCardz.com",
-          "title": "Star Wars: KOTOR Remake trailer leaks, former PS5 console exclusive is coming to Xbox Game Pass - VideoCardz.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGk5Y21RSXB4WGxXeVEzYWR6TUdFZnZhX3RJbVVFWnQycHVzemthbUFiUkNqaEcxWE1CUmNJUVdEZHdaQU9abllSRzRnTy1FMElaclJhNFJwb1R5NUF0UkRMWXBKYzBIZHhNVEc5aWlfSjQ1MTY5Q2JVS3cwZDZkOEtFWXR2eWZHTloxazN2cTgwd2E2ck9jaWlmV0RaQnpSN2RvUnNtVnhMZ0JIRGhiMUFEamZOdzFKYjliNXpR?oc=5"
+          "source": "Clarin.com",
+          "title": "Is the KOTOR remake coming out? Yes, and its trailer and gameplay screenshots leaked ahead of The Game Awards 2026 - Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR1hMTzJhT1V5ei1oc01yN0QyY25yLUJrcjcwUnd2WFgzdnM4OUJQcU1CUHRPMW9ydGU1ak5ydUNwODBTSXoyV1ZwT0dNc0VGMFVIaEJxSVU2Tl9vZ0RaeG9PMTdhYVRBZmZzTDg4cXI0V1EyNGJPVlhzVmtkZjl2dzUxX2JuM2dFZVNDMENOYS04M2EzOW5rTlA5dDl4QzdDWnNlVzluS1hTdjVXLXZCSFZmSDI3bWFrbTF3TUpaS0ZYMkZCd0lxZXBJSkpPN1EyWkN3eV9fZXlSV1dRTjJCWE5wUVhERWpmSEdHNFJYRzY0V2lvcTZscnlWSHU5SXJmTFk1NFIxeENYOE5CanfSAZMCQVVfeXFMUFBldkxYQ0pteXlUcndGOWlubVZVbVM5dW5GTC1hbXRhTDg0R0wxTWlCai1PTjEyTDVLM1h2TmVKMzBHbFMzS0d3am8zaGFqd0Q3YTNKbEp5X3NoS0ViSFBKWW56NUZNamoxWGtOUTBYU19ISE14aDF2UzEtRXNTX0FEN2ljRXgwdDFTdUMtUzMwcHdNTHB2elBPQnUwSGNmME1SVGFua0xqTHI5RW1jeE1iRkpFb2NuUHB1WWRlQTRNWkNwNzNqY3JXWmZuTEJ4TzNZZG9rSUx2bFc5MFc4dkw3NFdIXzRFNGx0cl9XX2ljbFZ1Yk1oSFBjRDFQRmRxa29NR2N5S1JnMFlSalB2cEZnZVE?oc=5"
         },
         {
           "source": "Video Games Chronicle",
@@ -1570,179 +1685,105 @@
       "matched": "",
       "name": "KOTOR",
       "place": "US",
-      "volume": 9871
+      "volume": 15184
     },
     {
       "headlines": [
         {
-          "source": "Time Magazine",
-          "title": "Dario Amodei: Person of the Year 2026 - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5"
+          "source": "NFL.com",
+          "title": "NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide - NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMGgtQkwxbEJXUUpNWWswd2FhRFExcXQ0NnpPNDZzWHBseEVuSGVoX19fcUFMajRGOS1IMl9EVEdTY0tydkYydXB5ZDI4VFV1bkJveGxDZ05KZi1MckZCY3dfX2hQT2h3enczUjBQNUhqMVBBbHpTSThtVFhBWGI2a2tzLXMwbk9RR2hZX29FRmRuR0xvaEhEajZhYmFuM2JDZDFldU1uWjltYkFucmdBeG5pWGNoSFZqeEdaWU00VQ?oc=5"
         },
         {
-          "source": "The Independent",
-          "title": "NYC Mayor Mamdani has great odds of being Time’s ‘Person of the Year’ - The Independent",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNE1FelFOZnlIQndTZjRJWDE0UGNsdTBqaS1nSU1ZVndxaGxQX190aG1EcjVSYkV5RU5oTktkMDdoSlpJeTBHdmQwUnduOENhc0VjRkN5NTFzZklmcDZlZkRTX3VOZGZXMlk3UnRGdUVPb2F1aVp5amxPWTkxTzFYaXZqcTU3VEQ1YWxhcm8zVjdNcmdRQzBkbjZfdWxHYjNGZkN6RHR2aUVaMGY1ZWxFNmZNcVEwd3VwQTNicDlCZjVVMDUx?oc=5"
+          "source": "New England Patriots",
+          "title": "Patriots Announce Marcus Jones as the 2026 Walter Payton NFL Man of the Year Club Winner Presented by Nationwide - New England Patriots",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHo5dUZPMTFleUhVenc3TUlCaVoyT2ZDVmhBQzhpNTVzcFZ1YlhwNUlwNmp2MklWVnhfVlNOMmxfRzBSZ1l4VHZ1Vk9LdnlwMjJ2SXNYMnpxTmdFZmZBQTFZUVJUbXFvcTJXYlVQNzZoLTZLVmVYOVI0SkMxWjZlalROT1NRY29MS2ZyTjNZSlJiTFJzbUxMTHlTbkxaZERwbzV2UW5jd1d6c3ZYUHhMWEZSd3RVbExBOF9PN2tIVngxV2xIT3Zhd2Z1RlJadw?oc=5"
         },
         {
-          "source": "Time Magazine",
-          "title": "Why Dario Amodei Is TIME’s 2026 Person of the Year - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQS11NWxuRlI4eHRLNUdpY0FWSmNJNXhEOHg0bk54Xzg3b0xWOW1uTHltaDhrTHpPQVFWc2lKcVdLZFVzMlBQX19hanlvRU1YYjRLX244ZjlKNklXSjk3QlNUSTBmdmxxZFRVYWtwQVA1bG5xN2hUVlR3YTVYTDFrVlc3QkFSX2c?oc=5"
+          "source": "Chicago Bears",
+          "title": "Caleb Williams named Bears' 2026 Walter Payton Man of the Year club winner - Chicago Bears",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM01VOHM5bkpLVUN6dVpwRkR1VHNYMHBZblhxVVJpMkp6ME45R2NRMnJ2Q0p2OXFsQ2JyQnlIcWVEZTJSVjhvbHFtNTcxbXAzS29IanRTYklIaUx6RmoxTk1pb2o2NFBTU0VhUnhReGg1dFluN1F6LUs2OFdGU0pNWi1yV0JPWUFrSGdmSHZJUk00c09wQ1R3X3FUd3NxbkFPZGVCZFFYeUJHczA?oc=5"
         },
         {
-          "source": "KREM",
-          "title": "Time magazine's person of the year for 2026 revealed - KREM",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcUFVN0VoOThYWTdNNFM5dk5xZmJCY2hnWDFwdndVUVpBZHVKZV9kXzFzY3lCWl9XTFM2ZTlyVGJrV0FOZTVLLVROZkxVTFdoTUJJVFhobGNHNWxJNk5GLWZtNlhLcFlnRGNibTlVR3o1cFUtSDhuZHhFNmdMcjl6MTR2dmpRa1NmWE9QWnluM3B6YU13c0FONGZqckp2TklLdXRSUmJjay1LeXQySXN3aHB2WER1dUU?oc=5"
+          "source": "DAZN",
+          "title": "NFL: all 32 nominees for the 2026 Walter Payton Award - DAZN",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVk51c0NVaDNxQjBKY0Q4d2xTWHl1cl9qbVc1TmJyd1JveVNZcUZXT1VuZkczaE9iNEkxYjJoV0prOHpNMjR0V2JnNWJFT3JnQ0JlR002V3BEbU1LUElSS203c2UxbWdIZnBja0M0ZmFyQTJ1MVJqMkxlMHlsY1h6bVVOTE1KSUJYM2ZReHhkMnVRa212SzdlbWN6ZmRqMDZRb0dZLUpyX2VobnVFNlV6Ng?oc=5"
         },
         {
-          "source": "Kalshi News",
-          "title": "TIME Person of the Year odds: Zohran Mamdani surges to 90% on eve of Dec. 10 announcement - Kalshi News",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXdJSnJXOENDNzlteTRpaXk0R2RwTktnd1FtVHJHbmZFdGF5RUVaQTNQVFN6UEl4bU1qM2x6N2ozVHVZOU84dk1tNjd4VFJmQlVvQ3VvcVZRSGgyVFFhd3p3a3JUaW9LampwWXlUQ01tQ3pCMXJUZGZ0VzRra2Y1TEpUUzQ3NTg0?oc=5"
-        }
-      ],
-      "hits": [
-        {
-          "section": "07 Frontier lab",
-          "sub": "ai",
-          "terms": [
-            "person"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "Person of the Year",
-      "place": "US",
-      "volume": 9148
-    },
-    {
-      "headlines": [
-        {
-          "source": "WSJ",
-          "title": "American Bar Association Stripped of Ability to Accredit Law Schools - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ09fWm9BM0o5aDY0ZnBNa3Q3NC1JMGoxTkZKaUZITndPZkt1Q2o0MmVOOVMyQjZ6YzNGbTNBclRDUlg5MnpiNFdURlpEU0dKV0oyczRrdVExemNucXVXanNTR2VUZUFOZm9yWjZReDVuV1BVTUdKT0MzMVFNWFUyc3hFWW1Dbkx1SHktNE80eWZIdW85SHBNNnJxU1dycUtSNjBKUFMtRDlSb1UxNDFCRHJmUVR2Zw?oc=5"
-        },
-        {
-          "source": "ABA Journal",
-          "title": "Want to support the ABA's charitable work this holiday season? - ABA Journal",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckxfYklUTUpOWHpIeVgxNzR5MXo5OUVnZWl5ZnE2LXNRa2lzdUR3ZWxnVTI5dC1UWmp0TFBtWVZZZmxHd0hQdnhoY1lQTnY5dmdMTmluZ0RHTzR6QzNVT3R1ZTlWSnZ2MHE2cnR6enp5Q0MwNGZhNnhLclliTlM2UVR4bWtxT044UG53eTdCbUx0SFMwOFYyUW9aazB4bkZL?oc=5"
-        },
-        {
-          "source": "AP News",
-          "title": "Trump administration strips American Bar Association’s authority to accredit law schools - AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHh4VnNqbUQ0ZWpxUmNSdGg3cWlCYTZZS0JNMW1LZU5QcGxfdktuT014VFlLbUNkYjRTWGFVeVhHYl9ndktjQ243X2w0TEFYWERmSnB4b2szVnJaV2VwcTFUZFRhYjBGazg4WUV4QnlJejZ5UEdsc2dsbVpBa180UHdXcmlDVmozcWd0ZU1OOWliTDVNT05vbXBnWEVQaG9CQ3dRQkJCOGptQQ?oc=5"
-        },
-        {
-          "source": "Inside Higher Ed",
-          "title": "ABA Accreditation Council Loses Federal Recognition - Inside Higher Ed",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdWdycmxaU05lOXZSMkJkQVRrYjlTeVRzRldSRExxaHQ5UDk2NzRsWFhydGk2WllkTFlBX2E4Ym83RDNaa0pUaHc5X0loSW5xdnl1VldEQTI2YkdQN2tZMUhSb25FY00tS3JTMDcxVXg3SEp0LXBIbjkwYWZfTU1QN3lBWW9qVWdQdHprQXJhX2xuNEJ5VFBIVU1zT09sbEtiQ3RxUmJtbGllRWc2UHpxWGo1cEZXWHo1VVAwTHluSjFUazdYZ2pZ?oc=5"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkx0WUljMnk2TTNFdHNQWFl5cGNtNl9FV1BTMndxdmhzb2FuTlNHRG5DNW1ydklDTXRpUEhZWEVuTWNBMldILTlGV1o0OGVCejBraklNbVVZUU1WTnBCTXB2dGZrcnkxUXh6Z3RhM1psOTM5dWlGZklBLXdhell6NlRYOHNpdnNo?oc=5"
+          "source": "Denver Broncos",
+          "title": "Broncos select T Garett Bolles as club's winner for 2026 Walter Payton NFL Man of the Year award presented by Nationwide - Denver Broncos",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc0ZmQUUwbksxc3Y1WHRTZUVFUlRJaVNZUjREOE1UNjhBSTZ4UFVMb2JuckRxQUJGZW1OMmtrV3VvdDBoeGgzYlZWRnRpQ1FLa0ZFaVNldzVYQ0pFaE1IVHVhLUV1OTdyY25IYlo4d0d2QXlrZDZJYS05UUQzcmNwdk1PMHR0NFhZX0tXSkxOSGY0cUQxUFAyaE0tV1RGSDdXUGNFcUlwYUZkZWh1WlVKR0xDdGZJcHlKVnJUcjVCTmluaGJvWmlYNnY3cEk5eWhVZ3hnUERPakM3Nkd3X1dmWGFrRXRmT1djd0FB?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "The ABA",
+      "name": "Walter Payton",
       "place": "US",
-      "volume": 7795
-    },
-    {
-      "headlines": [],
-      "hits": [
-        {
-          "section": "07 Frontier lab",
-          "sub": "ai",
-          "terms": [
-            "dario amodei"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "Dario Amodei",
-      "place": "US",
-      "volume": 6325
+      "volume": 11709
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Chihuahua",
+      "name": "Platform One",
       "place": "US",
-      "volume": 5943
+      "volume": 11615
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Nscale",
+      "name": "Juventus",
       "place": "US",
-      "volume": 4877
+      "volume": 10785
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Core CPI",
+      "name": "Duet",
       "place": "US",
-      "volume": 4811
+      "volume": 10185
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Revan",
+      "name": "Jake Dickert",
       "place": "US",
-      "volume": 3903
+      "volume": 9598
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "November CPI",
+      "name": "Olivia Dean",
       "place": "US",
-      "volume": 3839
+      "volume": 8356
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Thirsty Thursday",
+      "name": "Eggers",
       "place": "US",
-      "volume": 3233
+      "volume": 8113
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Cochise County",
+      "name": "Sindarov",
       "place": "US",
-      "volume": 3130
+      "volume": 7579
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Toevid-19",
+      "name": "Anthony Mackie",
       "place": "US",
-      "volume": 3091
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Zambia",
-      "place": "US",
-      "volume": 2959
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Kayvon",
-      "place": "US",
-      "volume": 2807
+      "volume": 7512
     },
     {
       "headlines": [],
@@ -1750,167 +1791,119 @@
       "matched": "",
       "name": "Kelsey Grammer",
       "place": "US",
-      "volume": 2519
+      "volume": 6249
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Headline CPI",
+      "name": "Revan",
       "place": "US",
-      "volume": 2275
+      "volume": 6201
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "05 World threat board",
+          "sub": "israel",
+          "terms": [
+            "israel"
+          ]
+        }
+      ],
+      "matched": "matches: Israel",
+      "name": "Prime Minister of Israel",
+      "place": "US",
+      "volume": 5200
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Real Steel",
+      "name": "Geraldo",
       "place": "US",
-      "volume": 2072
+      "volume": 5073
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Fed's 2%",
+      "name": "James Cameron",
       "place": "US",
-      "volume": 1381
+      "volume": 3467
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#DisneyPartnersWithAbusers",
+      "name": "MF DOOM",
       "place": "US",
-      "volume": 1302
+      "volume": 2725
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Torreón",
+      "name": "Frasier",
       "place": "US",
-      "volume": 1281
+      "volume": 2696
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#LADSCultistFandom",
+      "name": "Lagway",
       "place": "US",
-      "volume": 1270
+      "volume": 2524
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Thankful Thursday",
+      "name": "Ezell",
       "place": "US",
-      "volume": 1232
+      "volume": 1679
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Trio 2",
+      "name": "Marsella",
       "place": "US",
-      "volume": 1195
+      "volume": 1393
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Happy Friday Eve",
+      "name": "Simms",
       "place": "US",
-      "volume": 1004
+      "volume": 1385
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "Phenomena",
+          "sub": "world",
+          "terms": [
+            "committee"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "House Intelligence Committee",
+      "place": "US",
+      "volume": 1384
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "La Granja VIP",
+      "name": "Lane Kiffin",
       "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "0.1% in November",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "DJ Lagway",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#ThursdayThoughts",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "I Don't Get It",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#thursdayvibes",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "El Palacio de Hierro",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "3.7% YoY",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "2.9% YoY",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Los Tucanes de Tijuana",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "0.1% MoM",
-      "place": "US",
-      "volume": null
+      "volume": 1376
     },
     {
       "headlines": [],
@@ -1918,28 +1911,13 @@
       "matched": "",
       "name": "Brandon Roy",
       "place": "US",
-      "volume": null
+      "volume": 1117
     },
     {
       "headlines": [],
-      "hits": [
-        {
-          "section": "05 World threat board",
-          "sub": "cyber",
-          "terms": [
-            "hill"
-          ]
-        },
-        {
-          "section": "07 Frontier lab",
-          "sub": "technology",
-          "terms": [
-            "hill"
-          ]
-        }
-      ],
+      "hits": [],
       "matched": "",
-      "name": "Grant Hill",
+      "name": "#Lovescape",
       "place": "US",
       "volume": null
     },
@@ -1947,7 +1925,95 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Aspyr",
+      "name": "#PMSLive",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "James Wade",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#PlayStationWrapUp2026",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "U.S. Cyber Command",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Fort Cherry",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Bolles",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "James Krause",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Dylan Stewart",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "GTA VI vs Zelda",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#DOOMSweepstakes",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Kentwood",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Melvin Gordon",
       "place": "US",
       "volume": null
     }
@@ -1959,205 +2025,222 @@
       "matched": "",
       "name": "#FoolInLoveEP19",
       "place": "worldwide",
-      "volume": 121806
-    },
-    {
-      "headlines": [
-        {
-          "source": "Tom's Hardware",
-          "title": "Micron's Taiwan union will launch a one-day strike this week, threatening memory production — workers demand concrete terms for 2026 bonus and clearer profit-sharing arrangements -",
-          "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPZndxbzd0T3E4dC13NGxFSmdwRlYzbFF3VXU1V0I3bm9pOVRyUTFEZWNzODg5cy10V3d0MGZOTFlSSmQtaDFJQm1KSFV6ajZOQTVHR0dkalVhZ0s3c1R3R2lBaEFkMnZscTIwLUVRZEh5YnZoOFdYSzFRcjR2VF9FSXZONTBkS01TVkM4dFlvdlItenFVNlduT19sX1ZRYkVoNnprOFRCT2VqMXc3MWRCZC03Zi1xUTRJbWlONjY0UnY5dVk0M1h3RlQzcm1fR1RXYVNPYVI5N3IyUFQzbHJpaGl0VEM5c01BZUFYVU0weUw2bzVTakdxV0xYUXU5U1RhOEhGNk52OTFmUHFpbUtXUGR0TlRlZjBOVHRiMzZJQUZXdkZJY0lIRVBSTE5YVjNZUXpSbUZQZ0JSRU4tVURQeHBBT0V6bWRCX25NM1lVQThSTDRJd3c?oc=5"
-        },
-        {
-          "source": "The Points Guy",
-          "title": "Current offers on the Royal ONE Visa cards - The Points Guy",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2owRGVNWE9HeWoxcUM1QW5mdEZnNXBucVR5RGc4dThoNUhMT2ZibldEXzl6OXdWcHZaNHdqTjRhNzZXZUV6THdaaFp3NFdDcXljcElMV0x6aGZsSGVacEo4b01FeEJ0b1czZkRWa0tDWTF4WU5SWmtzUFFLYm9TTkpPWmU2cDdX?oc=5"
-        },
-        {
-          "source": "Restaurant Dive",
-          "title": "Starbucks adds performance bonuses for frontline workers - Restaurant Dive",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVZiNUZINDJkZmNsb1hqdk5PdERRWFh1MXZfcEt0dldWLVFiTDVINnBXZzZNQUVkY2JNS3l2T2ZuNG9zUzlsYUFsMUZnZURnTEF0TjRoWldheXYzX1dpTmRFN1dqOTFSXy1qOHlMbE1Pak5wbEpFMUFwcUZqcVZzUHp1SjNiYkhYRkw5bnZzYTIwSEJMVkE?oc=5"
-        },
-        {
-          "source": "Korea JoongAng Daily",
-          "title": "Not just Samsung: Workers at TSMC also questioning bonus system in wake of record profits - Korea JoongAng Daily",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHFka2lpaUZ2eHpxOGlUU3VsM0x6dnFQX2xZM2I1MXVuazBuRndQTVZkeGQ1Q3hYZnUyRE5ZalhvbkJMZFcyTmQ0YzJNd1MwOVNGYjR1d2VCT1RYT1llVUFrZGZiUTMyTE5reUlTZUJDUlNSREhXcktYTkNPVU1remF4LW9GMkVHV2MzZ1RKSmh3M04xd05uby15N2RhMHF3djJvVERIc0cyUDdWVWs1Slp4alhVVG56XzgwQWtXSDBaLTBzRmxSNW9NeC14aDhwU0N4NA?oc=5"
-        },
-        {
-          "source": "Bloomberg.com",
-          "title": "The Can’t-Lose Betting Strategy That’s Taking the Gamble Out of Sports Gambling - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWndNcFBPT19UYjBVT1dfMWhNVFZSTklNei1FNU40Wk9FNlk5V1I2dDJNMldlQ3NUdGdqN1pkYzc3QTNOVWl0amMxcDZ2Sk9CS01mMWIxX2hyQXhYVnNZQjFSRmlZTFliUFlqVjNiemFoX0Q0TXNobjBpblhKMTFQR0tkSlRvVXhXMmVod3h3eUI1dDhuazQxcWhvQ09QS1hWQjNqSjNneENlMTQ?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "ボーナス",
-      "place": "worldwide",
-      "volume": 117439
-    },
-    {
-      "headlines": [
-        {
-          "source": "The New York Times",
-          "title": "‘Hole!’ Review: Hold on to Your Seats - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONm5ORUFYRmlRb3RWZjNwc1poaWo2NmkwMGlnSzZERmIybEhzal9EenZMX0dPSkhXWVZYUjd0clJ3UWVLZGRMRWZYZ3RQUEZZa1MyMGxPR2JOX0lldlZuYXV4YzFhdG9aeDNmb0pRaW1RNkZiWXVZbDB3bEhzVWJVUUVUT2t1VVk?oc=5"
-        },
-        {
-          "source": "TribLIVE.com",
-          "title": "Franklin Regional boys keep cool, hold on to defeat Hempfield and stay unbeaten - TribLIVE.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcEowY3dTbTQ3bWJzeEpSckRUY0xxS1NMOUtoSGZPNzhBRW5YZEQ0Y1Q0b1ktUHpodTBOVXBLX3BFSUVIV3lWZ3ZwWm4zdmdYRFp1b2hLVU04aUVsMHZvbXpqZVhQY0tZblRVY2p0ODhMYko2akI5a05nZ1FsdkNzZXVZV1dlUEYzRV9GY2lhVDNZek1PRFlZSS1xOEZrek16SjZtTV93ck9ST2s?oc=5"
-        },
-        {
-          "source": "National Review",
-          "title": "Democrats’ Affordability Agenda Could Drive Prices Higher - National Review",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTmFCYmV4dU4xT1E2dkNBd3VzazFXMDFzLUtRYmZuek5FWGNxUnA5a1NWSTNtdHRTSS1HeGZOSVQ4enFDdnd0Rjl1WUUydC00MmxZTzRpNFJKQTYxUHlPLVdSN2V2eWVqUE9VOXFTNHR5blo4OUlZMF8zc0ZNVU41Yk9qcm5TWlZhcGJLTlVCTWF3di1kRzBz?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "title": "Is Trump’s hold on the Federal Communications Commission cracking? | Trump administration - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaU0xc3F2TWw4SWZiNV9RQjRtY2Z1UFdYVjFlYVpCV1NYM3hLZVNaaXhNakRaZlJIMGlDRVVtSGVrUzlLdG9BQjY2MDEwa2pzRDBfSl9qa0dETWtEVmxPeWNjdDY5a3FoSzBIeGpib0Z5VFUtZUdFTUxFS1p4Z3FCaUVrVUwxMW1Gb1JPRzlwYUQ?oc=5"
-        },
-        {
-          "source": "The Hill",
-          "title": "The Memo: Jensen Huang controversy exposes Trump’s weaker hold on GOP - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMUs1dmJaeWYtNEh4dGlqb0J1czRCa0tpZ04tRnk5UUxMYVNWR1JBdXJ3M25rNFJsVlAtM1h1bERURlBJSFdkQnZKNVFuUW5tZURFY09pUlpsb3hLMWJJOUswdzA1NUpwYUtlOTAwVWxRVEM4aV9iLWhUOWNvZEo3ZC1Vcm91QdIBiwFBVV95cUxNVkM4Q0xkYUxxeHhEVE5HSndrdzBvVkgta1Nnbm1ZaTNBSmhmZ29wbDEtdC01S2Z4V3d2dDJFdWVIc0kyNVV4WjQyNDc5azVwcUV1enZJUm1fQUpqdEI4RkJ2ZFpURVNsTDNaX01MLUU0cGtJSHNPS0VONEVrQjJabTcyVERVMW9lR2pv?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Hold On",
-      "place": "worldwide",
-      "volume": 63155
+      "volume": 301204
     },
     {
       "headlines": [],
-      "hits": [],
+      "hits": [
+        {
+          "section": "Standing orders",
+          "sub": "global",
+          "terms": [
+            "rubio"
+          ]
+        },
+        {
+          "section": "05 World threat board",
+          "sub": "usgov",
+          "terms": [
+            "rubio"
+          ]
+        },
+        {
+          "section": "05 World threat board",
+          "sub": "diplomacy",
+          "terms": [
+            "rubio"
+          ]
+        },
+        {
+          "section": "05 World threat board",
+          "sub": "global",
+          "terms": [
+            "rubio"
+          ]
+        },
+        {
+          "section": "Weekly look-back",
+          "sub": "newSince",
+          "terms": [
+            "rubio"
+          ]
+        },
+        {
+          "section": "Weekly look-back",
+          "sub": "escalated",
+          "terms": [
+            "rubio"
+          ]
+        }
+      ],
       "matched": "",
-      "name": "DESTINY MOMENTS X PNB",
+      "name": "Rubio",
       "place": "worldwide",
-      "volume": 62510
+      "volume": 252992
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "09 Intel briefs",
+          "sub": "Danny Jones",
+          "terms": [
+            "netanyahu"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "Netanyahu",
+      "place": "worldwide",
+      "volume": 207206
     },
     {
       "headlines": [
         {
-          "source": "TwinSpires",
-          "title": "Thursday Thoughts with Jason Beem Dec. 10, 2026 - TwinSpires",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb0Raa2pSWVlZU3NUM1JBbnJOWjVTaDFOWkU4dTNldU1XNmJPOHpnaHZrRmJiNFhCdGliOGl4Y2xEdnJ0MDJnLTFFR0RsNlRsbEl2OThxSGxSbTB3MUlfWjhfMzZvaG9DNzM4ZXpILUlfQXJhWkdIN0RvVFlLS2JDcWNKRURTa3V0TldvVTdn?oc=5"
+          "source": "AP News",
+          "title": "Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister, ushers in new government: Live updates - AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTJqbm5fUWRQYl91Y29oUmpUakJHVUNTT3c4cUpMUmFaSnR1VnJ1QzhYaU90cDBxcGVIdm5EbmhEV3hycEt6NnV2V19VLW5hZndnNzhsS3o5Y2VpRnlRVTNiUkQtZ09jcVpDZ2hNUWpxbFhwRlZ5blUtbmFjNlpiYTlwRnV1NmNIZngwcGhVeElHTFcyZ1RWVHhCRQ?oc=5"
+        },
+        {
+          "source": "Haaretz",
+          "title": "Analysis • Yes, anyone but Bibi - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa1Y3SWJzOWctYndLQTFDdlFzMDdEZm4xanlTYjYzY2oyQkZWS0NpOVZUaFVzVk9PdFpzMlNDSXZWRkR6eDZBcThnbVBKd3ZPdFdVLWxPOTlISkZiYS1EUDgtMlA3QUpybU5RSjFLRURVR3hfNGJaVE0wbVM4ejlpdW1ISnJTT1pyck1rU0xZNzVTeDJFZDhRSlVyay1BTEVMazllSmgxVFlYMm9VN011UE5HNmdMWmZScmtJLVhmY0w0TnB5Nks3SnJfdGV6emJ0NXI2MGVYWnMzM0lSM1VYMV94S1IyRGhQc2laaGhodzE4Qjg2Y3FUbFdn?oc=5"
+        },
+        {
+          "source": "The Jerusalem Post",
+          "title": "‘Is Bibi winning?’ Trump asks at Hanukkah reception ahead of Knesset vote on Eisenkot gov't - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tc3JwTzdwZDY1M2s1TFN1WHRvbzB4M215MEU5NnVwdllHbUJhZWFaVkZTX0hCSGNqcllwdHpENVd0dEdLRko3UHhHV0lOc0RvZk9CWlgzdVZGVXRINlpR?oc=5"
         },
         {
           "source": "Politico",
-          "title": "Dems ride a reverse Beatlemania - Politico",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzVLWUFheWowTDdGbnpnNFc1dWFveVBFeVIteFJOOUhHY05kLU1fVmM2amE5WkJfTkRrYVF3RGY0RDhBelROWGpIRVNDR3JsNC1HbEFORzVZQl9VNlBNNVRQRzhZN0t3cXJLLUg5c0FNaVd3NDcxZjdja2Z2bk1maThqMVAyVGJPd3NGQklFbXNPOFdpdWlwbTRvR0dLZw?oc=5"
+          "title": "Bibi on the brink - Politico",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQczlVaHJibENGSlNFWUI0UDZqUGtrcERIMmdBVEJhRWlaamI3TmluLWZ4WXVTN2JKTFdaZHd6WS04Q1l2X195cElmYk5FbncyRlJ0UlZfOWg1aEw3UWdVeVNGMXlGUUs4RnRKYzM1RWN5MHlpY0FVOFRORFU5MlZQZC1GaXZKbGZ5cFFR?oc=5"
         },
         {
-          "source": "The Bristol Edition",
-          "title": "Good morning, Bristol! Thursday, Dec 10, 2026 - The Bristol Edition",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3RqSzNUeDNVX1RKME5BdmV0NXNMeEdfc0ZHN3gtTHJ1MXozZUNmdzFqRDU5OGpyejh1YUZiVWFwYmdYQTVDOWNTcUJWWElZNEZ3d3FESUdpQ2FtdzUyRmt6VW1hc2VGTzB5YmtHR3c5Y3hEc2h5ZElZZlNVWHZoZzZ1Um9kOHc?oc=5"
-        },
-        {
-          "source": "Cyclone Fanatic",
-          "title": "WILLIAMS: My assessment of Thursday’s toss-up Cy-Hawk game in Iowa City - Cyclone Fanatic",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEJ6S1Z0N2kzdXRndjF0eEJmTHhjMjVyNHhFVTRBMjg0N2NCblVXbXI3dHhrblE1a2hOOFowR0p2V3ZQc0EtUlplSjFMSEhEUXBYLVE4Tk9HYm94ZFR0bTZEVkVtTm1rZ1hrVERxY25uYkJ6WmhQcGxPQW94bmtYYy1mRDVFcFRSX29FNEZiS2t5OElURlJ1ekcxWVJQcV8tVXg2NUR5aHM?oc=5"
-        },
-        {
-          "source": "Sports Illustrated",
-          "title": "Best NFL Picks and Predictions Today (How to Bet Vikings vs. Patriots on Thursday Night Football in NFL Week 14) - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeklBSzdxbmI2ck5OTmNKZXdaaUt1dFF6NE1ReS1MWUZOM1VfeldtTTRZeFpIUEF6cVdOMGQ2MnFKVzBvdTRhdXE3TWUtTFFHYlppMHdZR2pBd2hCU0FLVlpxN1liTjV5M1lBb2tNXzNzVGQwZlp4NEl5MV9lMTVQeDI1V2h6N1lfRTFfM0pmX0JwQnR3THA3WGc0cEpzZ084a0tCOHdVX1NIZkVXV3c0UGV0Y0RGTEtZdURMb3MwaE1yd2luemxlM3NuUjNnVW4yV0tuNXh5SEQ?oc=5"
+          "source": "The Economic Times",
+          "title": "Bibi built bromance with India. Will Eisenkot keep the flame alive? - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdVVlUFBnbnk0d1FpZG0yQVl2dW5XckVqYjdIcm5pRW9USDFkLURBTzEzTVhaVEZIOWFRLUgzOG1aWmIwSGNEeXpSVnFBX1NFMGtSTG1lTnlkNV9QRGQ3Sm82cE5ERnFSelZzVVR0N0pKLXBHc0tTNGpDT2lrdzZDUTlWcFVXSEFhOEpKemxWeVJuRFVkeG1HdE1DcnZ4RUVyVUdtYTdSRVo5SkdkRFFpTlRDZUZjX2p5cmZkY0JfQTVwNWs5SDBTTndn?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Good Thursday",
+      "name": "Bibi",
       "place": "worldwide",
-      "volume": 38275
+      "volume": 79467
     },
     {
       "headlines": [
         {
-          "source": "Artsy",
-          "title": "Stratocumulus Clouds (2026) by Kind of Cyan - For Sale - Artsy",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SUElRd1BhaXpPY0thM3A0eVZPN1h6RnlaVG9tNkdHbDFuNndaNXBfV3FoblNqeFpXVnRLblZZWW11aDlQQUFlN2h6NGZXRkp1bEtiZzFxdHdHYXBMelFnQlI4aW9ZT3VDc1lnZ05kYmU?oc=5"
+          "source": "IGN",
+          "title": "KOTOR Remake Suffers Big Leak Ahead of The Game Awards - IGN",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUzVyWktSRC1wdVkwZ0hUZ1M0ejVscVpmVTdGbGxfVWJfbHRBemQ2SFF5VV8wRmZrMG1YaVdfSnVtREVpUDdHWnpYNlNWMDViRjA0NHFiYXZzYXBOOWV2VDJBMTFyWWF5R0N5TGNuaGloa0RYQ2JFUmpWbHhETDM5QjdyaVBHTnVSN1JKUVVKZkZJSG9sTjlFWl9WZFNOZG1fV25qYXF5aFlZRzNLZmJLcnJsNXJ5SF9ZWUlWOXRVVk1YZXFNdXk0X3Z6Rm1xQUVWUG5QajR4Tk0zbVE?oc=5"
         },
         {
-          "source": "TimesLIVE",
-          "title": "‘I’m not the father’: Kagiso Lerutla lays criminal complaint against Cyan Boujee - TimesLIVE",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZWg0VjVGUnh1SF80cXd6c0k0Qy1aaDFKSnR3M2R2dlBTZnkwcXozZU5CdGRwRFJvUWcyd21NZmVieWdacklDcy14MUhocThzZWE0amswVEdlVkJOOFI5ZVlLLThuWV9kSjhNZ0JLS3BNY2VwUWxjejRWV2UxbnQ2UWJ4WFdBNlA1UjhZSW9QTWt4NzhROURIU3FTZ0plWVpzMUFWak1xNmxyNTBGckRVTm94dW9udE9uaVJNY055ZV9FZ3BfQ2U3d05Dck92Sk0?oc=5"
+          "source": "Engadget",
+          "title": "The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will Nab GOTY - Engadget",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YZ0tFX0FVZ0l5REQ4X2p6Zk5CYWpLdFdZUXhRT3pkMW9TTGR2SVotZGJ2V2Z4QVJ4RlRmT2tkeWJRaGdiRjA0bHRGbjhfWUlWX3hIQktoVDNaXzFieXAwUG95Rl8zZ3Rfa002TWUxdEFDQQ?oc=5"
         },
         {
-          "source": "IOL",
-          "title": "'I fear for my safety': Cyan Boujee makes explosive allegations against child's father - IOL",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSnVzVjF1ekxqaWIwaEMxZnZKSHBiNWNLTHlsRVl1bGVkZ3JtdzNqLVJSLVFoZndzU1VvM3E4LVNfNVRqbTRJdE8xVnc0bmxuLVR2emkyZUhjdmdSYlA0b0RBZkJPNlpNQ01pNUFsQThxa1VTMjVzOUhjLVBlWUZXNVZyMFJWSDQ2dmFKOEVteEJ4WlhfNmFxZVQtZ0dzdzFqMnJrVFBkTzFGazJVazlRVy1UZ1lpSjNQMWNsZFp4RQ?oc=5"
+          "source": "VICE",
+          "title": "The Simpsons Hit & Run Remake Trailer Leaked Ahead of The Game Awards - VICE",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFFKRnNHeTl4bU5WSXZiam1tOFpxM0tiUENiWG84NTRaOGYzMWJPcXpYZzRxWHpwcE41U0wwSWdzSVhzSl8yZE90Mkc3VG1IeERqakRERWI1MU5tNVhWdFhSTjJDNmMtSmRTblhGZ3pFQUR6NVBNdF91cjVtRjcwQlB5Yw?oc=5"
         },
         {
-          "source": "The Daily Review",
-          "title": "CYAN swears in first volunteer child advocates in Bradford County - The Daily Review",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdTkxZnh4YlVwX1FhLUxLVzF4TUdqcHNWQjQzOFA5Z1F6aEJhWUFFNE85aVRDMy1yUWJvNDJrMHBVRmZxWVJjY3ZlaURjVk1OclZ6akFnZkRIY2x6d0NnZ3lEWFJNOEFMdlBSOEVzaVB5c3Iya0pSRWtZbDJUNnlfVnZZcWY2OUFGNlQ2cDN5bTdpNVNVOEVsZ2M5cDZhM0RhWWlTN2RlWWwyLW9EdTgxc3NzNVp5ZktiT3doR2lWOWNydlhQQlBQYk12bG8xVllvbHRlUXgxR0RiUFQxeXViOXBiQzdzOVhHRXF4YmZn?oc=5"
+          "source": "IGN",
+          "title": "Disney Game Leak Appears to Confirm Trailers for The Simpsons: Hit & Run, Kingdom Hearts 4, and More at The Game Awards 2026 - IGN",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcUh4aUd4SXZYTW9KQmZpdlpKMldDZDZrWWFTRkxpQk5oOUFXMkpEdVR3dFFoZURNYkNIRGpQQjdhdUJEX3l4UjlVcHcta2dUaVcwTGd1Q2xjUHhvM1AxWkpiUDJYUGJ4VEVDb2pacE5IeGo1Y1VlZms1Zzh0N084WTJhNEFvV2l1MFNXVzBsUWNTZ3QxZmFjTE5LOWFDMTNZcnJZekdyeEV3aElPSFBibG5CY1Zwb0JHYXdSSGJuTzB4TmVuR0thMWhKTjR0YkJ4X0VCUkV4MGhCTGp2V1NyMDhn?oc=5"
         },
         {
-          "source": "Artsy",
-          "title": "Kind of Cyan: Cut-Out Cyanotype Photograms - Artsy",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVNaTnd6NU5mR19KSXVkR1VIaHRUaWRYSHZYdEJmOVdoNG1TZUl5dmV2QVNFMkxIY1Z0SlJtSF9EWEZYTUR2NUNrWngyLXJUcldQQTZtQ2hWWERtWFBNcU12SlZybG9MbWxKRDQwcW5od29fdkt1ZUNyU253dEg5RENrVXF5TC1vLTVhRUJHeDI2b2RqeWhhU0gwSVprQVh6XzJB?oc=5"
+          "source": "Gematsu",
+          "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026 - Gematsu",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0JWS1lETE5tZnVYZk1xU1NQV0JRQ29NTWhxa1kyRXNoTE5YMFNqUVhzOHV3ckRuMWJKcXVQb29tSUxzaDRyUnNLbWVlNVdRMjlqbDQ0UEhYdkdjdkV4T2E1eW5SY0l1dE1nZkNsQThzQjNwX2JycTNHOHZWNGVqY1Z4Zk54S2VLc2Z6eVdicWNBVjRvaVZVcEVSUWFua2lhbTBVUjNJelBqUkpzenNaaVdOd2FYUl9xU0xZ?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Cyan",
+      "name": "The Game Awards",
       "place": "worldwide",
-      "volume": 28626
+      "volume": 74119
     },
     {
       "headlines": [
         {
-          "source": "Valor International",
-          "title": "Lula expected to appoint Alckmin to Security, Santana as chief of staff - Valor International",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMWtrSkwtbUp3QkJJbXVpUDJNZVB3cDZjRlFKNUhOY2F6czhFZl9jVXg4a3pydUtGQkFtWFZ0ZDlYVTdpT2hiZEc5V3hfWTNmM29pXzVnZnJwa3A3Nkc5X3pNdXQ1dGVRamJJZEJGQmRzbVJBWHhSc291a2xGMDRReUhyWURSSEg2UnFuSUtNcm1zSnlOOFdmTGhDeHdKaWlGa091SUJUUVl3aUFVenpTY25EWjlGcnR3WmJ4R0ZaV2VqbXNOUE9XRTBYaHhPTXByZGc4MtIB4wFBVV95cUxNTXk5X3Ixa2MwWUpEcUl0amktVEtlRFlKRVUtOEh4Z21vYnBoODJpS1ZuNnl4ZnhGdGRPOU5Da0ZmTHIwSkZvSngzakpUTWRUcmhxcTRlcTJoWG1QaWNRM2ZQLU41dm5Ic0l1M1pIZHM4b3JlLTJGRVNlY05sSFpEOTBMZHBRRU5FSl9QbXI0Tko1dUg2RjFSX0l1NjZNSnNZQzNuV3NveTc2Nk5tcFU0c0VYMExfTy16SXlYdXBPOS05MTVqU1ppak1RRDJ0bGlwSTlPR2tTVEhVWERPVVV4cWVNaw?oc=5"
+          "source": "Trabzonspor Kulübü Resmi Web Sitesi",
+          "title": "Teknik Direktörümüz Fatih Tekke için imza töreni düzenlendi - Trabzonspor Kulübü Resmi Web Sitesi",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYURYYXdyd0d0eHBUc25hYmNQTG5qNGhKZVdQYzBqTjdGdkNTR1JkWmZRMDF3b0x0Z3BSRmtqaHVrblpackp2elhaRkpEbzNKQVJwT0txeWlwOVFRUlFTZ01YUUIxWGRPZjg5M3Y2MFJDdTJtNjhlZXhSdTZUd0JyNGVacXJXU0d5SUpjM1RxXzF4M09RdXp5UXRFa1VBdU1TTUdUMW5ETlB4dw?oc=5"
+        },
+        {
+          "source": "Euronews.com",
+          "title": "Erdoğan'dan 'anayasa' açıklaması: Tekrar aday olma gibi bir derdim yok - Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc3I0MVF5YlN6b1gwU2xub2UwZi1sOTQ1cXRMZ3hsYWppOGdweXJLbGlEdG5fWmFHTjF3dU1HbTM4THVxdVV6YThjTVZPWFJhMDlYVFhfQ2FlSHc1dWc4a0VtVUN6aG1EZndCaGt3STlDajZMZkpGUkZHQnJZUEhtdGtQOENJNUtZMURwZlVIajlwREZDTFgzSFdsTlRfVkUybTc0?oc=5"
+        },
+        {
+          "source": "Son Dakika",
+          "title": "Erciyes 38 Futbol Kulübü, KTO Başkanı Gülsoy'a hayırlı olsun ziyaretinde bulundu - Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2tISDNqcXcyRi03aHQ4WmhjSl9yMmFXMlNaZ0tsU0xBWk53WHVVZ1NpVnJ4bXlSdWxhcUwzNS1ZdW5Ia0ZZbTFUemNCQTNLN0V6UUUyWUxibmhYWk15V085SHRRUFQ1N0dYaG8tZHhwd1M2Szd4b3ZQQUVRcG1JaXFfUVd0RUNrTm9fbHQzV19CUExYOTVJ0gGWAUFVX3lxTE9WMzFhZXJrX1RRUkQ4azg3cTM0RlA0bXRXeWMwdjlJLWRzeGRRN1VucTc0ZUZ4bGVxSDBucU40Y18wYXpQT1JZWDVrcFNmYmZIbWUzNXVIVmtiS1NVSFBWU1hpRTZldWNVRHJycWlvWnViUnE1RXB3azRfUlREZl9mOUhZSTNrN1h5Y2RHd1NFeUxpeVZ4QQ?oc=5"
+        },
+        {
+          "source": "Haberler",
+          "title": "MHP Kuluncak’tan yeni işletmelere hayırlı olsun ziyareti - Haberler",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUN2MlA1d29TZC1tVlpMNFVqRVhWMVBJQ3A1eHhQb2JXZ0FJVmtkcmhXalhuNlRPbjF6S3NFZ2ljNGVCMUlWRmp5Q2t0NWtVWFNFOEF5U1NzcXI2OHJfSHhZSUtkMVU2STRlT2VxYlFUVjg0Q21tOXdlUFBFUlgyTXdURVhDU09xZE1DdTcwcXNDYnRFc2VhdWwyaEthREXSAZgBQVVfeXFMT09YOHAwTlBXZDNkUXN1b1k1cUJRNGkxLWFXc1lYUmZRWmxfczc2Y3JPWlFSWDZxcXlodU4tZ0t1SnBtYXhnWVdDWXJiUzBBR2M3MnhkQno3Slc3bUZadmZIQzRCV3dHdHktT1llamdfbnZzUHVrR3d0dkpFRmt1UVRUOEI2Y2hSbHZGRHkzajlGaFliU2tvVnM?oc=5"
+        },
+        {
+          "source": "Son Dakika",
+          "title": "Dışişleri, KKTC seçimlerine hayırlı olsun diledi, yeni hükümetle eş güdümde olacak - Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMktRbEQyWlJwbWc1NEZhS29XTWNrVGpEdVhMemNNLW82ZHhyeTVPbWxFd25sQk9tYkJTeG9UNl9iazFVbWhrS2ljaFF1WHRfODRjanpMcHRBendzQVR4M3Y2RTlzTHhLVWNMd1JyalZna0t3bXh0WFh1QloyYVRla1YzV3QxZDFqUEs5cUxDOFktcFo0TXJnb0p2OXNjQWNp0gGcAUFVX3lxTE51cXJEY2NBWkdrci1neEtfQlVaVVREY3I3OTJnQ2NuYS1hTHpZRDRHbWFhbVM2eUVoQnVObE5Gd3MxeTc0WkQ0cDFLakNfbFBNSGhMZkpncF9hd0tRcnEwb29jTG9aaE5SZlkxdEdtYTRBWTQyVUo4bE9MOUIzcGtiaVVmQlA5dDlnSkdHa24zRk9qQV9yZEFuTGhxUA?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Hayırlı",
+      "place": "worldwide",
+      "volume": 51056
+    },
+    {
+      "headlines": [
+        {
+          "source": "AP News",
+          "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu - AP News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Knesset begins vote, with Eisenkot on verge of ousting Netanyahu as prime minister – live - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5"
+        },
+        {
+          "source": "CNN",
+          "title": "Voting underway in crucial session that could oust Netanyahu: Live updates - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQndaQ1pQS01hNnl0UjBYaFNfWEpfdFo3TlloVzE4LVpFOHlKX3BsUWxGMFQ0b2dDcGlBOFdNdjJuUDFpUDQ2NTRHa2lGektibnNaTW45bGxtMlN1V2sxUWdHak0tZC05Z2dULURuNC1HbzZrMTJIOXRxMkVJaDNlZTc3enpSNlhfTWI4NnNxZkFzckdfQ2ZKS0hYcWRHRk9TQjZn?oc=5"
         },
         {
           "source": "Reuters",
-          "title": "Lula unifies Brazil's left, but questions remain about its future without him - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0dmelREdG10MUpxaDBuWUVkNTJVcS1pSk9LUkJoUkNfYmpGdXoyZXRVYW85OVpLdG9POTZvX0VtWmUtTXVrS1cxOFlMa2d2NTNnUF9tcXlCb1VsWVY0Z0Z0d041OUxsSzNuWGU1S1hkMjNEY0t6cXdvY2xxVERPcjVSdTNscmY3ZENMWDhlUUlvUjhZQWstZkU1LVJjOThTNzFMNGhxbnh0X1FSUmZud1FRQ3oxQ3BreUhXRmFGMA?oc=5"
+          "title": "Netanyahu on brink as parliament meets for vote on new government - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5"
         },
         {
-          "source": "BNLData",
-          "title": "Future ministers of Lula join the campaign to ban bets based on narrative data. - BNLData",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGZ1ZTVVamxGVTdnSGg0dldVcGdDdGFsQURUV0I5X051OTVsbXE1eV9HcTZTdVdTZXRsVHh0WlFaeFFncGNjdTNHRUNQVG13ck9ab19DYlh4UlpaTm14d3d6WjNqUlhPb1hSLTFrdWdfdnpfTVBMRFBTbFMtUUhzU0YyZXRadkNjNXFEd2pKX2FEZjVxV2FOSlpnOTVlUjVhNkt2UlV6TWFvVWJSTlE1SkxVY2VIOEt3TUE?oc=5"
-        },
-        {
-          "source": "WKMG",
-          "title": "Pirates acquire former All-Star reliever Camilo Doval from the Yankees - WKMG",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2FZQk85SF9vdS15SXM2cEhMaXpNYm1kOGg5Zk9QVWRyN2FJeE1abnN2SkdpTXVUQmg4V19QOHFFajU4QlpRQmlIUlVwN1dWTXVCUFhTUl8xWVV4a1E5NmZtbEdDem9NWUNzNzZYZC1YcUlPeVR0NTEzWEJXUk9VY3FmMkQtTG55M2lqSWMwb3QtaTRUUmpjVmdSYWg5Uk5Jdk9HSUdrNE1Ba24tMEZ1QW01U0pKMWpKN3dzeDhxNmdxbUdQSE5ZenNRTFFTZw?oc=5"
-        },
-        {
-          "source": "Valor International",
-          "title": "Lula resumes cabinet talks as allies vie for key posts - Valor International",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUmxmOUtJcFNfLWRfT3h0UmNreEFZVXA0U2VtOTJmNm1maGdiemFwN1FaQUdHd1ZoOUMzOE5HNWo2NDA3dC1qdDVVWGlQaUFCT3dTc1l4X0VKY053cVBLTm96NmRibzJSWTh5U3VwTG5RdTNlaGpyV1NIU2RZY19zQnNoX2JnajNkSUQ5aXdKSVZ4QUxLaXB0eEhYUktTcjBEQ3NyTVoyOVdqZXY4OURRWnN1Nk1yUUpZTlpSTVYxa9IBzgFBVV95cUxPR2JtX19WeHliUDVoU0RXakd3NGVmZ2g5bE9qU1dnVVhYN19MLWhiem1JZXRGNmVYTWswdjJ3dTR3c2NUeWwxcXFJVkJvZE8tbmh2MDRJTkx2ejhzUTAwVWxJTEpvUG1hbkJKYkxOZ3ljLTB5eFkybG5BTUs4WnE3S3lwRWFQaTNoRm1jNk5IeE1hUm5Za3dKVTloZThjbE9oMXhCaFFvcXhfeS01SmNqd2VSU1llbjNxUmdHb0o0bUJpNGNnbzdNbWZtQjFtUQ?oc=5"
+          "source": "The Times of Israel",
+          "title": "Eisenkot promises repair and hope for Israel as Knesset convenes to approve his government, oust Netanyahu - The Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40dF9JbnMwOXVCVW5lY1ExSGpuRnFRQ2ptNmY2LVhxQ0N2bnZpN1lFOEg2cFA5VWx1X3cwX2JTcDlRaTRleEdHY3RDSUM5bjBBYzVSSm52d2QwZkwwOG9FU1p2VGxzSWfSAWxBVV95cUxPeVFEUnBxWUVETDA1WXUyU2VrTFhUYnFRMkF0UW9mUnpxc01qbkpLLVhvTDVtbnppbHdDejBRTHl1ZU5LNlNfc2Fxd3V0UUR6VEhDVkljOXYyWmtHOU9qZUtMZUtIMkVGOHFWT3g?oc=5"
         }
       ],
       "hits": [],
-      "matched": "",
-      "name": "Camilo Santana",
+      "matched": "matches: Israel",
+      "name": "Knesset",
       "place": "worldwide",
-      "volume": 27881
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "FUFULAND LIVE X JINGJING",
-      "place": "worldwide",
-      "volume": 25946
+      "volume": 40442
     },
     {
       "headlines": [
         {
           "source": "Fédération internationale pour les droits humains",
-          "title": "Human rights and finance: European states must face up to their responsibilities - Fédération internationale pour les droits humains",
+          "title": "Human rights and finance: European States must face up to their responsibilities - Fédération internationale pour les droits humains",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNFNxZ0h4QTB5VDR3V0dULUFOdkhjZXYyUm54VWl3eUxwUFFRVkJnTVVBZ1FwZnRjdERwSzJQS215NUxnS0ZtVmtQMDRvdVZDckQ2QlVQS184TGRCeWRRRlFoczE4QmpEUzFsRURBSzhtOWlTdVhHdlpiUkFtckJWOExNdWg0eExQSzQ0Vnp1dGI2eDk3QWhadUo3X05aYnV1UXB3YVkyT2pIaHZYMW1CUGFaZw?oc=5"
         },
         {
-          "source": "Impacto Media",
-          "title": "On Human Rights Day, December 10, dignity is claimed by all - Impacto Media",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzBDX1gzMERVdzBRTjAwR2VXUmJCUjRGUzZvUGJFa2FTZkZsQ0drT3ZPMlVxZkNZdlFkS2I1aEhxcUwxbFZiaHNZOUR1NThGaDQyTnBDNW1ReDU0LWRSS3FwS0VGa28zQUh5WWcxNWlLU1ItMExselc0bmcwaUFnMElUM1dRX1Z4cGFnUmZ0Qk9lRzROS2x3NGQzSQ?oc=5"
+          "source": "www.coe.int",
+          "title": "Three professions, one responsibility: lessons for the next generation of legal professionals in Republic of Moldova - www.coe.int",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLXFYVHBMd1NTd21yMkFPb2N5V3hOd3RlVzVhOEdkdnVtQVB4djBoWERiRzBrSmdXWmJ5Sk14VmpZNGpfVTBjY2dUakd6QzEwUHp1Yl9fVGRKeTNVNEdUR2VxdnFXRkFwZG1RTFVTYTEzZjdadmUtaEpFMFd1TUNIUHhuU0RQUzJkb0RQZ1J5R3ZxUW1sdjVsT0FUcGQtMlhIaXc3UzlVaF9pbmdVSkhfTUp3cVEySlNBcDItTXA4STZ6T245UjNxeV9zT3RZUTJsQjhIbVNXZHFqTzQ2SVRGZnRuNi0?oc=5"
         },
         {
           "source": "Civil Rights Defenders",
@@ -2165,9 +2248,9 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOURUTGZ3OGxsdVhTN2tLcXVrSUtoQnR4TTdtYzRhdTVuU21kbnNKcDN0N1VMeWo4TXBBdFZDUTFvVVNzaHpWbGY4M3FOR05BdGZ3S3JzVW4yNUFvc0wwTkl0V2NMdlBuM0k0TFNlWVE0Q3oxaXhsUUoxdVpfd0E4MFpMS3lxbXM?oc=5"
         },
         {
-          "source": "coe.int",
-          "title": "Council of Europe body calls for equal access to rights for all minorities, including in education and language use in Ukraine - Portal - coe.int",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNEo5dzloZ1N0RHpzbnpOZGZWNVk0SFhsT2poejZvVDAxdXhyWmtNd05tQlZiUUJiT05Jb0VkVG1LUmpHTmVnYWdoTWR0eEs4aXU3SHRaeTBvejF2Wi1KQmNUN2tXcjhtbE5pYUpBMEFWVHI4Zkw4OThiNTJnN1BxeXhvMzVsUE1SY1laRnlZaTlxdkdaSTR0YVlOcUFiZDI1bVc4bjNBOWNieXZWbzh4eWFrSm1RaTU4R010WHlJazlwZlc4UXczaVBFbnFERDBHZ01xclNmWVZwNm5OeEhjc2tGUTdnb21DRGZ0QU9BX0w2dEE?oc=5"
+          "source": "Impacto Media",
+          "title": "On Human Rights Day, December 10, dignity is claimed by all - Impacto Media",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzBDX1gzMERVdzBRTjAwR2VXUmJCUjRGUzZvUGJFa2FTZkZsQ0drT3ZPMlVxZkNZdlFkS2I1aEhxcUwxbFZiaHNZOUR1NThGaDQyTnBDNW1ReDU0LWRSS3FwS0VGa28zQUh5WWcxNWlLU1ItMExselc0bmcwaUFnMElUM1dRX1Z4cGFnUmZ0Qk9lRzROS2x3NGQzSQ?oc=5"
         },
         {
           "source": "Al-Haq",
@@ -2179,123 +2262,41 @@
       "matched": "",
       "name": "Derechos Humanos",
       "place": "worldwide",
-      "volume": 25013
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "DEW DNA STAY LEAN",
-      "place": "worldwide",
-      "volume": 24866
+      "volume": 37948
     },
     {
       "headlines": [
         {
-          "source": "Holler Country",
-          "title": "‘Be Her’ by Ella Langley - Lyrics & Meaning - Holler Country",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUVXNsV2l2RXlrd2JMcHRUZWlvNk5feTNxaldfcVpsTHJDYjBBV1RhUGVOQ3RTV0lzV1M4eHVzZHJkb0FzOEtxRV9CU29qZkt1Ukw3bzJrZk1qcERrQnFZQ1pOR09pZHVHZTE3QmZUZHl3N09yRVJ2Y19MV1U?oc=5"
+          "source": "The New York Times",
+          "title": "Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dTN2NFhTN1dIV1NPazlrdW50YjE5NDJCdmROOE0yaFlhYjA3VlVvclkyY0hNa0xpRy1ubkNWNUk5YlQ3b1M5X2JFb3dtTkF2Qld1Y2dyMVpnclQ5dUltbDhxbnpDUEZHR3oyQzhoVi1rQXZCNUNNRm0xMFo?oc=5"
         },
         {
-          "source": "WSJ",
-          "title": "‘Ghost Job’ Ads Are Getting So Bad That Lawmakers Want to Ban Them - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUR6MWdteWVfcHgwM0lTWTh1SHFFTTVmWkhqS0JpX0hmazJCYnQtSEw0Y1Y0WGdKTHhJOFVrbFpNN1U3Y2c1aXdtcG1uSy1abExtOGhHMTJfV1puRmtaZkYxQ3BocUtqc0dBZkY5WWZfQmswN3ljVl9mS1kyOVVIWmQ0Q1M1Z3hLVFJ0dERqemRtM0FHMVNxZ1Z1MjJxMTJqN1BjX2FoWDJzU1VWelNsRg?oc=5"
+          "source": "AP News",
+          "title": "Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister, ushers in new government: Live updates - AP News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTJqbm5fUWRQYl91Y29oUmpUakJHVUNTT3c4cUpMUmFaSnR1VnJ1QzhYaU90cDBxcGVIdm5EbmhEV3hycEt6NnV2V19VLW5hZndnNzhsS3o5Y2VpRnlRVTNiUkQtZ09jcVpDZ2hNUWpxbFhwRlZ5blUtbmFjNlpiYTlwRnV1NmNIZngwcGhVeElHTFcyZ1RWVHhCRQ?oc=5"
         },
         {
-          "source": "CDM Create Digital Music",
-          "title": "Y’all want the new Boards of Canada so bad you crashed Warp’s server - CDM Create Digital Music",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpeE5pWWpDR1VQalVlRFhqSGdCSWN2UzN0akcxZWlzMV9MLVh6SFpMcy1vWXNmdTM2SUZ6V3Z4LTYzdTVfbFhsdFRURzZSLW1pUWpZQVpIX2dTWDZsMlJub1NyN0pBS3lu?oc=5"
+          "source": "ABC7 Chicago",
+          "title": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister - ABC7 Chicago",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR19Lbm1ubFZXSXFkSmJ4WGJLUks3MDJFb3dSRXVBRzVWcE8zRkdOaFIyeFRVczV2OVVwMUtBaVRwRW5ORldZdGVweFhQNXd2Um1NMXY4OVp6akRMTUg4QU1CUklGN1hXUjNINHpUTFVZNVVuNGdHX0RweDNUY1ZEVUNiaDhoSVdyY01NT1dJVFF4VzBPUS1n?oc=5"
         },
         {
-          "source": "buzzmusic",
-          "title": "Divergent Step Away From Hard Rock and Into Heartbreak on “I Really Want To Love You (So Bad)” - buzzmusic",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMTJrTVl1SDNSWjNzVFVIY3BzOWExemotd085bzZzTEdxLUZFOFhpUEtCYUFzcDFSMVYtd005ZUh6NVU2R0pWeUV0TW1vaUJKVmVuaVB1SHRBaVF5MEhUWUNPYjF5V2V1VmxVTElMbmFHdkxZTmxKbEd5NVQ2UVlPZmhpeWRrRXpz?oc=5"
+          "source": "CNN",
+          "title": "Voting underway in crucial session that could oust Netanyahu: Live updates - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQndaQ1pQS01hNnl0UjBYaFNfWEpfdFo3TlloVzE4LVpFOHlKX3BsUWxGMFQ0b2dDcGlBOFdNdjJuUDFpUDQ2NTRHa2lGektibnNaTW45bGxtMlN1V2sxUWdHak0tZC05Z2dULURuNC1HbzZrMTJIOXRxMkVJaDNlZTc3enpSNlhfTWI4NnNxZkFzckdfQ2ZKS0hYcWRHRk9TQjZn?oc=5"
         },
         {
-          "source": "Kickin' the Tires",
-          "title": "Bayley Currey: ‘I Want to Win One of These Truck Races so Bad’ - Kickin' the Tires",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWTE1qT2RfVm1zTGJFbUdSSHZnUGx4WUNTdUN2UDV1ZldGRThobTNEbi1rVFFPX2c5SE05TXZpdThzX2hITnlCdUpZOVZzYkdtTWdGRl9NSnJ2TTdLMW1ablFXNlNna2VJUEFSd0pCUktrcUhZUDZUUE05dUhKWXM?oc=5"
+          "source": "The Guardian",
+          "title": "Knesset begins vote, with Eisenkot on verge of ousting Netanyahu as prime minister – live - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU1BUmxWR01tTDBTcm85UF9mVS1CUEt1WUZleE5jOTNWNHpoR1JDTEJXeDl6UFAyMkRaRV8tMzBvVHl4QU1WSTUwb1VDc0FyTXJad0E4YjBLeFBKdFl5NkhEa3VDZG5mU2YwZEFyekdjS2s3MHhfQlFvbjR4bHlyV2RCaFdzdHlnbDRpbUVrdnRzREVYYWRYalhfano2Yi02cHI2bzZkbDdJa3ZWUnJOdzZITHJjVGNta04tYmdvcTk?oc=5"
         }
       ],
       "hits": [],
-      "matched": "",
-      "name": "WANT SO BAD",
+      "matched": "matches: Israel",
+      "name": "Gadi Eisenkot",
       "place": "worldwide",
-      "volume": 24131
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#ScarletHeartUllaveeEP12",
-      "place": "worldwide",
-      "volume": 22509
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "HER ROYAL MaGEHLEEsty",
-      "place": "worldwide",
-      "volume": 22294
-    },
-    {
-      "headlines": [
-        {
-          "source": "The Indian Express",
-          "title": "Bad singer, 10 danger zones, 2.5 cr votes: How Qazi Touqeer became TV sensation before BB20 - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaWlBaTJzdUlObnhVdDlGX2I2S3NQX2ZnU08wTDVfejhuOU1IVC13aWI2eVlNTVlWb1ktOG9OV0N3Nm5IZVhOb0x3UDRXUm91ZWN1WHFKZE02UDZuTjlHc0c1enZYLThMRktJV1dmdkswLXRMZ1FvSFhzS09fd1RUakVBVGxsNmFHbWRtbHBqaWxON0dJLURnTlhlMVZSdGFZT1pjODMyNVdSaURnajVObnRBdHBNOVpSQ2pjOVlSNlRleC1rWElhcXUzRWRQYlhGYWtrNHJuUE5ORkdXalVv0gHmAUFVX3lxTFBVZ3J6RlZheWFMbVJhR1NkcXdvTWVzZUFERzdaNTg0Mkk0ZUVUYmZxRzlVd3pHSnpiYkNEU2M3U0lDWTk0LXVzYXp4bkFRN2lZcG5HSzIweTZicG11cjdoSUtYZUxzMEVpVllLLXZfa0F2cXo2Vlo3ZGhMeWpadkdEMkJ0YkQyVVVTWEgwMGRhNG84TDBIUjJFNmZudDVKb3M0UUFsNFNnc3RBLUJvaFZ0NUVxRDBBb1RRV05aLS1KdzJrU3doWkJYaE9INnAxbFl6dHZhUkRNSjc5UGxqREQ5LWZ1Nnd3?oc=5"
-        },
-        {
-          "source": "IndulgExpress",
-          "title": "Qazi Touqeer’s unforgettable Fame Gurukul moments - IndulgExpress",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUZsTENYTVBoaTNSSUhXUjk1SGJsY2VOVml5cWJ1dEtWd2xHclJBLU91OS1CUTlFdjViX3N5MzdpZkdnTWRvM2tldklhU0tCZmFGME9VTm1nQUt0ck02SFY5Ukx5X3NuQ3lKTlk4WEhuMjhwNWRjVGt2NU1hY21jWmJUUy1xM0JZM2VscDNCR3RTdm5OQWFVQ0sxTGdydTNzbElGTi1ENkV0bXplcWdJVtIBvgFBVV95cUxOTnpic1RmXzRoU0JjRUpWLVliZV90TDF5ZnAwQ0x3VVE0Qi11SGZSdFhqcmtOanJiWGVFMmM5NWlEWkk3Y0pVNVpGa0R3dkl1TDVyZlZkd2I0N3lsWUo0elBzNVVZWjBGMkUxOEF0ZWZBeDI0THJQek9wR2J1N0RPVEd2eU5NUUU5cW9ieHN5bVI1ZWVfbXZ1a2dIZFlIa3FPSGstYWNZWlJ4WGpDUExPR1RqYVUzLVF0REVvMHJ3?oc=5"
-        },
-        {
-          "source": "The Times of India",
-          "title": "Bigg Boss 20: Amrapali Dubey gets upset over Mahhi Vij’s ‘bhabhi’ jokes; the latter questions Bhojpuri so - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTEs4RUNBU1d6SmNMRUNyWnVQYlFwck1QUnpRb1VGc1JwNmM5UTZ6SlYyOVRxS1ItRDBFSjVLVVczRklNTTduYURKd2RCN0JURjlISVBQb21HWUpmYVBTMV9PcXdtcGVoWGtGbFZxNHlEZEJpZFp1WVV1ZU5VdUx0RkV5blYwakkyYWk1YS1UNVB5VUJwdXhaUUQ5YmxUeHRsckdDS004NHlhb2lQeFl1VU1PSUgwYjZOUDQwOHBURktMbzJaaVI2U1Fob1lyc0ZPMlBtemNpRG9RWTMtSkR6UllVQ3VYcm01VDlkU2pYNkVNMHNDaUxQMVd4ZXMwUU0ySU05MUdDMkVKa2PSAZACQVVfeXFMTk91QVNsd0xqQ1dmc1BCYTg4cEZzbnlTRmpXZVQ5RzV0U21uaHZSYzdnMm54anpPblpwaWpINVBYWkdlc1FadUVnRGxsa2k5MHhtTjRtTFpHYldwWVhEeTA2VFdCczNuTTZLbGFvU29JWi1jOEpHeEdyZXI2TFR0OElxTXpfNFdSUVNkMFV6WGFxLUw0Z3FiaTk5NGRjWG92SlJZeHprUUFhRjhSUV9QNFVOdHlzWFUtb3VzeXAtUHJ0ajY5M19MdzVjZDJ5ZmoxLXl1M0VHQmc5bFZJREQ5UzZ1b1dIV2ROQ1V5cGpUck9FNFpXUjNZdWFnczU0ekp3LWV2NnVQSjBybF93eFB4clQ?oc=5"
-        },
-        {
-          "source": "Lokmarg",
-          "title": "BB 20: Qazi Performs On ‘Ek Pal Ka Jeena’ - Lokmarg",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EcWNKRkR1b2tLNjZOeExLSEVidHFZT2FiNF9lYnpxMjBqc3lLSzI3bkpSZC1KamZTUXJPN0dyZ0xMc255YUg1MXNScTdTbUtQeDhqcUdXOTIyWUxmZGpQUkJZMmI1LXFhbjY4?oc=5"
-        },
-        {
-          "source": "Hindustan Times",
-          "title": "Bigg Boss 20 full list of contestants: Isha Rikhi, Qazi Touqeer, to Mary Kom; 16 celebrities enter Salman Khan's show | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPM2NySUpVcXFrOGd4bklReGpDaUc2NGVoMmxuZmdjNnhMV1FhR0ljSEVKUVFGbEs3c3dkWkRLSTh6d0pSQnNhOVRHUVRaX0E1Y05Ibnloa09ucGpkOUxoN2YwTHVjaDRWNlRmcGZMQk1ZRXJ2U0RkSXloakxITXhkNHhCRHhLV0cwZE02azlLN2hybWxlaExyV2VidVNjMHlxaXdadlNlOEptbmljTmp3U19sd1AzVnJVWndlYTU0SEhNWDU5ajdkUjN0aFVmUnRhSExvSGctcm8wU2FOSThhVVh2MkllVFZHQUpURE5La1RXTmFJWVhicXp3N0VEVUVGS3RJTGNqeE9Zdk9qUExORVo2OXVRUdIBmwJBVV95cUxOeG53RHdsZlJrRzdaS0pMcm5ubjFpTV9kemc5cDNzVGZ3RVdKVi1wUUFObEFTbkRCNDZhaXkySlFBdi1EQlRqdm11Rm1UbkdaUzBqSXBEVUZCRzlTX3hhQ1NvN3NoS0s0TjRTaWg5a1Jzc0lmV2pfZmhrS19pRmJzYjJha0t0MHFGSlRndnY0dmN3WGpKOGxsdkFtZXN6VklaUjY1aDN5eFlkRm9JcXpxb3ZTUWlCLXFpWTZtSDNmTC04QU5PdU1UeDBXaFFfYWd4QlVod1pKck5ycGlhYnpJQ3Y4ZW45TjM2VG9XdlNHcUFDUU1tZTlXaHNtc2t5MTliSzAtSFptSlUxTnhiRndPSDBSS19Jekx0bll3?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "QAZI MADE BB20 ICONIC",
-      "place": "worldwide",
-      "volume": 19222
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "TFO X WALL SONG PART2",
-      "place": "worldwide",
-      "volume": 19132
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "珍プレー好プレー",
-      "place": "worldwide",
-      "volume": 17241
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "THE ERA OF QAZI BEGINS",
-      "place": "worldwide",
-      "volume": 16486
+      "volume": 26586
     },
     {
       "headlines": [],
@@ -2303,223 +2304,433 @@
       "matched": "",
       "name": "ランダムチャット",
       "place": "worldwide",
-      "volume": 16118
+      "volume": 21725
+    },
+    {
+      "headlines": [
+        {
+          "source": "Üsküdar Üniversitesi",
+          "title": "The Three Holy Months Begin with Regaip Kandili! - Üsküdar Üniversitesi",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUo4bXpmVXc4ekpYNWhWa0VOYlo4NTVMUXdxMnQ0VThZSVBhRWRCVFV2OENRVFRJM0dwOW9kTlo4RHMxM2V0VGNvX1lzSlRuVm1WU21TaXJqWE9OM0hHOHVFRVV2TFloallwX3FmZ29zZWFTVHdIQWJaUDd0WDd0WW1MaHUxeXJPYi1j?oc=5"
+        },
+        {
+          "source": "A News",
+          "title": "Regaip Kandil also known as night of mercy and blessings to be observed across Muslim world - A News",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZmFPS0JzaXB1dnBQbzVYa0ZwVHI5UzNKdlRVYkdDejJCaVZPQnR3VXhTaldJYVU1a2VIOWNNcElmYlVKbWdnekdLdldmRlF3MTJGclpMWjZRM1VjQmZtdlFtZ2R0T3pwRWtRN2wxeVpoZUFPMFkwbC1zU0I1bnlIbDdIUlFKQkx5bVZkel9vUGRVa2tkVmF2OUkyaTczTkFVeHNuY3ZIZWdEMk9LelZDTWpTYnc4bG9ucGlxUU9Vc0thWjlFYmRjQ2QtVlRCVjNzaDdNS3B3?oc=5"
+        },
+        {
+          "source": "Daily Sabah",
+          "title": "3 holy months usher in season of worship for Muslims | Daily Sabah - Daily Sabah",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZG1zd214aXFLaG5MMmpxWW05SFJxRlZqTndKYk9JdU9lVXNYT0V0ZXNvdkRiOGpCWFFqcEhiQ1pvaTlWMUtjRjNjOXpILUllYThTeU9wS1lZM3VpWm55N2ZPMFN1OG8xUFdfQ0pRc1E5dnZJb3N5dFA2N0tMcnE0M2FvSDlzYktyVzNyWklJQnNKZlE5Rm440gGcAUFVX3lxTE55LTFzQmwybmFtOVNKMFFWYXo3MWR1ZkxQVGlTaHNtZEFYOTJKemY1N3JjZ293S2dodjFFSk9PTHhPRzkxMkNwekVoa1p5YWVna1hrUFY2X1ZZUXlTVGZtQUMxWEk5dFFFZUZGRDJXb1Q0SURhTGc4cVVhSjRFOWc3cS11U0F6TTkyd1JnVDBIcnFXTzg4LU5RV1pJXw?oc=5"
+        },
+        {
+          "source": "A News",
+          "title": "Regaib Night marks return of sacred three months in 2025 - A News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWDZtaUg4aFFyX1BpTFp3ZHVPTUloWi1NZ2tSQjVSZzBzQ2FUYVdaRHprNjVDWE1ZYXQxUTdneUdWYjhzZGs4R2t4bHQtMVA4WVJKRU9Gc185MGVWQTloNFpHbnRYcVF0YU9tMWMzNWVyTVNYcDQ5Vjg3Y1N1dEsybnlyZktCYmlINEp2eTFMeUVxN2FjNGdPMkFMLUhWR2ZCT0ZzYnlQSGswdw?oc=5"
+        },
+        {
+          "source": "Haberler.com",
+          "title": "Unable to resist the insistence of the reporters, Necla Nazır went out onto the balcony and accepted condolences. - Haberler.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNmFEZW1BejZpSHFDX245dnF1WmFsaUszWlNGLUd4c2pJRUJjV21BZWJkWVRCcGtIVE1LaU51Sk93ZG15Q24tVWV4MFRsM3p4dUU5Mzk1bVRZajV1OHVMZGV4ZnlfaTEzWTRwQ3MzX0dGQ2hoLU80WXFxekJzblVzak1aXy1uak41ZWc?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Regaip Kandili",
+      "place": "worldwide",
+      "volume": 16655
+    },
+    {
+      "headlines": [
+        {
+          "source": "IGN",
+          "title": "KOTOR Remake Suffers Big Leak Ahead of The Game Awards - IGN",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUzVyWktSRC1wdVkwZ0hUZ1M0ejVscVpmVTdGbGxfVWJfbHRBemQ2SFF5VV8wRmZrMG1YaVdfSnVtREVpUDdHWnpYNlNWMDViRjA0NHFiYXZzYXBOOWV2VDJBMTFyWWF5R0N5TGNuaGloa0RYQ2JFUmpWbHhETDM5QjdyaVBHTnVSN1JKUVVKZkZJSG9sTjlFWl9WZFNOZG1fV25qYXF5aFlZRzNLZmJLcnJsNXJ5SF9ZWUlWOXRVVk1YZXFNdXk0X3Z6Rm1xQUVWUG5QajR4Tk0zbVE?oc=5"
+        },
+        {
+          "source": "MP1st",
+          "title": "Star Wars KOTOR Remake, Kingdom Hearts 4, and The Simpsons: Hit & Run Remake Trailers Registered Ahead of The Game Awards - MP1st",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORENobjNCZEdXemtDTTVYNDFGMHIyUER0MG5JeEVIdlFIak41MTU3RURwbC1zcmZoSnk1dXR1b3dsSzZ6TzgtNTBHcG0tS0NfRWVVUDhrU2VYbDU2VWJjalhidkR6SVp0ckVRNWZLLVhBbl9zYWtWMWwxZV9qU1ptZExCVWE?oc=5"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Hell yeah: Leaked KOTOR remake trailer has some very familiar voices - PC Gamer",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX2t4dHpRM0x0ZTNsYUV0ZkVZLURRcnhXWFF2Qm5fTEcxb1VETzVYVm9Ba1htUEF4RTFyN0xneEk2NjBLa0NWaVUzaW9kNEt3ZE0zeXFZNE5LWjRUOGdLRHp5T210UWxpLVA0cnhDT3BCZk02ajdqVERtdzZFdFRzM3RyVU9kUUY0U0txSzVHTnhmQVZnZHU0bTdxS2RuMFVmVVhvLS05VkxaNHpVZ0k0YWhyamszQQ?oc=5"
+        },
+        {
+          "source": "Clarin.com",
+          "title": "Is the KOTOR remake coming out? Yes, and its trailer and gameplay screenshots leaked ahead of The Game Awards 2026 - Clarin.com",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR1hMTzJhT1V5ei1oc01yN0QyY25yLUJrcjcwUnd2WFgzdnM4OUJQcU1CUHRPMW9ydGU1ak5ydUNwODBTSXoyV1ZwT0dNc0VGMFVIaEJxSVU2Tl9vZ0RaeG9PMTdhYVRBZmZzTDg4cXI0V1EyNGJPVlhzVmtkZjl2dzUxX2JuM2dFZVNDMENOYS04M2EzOW5rTlA5dDl4QzdDWnNlVzluS1hTdjVXLXZCSFZmSDI3bWFrbTF3TUpaS0ZYMkZCd0lxZXBJSkpPN1EyWkN3eV9fZXlSV1dRTjJCWE5wUVhERWpmSEdHNFJYRzY0V2lvcTZscnlWSHU5SXJmTFk1NFIxeENYOE5CanfSAZMCQVVfeXFMUFBldkxYQ0pteXlUcndGOWlubVZVbVM5dW5GTC1hbXRhTDg0R0wxTWlCai1PTjEyTDVLM1h2TmVKMzBHbFMzS0d3am8zaGFqd0Q3YTNKbEp5X3NoS0ViSFBKWW56NUZNamoxWGtOUTBYU19ISE14aDF2UzEtRXNTX0FEN2ljRXgwdDFTdUMtUzMwcHdNTHB2elBPQnUwSGNmME1SVGFua0xqTHI5RW1jeE1iRkpFb2NuUHB1WWRlQTRNWkNwNzNqY3JXWmZuTEJ4TzNZZG9rSUx2bFc5MFc4dkw3NFdIXzRFNGx0cl9XX2ljbFZ1Yk1oSFBjRDFQRmRxa29NR2N5S1JnMFlSalB2cEZnZVE?oc=5"
+        },
+        {
+          "source": "Video Games Chronicle",
+          "title": "Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass - Video Games Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObk1wNTVqZTFhaVd5TEN4SVFvQ2JyRlFUa0pWUFpFT0RRSEJEeEU4bjFmWGtCTUdxVHdQZnNCLWJhVnhzQUlJQnQ2TnRRam5BTWxUN1NoREx2eE82WVJrc1lWWGtlM3NDM2stamZPZ2lFSHg2U1NwZ2F0T25ibVRYeFhrWjE0cUxwQWswMWN0TlVGRGV3UGJrNl9SQVQ1ZlEtRkp5M3A3b3QyMi13dXhEbnpLbEdXbnRMT3VqRlhqYmtyQ2hDaFhWVFloYVFqcWpxSW9Xci10b2w2dw?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "KOTOR",
+      "place": "worldwide",
+      "volume": 15184
+    },
+    {
+      "headlines": [
+        {
+          "source": "BBC",
+          "title": "Jagiellonia Bialystok vs Crystal Palace: UEFA Europa League stats & head-to-head - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHckhzOXk5VmVnQmJUOVN0NTM1b19MZi1jNXNTWTFiN01ONFBJcnNfQmo1VXBTN2RvMWU0RkVkUlN5WDBJNktNWDZOMFhJNFM1WVNZVlRDTHJtdUkyUlFEYldaeEtoQQ?oc=5"
+        },
+        {
+          "source": "Sky Sports",
+          "title": "Europa League LIVE! Bournemouth, Brighton, Celtic, Crystal Palace, Sunderland in action! - Sky Sports",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLXMtYzRpX2Y5WFJheFBXcjhjc19BbUx6elVzdzBlcXBFamJsRkp1U01RNV91R0FvWGFnVmhzVUtfMnVZRGhUYWlXUUZqTWxfaDFpWmFhdS1Lc0Jmb3Y5LVgzd3NwVTVUblFuZ0VtVWp5eFZYQXlxSVZLR0hDc1gzR1NvMnlMT25OS213eEpLeFZoVXBLd1JCMF9JNHY4dmRONThEejZSRV9NMHNKX2dhRUFfMERhT25Qd1ZJTUJLeExUd2xGTm5YaUlMTUNyaDhqMVE?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Milan v Sunderland, Bournemouth v Viktoria Plzen, and more: Europa League – live - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU1FLUmNLMi1kLTlOM2lyMG9MbEhtYmluUkt4NnpEQ000RTdMT3N0QUtrYmotU1B4ZS1veGhQemhBVFhfaDdWWDVQWE9hczh6ekp6eHdyOHAzT2gzZkRzS2pRakFfRlZXeEoxRDFuWUEwaGxXVHJKNGloMGxXMnpTNTVqMmRJOC1DSmdjTEVOcGw4c05Fd0FzTE05VHBtcVdxbjFtczNQcUVjQ1ZQMzlvMGtSYV9wbEE?oc=5"
+        },
+        {
+          "source": "Daily Record",
+          "title": "Omonia Nicosia 2 Celtic 3 LIVE reaction! Latest updates from the Europa League showdown in Cyprus - Daily Record",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLTE0TDhYSkY0eXNJQm1YTkNhZmZCTDI5Vl80b2hTSG5hempHeWdqTjkzMG44WW5fSGUyQkdXWXdCMGFuUWluUlBhZTQySWFFYllfWkJqMnNBTzRHTVFYNExZeDBENEtxOXlLTjNZMGZfYjA4S2ZHcE1vMWJmMU9xVTBIdlR1QmxVQXZEbEM4WGVYdVJ0SzFISl9ZMFdmQQ?oc=5"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Crystal Palace draw 2-2 with Jagiellonia Bialystok in Europa League - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZTZDTDVwanRJLWRYOV9SSzRlNVZ1bWx4dFpRbk9Nb3JPOWVnazBfRWh3dGhzUzRxbGs4S1RtTlRHZy00dTFoU1FBVkhhUnI4Si1IbXpqanFBeTN3SllOU2tvT3ZJMHA2Q1ppamt6VWN4ZExXNFgyNHd6RGwxUG83a21QUnZ3RWJmZ01yZEhzNDRrTWc?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Europa League",
+      "place": "worldwide",
+      "volume": 14022
+    },
+    {
+      "headlines": [
+        {
+          "source": "Howl.Link",
+          "title": "ELVISH YADAV JOINS GODLIKE GAMING! 🔥 BIG ANNOUNCEMENT 😱 - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1meGE3SnZTdFFuQllxUGhfM3d5anJNQTB6UHpranlhWEVheDZXSUdXMGZQZDllXzBiUTlV?oc=5"
+        },
+        {
+          "source": "Business Upturn",
+          "title": "Elvish Yadav joins GodLike Esports as Co-Owner, Announces ‘A new era’ for the gaming organisation - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTFRFUkViaE9CV2liYnpTY0xsa2Ntb3B3Z3VkbDN0WFhtSmpLRmx0NmowemI2VUhUSVlMLTVLYWc0MmlHcmZEdmFNM05zLTNTczhISDE3dDZfVmlmbXVtenhtbFVUUkZwaTA2MVNLNDVTMHUzanNPV1EzV0FGZmZ5YVl3WXpFdFhpR3BSS3cxSTc5dk9adzI1aktEcjVFb2hUSDExT21ScnoxN1FCN2F0bnRUWFhSOWktN2E3ZjhoaXFWYWJ0V0V3TzZRS1NzME9GM3hmNXdDcVlKQWJVMzlF?oc=5"
+        },
+        {
+          "source": "TalkEsport",
+          "title": "Elvish Yadav Joins GodLike Esports as Co-Owner - TalkEsport",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYmlNLU9mVElCRUNmOFlIRThDX3FyUklOZ2VldThaNjIxVXRVTjlPTk8xcE9ER3Q5ZFljaUxNMlQxNmx1a3dvRUItdVNkMHZtZG9nOUJ2bFF4bnA0RHNET3RHTnRCVkp1aHFuZGxtaXRzU1Fka2FnaUtKLWN0MzdHeVJ3VExzWWJQZC1YQmI4Um12NFhi?oc=5"
+        },
+        {
+          "source": "IWMBuzz",
+          "title": "Elvish Yadav Enters Gaming Industry As Co-Owner Of GodLike Esports, Eyes Bigger Opportunities In Indian Gaming - IWMBuzz",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcDdTVnlWRFlGdC1TRTBORDk0cVA2emg1NWdJelVnTDJNZjNKeDdHY0FSS0xJY1kxYkhqeDZIcjgycGZTMmpKRWNuem1PcDEtSDV6dWpxRWl1c1ZlVjRiSDV2ZEtYTnV3REFrS1V3cUFIdGJqUjJtejd3MzM5ZzYyWUVuT2xfVmYzLTNMVEFzUWdIdlhPT0hCcUdVNTNIUm1SQnAxVnlsRDhDSjZNYzlKVmczUmlJVDZ2U1BmMW5RckVaMWZlYTBSbHZGejFrRTFxWDlieGFCbDdNYVd0OURZUzlsVzZhUQ?oc=5"
+        },
+        {
+          "source": "Sports Digest",
+          "title": "Elvish Yadav Joins GodLike Esports: Official Announcement - Sports Digest",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DOTVXS0xxYW04Wk1sMU5kQmQyMHAtZlRmeW9wT2g3dlBXMFFNOWlwWjFyTklkd2lvb1VQMGk3Q3dkc1BQQmFsbGI2a3ZLa1dqMmdOYW43QU41MWhUVlJmOGdKSHRtRGJiVnBTaWdoOXIwYnB00gF6QVVfeXFMTW9jZDhFdkl0eEN5UFNabVVHODdXR3JsckJ5S2pLeldScXIxMjFudkdBakhRQTZCWkNEUUU2bURlcVFfQkJvVzd2RjZJTTBSMGdhT2l2c1VRWG9tNzNsT3ZsMWxnR0ZsR2plWEpFUjlMdzlpbmI3LXFxZUE?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "ELVISH X GODLIKE",
+      "place": "worldwide",
+      "volume": 13834
+    },
+    {
+      "headlines": [
+        {
+          "source": "BBC",
+          "title": "TV presenter Eamonn Holmes dies aged 67 - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QMGw4UHZ4c3dGUVFhaDRieHJWc3ZPRFFqcVY3MkZCVVktTVVFU2N6aG5mXzRLT21FSTdlSUk4VnFIR3lPakUwLUZ0c0VUNzJRTkdzZkVvRDg?oc=5"
+        },
+        {
+          "source": "AOL.co.uk",
+          "title": "Ruth Langsford halts Eamonn Holmes divorce in shock move before Christmas - AOL.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3VkY0tudHdELWhmRng5YXVrVnNEX1FGSnoyY1pudUVRRE5FT25TZW1FSkpnVm9Ha1FMRjROb2g2cHNiTDZhTEtNanEyVktZOGNnaVNVT1BQb0dCWFVpekJEczR1cHRMU3JQYV9id0J1WkpWSjRGN3B1dGpaeE90OGZNTDhhQWs?oc=5"
+        },
+        {
+          "source": "BBC",
+          "title": "Eamonn Holmes: Former This Morning and GMTV presenter dies aged 67 - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSUHRMWnkwcDM5Rk44bS1XRGpqRGFEUjFoYWo2NEpUdm4yTTFCZl9vNVpGY1phSW5kRlR1YzFCa0otS2VSQ0dHbXpvTnBUZ0RkbGFTUE1rQUhXdw?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Eamonn Holmes obituary - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQajBMa3dvTmhNZzlQazRqVU1FbTNSVWRlRllrRkRLTUxlSnNFZkZqNml5cVNmLUpfUk5mNFJESzFzbkVqMTFncWFMM3pNZ2pzeXp4VmFkNlR5Mml3d19sWXhpaEFGUnR3akEtaUN4UEk3dThjZnJrVDlsMmdreWNTVw?oc=5"
+        },
+        {
+          "source": "Yahoo News New Zealand",
+          "title": "Eamonn Holmes latest: Ruth Langsford and family lead tributes after death of ‘much-loved’ presenter age 67 - Yahoo News New Zealand",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMndBVW05Ym1NRllwRkcySWUxU0p1TDVieTlSVGlXZThkWlJ4UGNQR2FpMEdCOS1ITURxVUFxRFE2QW9LS09OQUpOeVJsU3pCNFpEcVRFZ3Y3UlJ4T2lnSTN0THAzdXUxcXBHZXlMZ01pTHVrdmJzRTVkUGg4Tk0weld3?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Eamonn Holmes",
+      "place": "worldwide",
+      "volume": 10938
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "TROPHY BELONGS TO QAZI",
+      "name": "Jake Dickert",
       "place": "worldwide",
-      "volume": 14584
+      "volume": 9598
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "LOVE ON HIRE OLD FLAME",
+      "name": "Olivia Dean",
       "place": "worldwide",
-      "volume": 13158
+      "volume": 8181
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "GENERATIONAL STAR QAZI",
+      "name": "Sindarov",
       "place": "worldwide",
-      "volume": 9297
+      "volume": 7579
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ULTIMATE ENTERTAINER TOUQEER",
+      "name": "Tito Ramírez",
       "place": "worldwide",
-      "volume": 7715
+      "volume": 6258
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ディズニークルーズ",
+      "name": "Kelsey Grammer",
       "place": "worldwide",
-      "volume": 7705
+      "volume": 6249
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "VOLCANO",
+      "name": "Revan",
       "place": "worldwide",
-      "volume": 7548
+      "volume": 6140
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "JAAB JANE EP7",
+      "name": "Gukesh",
       "place": "worldwide",
-      "volume": 7281
+      "volume": 5952
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "NAMTAN AVOCADO LIVE",
+      "name": "Geraldo",
       "place": "worldwide",
-      "volume": 6515
+      "volume": 5073
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "TOUQEER THE GLOBAL SENSATION",
+      "name": "Bayer Leverkusen - Beşiktaş",
       "place": "worldwide",
-      "volume": 6346
+      "volume": 4769
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "メンカラ",
+      "name": "Rıdvan",
       "place": "worldwide",
-      "volume": 6289
+      "volume": 3721
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "THE WALL SONG 6Y WT PNB",
+      "name": "Mofokeng",
       "place": "worldwide",
-      "volume": 6040
+      "volume": 3509
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "BB20 REMEMBERED BY QT",
+      "name": "James Cameron",
       "place": "worldwide",
-      "volume": 5878
+      "volume": 3467
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "大好きオタク",
+      "name": "#paofc",
       "place": "worldwide",
-      "volume": 5845
+      "volume": 3289
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Core CPI",
+      "name": "Bioshock",
       "place": "worldwide",
-      "volume": 4811
+      "volume": 3090
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "QAZI THE PRIDE OF BB20",
+      "name": "Frasier",
       "place": "worldwide",
-      "volume": 4629
+      "volume": 2696
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "HuweBEST LOOKING JEO",
+      "name": "Antorcha",
       "place": "worldwide",
-      "volume": 4068
+      "volume": 2555
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "07 Frontier lab",
+          "sub": "ai",
+          "terms": [
+            "claude"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "Claude Duet",
+      "place": "worldwide",
+      "volume": 2526
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "イオンモール幕張新都心",
+      "name": "Jablonec'i 2-0",
       "place": "worldwide",
-      "volume": 3776
+      "volume": 2413
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "優先込み",
+      "name": "רוב יהודי",
       "place": "worldwide",
-      "volume": 3587
+      "volume": 2219
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#TeeTeeGraduationCelebration",
+      "name": "بن شرقي",
       "place": "worldwide",
-      "volume": 3344
+      "volume": 1989
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "スコアモード",
+      "name": "Fabinho",
       "place": "worldwide",
-      "volume": 3035
+      "volume": 1674
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ウェルテクス",
+      "name": "Inés Fernández",
       "place": "worldwide",
-      "volume": 2979
+      "volume": 1600
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "랜덤트친",
+      "name": "غزل المحله",
       "place": "worldwide",
-      "volume": 2728
+      "volume": 1466
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "랜덤채팅",
+      "name": "Lane Kiffin",
       "place": "worldwide",
-      "volume": 2636
+      "volume": 1376
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#True5G",
+      "name": "عمر الساعي",
       "place": "worldwide",
-      "volume": 2540
+      "volume": 1330
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "高性能のヘッドフォン",
+      "name": "زيزو",
       "place": "worldwide",
-      "volume": 2401
+      "volume": 1277
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "QUILL PEN",
+      "name": "Thomas Reis",
       "place": "worldwide",
-      "volume": 1734
+      "volume": 1159
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#好きシチュまとメーカー",
+      "name": "علي محمود",
       "place": "worldwide",
-      "volume": 1034
+      "volume": 1124
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#CrimenPolíticoEnVeracruz",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#Lovescape",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#FonHIRSIZlarıParamıVersin",
+      "place": "worldwide",
+      "volume": null
     },
     {
       "headlines": [],
@@ -2533,7 +2744,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Ahmet Türk",
+      "name": "طارق مجدي",
       "place": "worldwide",
       "volume": null
     },
@@ -2541,7 +2752,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "WANNA GO MV OUT NOW",
+      "name": "Sam Johnstone",
       "place": "worldwide",
       "volume": null
     },
@@ -2549,15 +2760,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "まちあわせ",
-      "place": "worldwide",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "AAS AT MONDAYMOIST LIVE",
+      "name": "ROG Xbox Ally",
       "place": "worldwide",
       "volume": null
     }
