@@ -1,20 +1,20 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "2 ended road projects hidden.",
+    "3 ended road projects hidden.",
     "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
       "action": "no action needed",
       "confidence": "reported",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 9, 2026 7:05 PM CT",
+      "label": "Dec 10, 2026 5:15 AM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-09T19:05:57-06:00",
+      "published": "2026-12-10T05:15:00-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -25,27 +25,6 @@
       ],
       "title": "No active NWS alert for Thompson's Station (37179)",
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
-    },
-    {
-      "action": "Read the source. No kit change unless you are in the named area.",
-      "confidence": "reported",
-      "date": "2026-12-09",
-      "id": "local-road:ea5c6318f5da10e0",
-      "kind": "road",
-      "label": "2026-12-09",
-      "lane": "local",
-      "note": "Multi-Vehicle Crash",
-      "published": "2026-12-09T19:05:57-06:00",
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "TDOT SmartWay",
-      "sourceCount": 1,
-      "tags": [
-        "tennessee",
-        "williamson"
-      ],
-      "title": "Interstate 840 WB in Williamson County - near MILE MARKER 30 Multi-Vehicle Crash reported at 12/09/2026 6:32 PM (CT). WB entry ramp closed, right shoulder blocked.",
-      "url": "https://smartway.tn.gov/"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
