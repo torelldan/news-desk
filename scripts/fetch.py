@@ -1342,6 +1342,23 @@ def main() -> int:
         macro = load_json(DATA / "macro.json", {"regions": {}, "gaps": [str(err)]})
     save_json(DATA / "macro.json", macro)
     try:
+        import moneydesk
+        prev_money = load_json(DATA / "money.json", {})
+        calendar = load_json(DATA / "calendar.json", {})
+        money, money_errors = moneydesk.refresh(prev_money, now, calendar)
+        for err in money_errors:
+            errors.append(err)
+        macro = moneydesk.apply_usa_policy(macro, money.get("fed") or moneydesk.fed_fallback())
+        save_json(DATA / "macro.json", macro)
+        save_json(DATA / "money.json", money)
+    except Exception as err:
+        errors.append(f"Money desk: {err}")
+        try:
+            macro = moneydesk.apply_usa_policy(macro, moneydesk.fed_fallback())
+            save_json(DATA / "macro.json", macro)
+        except Exception:
+            pass
+    try:
         import deskextra
         prev_log = load_json(DATA / "trendlog.json", {})
         log, rising_items, rising_changes = deskextra.update_trendlog(prev_log, history, now.date().isoformat(), threat_items)

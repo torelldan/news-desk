@@ -64,6 +64,8 @@ jobs:
         if: env.SKIP_REFRESH != '1'
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
         run: python3 scripts/fetch.py
 
       - name: Build and commit
