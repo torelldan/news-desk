@@ -1,7 +1,8 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "2 ended road projects hidden."
+    "2 ended road projects hidden.",
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
@@ -10,10 +11,10 @@
       "date": "2026-12-09",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 9, 2026 5:31 PM CT",
+      "label": "Dec 9, 2026 7:05 PM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-09T17:31:20-06:00",
+      "published": "2026-12-09T19:05:57-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -26,24 +27,25 @@
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
     },
     {
-      "action": "no action needed",
+      "action": "Read the source. No kit change unless you are in the named area.",
       "confidence": "reported",
-      "date": "2026-12-06",
-      "id": "local-tema:b3040d6e4a65938f",
-      "kind": "tema",
-      "label": "Dec 6, 2026",
+      "date": "2026-12-09",
+      "id": "local-road:ea5c6318f5da10e0",
+      "kind": "road",
+      "label": "2026-12-09",
       "lane": "local",
-      "note": "TEMA news release, Dec 6, 2026. Tennessee. Not a Williamson County / 37179 notice.",
-      "published": "2026-12-06T12:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TEMA",
+      "note": "Multi-Vehicle Crash",
+      "published": "2026-12-09T19:05:57-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "TDOT SmartWay",
       "sourceCount": 1,
       "tags": [
-        "tennessee"
+        "tennessee",
+        "williamson"
       ],
-      "title": "TEMA Activates the State Emergency Operations Center Ahead of Statewide Storms",
-      "url": "https://www.tn.gov/tema/news/2026/12/6/tema-activates-the-state-emergency-operations-center-ahead-of-statewide-storms.html"
+      "title": "Interstate 840 WB in Williamson County - near MILE MARKER 30 Multi-Vehicle Crash reported at 12/09/2026 6:32 PM (CT). WB entry ramp closed, right shoulder blocked.",
+      "url": "https://smartway.tn.gov/"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
