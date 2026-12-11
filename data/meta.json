@@ -1,12 +1,13 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters. Rising topic: ukraine war (5 outlets this window).",
-  "checkedAt": "2026-12-10T20:30:31-06:00",
-  "checkedLabel": "Dec 10, 2026 8:30 PM CT",
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: China's Xi will attend G20 summit in Florida, Beijing says - Reuters. Rising topic: ukraine war (4 outlets this window).",
+  "checkedAt": "2026-12-11T03:06:30-06:00",
+  "checkedLabel": "Dec 11, 2026 3:06 AM CT",
   "errors": [
-    "GDACS: curl: (22) The requested URL returned error: 503\n",
+    "GDACS: curl: (28) Operation timed out after 40000 milliseconds with 0 bytes received\n",
     "Attack: 0 headlines for this check.",
-    "European storm: 0 headlines for this check."
+    "European storm: 0 headlines for this check.",
+    "BSEE: curl: (22) The requested URL returned error: 429\n"
   ],
   "retainDays": 120,
   "spikes": {
@@ -107,8 +108,8 @@
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1hENFBZNHRtaFNuOGFqWjRhR2F4UnZRYS02RVhZWXR3aV9iVlZfWnFPVnNGQXFzdldIOWtHaXdldVlfMDJnZmRMYmd3QTRUQ1N6UFF6WEpubzFFR1NfVWlzYVVJUlhPa1lsa0U5TTRhZlhWcWxRZXVia0U3b3NDWFc5X3dXTW5FRzNGanpqZTFKaFhNMTBXSGQ3enpsWkN5M2Q5dm0yVDJRUQ?oc=5"
           },
           {
-            "source": "Bloomberg",
-            "title": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide - Bloomberg",
+            "source": "Bloomberg.com",
+            "title": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide - Bloomberg.com",
             "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0xJblJRV1ZwTGJGN2V6eDZIWEhNODRWRS1YVU05VW9rWVFuc1FJVUcxem1tR2dPdUpmalVVOGkzdzVfM21mdy05LTIydFBCWWY4RWJjb0QtSENFRzhKRFBYNzhIY0JYNzFSNkcxM0VydHYxNWRxNUlXckdHaEl3ekI1UEtFZWcybi1MLUlidWxlUzh5VXFENHAwUjQ4bGNQNDVVaTZZbDBSc2E4bkFmZ1pkNWFmWDF5VmtyMXpibTBFZw?oc=5"
           },
           {
@@ -163,14 +164,9 @@
             "source": "FOX 5 San Diego & KUSI News",
             "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - FOX 5 San Diego & KUSI News",
             "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMWtzbm9NU29yYzU3Tl91Y00zZS1WcnJLTUt6ZkJpWU81NGZOT1hHNnlFSk5qSTZYakpNZXlCbDZLajE1MmMySzQyRWJndURnbFlveXpFd2VQY3BRc2s5bnppdk9yZXg5S2llN3l1Zmx6TUVBem9uaWU2Tjg0VmUzenJic2VaUnlpaG14YVZNdnRUS0NjcGtBdHVRdEZhUHQzMmI2U3Zjc2p2bUJBNVliTmpZdkJnWWc4bWpjbTRyS0VqNGh0SmRRWV9LU0pxZ9IBzgFBVV95cUxQMWtzbm9NU29yYzU3Tl91Y00zZS1WcnJLTUt6ZkJpWU81NGZOT1hHNnlFSk5qSTZYakpNZXlCbDZLajE1MmMySzQyRWJndURnbFlveXpFd2VQY3BRc2s5bnppdk9yZXg5S2llN3l1Zmx6TUVBem9uaWU2Tjg0VmUzenJic2VaUnlpaG14YVZNdnRUS0NjcGtBdHVRdEZhUHQzMmI2U3Zjc2p2bUJBNVliTmpZdkJnWWc4bWpjbTRyS0VqNGh0SmRRWV9LU0pxZw?oc=5"
-          },
-          {
-            "source": "Anadolu Ajansı",
-            "title": "Global markets start week lower amid Nvidia investigation, AI fears - Anadolu Ajansı",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTQ5Ql81cHZnVU9oM2NpNWZrNUI4SkVQRVJYdjR4MFFpMDNZRnh3Y1V2TUZUa2VPV3l0TFZkaWdWSU5LRW12MndVYzlNMDEtZmE3OVI4SGU1aHZSZ1l6SGozbDNzeVBDTERVUV9fc19MakxoSkVIMXE2aHpkbGpfaGxjNzJfUDlacEkzUEpRQWUtRDNGZDlMZzFiWFJTTlpYVV9QQk1HUHhhT00?oc=5"
           }
         ],
-        "outlets": 4,
+        "outlets": 3,
         "region": "Asia",
         "state": "RISING",
         "title": "World stocks advance after Nvidia and other AI stocks drag Wall Street lower - BNN Bloomberg",
@@ -257,7 +253,7 @@
       }
     ]
   },
-  "today": "2026-12-10",
+  "today": "2026-12-11",
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",

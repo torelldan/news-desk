@@ -2,7 +2,22 @@
   "calls": [],
   "escalated": [
     {
-      "note": "STANDBY → ALERT since 2026-12-03",
+      "note": "STANDBY → ALERT since 2026-12-04",
+      "related": 2,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "sourceCount": 1,
+      "title": "CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
+    },
+    {
+      "note": "STANDBY → ALERT since 2026-12-04",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability"
+    },
+    {
+      "note": "STANDBY → ALERT since 2026-12-04",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
@@ -11,93 +26,100 @@
   ],
   "fizzled": [
     {
-      "note": "On the board 2026-12-03 at ALERT, absent now.",
+      "note": "On the board 2026-12-04 at ACTION, absent now.",
       "related": 0,
       "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Influenza A(H5N1) - United States of America"
+      "severity": "ACTION",
+      "title": "Flood Watch"
     },
     {
-      "note": "On the board 2026-12-03 at ALERT, absent now.",
+      "note": "On the board 2026-12-04 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions"
+      "title": "CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
     },
     {
-      "note": "On the board 2026-12-03 at ALERT, absent now.",
+      "note": "On the board 2026-12-04 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Canadian government detects suspected AI-assisted cyberattack - NPR"
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks"
     },
     {
-      "note": "On the board 2026-12-03 at ALERT, absent now.",
+      "note": "On the board 2026-12-04 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Russia kills 6 in Ukraine attack; U.K. summons Russian diplomat after embassy damaged - NBC News"
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
     },
     {
-      "note": "On the board 2026-12-03 at ALERT, absent now.",
+      "note": "On the board 2026-12-04 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "US is not inviting IMF, World Bank heads to G20 summit, sources say - Reuters"
+      "title": "Ukrainian allies push new sanctions on Russia's shadow fleet - DW.com"
     },
     {
-      "note": "On the board 2026-12-03 at ALERT, absent now.",
+      "note": "On the board 2026-12-04 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Trump Removes Longtime Sanctions on Azerbaijan - The New York Times"
+      "title": "United States and Russia Block Mandate for Autonomous Weapons Treaty Negotiations - American Society of International Law"
     },
     {
-      "note": "On the board 2026-12-03 at ALERT, absent now.",
+      "note": "On the board 2026-12-04 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Rubio tells NATO allies Putin is not serious about peace talks – WSJ - Ukrinform"
+      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - AP News"
+    },
+    {
+      "note": "ALERT → STANDBY since 2026-12-04",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "title": "Local protesters speak out against Putin, Xi possibly attending G20 summit in Doral - WSVN"
     }
   ],
   "newSince": [
     {
-      "note": "New since 2026-12-03 · now ALERT",
+      "note": "New since 2026-12-04 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability"
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
     },
     {
-      "note": "New since 2026-12-03 · now ALERT",
+      "note": "New since 2026-12-04 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters"
+      "title": "India, US unlikely to announce trade deal at Miami G20 summit, Rubio says - Reuters"
     },
     {
-      "note": "New since 2026-12-03 · now ALERT",
+      "note": "New since 2026-12-04 · now ALERT",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Bangladesh Seeks India Talks as Ganges Water Treaty Nears Expiry - Bloomberg.com"
+    },
+    {
+      "note": "New since 2026-12-04 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters"
     },
     {
-      "note": "New since 2026-12-03 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "EU should weigh sanctions to counter Russia's recruitment of foreign fighters, diplomatic service says - Reuters"
-    },
-    {
-      "note": "New since 2026-12-03 · now STANDBY",
+      "note": "New since 2026-12-04 · now STANDBY",
       "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
       "source": "",
-      "title": "G7 allies press Rubio on Ukraine and Iran as US-Europe tensions surface - The National News Desk"
+      "title": "G7 Alliance Financing Moves Canadian Mine Risk From Shareholders to Lenders - Crux Investor"
     }
   ],
-  "note": "Compared with the stored board on 2026-12-03.",
-  "since": "2026-12-03"
+  "note": "Compared with the stored board on 2026-12-04.",
+  "since": "2026-12-04"
 }
