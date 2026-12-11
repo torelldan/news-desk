@@ -1,6 +1,6 @@
 {
   "gaps": [
-    "GDACS: curl: (28) Operation timed out after 40002 milliseconds with 0 bytes received\n",
+    "GDACS: curl: (22) The requested URL returned error: 503\n",
     "Attack: 0 headlines for this check.",
     "European storm: 0 headlines for this check."
   ],
@@ -206,11 +206,11 @@
       "guest": "",
       "id": "storm:9f0cf7b61579bc1c",
       "kind": "storm",
-      "label": "Dec 10, 2026 2:27 PM CT",
+      "label": "Dec 10, 2026 8:17 PM CT",
       "lane": "threat",
       "note": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-10T14:27:33-06:00",
+      "published": "2026-12-10T20:17:58-06:00",
       "severity": "ACTION",
       "soWhat": "The Atlantic hurricane season runs from June 1st through November 30th.. What to do: follow that warning if you are in the named area.",
       "source": "NHC",
@@ -234,11 +234,11 @@
       "guest": "",
       "id": "storm:bb432672452e0376",
       "kind": "storm",
-      "label": "Dec 10, 2026 2:27 PM CT",
+      "label": "Dec 10, 2026 8:17 PM CT",
       "lane": "threat",
       "note": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-10T14:27:33-06:00",
+      "published": "2026-12-10T20:17:58-06:00",
       "severity": "ACTION",
       "soWhat": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.. What to do: follow that warning if you are in the named area.",
       "source": "NHC",
@@ -251,6 +251,43 @@
       "timeKnown": true,
       "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
+      "weekday": "Thu"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-10",
+      "guest": "",
+      "id": "nws:38934deb3a5643f9",
+      "kind": "nws",
+      "label": "Dec 10, 2026 7:45 PM CT",
+      "lane": "threat",
+      "note": "Decatur, TN; Hardin, TN. Elsewhere in Tennessee, not Williamson County or an adjacent county.",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-10T19:45:00-06:00",
+      "same": [
+        "047039",
+        "047071"
+      ],
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "NWS",
+      "sourceCount": 1,
+      "sourceId": "nws",
+      "tags": [
+        "nws",
+        "tennessee",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Flood Advisory",
+      "ugc": [
+        "TNC039",
+        "TNC071"
+      ],
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07563ea29004cd96999c1e4018bb71d74dd8b49a.001.1",
       "weekday": "Thu"
     },
     {
@@ -301,43 +338,6 @@
         "TNZ087"
       ],
       "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c979cf5c438b58bb64a75f90f257e567a25737cf.001.1",
-      "weekday": "Thu"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-10",
-      "guest": "",
-      "id": "nws:be99dc580ed2b15d",
-      "kind": "nws",
-      "label": "Dec 10, 2026 11:24 AM CT",
-      "lane": "threat",
-      "note": "Decatur, TN; Hardin, TN. Elsewhere in Tennessee, not Williamson County or an adjacent county.",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-10T11:24:00-06:00",
-      "same": [
-        "047039",
-        "047071"
-      ],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "NWS",
-      "sourceCount": 1,
-      "sourceId": "nws",
-      "tags": [
-        "nws",
-        "tennessee",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Flood Advisory",
-      "ugc": [
-        "TNC039",
-        "TNC071"
-      ],
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.258ddb888319200887d5900448f08e1191793d70.001.1",
       "weekday": "Thu"
     },
     {
@@ -687,11 +687,11 @@
       "guest": "",
       "id": "headline:06ac05db31f40bf6",
       "kind": "cyber",
-      "label": "Dec 9, 2026 1:52 PM CT",
+      "label": "Dec 9, 2026 2:03 AM CT",
       "lane": "threat",
       "note": "",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-09T13:52:30-06:00",
+      "published": "2026-12-09T02:03:16-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "The New York Times",
@@ -795,6 +795,76 @@
       "weekday": "Mon"
     },
     {
+      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-05",
+      "demoted": "older than 72h",
+      "guest": "",
+      "id": "headline:7b1b7113d48499f3",
+      "kind": "war-ukraine",
+      "label": "Dec 5, 2026 2:35 PM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-05T14:35:20-06:00",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "source": "Al Jazeera",
+      "sourceCount": 1,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "war-ukraine",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "At least 12 people killed in Russian attacks across Ukraine - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWZ3SVNmQUljS2lrNW13ZDl5QndySWJMTWFqdzZHRlJmLWNxbkROSnA1My1YTlVma05rYlB1dVZUcmNoWWpYd2l2M2NldXo5azlzeGpOTHh5cDJYSTk2c2doZklBZ2h5ZExUcGl6ZHRBSW8yaGZrOXJLZDJwZzUwLUNsWkE5LVFqTmEwckR2VG91dkFaV0o3Z3gxVks3eEkwR1puOE1KZFVkQ25Cc2fSAbMBQVVfeXFMTTMzWEVwRElUdlk1Z1FyWlNPQW5ncEZ0dnNnLW1ielZHLXNlZjRWY1NQMkN0dDJsRS1oSlBaYjlnZnFNU2dob21hUWNZNi1nUDc3dUV2bjA1RHRqWHV5SHRLbnBjWHpXS21hM01Td1BHUzVuLVhqMlh0OFZSZERHUjVEMjdicUhMTVhFNUZmWU5uQXBvRHF5TUZZaktJeUpKTTFTSkRCTzNGU0F6YU5CV0haUms?oc=5",
+      "weekday": "Sat"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-10",
+      "guest": "",
+      "id": "headline:cbc373e2a75cf7d2",
+      "kind": "israel",
+      "label": "Dec 10, 2026 4:42 PM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-10T16:42:59-06:00",
+      "related": 6,
+      "relatedSources": [
+        "PBS",
+        "NPR",
+        "AP News",
+        "Council on Foreign Relations",
+        "The Guardian",
+        "Carnegie Endowment for International Peace"
+      ],
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "American Jewish Committee",
+      "sourceCount": 7,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "israel",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Israel’s 2026 Election: What to Know About Gadi Eisenkot’s New Government - American Jewish Committee",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdE1nWU5HOVo3NW52dF9tZVdOY2xDREM4bGNBZEw1ZmFjSUh6SEZzSFRWS1lQT19rWl92Ump6NEN5MUJSb1ZhVm1HdDN4STBxMUxWTlotdXo1b24yOUw1clVMNDRYTGlUYVNiOVVTcWM3T3dTakpGNEVNM1VKZy1ZRFlseTJKblVIQjRZN2RpRk5mMV85TmZGbDFsUQ?oc=5",
+      "weekday": "Thu"
+    },
+    {
       "action": "no action needed",
       "arrowDay": "→",
       "arrowWeek": "→",
@@ -826,43 +896,6 @@
       "weekday": "Thu"
     },
     {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-10",
-      "guest": "",
-      "id": "headline:fba53a329c42e3cf",
-      "kind": "israel",
-      "label": "Dec 10, 2026 9:49 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-10T09:49:56-06:00",
-      "related": 5,
-      "relatedSources": [
-        "Council on Foreign Relations",
-        "AP News",
-        "Time Magazine",
-        "Atlantic Council",
-        "Carnegie Endowment for International Peace"
-      ],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "PBS",
-      "sourceCount": 6,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "israel",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Israel will have a new prime minister if parliament backs Eisenkot's government - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlZvc1pWSm13R0lTeEN2dHY1aUpvN0YwMUh1RUFGSC1QbE51b05FaFE5MW5aLUtTZ19vbkRRdmF0aExoUlRQLUJXbHRkd29CeTRDR1gyMjFGYVl4MkZTamxiWks4My1Jd1E1NE01ZWF5YWctNDFiLUx0ZjVPT3ZodExzMkpFbWZzcmFnMEZkdFJ1LUZ1UGxxdi1DRGw3dGo1dlNZQzdxRFp2RDJDcmV6XzZMNA?oc=5",
-      "weekday": "Thu"
-    },
-    {
       "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
       "arrowDay": "→",
       "arrowWeek": "→",
@@ -878,7 +911,7 @@
       "published": "2026-12-10T07:18:59-06:00",
       "related": 1,
       "relatedSources": [
-        "PBS"
+        "The Killeen Daily Herald"
       ],
       "severity": "STANDBY",
       "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
@@ -900,37 +933,6 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-10",
-      "guest": "",
-      "id": "headline:96702b46dd644d02",
-      "kind": "israel",
-      "label": "Dec 10, 2026 3:44 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-10T03:44:44-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "NPR",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "israel",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "What to know about Israel’s new government - NPR",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mYVFOdUd1MWRTWER5T0M1YjRkUnBPeHVyQXlOekpfNy1yb19TVTMxQ3k4aFN3NldBNkVnalJfT0JGWWpaS3FMbGhKX0xlUTRoVVlod1JDU0d1NF9TOGlNSEpfbHhnZDVkcktfY3prRldaTVIx?oc=5",
-      "weekday": "Thu"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
       "date": "2026-12-09",
       "guest": "",
       "id": "headline:7e23157462d369f3",
@@ -940,14 +942,15 @@
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
       "published": "2026-12-09T21:23:04-06:00",
-      "related": 1,
+      "related": 2,
       "relatedSources": [
+        "Politico",
         "C-SPAN"
       ],
       "severity": "STANDBY",
       "soWhat": "",
       "source": "U.S. Department of State (.gov)",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "sourceId": "headline",
       "tags": [
         "headline",
@@ -957,37 +960,6 @@
       "timeKnown": true,
       "title": "Secretary of State Marco Rubio Remarks to the Press - U.S. Department of State (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRFRQbzdJMXdHN3pWX3VZR2RPTzRyaDNlMHBNc29qYzdoRklPS0VfNDNOcTZwdU1wMUxPS1ZBVjF5aDFJbjN3ME5saTZSd2NkM0xRa1RkVnJRU0s1MnZXdjNlUXpPRVN6TjBKT3oxaFhtSGY4d0tjWGViQ1JtdjUzUUFCV1I4d1pxWjFCT1ZUYWZ1THRyc09JUnItR2dUU1JOTjI4UEpNdkhhNzBuY2hxby1lQTNJSmNG?oc=5",
-      "weekday": "Wed"
-    },
-    {
-      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-09",
-      "guest": "",
-      "id": "headline:c03f3fa22d2b11bd",
-      "kind": "war-iran",
-      "label": "Dec 9, 2026 6:55 PM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-09T18:55:32-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "Reuters",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "war-iran",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "US Democrats vowed to end the Iran war. Is now their time? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1ZaakVnWGZ1TEdIbjZTaGx1d08yaUo3WDg2WUhhbThnUVNXNG9yOHRwLWx4RjFneHRIY0VMSHIzT1VmV3pEMmFtRXFPUnU3VHN3STFWWk11SlBQSGlrSkRqbGgzc25ybXNROFV0RkJpVGhJY3NCSldZM1lITEE5X0hod2lxZlZqUXRNellzWVdDX2l2TU9oOUZNc3NXM0s2NWUyRG91bFc?oc=5",
       "weekday": "Wed"
     },
     {
@@ -1038,7 +1010,7 @@
       "related": 2,
       "relatedSources": [
         "MyNorthwest.com",
-        "AP News"
+        "WHIO TV"
       ],
       "severity": "STANDBY",
       "soWhat": "",
@@ -1180,6 +1152,37 @@
       "weekday": "Tue"
     },
     {
+      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-07",
+      "guest": "",
+      "id": "headline:2bdb22ef07065be6",
+      "kind": "war-iran",
+      "label": "Dec 7, 2026 1:05 AM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+      "published": "2026-12-07T01:05:15-06:00",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "source": "Gallup News",
+      "sourceCount": 1,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "war-iran",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Iran's Public Mood Darkens Amid War and Unrest - Gallup News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2s0NmJqLWp3RFdqSHZ1SkhrcEFoR25UVVUzQVRsbmx3N0lOWmx4bDZXbXczUnczSjZLODhpNlVOdExJcV9yd0FtalNXZUJqZ3hDOWpEOW9BX3AzbFFBS002YzBHdENTLTgyLTZYZGYxeWlWNy16LXJfQ3FlX0ZVR0pKRXZWcnlk?oc=5",
+      "weekday": "Mon"
+    },
+    {
       "action": "no action needed",
       "arrowDay": "→",
       "arrowWeek": "→",
@@ -1215,6 +1218,37 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
+      "date": "2026-12-05",
+      "guest": "",
+      "id": "headline:3a36fd5025b8d557",
+      "kind": "israel",
+      "label": "Dec 5, 2026 1:50 PM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-05T13:50:21-06:00",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "Al Jazeera",
+      "sourceCount": 1,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "israel",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "December 6 deadline looms for Israel’s government: Where do things stand? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXJuY0tsell4Zm1TRzdYbF9HeFRHY3JPRWdvWjA4WEtfSzRkeklSTTBzUGktRWRzc2ZyZ2JEeFNIY0ppTkNIdjNfWUxDbHA1RzM3S1ZEREhFQzB4bFRnd2RCdXQ3bXBtMG0yQkx3MmM4UEtpTThJeW1JX2N6VjJCd210V2tlRlVFWG5QSW41bFk1Tm12X0FFa0Y2ZTZpOXJpVlhhNEUyMmxTS2xIOHlUUNIBtgFBVV95cUxPRjRNaU4yZWZiWDJkQnotdlh6bDVpaWFmSmdhS2tkMms3Q05ITG12emVOUEd1LXZkSVF1LWVoMzdiQWg5Rk9zd09VUDVxeExMM3JDM2dDc1NxU0ZHX3BxZmVnd19fa0pRRVFGNEkyazByRlhPZEM1Nk5TNmdZQk1wc0lBSDd5UFRsTjhlU25jQ241UmlNZkVrUUc1amNqWDVwcncyaE5NZmhZSnF6ckxjcDFBbUFrQQ?oc=5",
+      "weekday": "Sat"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
       "date": "2026-12-04",
       "guest": "",
       "id": "headline:80b8d48f9ee91012",
@@ -1227,9 +1261,9 @@
       "related": 6,
       "relatedSources": [
         "Reuters",
-        "University of Chicago News",
+        "Penn Today",
+        "flow – Deutsche Bank",
         "World Wildlife Fund",
-        "Jacobin",
         "The Guardian",
         "NPR"
       ],
@@ -1249,97 +1283,67 @@
       "weekday": "Fri"
     },
     {
+      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-04",
+      "guest": "",
+      "id": "headline:0f1ea3ff3c8aa7da",
+      "kind": "war-ukraine",
+      "label": "Dec 4, 2026 8:48 AM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+      "published": "2026-12-04T08:48:58-06:00",
+      "related": 2,
+      "relatedSources": [
+        "Forbes",
+        "The Economist"
+      ],
+      "severity": "STANDBY",
+      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "source": "Just Security",
+      "sourceCount": 3,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "war-ukraine",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Russia is Still Fighting its War Against Ukraine – But it May Already Have Failed - Just Security",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRzg1eG80YlZRSk1FdjBnWWNncEZuVGx1Rm5lbXNERWRadE9oTzJQMXNVdEkyMDh5TE9SWWxTcm1nRXkzY2hXZ1BpdTdxaWZFSmJDd2IzRlZXZFRXRW5jZ3dzWkZoUjNDRHZGbTdPMlg4Q1ByYU1GdGpDb2RJZw?oc=5",
+      "weekday": "Fri"
+    },
+    {
       "action": "no action needed",
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "guest": "",
-      "id": "headline:52d4538e97cc7ac5",
-      "kind": "israel",
-      "label": "Dec 3, 2026 8:11 PM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-03T20:11:51-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Axios",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "israel",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Israel inches toward new government after night of political drama - Axios",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mMUQ2THdNbHY5aXdSWDdfeXUwWWE2WkR4eHRwaURiMXlBR2ZPbS1zZjQybFZGQk9kLURzemprR3dWWWpNNWEtUUdWcDd1QjJodTFKUGdkZmZuRExsYU9WTGdHQzNiZmdqSng2bkdsVTdyUGJlVWprNGdHZ013UXM?oc=5",
-      "weekday": "Thu"
-    },
-    {
-      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-02",
-      "guest": "",
-      "id": "headline:62aed1ff8ed2c519",
-      "kind": "war-ukraine",
-      "label": "Dec 2, 2026 2:00 AM CT",
-      "lane": "news",
-      "note": "",
+      "id": "neo:eb81197a03fe3864",
+      "kind": "neo",
+      "label": "Dec 10, 2026 8:30 PM CT",
+      "lane": "threat",
+      "lunar": 0.59,
+      "note": "Miss distance about 140,679 miles (0.6 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-02T02:00:00-06:00",
-      "related": 0,
-      "relatedSources": [],
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
-      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "Al Jazeera",
+      "soWhat": "no action needed",
+      "source": "NASA/JPL CNEOS",
       "sourceCount": 1,
-      "sourceId": "headline",
+      "sourceId": "neo",
       "tags": [
-        "headline",
-        "war-ukraine",
+        "neo",
         "standby"
       ],
       "timeKnown": true,
-      "title": "Russian attacks across Ukraine kill at least 24 - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVdqZnRMaS03Wi01TmFwc2RqM0dhV0UzbzcyTEFiUFpYVVhzVG5EbWw5VG5Tb3c2SGs2c19nSU5zc1dWTGNsOEJ1V1FuZEx1RlJCVmRTVnM2dDBwN3NsOWxMdlpHV2RGNUd0cHVXanJHcWJoaFpCWWVfc3JhZHEzU1g5dU9jay15V193UGNDdFNmeURNWENDZ1RxbXFCcW1aSXE5ekNqMW90YTljS3ViadIBtgFBVV95cUxNOVpnckpMUGFxbEthandEejJneGJraU9RTHRzN2JZREhCdkRjTTBOeWtCY1VvY1hGR19ld2dPSHpQa28wcWlLY1drRjlodnI0eUlfR0dQMFFia3ZpSlE3X2dIV21JVGZiTnRxdlV5NnZmLThfc3RNSVRvR21nUkRYU2NwelhIUy1CUUU3SUtJV2tBRFZpbUJFdGV0UjJZMC03ZVkwRjhxUlQzMWoyMjVKRWF1OXNIUQ?oc=5",
-      "weekday": "Wed"
-    },
-    {
-      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-11-30",
-      "guest": "",
-      "id": "headline:4b82e1bec7cb7f7c",
-      "kind": "war-ukraine",
-      "label": "Nov 30, 2026 2:00 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-11-30T02:00:00-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "Yale School of Public Health",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "war-ukraine",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Counting the taken: 38,601 of Ukraine’s children moved to Russia and occupied Crimea - Yale School of Public Health",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSk0zNFJRbVp6VzdQdVhiNHJ2SUk5ZFJoWnFzRk90V2xWYlR6c2lUaWMybmxOWlk5djhENmdCUFFfNDVQME1sYlBocWpybVg2QzdzTEtncGU3cDh2dE9HeENheTRwSXdwMkRqRFNfcTMyUXFPbnBGZXFJc1o0Y1JwOEtncU9QOThEMmZuVHU4YWE1VWxYaTBWdkJxUHZrMXVLSGFVV2FsNHJRMFMwWVBQOC02REhsU3Nq?oc=5",
-      "weekday": "Mon"
+      "title": "Close approach 2026 XT4",
+      "url": "https://cneos.jpl.nasa.gov/ca/",
+      "weekday": "Thu"
     },
     {
       "action": "no action needed",
@@ -1350,12 +1354,12 @@
       "guest": "",
       "id": "neo:51790258954b472c",
       "kind": "neo",
-      "label": "Dec 10, 2026 2:28 PM CT",
+      "label": "Dec 10, 2026 8:30 PM CT",
       "lane": "threat",
       "lunar": 0.95,
       "note": "Miss distance about 227,491 miles (1.0 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-10T14:28:52-06:00",
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1379,12 +1383,12 @@
       "guest": "",
       "id": "neo:18ecceb89e7cd50f",
       "kind": "neo",
-      "label": "Dec 10, 2026 2:28 PM CT",
+      "label": "Dec 10, 2026 8:30 PM CT",
       "lane": "threat",
       "lunar": 1.26,
       "note": "Miss distance about 300,371 miles (1.3 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-10T14:28:52-06:00",
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1408,12 +1412,12 @@
       "guest": "",
       "id": "neo:f83d0c90975959b9",
       "kind": "neo",
-      "label": "Dec 10, 2026 2:28 PM CT",
+      "label": "Dec 10, 2026 8:30 PM CT",
       "lane": "threat",
       "lunar": 1.38,
       "note": "Miss distance about 330,297 miles (1.4 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-10T14:28:52-06:00",
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1437,12 +1441,12 @@
       "guest": "",
       "id": "neo:1095427f35282423",
       "kind": "neo",
-      "label": "Dec 10, 2026 2:28 PM CT",
+      "label": "Dec 10, 2026 8:30 PM CT",
       "lane": "threat",
       "lunar": 3.52,
       "note": "Miss distance about 840,032 miles (3.5 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-10T14:28:52-06:00",
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1466,12 +1470,12 @@
       "guest": "",
       "id": "neo:7b85606f3b77e4fb",
       "kind": "neo",
-      "label": "Dec 10, 2026 2:28 PM CT",
+      "label": "Dec 10, 2026 8:30 PM CT",
       "lane": "threat",
       "lunar": 3.71,
       "note": "Miss distance about 885,670 miles (3.7 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-10T14:28:52-06:00",
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1495,12 +1499,12 @@
       "guest": "",
       "id": "neo:1464469a2adde0f7",
       "kind": "neo",
-      "label": "Dec 10, 2026 2:28 PM CT",
+      "label": "Dec 10, 2026 8:30 PM CT",
       "lane": "threat",
       "lunar": 3.89,
       "note": "Miss distance about 927,789 miles (3.9 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-10T14:28:52-06:00",
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1524,12 +1528,12 @@
       "guest": "",
       "id": "neo:131cf2512da642b9",
       "kind": "neo",
-      "label": "Dec 10, 2026 2:28 PM CT",
+      "label": "Dec 10, 2026 8:30 PM CT",
       "lane": "threat",
       "lunar": 4.08,
       "note": "Miss distance about 975,090 miles (4.1 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-10T14:28:52-06:00",
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1551,42 +1555,13 @@
       "confidence": "reported",
       "date": "2026-12-10",
       "guest": "",
-      "id": "neo:bd87e90da8c86ae4",
-      "kind": "neo",
-      "label": "Dec 10, 2026 2:28 PM CT",
-      "lane": "threat",
-      "lunar": 4.18,
-      "note": "Miss distance about 998,724 miles (4.2 lunar distances). No Torino or Palermo impact risk on this flyby.",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-10T14:28:52-06:00",
-      "severity": "STANDBY",
-      "soWhat": "no action needed",
-      "source": "NASA/JPL CNEOS",
-      "sourceCount": 1,
-      "sourceId": "neo",
-      "tags": [
-        "neo",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Close approach 2026 XR4",
-      "url": "https://cneos.jpl.nasa.gov/ca/",
-      "weekday": "Thu"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-10",
-      "guest": "",
       "id": "clock:bulletin",
       "kind": "clock",
-      "label": "Dec 10, 2026 2:28 PM CT",
+      "label": "Dec 10, 2026 8:30 PM CT",
       "lane": "threat",
       "note": "The official setting is published by the Bulletin. This row is only the link.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-10T14:28:52-06:00",
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "Bulletin of the Atomic Scientists",
@@ -1637,6 +1612,124 @@
       "title": "After the Antalya Climate Summit, UN Guidance on Climate Loss and Damage Still Fails to Account for Health Toll - Petrie-Flom Center",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdGZPNVh4bXdvR0lBSUdNNHh6VmtfMDJvRUkyNGxraGN3NUpHUDRBOHVTY2ZmaHluUEpPWHdMX3hZc1l1MHVZZWFlMThCY1U2SU5sQkstQmY0Qzl5MDJ0Y1JOY3pkdW9LM0ZYLUNDbkVvbUllaVpZUE5TNHBoT2FGNmk1SHIzQjBZNFhDUWlUcHNVR1ZNTUM0Q1JyMUxhemMtNWFxVXNXSGVacW9yanZPVjBMQ3lhRTZzaVIwakd4MUlOM0h4Rm8wNVVTWFN3cHRLeC02M1BDTEtlNDdCbkE0SnROOWVtQkVCQzlGNEtn?oc=5",
       "weekday": "Wed"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-07",
+      "guest": "",
+      "id": "headline:906d436155d19f4a",
+      "kind": "global",
+      "label": "Dec 7, 2026 8:44 PM CT",
+      "lane": "news",
+      "links": [
+        {
+          "source": "Reuters",
+          "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
+        },
+        {
+          "source": "AFP.com",
+          "title": "Five flashpoints looming over Trump's G20 summit - AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WV1J4UTdrYko2Z2ZpU29LelpQTXB4NmtlcDBUTjVJdEhhYVp5RVVZZlZWMzZqeERyekh2V3hIQWZjRGxXUWdrSHhoZkhHREFGU1pfUlFfOWhVclQwaF9lMU0xZjRyR0Z4dlNOdEFUbE9XaFNHV3dyMXBn?oc=5"
+        },
+        {
+          "source": "U.S. Department of State (.gov)",
+          "title": "Secretary Rubio to Attend the G20 Leaders’ Summit in Miami - U.S. Department of State (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3BEWmtKSHdMdnIwU3UwSnVaWXpjZzktUV9TNFVOSDZVMVl4LU9ZZ2tPYUM5WHZoempUSWc3SWRQeU9DN0ZkUDNkbkI2LWlKdWFTR0hHRnU0ekVLdktYQ1ZPTWZHbm1lMkt6QWZuUnBFZUEtckg4U2c3WDA5YU1YTGtyczJ6SHREX2F0MEh2UTNKOVo5b3I2Nzd1bE41YWJIMjA2TmY4aEt3bjlPSjd0VkJ6VWJsdGZFanUzWDd3?oc=5"
+        },
+        {
+          "source": "The New Republic",
+          "title": "Saudi Crown Prince Plans to Ditch G20 Summit at Trump Golf Club - The New Republic",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXJRMGRwSnROOW45MFhCLXlkWXdmVWJRUzNyOC1iRmhmVXJxYXdBVDVST1B3YVMwcjRQYkJBbno2bXM5Qk5QM0RkQm1lbDVGQjlVa3Z6bVE0SFFsbVhQNkZMd25ZeFItQ05tNWoyczdZc25mQmliS0N1dVRGdzY2c3dfSVFPSjhENGlUT183dG5ydTFLWDJMag?oc=5"
+        },
+        {
+          "source": "Freedom House",
+          "title": "The G20 Summit Will Test Efforts to Counter Transnational Repression on US Soil - Freedom House",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnZVRzRKcWZrcGx3X1BaYjRhTHNnV3htQmJaQXN5ZUxqWHNaMDl5d19hLW5OQnJUZ0puWkU2TGJjZVJ4c1NmdjhQSWMxclVrRy1Yak1RSnJjTm5CRXl3UnAxNXBxRnczR1M3SFVCNXUzQ0w3N1FqblYzWG4wWF96dnAzNzJlVXhOYUxKZHRnUnk1c1F4dkhQNGhkU19mYnlkLVRYbA?oc=5"
+        },
+        {
+          "source": "WPBF",
+          "title": "Trump's G20 echoes Clinton-era summit as protests, traffic disruptions take shape - WPBF",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZW1zYXFzdEVlM0QzZkV1QUVDZlNJY0cyTXR1M3BJN1FDWjQwX0pnUEpuU1pVMUpKakttOVQwZzFrTDlXbVVhZFNCek5SZTAtTTkzZHk0bWhNUWM3ZFVPX3VCWDktYXUxaVkxQm5jekFtUnl2cU4wQ1hIMXJtYWlOODk0WThGaExsbUhWR0dZVlhmX0pXTGZPdV9lUVl3LWdnMHc?oc=5"
+        },
+        {
+          "source": "AP",
+          "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida - AP News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmloSjM0SWZnWXZ5b0hsT2RSWHdtenVNUGd3TUQ1NjFFa3RyR3lVenJ5Qk1GTW5jMHdSWEtGaEdNVXQ3V0VQTnJGV3ktU2RzNm5POFpLMHNPVXJRdFJ6ZDJHcHlvLV8yY3hPSGloTGVqakduT1ZtdEctWUJkb05BUDlXTERVTEtDWkpYZVJEY1VER3RtRkZ4RHJxejQ?oc=5"
+        }
+      ],
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-07T20:44:00-06:00",
+      "related": 6,
+      "relatedSources": [
+        "AFP.com",
+        "U.S. Department of State (.gov)",
+        "The New Republic",
+        "Freedom House",
+        "WPBF",
+        "AP"
+      ],
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "Reuters",
+      "sourceCount": 7,
+      "sourceId": "global",
+      "tags": [
+        "global",
+        "alert"
+      ],
+      "timeKnown": true,
+      "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+      "weekday": "Thu"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-10",
+      "guest": "",
+      "id": "headline:52ade9d5aad0d2f8",
+      "kind": "global",
+      "label": "Dec 10, 2026 4:58 PM CT",
+      "lane": "news",
+      "links": [
+        {
+          "source": "WPEC",
+          "title": "G20 Summit: What South Florida residents need to know before Monday - WPEC",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPY0o3NmVOalpWUDM1a19DYkFvbml1TEhKMzZ3ZjhiRHdRa05XYUJyRlJGbmJYVkZmWDR0bkdxVmoyTjFNMjRfNk05QnF6UERsSzVaRTdNODNLMlJRMVd0aFZqaFB4bTFXejhQWDhpaV9vdndqUTRwRmt1akxoZENVbUM2cnRldHNXaXh3UU5xU3FIOFB2WThGTVRXQjBXcUFrY2RPRWp2dlllRzYyd2VmUWpZOE55RW5ITnFXVVQ1VF9BeUo0dlEzSG1Nbi1kbkFHS2EyLU9sX29ua2ptSVJEUzBKb2E3M2VyLWQwRGs0Y2pvWjY4Qk9TNHJ1UW1PWE8tbjY3VVRkbHJRWkY1cVBzYUxVZDhXZFp5Rk1CN3l2S3JLRUdHX0dkelBOZktPVVMtWEJfLXBzbzJ4N01ia3VJYVJWSldlYzRyR2c?oc=5"
+        },
+        {
+          "source": "Miami Herald",
+          "title": "What is the G20 summit in Doral, and what should you know about it? - Miami Herald",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdWxwT3NMTTdTVkpldS1HNUR0RG9vLWlLcTlEUDllekVsYXUzN3JVbVE0NHhack9QdUNLR3pSdFN0YVI5YzRlQUJqd2RzVDMzX3duUHA3QmZuZ2N5d2VUWDNmY1RCUTBjYzA0RnRxQTZOYXBKaHRpWktrOWdLYVJwVlF0M0sxVkhnNzJYU3B0dzV5VmfSAZMBQVVfeXFMUFlJVjNxNVNPdTdUOVpTVHFBYm10YlBkNkh6LS1DUXlhU1QxVzM3eEFEcG5LbkRKX3lPa0RjeFg3a29uSGJuM0pXUmYtUmhobWM2VUpnQi1mUkxCVFgyN3ZUX3E1YUhfdmM1UUNLSENVZmVnMzJNZzloMWtfc1FKTlNxNDVkbHUxRC10c2pTUy1lSi13?oc=5"
+        }
+      ],
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-10T16:58:05-06:00",
+      "related": 1,
+      "relatedSources": [
+        "Miami Herald"
+      ],
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "WPEC",
+      "sourceCount": 2,
+      "sourceId": "global",
+      "tags": [
+        "global",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "G20 Summit: What South Florida residents need to know before Monday - WPEC",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPY0o3NmVOalpWUDM1a19DYkFvbml1TEhKMzZ3ZjhiRHdRa05XYUJyRlJGbmJYVkZmWDR0bkdxVmoyTjFNMjRfNk05QnF6UERsSzVaRTdNODNLMlJRMVd0aFZqaFB4bTFXejhQWDhpaV9vdndqUTRwRmt1akxoZENVbUM2cnRldHNXaXh3UU5xU3FIOFB2WThGTVRXQjBXcUFrY2RPRWp2dlllRzYyd2VmUWpZOE55RW5ITnFXVVQ1VF9BeUo0dlEzSG1Nbi1kbkFHS2EyLU9sX29ua2ptSVJEUzBKb2E3M2VyLWQwRGs0Y2pvWjY4Qk9TNHJ1UW1PWE8tbjY3VVRkbHJRWkY1cVBzYUxVZDhXZFp5Rk1CN3l2S3JLRUdHX0dkelBOZktPVVMtWEJfLXBzbzJ4N01ia3VJYVJWSldlYzRyR2c?oc=5",
+      "weekday": "Thu"
     },
     {
       "action": "no action needed",
@@ -1703,54 +1796,35 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "guest": "",
-      "id": "headline:3b0fc5b32ed3c841",
+      "id": "headline:afba013d1c39f5dc",
       "kind": "global",
-      "label": "Dec 9, 2026 8:09 PM CT",
+      "label": "Dec 10, 2026 6:42 PM CT",
       "lane": "news",
       "links": [
         {
-          "source": "Al Jazeera",
-          "title": "Ukraine, US and Europe weigh peace talks with Russia - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5"
-        },
-        {
-          "source": "The National Interest",
-          "title": "Why the US Should Scrap Russia-Ukraine Peace Talks - The National Interest",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOek1LRGlSWmtoTDFTLTFValBVWTFkSGFySmpyck43Qy14Sjlrc2FGN0IzblpNQ3czcUdTbWJ4ZHJRUXEzbzkyTmZtS0NRbnFwaEFITVFKWmZfR0hmZ0NIem5VLTRNX19ZMlpqR1FyOU1SbmU1MXc2TEFWbTYxNlVVNjRROHdMNE1XM3Zn?oc=5"
-        },
-        {
-          "source": "The Jerusalem Post",
-          "title": "Russia not serious about peace talks with Ukraine, Marco Rubio warns - The Jerusalem Post",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUTJnZjZrVjMxX2Z6amMwVURMNUwtTDhBTE9BaFg2Ty1zbTQyUDhPRk93WnVQU0cwY080b2FYNHhOTFZUekFOT1dCUThMY2Q2dTBULTZRWXJjUDNHazRLd3dtTFFtLVdKMUJ6SW9Ddy13eEtvaG5UczRHUmZ1UUlBTUN4VWdFcUIwWGc?oc=5"
+          "source": "BBC",
+          "title": "Ganga: India-Bangladesh water treaty set to expire with no deal in sight - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU1p4dUlzMTIwMTd1N0o1TlNRM3F0VFpTd1ZXdTBGRjhDYWY2dTdaSUZCcW1zMEF4Vng1R3o4anVuanpxd0ZWQ3JwY0VhbVdKalZyMXJxV2V3MXM?oc=5"
         }
       ],
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-09T20:09:51-06:00",
-      "related": 6,
-      "relatedSources": [
-        "The Jerusalem Post",
-        "The National Interest",
-        "Reuters",
-        "WSJ",
-        "Forbes",
-        "The Economist"
-      ],
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "Al Jazeera",
-      "sourceCount": 7,
+      "published": "2026-12-10T18:42:04-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "BBC",
+      "sourceCount": 1,
       "sourceId": "global",
       "tags": [
         "global",
-        "alert"
+        "standby"
       ],
       "timeKnown": true,
-      "title": "Ukraine, US and Europe weigh peace talks with Russia - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5",
-      "weekday": "Wed"
+      "title": "Ganga: India-Bangladesh water treaty set to expire with no deal in sight - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU1p4dUlzMTIwMTd1N0o1TlNRM3F0VFpTd1ZXdTBGRjhDYWY2dTdaSUZCcW1zMEF4Vng1R3o4anVuanpxd0ZWQ3JwY0VhbVdKalZyMXJxV2V3MXM?oc=5",
+      "weekday": "Thu"
     },
     {
       "action": "no action needed",
@@ -1775,14 +1849,9 @@
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUC1sWjV1UnNFcDNFeFFtSm5ZSnRZXzhQeXVZY2ZJbHhJd2cxQXFUNEN6YkdMeDBsdjljRExyYnhZTllUQ1BMWS1FMVgyVmI5ZzFxYlROVkVTNEZzcGNnSmpLcGZ0SHpUMEpFM3pCZjNMdjE0RFlMakRNVnRiWGFVZFZPTThoX3Z0eWV6V3k2eVhGREQ3NjJNQmkxaHFwWV9idEJkcV9nb3hzUjBaWFJQNGc4b3BoT2FMaWFZemswUkIwTUk?oc=5"
         },
         {
-          "source": "Euronews",
-          "title": "Bulgaria and Denmark hold up new EU sanctions against Russia - Euronews",
+          "source": "Euronews.com",
+          "title": "Bulgaria and Denmark hold up new EU sanctions against Russia - Euronews.com",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZzJHQS1wOXloRDFBUnZmWXFzRnlZU0Z5SWJ0TXZwNFU3RnlTS09lc1dCcVVOU202b0t0S2hEaU0za1dUTW5NRGhJdDhIeXNQWVhNUFNwX0F1LWhxbFdMY2s1LWpQRkhOQjlLMVlPLUh3aWc1WlpYZHdBYnRZdVFLUnRmSXZmcl9TVEhZY1hER2ZodHM5NTdDRzZkeDdVcThHa2V1c3F2VQ?oc=5"
-        },
-        {
-          "source": "Anadolu Ajansı",
-          "title": "Bulgaria cites nuclear plant concerns over new EU sanctions on Russia - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVjNxdkhQUG01OElRMW53d1lZVFVXN0FTd1lrYjA0Zmp3dEFxZTI0YkVCVUxLX2xtTHA0X0tpVmVtdGdHWG1YMDhJaVlRMVlTQXFwa3FLSWRWandiSXJ4N2w2VkQ0c0dDMUR6YWxReDBFQUhFcGhINnU3bmJGUndlcmUwSGlxTGhBcnNhU1BJdkx0dTlSNUZJR0lpNHlxeURlNU42RkIxdXFjR0JuMlE?oc=5"
         },
         {
           "source": "Reuters",
@@ -1793,15 +1862,14 @@
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
       "published": "2026-12-09T06:17:43-06:00",
-      "related": 2,
+      "related": 1,
       "relatedSources": [
-        "Euronews",
-        "Anadolu Ajansı"
+        "Euronews.com"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "Reuters",
-      "sourceCount": 3,
+      "sourceCount": 2,
       "sourceId": "global",
       "tags": [
         "global",
@@ -1817,131 +1885,25 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "guest": "",
-      "id": "headline:c59b811e67be01bf",
+      "id": "headline:3b0fc5b32ed3c841",
       "kind": "global",
-      "label": "Dec 10, 2026 12:50 PM CT",
+      "label": "Dec 9, 2026 8:09 PM CT",
       "lane": "news",
       "links": [
         {
-          "source": "CBS News",
-          "title": "G20 Summit impacts on South Florida set to begin Thursday as delegations arrive ahead of event - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPekhjYTZhNlJQMHptT05oSFB4TEt4YzVNMHN4N2JMaHlLaS1yMTBpajV3OVc2WkVNOXRUTmhQTWU3dHdKS3pFQ3NBNW5XNkxkWHNFX0hQMXRxM3RhVWhaa0Rjak1NMHU3c0d3Z1JSZndadFJfbUM0cjFiOUo4Y29tbHNybkROUUk?oc=5"
-        },
-        {
-          "source": "WPEC",
-          "title": "G20 summit to disrupt South Florida travel, with Palm Beach County closures Monday - WPEC",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPY0o3NmVOalpWUDM1a19DYkFvbml1TEhKMzZ3ZjhiRHdRa05XYUJyRlJGbmJYVkZmWDR0bkdxVmoyTjFNMjRfNk05QnF6UERsSzVaRTdNODNLMlJRMVd0aFZqaFB4bTFXejhQWDhpaV9vdndqUTRwRmt1akxoZENVbUM2cnRldHNXaXh3UU5xU3FIOFB2WThGTVRXQjBXcUFrY2RPRWp2dlllRzYyd2VmUWpZOE55RW5ITnFXVVQ1VF9BeUo0dlEzSG1Nbi1kbkFHS2EyLU9sX29ua2ptSVJEUzBKb2E3M2VyLWQwRGs0Y2pvWjY4Qk9TNHJ1UW1PWE8tbjY3VVRkbHJRWkY1cVBzYUxVZDhXZFp5Rk1CN3l2S3JLRUdHX0dkelBOZktPVVMtWEJfLXBzbzJ4N01ia3VJYVJWSldlYzRyR2c?oc=5"
+          "source": "Al Jazeera",
+          "title": "Ukraine, US and Europe weigh peace talks with Russia - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5"
         }
       ],
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-10T12:50:22-06:00",
-      "related": 1,
-      "relatedSources": [
-        "WPEC"
-      ],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "CBS News",
-      "sourceCount": 2,
-      "sourceId": "global",
-      "tags": [
-        "global",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "G20 Summit impacts on South Florida set to begin Thursday as delegations arrive ahead of event - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPekhjYTZhNlJQMHptT05oSFB4TEt4YzVNMHN4N2JMaHlLaS1yMTBpajV3OVc2WkVNOXRUTmhQTWU3dHdKS3pFQ3NBNW5XNkxkWHNFX0hQMXRxM3RhVWhaa0Rjak1NMHU3c0d3Z1JSZndadFJfbUM0cjFiOUo4Y29tbHNybkROUUk?oc=5",
-      "weekday": "Thu"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-07",
-      "guest": "",
-      "id": "headline:56ef0728b7466466",
-      "kind": "global",
-      "label": "Dec 7, 2026 8:44 PM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "Reuters",
-          "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5"
-        },
-        {
-          "source": "Freedom House",
-          "title": "The G20 Summit Will Test Efforts to Counter Transnational Repression on US Soil - Freedom House",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnZVRzRKcWZrcGx3X1BaYjRhTHNnV3htQmJaQXN5ZUxqWHNaMDl5d19hLW5OQnJUZ0puWkU2TGJjZVJ4c1NmdjhQSWMxclVrRy1Yak1RSnJjTm5CRXl3UnAxNXBxRnczR1M3SFVCNXUzQ0w3N1FqblYzWG4wWF96dnAzNzJlVXhOYUxKZHRnUnk1c1F4dkhQNGhkU19mYnlkLVRYbA?oc=5"
-        },
-        {
-          "source": "WPBF",
-          "title": "Trump's G20 echoes Clinton-era summit as protests, traffic disruptions take shape - WPBF",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZW1zYXFzdEVlM0QzZkV1QUVDZlNJY0cyTXR1M3BJN1FDWjQwX0pnUEpuU1pVMUpKakttOVQwZzFrTDlXbVVhZFNCek5SZTAtTTkzZHk0bWhNUWM3ZFVPX3VCWDktYXUxaVkxQm5jekFtUnl2cU4wQ1hIMXJtYWlOODk0WThGaExsbUhWR0dZVlhmX0pXTGZPdV9lUVl3LWdnMHc?oc=5"
-        },
-        {
-          "source": "AFP.com",
-          "title": "Putin set to skip Trump-hosted G20 summit in Florida - AFP.com",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85UkY5cHNhQ3pCXzJlenhCc2RFbWNEOXFzQnhxSXc1Mkt6TV9WSFFBNkRrMUFMaEZEVUt0blBtdndFOW5YT3JfMF9Ia3VQXzFJVkNKRXZIcjBmSlhVWC14T0dKTlg1TFpXbXBPQVkzYXRJS2lZUml6MQ?oc=5"
-        },
-        {
-          "source": "AP",
-          "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida - AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmloSjM0SWZnWXZ5b0hsT2RSWHdtenVNUGd3TUQ1NjFFa3RyR3lVenJ5Qk1GTW5jMHdSWEtGaEdNVXQ3V0VQTnJGV3ktU2RzNm5POFpLMHNPVXJRdFJ6ZDJHcHlvLV8yY3hPSGloTGVqakduT1ZtdEctWUJkb05BUDlXTERVTEtDWkpYZVJEY1VER3RtRkZ4RHJxejQ?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-07T20:44:00-06:00",
-      "related": 4,
-      "relatedSources": [
-        "Freedom House",
-        "WPBF",
-        "AFP.com",
-        "AP"
-      ],
+      "published": "2026-12-09T20:09:51-06:00",
       "severity": "ALERT",
       "soWhat": "no action needed",
-      "source": "Reuters",
-      "sourceCount": 5,
-      "sourceId": "global",
-      "tags": [
-        "global",
-        "alert"
-      ],
-      "timeKnown": true,
-      "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-      "weekday": "Fri"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-10",
-      "guest": "",
-      "id": "headline:30813f49a2da6bb8",
-      "kind": "global",
-      "label": "Dec 10, 2026 2:49 AM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "Reuters",
-          "title": "India, US unlikely to announce trade deal at Miami G20 summit, Rubio says - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFVQb3ZEZkR4d0Yyb0ZDUi1nU2ZMR1VhdDJ0UWJpdDlUUmRVMWJFaVRnM2dPT3FGeEJDR1g3OXV0MFkyLXY4R1pUUGhpVnZFWWNSRUsxS0lxVzVKV3BESjdwRUR5M2RhUDN2QTZDanZncHNBM05TRlRFVU1meWg1emZtdmNLVVFwRDJmRFdtZHBJLV9HZEYwMUJqNVpNOW5xRWRlRkdhRzBVMjl2ZjBLZndJOA?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-10T02:49:43-06:00",
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "Reuters",
+      "source": "Al Jazeera",
       "sourceCount": 1,
       "sourceId": "global",
       "tags": [
@@ -1949,31 +1911,31 @@
         "alert"
       ],
       "timeKnown": true,
-      "title": "India, US unlikely to announce trade deal at Miami G20 summit, Rubio says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFVQb3ZEZkR4d0Yyb0ZDUi1nU2ZMR1VhdDJ0UWJpdDlUUmRVMWJFaVRnM2dPT3FGeEJDR1g3OXV0MFkyLXY4R1pUUGhpVnZFWWNSRUsxS0lxVzVKV3BESjdwRUR5M2RhUDN2QTZDanZncHNBM05TRlRFVU1meWg1emZtdmNLVVFwRDJmRFdtZHBJLV9HZEYwMUJqNVpNOW5xRWRlRkdhRzBVMjl2ZjBLZndJOA?oc=5",
-      "weekday": "Thu"
+      "title": "Ukraine, US and Europe weigh peace talks with Russia - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5",
+      "weekday": "Wed"
     },
     {
       "action": "no action needed",
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "guest": "",
-      "id": "headline:d84fe045e3f6267d",
+      "id": "headline:ef7de2480101191f",
       "kind": "global",
-      "label": "Dec 8, 2026 11:27 AM CT",
+      "label": "Dec 10, 2026 6:05 PM CT",
       "lane": "news",
       "links": [
         {
           "source": "AP",
-          "title": "Azerbaijan opposition leader Ali Karimli sentenced to 17 years in prison in coup case - AP News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSS1tWXF1VGtyS1dDVzhsbjBmQmhhTDVaWWxCWEJJX1owS2h4RkFfN0hLNGQ4Mzk5MGUwVm9xVmxfUzlPQ1FqemN4N1UxNmRHRXltOHZEaWV6ay1JSy0zenNsQTRjMGZySUlaclFydEd1OEZmUDd5Q29TNUdiMHhhZWdjclVsY2xqUzdFQlBPbXBRRXBFdzk0Wk1ZWFRkNHp0MEw4Q3JxTFZqeTBUN083TA?oc=5"
+          "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate - AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjhOMHhFT214TU5vbHBJWmVhU2Y0X0JTaDhmY25uU2dLb05rSTg4ZlQ1b0FWVHNRR1pibzlSYzZ4c05HWTJBVjY1RHR1X0UwZGI3TUx2YUwxTGYybGNWWFhZaENIeXBaREtDQWRZckstTTlVTkVsZWVmYm8tbFBPWV8wdmh6MnBKb1phaEhsYkFfTU1va2s0aW9LZUhVZw?oc=5"
         }
       ],
       "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-08T11:27:00-06:00",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-10T18:05:00-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "AP",
@@ -1984,44 +1946,9 @@
         "standby"
       ],
       "timeKnown": true,
-      "title": "Azerbaijan opposition leader Ali Karimli sentenced to 17 years in prison in coup case - AP News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSS1tWXF1VGtyS1dDVzhsbjBmQmhhTDVaWWxCWEJJX1owS2h4RkFfN0hLNGQ4Mzk5MGUwVm9xVmxfUzlPQ1FqemN4N1UxNmRHRXltOHZEaWV6ay1JSy0zenNsQTRjMGZySUlaclFydEd1OEZmUDd5Q29TNUdiMHhhZWdjclVsY2xqUzdFQlBPbXBRRXBFdzk0Wk1ZWFRkNHp0MEw4Q3JxTFZqeTBUN083TA?oc=5",
-      "weekday": "Tue"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-05",
-      "guest": "",
-      "id": "headline:e56adf8189575496",
-      "kind": "global",
-      "label": "Dec 5, 2026 8:00 AM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "AP",
-          "title": "Plastics treaty chair seeks common ground as countries remain divided over plastic production limits - AP News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdTR6OEtYUXlpcUxUUUhqcG53cmd1Snl1ei1EeDdzS1pNZE9hcmlVYjdQNTJod0ktcF9wSkU5SWFaSmgtakpubkpvd2JJVlVBM21uTU82ZkdWQnRvRDhmY0xkTW5XS2wyOU8wSmYtYl8zcFpsWHZ6MUdVaDBFMDgwWHlaV3lfRENSUVRRNk5RZHdyTndCWXIzMktFNks4MUZPQjNyT1BPcmlFM0E0S0RJMDR3?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-05T08:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "AP",
-      "sourceCount": 1,
-      "sourceId": "global",
-      "tags": [
-        "global",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Plastics treaty chair seeks common ground as countries remain divided over plastic production limits - AP News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdTR6OEtYUXlpcUxUUUhqcG53cmd1Snl1ei1EeDdzS1pNZE9hcmlVYjdQNTJod0ktcF9wSkU5SWFaSmgtakpubkpvd2JJVlVBM21uTU82ZkdWQnRvRDhmY0xkTW5XS2wyOU8wSmYtYl8zcFpsWHZ6MUdVaDBFMDgwWHlaV3lfRENSUVRRNk5RZHdyTndCWXIzMktFNks4MUZPQjNyT1BPcmlFM0E0S0RJMDR3?oc=5",
-      "weekday": "Sat"
+      "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate - AP News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjhOMHhFT214TU5vbHBJWmVhU2Y0X0JTaDhmY25uU2dLb05rSTg4ZlQ1b0FWVHNRR1pibzlSYzZ4c05HWTJBVjY1RHR1X0UwZGI3TUx2YUwxTGYybGNWWFhZaENIeXBaREtDQWRZckstTTlVTkVsZWVmYm8tbFBPWV8wdmh6MnBKb1phaEhsYkFfTU1va2s0aW9LZUhVZw?oc=5",
+      "weekday": "Thu"
     },
     {
       "asset": "cable",
@@ -2039,8 +1966,8 @@
           "url": "https://subtelforum.com/pakistan-tw1-cable-maintenance-december-2026/"
         }
       ],
-      "market": "Brent -3.18% over 5 days · TTF -13.22% over 5 days",
-      "note": "Brent -3.18% over 5 days · TTF -13.22% over 5 days",
+      "market": "Brent -4.52% over 5 days · TTF -13.22% over 5 days",
+      "note": "Brent -4.52% over 5 days · TTF -13.22% over 5 days",
       "open": true,
       "published": "2026-12-09T15:00:00-06:00",
       "region": "",

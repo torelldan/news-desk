@@ -2,7 +2,7 @@
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
     "2 ended road projects hidden.",
-    "TEMA news page answered with no dated notices."
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
@@ -11,10 +11,10 @@
       "date": "2026-12-10",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 10, 2026 2:28 PM CT",
+      "label": "Dec 10, 2026 8:30 PM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-10T14:28:52-06:00",
+      "published": "2026-12-10T20:30:31-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -25,6 +25,48 @@
       ],
       "title": "No active NWS alert for Thompson's Station (37179)",
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
+    },
+    {
+      "action": "Read the source. No kit change unless you are in the named area.",
+      "confidence": "reported",
+      "date": "2026-12-10",
+      "id": "local-road:551e27f3467d0940",
+      "kind": "road",
+      "label": "2026-12-10",
+      "lane": "local",
+      "note": "Scheduled Road Work",
+      "published": "2026-12-10T20:30:31-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "TDOT SmartWay",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee",
+        "williamson"
+      ],
+      "title": "Interstate 65 SB in Williamson County - near MILE MARKER 71 Scheduled Road Work reported at 12/10/2026 2:19 PM (CT). SB no lanes blocked.",
+      "url": "https://smartway.tn.gov/"
+    },
+    {
+      "action": "Read the source. No kit change unless you are in the named area.",
+      "confidence": "reported",
+      "date": "2026-12-10",
+      "id": "local-road:69b07f396b0d5441",
+      "kind": "road",
+      "label": "2026-12-10",
+      "lane": "local",
+      "note": "Scheduled Road Work",
+      "published": "2026-12-10T20:30:31-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "TDOT SmartWay",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee",
+        "williamson"
+      ],
+      "title": "Interstate 65 NB in Williamson County - near MILE MARKER 74 Scheduled Road Work reported at 12/10/2026 2:19 PM (CT). NB no lanes blocked.",
+      "url": "https://smartway.tn.gov/"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
