@@ -953,8 +953,8 @@
             }
           ],
           "holidays": [],
-          "level": 34711.97,
-          "change": -133.73,
+          "level": 34712.0,
+          "change": -133.7,
           "changePct": -0.38,
           "asOf": "2026-12-11",
           "source": "https://finance.yahoo.com/quote/%5EGSPTSE",
@@ -1183,6 +1183,27 @@
           "published": "2026-12-09T11:52:01-06:00",
           "date": "2026-12-09",
           "label": "Dec 9, 2026 11:52 AM CT",
+          "weekday": "Wed",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:72932ab36fb2b139",
+          "kind": "headline",
+          "lane": "news",
+          "source": "WSJ",
+          "sourceId": "headline",
+          "title": "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks - WSJ",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW1mT2RSLVZ0VlB2NTY0MUxBa0c2VFJNMHp0RXRCSDN6OGU1S3BCMXVHMnh5YXlrUGZ0NHBrbVhlM3Bjd3hPai0xTTlpV25XbXZIYUEtbnh5dGhxOFJkUzMtQkdMaVFCcDU0NVpwdUpjZld3eENGMHhnV0hlWW5ScTZKTGducUpCSVVlbFM0X0FxeVEzc2s0dmx3cWc1QnlfR0loQ2E3S0dacmlVUXpDbUtQZXo?oc=5",
+          "published": "2026-12-09T11:07:00-06:00",
+          "date": "2026-12-09",
+          "label": "Dec 9, 2026 11:07 AM CT",
           "weekday": "Wed",
           "timeKnown": true,
           "tags": [
@@ -1799,27 +1820,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:8765c7392d8076d7",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Bloomberg",
-          "sourceId": "headline",
-          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes - Bloomberg",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
-          "published": "2026-12-06T15:46:25-06:00",
-          "date": "2026-12-06",
-          "label": "Dec 6, 2026 3:46 PM CT",
-          "weekday": "Sun",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
@@ -1853,13 +1853,18 @@
         },
         {
           "topic": "inflation",
-          "outlets": 3,
+          "outlets": 4,
           "state": "RISING",
           "links": [
             {
               "title": "Bank Of Canada Says Inflation Remains Too High - TradingView",
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1hENFBZNHRtaFNuOGFqWjRhR2F4UnZRYS02RVhZWXR3aV9iVlZfWnFPVnNGQXFzdldIOWtHaXdldVlfMDJnZmRMYmd3QTRUQ1N6UFF6WEpubzFFR1NfVWlzYVVJUlhPa1lsa0U5TTRhZlhWcWxRZXVia0U3b3NDWFc5X3dXTW5FRzNGanpqZTFKaFhNMTBXSGQ3enpsWkN5M2Q5dm0yVDJRUQ?oc=5",
               "source": "TradingView"
+            },
+            {
+              "title": "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW1mT2RSLVZ0VlB2NTY0MUxBa0c2VFJNMHp0RXRCSDN6OGU1S3BCMXVHMnh5YXlrUGZ0NHBrbVhlM3Bjd3hPai0xTTlpV25XbXZIYUEtbnh5dGhxOFJkUzMtQkdMaVFCcDU0NVpwdUpjZld3eENGMHhnV0hlWW5ScTZKTGducUpCSVVlbFM0X0FxeVEzc2s0dmx3cWc1QnlfR0loQ2E3S0dacmlVUXpDbUtQZXo?oc=5",
+              "source": "WSJ"
             },
             {
               "title": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide - Bloomberg",
@@ -1892,8 +1897,8 @@
             }
           ],
           "holidays": [],
-          "level": 165174.38,
-          "change": -391.62,
+          "level": 165174.0,
+          "change": -392.0,
           "changePct": -0.24,
           "asOf": "2026-12-11",
           "source": "https://finance.yahoo.com/quote/%5EBVSP",
@@ -2770,6 +2775,27 @@
       ],
       "headlines": [
         {
+          "id": "headline:9a279bdcf8b4e25b",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Investing.com",
+          "sourceId": "headline",
+          "title": "Russia stocks lower at close of trade; MOEX Russia Index down 1.73% - Investing.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmZZWlg2a24xcThnMkJGX082TVpNQlVkanpZRTJzUnhFYkk1d3Y2UDNNbVlJMHdCLUhIVG9wYlpRSk5NSEdUN01DRV9HRFBidk92enJ3ZFJjTERlMVdFT005Y2pmTllmMEwxS1dheVBXcTlEekJLYjl6cGN2SlJwaVV4WDJleEx1ZkN1OTctQjZ4TGtXdFVkdnlBa202LWpDV2trZUJXdWNGNGpyR0MzRW9ybTVLTEg2d3Nfd0d3?oc=5",
+          "published": "2026-12-11T16:06:05-06:00",
+          "date": "2026-12-11",
+          "label": "Dec 11, 2026 4:06 PM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:4f87455fea7bf4f0",
           "kind": "headline",
           "lane": "news",
@@ -3580,27 +3606,6 @@
           "published": "2026-11-13T11:43:06-06:00",
           "date": "2026-11-13",
           "label": "Nov 13, 2026 11:43 AM CT",
-          "weekday": "Fri",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:131e11e75c4c4171",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Investing.com",
-          "sourceId": "headline",
-          "title": "Russia stocks higher at close of trade; MOEX Russia Index up 0.18% - Investing.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdW1kTHpNMGx1RDI3Ni0tcDFUXzBUdGk0a3RPSjduekx0NkkxeEhFYUg4MlY1a3lsNGU2MGt6QnpLbkFZY3NPaGxxSHRpdlRzQjZ2MFZWS0k4MC1zaHRVOUxmT1F3QnZhemppRGhDczJZYk1KYkZhNk9nVHVyYVROT1B0ZHlUWE13STl6R2JKS1lGNzc1bUlSVmdlMzJSMWlIYXU4eHc3dkFncmRBeEtFZmhNRDFMNjFmalFkbA?oc=5",
-          "published": "2026-11-13T02:00:00-06:00",
-          "date": "2026-11-13",
-          "label": "Nov 13, 2026 2:00 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -4534,6 +4539,27 @@
       ],
       "headlines": [
         {
+          "id": "headline:0d1624fb8c8f5e7e",
+          "kind": "headline",
+          "lane": "news",
+          "source": "www.theconnectmoney.com",
+          "sourceId": "headline",
+          "title": "[Global Markets Calendar: Week of Dec. 14] Oracle and Micron Earnings, Plus Rate Decisions From Three Central Banks - www.theconnectmoney.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Uy1WTjR4UDJackl3NUFUdzBEcG1HRFVhQXFDTktjbGo0d2dhc1dkWlRVMTBNVlVBMk1Wc2preFBQY3ZrV0R0RDc4UDUyMlZ4NnZFMkNuTWRVbEVLQjhPZQ?oc=5",
+          "published": "2026-12-12T00:48:00-06:00",
+          "date": "2026-12-12",
+          "label": "Dec 12, 2026 12:48 AM CT",
+          "weekday": "Sat",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:08e3d55b23b1404f",
           "kind": "headline",
           "lane": "news",
@@ -5351,27 +5377,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:91a360901b818a1f",
-          "kind": "headline",
-          "lane": "news",
-          "source": "www.tmgm.com",
-          "sourceId": "headline",
-          "title": "EUR/JPY Price Forecast: Holds losses below 174.00, bearish outlook prevails under 100-day SMA - www.tmgm.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQTBhVEplREUwcDB6RjBxMmxYSUdUc2hjRnI1Q3JTMTV3Slc0QzlOQXRFcmxDODlvZGpKam80SDhWNm1wS05XTktRdE9FU3lmdF9mbk53UnNvX0NEOUo5RVFXdWJncmtKVU5Vazc0UXJ6VGlWR2tIYlhGRnlRbDdHZXdTMzc1RUxYcHFUVjJGVEJrRzdYbUd2YmwtRldJVE1JeVI0c3FxUVctaDJYbDZBVGNib2g3VVk5ZVp2XzRyYXRXN0FqR3N5LU1iTFhYY3dfZWhQZTB3VVJITllKNDNNVm94ekVUYnBiRkJWLXNVdWo?oc=5",
-          "published": "2026-12-04T00:11:22-06:00",
-          "date": "2026-12-04",
-          "label": "Dec 4, 2026 12:11 AM CT",
-          "weekday": "Fri",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": []
@@ -5405,6 +5410,27 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline:a8d0e4007a05411e",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Bangkok Post",
+          "sourceId": "headline",
+          "title": "Stocks and oil slump on growing AI fears - Bangkok Post",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUFwWEZMRXpoOVFnQkx2WVUzenBZLV9leF9VNW5OOTNkbThuMGJCcm5SX2xvYzFZbVlsandXT2gyRFktckJ1VzFSWXhmV211MzBsdnB1OWMwdWtPYnFybGxZdTBlZmxxRFFiemt5YmZqSGtvSzlLNWVnc1YyVTBOeFpjMXV6akRISnM3aW5UZ085OXQ2VkpkUw?oc=5",
+          "published": "2026-12-11T08:45:00-06:00",
+          "date": "2026-12-11",
+          "label": "Dec 11, 2026 8:45 AM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:8f9f817d4c84b22d",
           "kind": "headline",
@@ -5889,6 +5915,48 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:aa84f65d8d8b7154",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Kotak Neo",
+          "sourceId": "headline",
+          "title": "Asian Stock Markets Today Rally After US Fed Rate Hike as Kospi Jumps 3.5%,Japan’s Nikkei 225 and Hang Seng Gain - Kotak Neo",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPako4SWZ1YXpIQk1XdmN6RTByTGdkTElaYTFjVnJ2M3hBS1V1ZmxQZUh2cnlhRU1mTW5SWDd1bS1TMXEwMFQ4dWpqbzVfOVJMV3luaXhsQVZjZjFKcEE4TF9FRTVOTDU1UGZ1SEFSYkR5bElYOEc2UXpzSHhFQnpvcHM2VjRZZk1vQjdSc19zMWlaQUpLVUk0aU8tcVVlN0JqU0loWW8xZC1KM1YxbnZUWWttY1dhZUNLdXo5emtIZ1djS0Y5elJnamRLMXZGajdSRXA3YzV4V1FhVV9IOTEwOUQwOFZ3U3ZrUVl2dQ?oc=5",
+          "published": "2026-12-09T22:12:05-06:00",
+          "date": "2026-12-09",
+          "label": "Dec 9, 2026 10:12 PM CT",
+          "weekday": "Wed",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:e34e0e928800a798",
+          "kind": "headline",
+          "lane": "news",
+          "source": "BigGo Finance",
+          "sourceId": "headline",
+          "title": "HKMA Lifts Base Rate to 4.50% in Lockstep With Fed, Flags Carry-Trade Pressure on Hong Kong Dollar - BigGo Finance",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zZXZaWjVZYU9qOUszSWhBSHhMU0kyRzNHTFFya2VrZ05iRlB0U25lUVJiRW0wRWxtbWFxVmJjaVJuQkRmRzdPVVg2Z2NFVzJ3TVNjcHdhcmNJU2hjY0ZMM3NtZkNHd2U1UkJGVkJvMk5jejlWZHc?oc=5",
+          "published": "2026-12-09T21:55:00-06:00",
+          "date": "2026-12-09",
+          "label": "Dec 9, 2026 9:55 PM CT",
+          "weekday": "Wed",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:c302b6371ceac6b4",
           "kind": "headline",
           "lane": "news",
@@ -5985,6 +6053,27 @@
           "published": "2026-12-09T05:52:00-06:00",
           "date": "2026-12-09",
           "label": "Dec 9, 2026 5:52 AM CT",
+          "weekday": "Wed",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:0c747e33ca085629",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Halifax",
+          "sourceId": "headline",
+          "title": "Market news - Halifax",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3o2UGMybjZ5VTlmay13WjcybFZnRzlfLW0zWmNPalFzRXpWblluUUN6NUs3dF94a1hzc1BLOW9IMEhVdUlaWGFMeTJObXZRQnFxT2RCb20yRTJCdGszMjN0ZFYyT3d1cDJDNTFsaDlMUHlGRmxYUUVFRGtjbGJrMTQ2b2VRWC1DTU5pcDhJY0dtN3FfcldPMGlrdw?oc=5",
+          "published": "2026-12-09T05:11:51-06:00",
+          "date": "2026-12-09",
+          "label": "Dec 9, 2026 5:11 AM CT",
           "weekday": "Wed",
           "timeKnown": true,
           "tags": [
@@ -6141,102 +6230,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:eb75d2b0f09e730c",
+          "id": "headline:1bf1eafddd0ea479",
           "kind": "headline",
           "lane": "news",
-          "source": "AsiaOne.com",
+          "source": "The Globe and Mail",
           "sourceId": "headline",
-          "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower, Money News - AsiaOne.com",
+          "title": "World stocks advance after Nvidia and other AI stocks drag Wall St lower - The Globe and Mail",
           "guest": "",
           "note": "",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek9INXRzdmV6T2g5Q0VNMDk1aGllVXp2MGZReFJBX25xMk5WLXVjcl9pd09vVTYzOGNxWmVvWDJHUVNIUXFyb3NFR0thM0pFaXJuVFQyTU4tMnFSWGRWaGxja2ZkQzFNNUpQNkhpRGlONDAzdWxuajJfVi1QQ3ZRYVBzWXdCNEdiQ19wXy1jQXU1TWQxX3JWWVBnWUxlSkg5WWVfUA?oc=5",
-          "published": "2026-12-08T03:55:49-06:00",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPajFWWTkxLXNtR2pmWVdDb0phVW1WYjdSZUJ5cWpZeXhnX3ViY2duaG4xOVpaakNabUU2eEVUcGFXUHN6UFRhMTFXZS1GZ2NHcFVoWWh3U2xCZnk5cEt1WkRQMmFBeUpVVTVGS3FzV3E3M0pnancwU3NMVGRWR05YR0wyYnY1ZWpwdGJNX2ZtTjM1b1NPRFF2aDlreGZLcEF2Tnd6cERFcEF0SzJIUDFqUUVNeE9wR0VZejMxaFFMWnRyU3d0Ml9rUHZ5c2hYbkVBLTBqQ2NUdG5GOWZIN2dySWZKTFlUUHVoc2l5andINA?oc=5",
+          "published": "2026-12-08T05:13:33-06:00",
           "date": "2026-12-08",
-          "label": "Dec 8, 2026 3:55 AM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:8a55eb1bbd2830de",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Anadolu Ajansı",
-          "sourceId": "headline",
-          "title": "Global markets trade mixed as tech selling pressure eases - Anadolu Ajansı",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGkwVkJrS2IzNDlxS2xObnItNndscWh6Y3FnbmQ3T1ZxZUgzMlB4MHFyZm9GR3ZjMzNaZ3Rud3dLdW9XN2xEbnFaYnRqa0xUMm41bVF0a1d6MnljVHNmSzRsN3J2ejJJMGhaTXZtNmx2Y0FXc0M3UGlHeDdZcVEzQjZXemZXcE8yVmdBT25jZjZzOTFOc3ItQ25n?oc=5",
-          "published": "2026-12-08T03:48:59-06:00",
-          "date": "2026-12-08",
-          "label": "Dec 8, 2026 3:48 AM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:cf13ab6a289397a9",
-          "kind": "headline",
-          "lane": "news",
-          "source": "صحيفة مال",
-          "sourceId": "headline",
-          "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall - صحيفة مال",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV2JDSG5KX2YwaTRwSjM4LXJHQlRiTk1HcG92MVFKdF9NSzVMTFlqV09mWkdOU2lWeHRxSXcxYTFJOEtDSDJiaGQwcjJ0RHJuUUVYUXZ2QTYxTXhTV2JyallBenkxTkJCUXo0STFEeUd6RUo5ZzhrNW0xU1Z3cXJpUjVKc1J2SVF3QngyYjVibUdPbm1aeUE?oc=5",
-          "published": "2026-12-08T03:33:35-06:00",
-          "date": "2026-12-08",
-          "label": "Dec 8, 2026 3:33 AM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:9750a2fd02de4978",
-          "kind": "headline",
-          "lane": "news",
-          "source": "The Business Times",
-          "sourceId": "headline",
-          "title": "DBS’ Tan Su Shan to investors: Stay invested, pick Hong Kong - The Business Times",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbi1FNzRFS2QzcFVfUE9OTnBsWHBLd2cwdkdNRnUtSC1iNXV1UUJObXZMUDNqSTdtMkxlaGJnTGxSd1draEowejN1QlF0QkxlMExZSTZaVGhfeGx3N2xzYUIxN0xHMEFDNGUzZUFPWk1xcUM2X0NVU1pLNXlpVi16TWFrNHhvNlRlM3ZtMGkwazNUa3ZFempMTW5ieUtwZw?oc=5",
-          "published": "2026-12-08T02:41:00-06:00",
-          "date": "2026-12-08",
-          "label": "Dec 8, 2026 2:41 AM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:2c26da2cc683b999",
-          "kind": "headline",
-          "lane": "news",
-          "source": "China Labour Bulletin",
-          "sourceId": "headline",
-          "title": "Hong Kong's inward and outward FDI stocks rise in 2025, government says - China Labour Bulletin",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEdOeDJQdmpHemlaaDhWTXJUV3FxT3ZsUERHaUxraU5CZzRaZmFwMzZiUlhQa0YwTEk3QVlOU0JBdjA1ODk0SU1RNktRMHY3QlczVVFIYUFRZ3hhR28zS0FxbUtHazQ0RFd2QkR5NC1QT1NPalhOa0JHRmdpZHpHZjgxMk9TNjVHV2RMY1hjZnY0UzRFMGZvLVNsSFhFa3c?oc=5",
-          "published": "2026-12-08T02:30:00-06:00",
-          "date": "2026-12-08",
-          "label": "Dec 8, 2026 2:30 AM CT",
+          "label": "Dec 8, 2026 5:13 AM CT",
           "weekday": "Tue",
           "timeKnown": true,
           "tags": [
@@ -6253,6 +6258,11 @@
           "state": "RISING",
           "links": [
             {
+              "title": "Stocks and oil slump on growing AI fears - Bangkok Post",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUFwWEZMRXpoOVFnQkx2WVUzenBZLV9leF9VNW5OOTNkbThuMGJCcm5SX2xvYzFZbVlsandXT2gyRFktckJ1VzFSWXhmV211MzBsdnB1OWMwdWtPYnFybGxZdTBlZmxxRFFiemt5YmZqSGtvSzlLNWVnc1YyVTBOeFpjMXV6akRISnM3aW5UZ085OXQ2VkpkUw?oc=5",
+              "source": "Bangkok Post"
+            },
+            {
               "title": "Stock markets, oil prices slump on growing AI fears - The Weekly Times",
               "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQckhIZlhfR3hEMlJNcl9XQlA4Tm5LTC0zcWJGU1ppTUxoWFgxTzRvMkd1emZHQk9fNGJsMl9KaUd6T3g0NlV4MmRmWkdaRUxaTzFmdGhBc1A4b2tZZUQ2dF9MdmJfMDI5TWJqN0VrRzg2Q1pra0UwTGxTRkpqbVFHTXhOa1BZSE5CNWJLU2dRSnZ4VjljXzRHTWZpVElqdWJNUU5BRnhaT2hLNzhYYUFvcFctN1J2bk9KQ3hfdURoQVNjempEZE9Rc3BWd0gyN2YtYTliRlZHWmFrRlJ4c0NuQw?oc=5",
               "source": "The Weekly Times"
@@ -6266,14 +6276,9 @@
               "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters - South China Morning Post",
               "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZDczMlhxTGo0bUxpa2c1SkpmNzRSUjJSUFZpQVZKSjVwSVlWU25TbjFFcVhHNlJjTjJWcTUwbWRNb0tkS3l1a01SS2t0Y0E5bUllalRJSExEVDFha2VEa19jZlQwdEZibFpTWkZVVmg3elNqQzg5VTlRb3J1MjBpT2Q5VUh5M0xOYjJrLTZnYVNsU3hncm1VTGYtMGhKSnBwNXBoLUU1dHB0dmdybzdGZU9UUDhHc1RWalU4dEhfRk13dl9YOFNhTFcySWNnZEhkUnfSAdIBQVVfeXFMTUVVV1U0ZlRuLW5HY2pvMnJYczVWeWpacWFpQjZNbDlhMTVzX1RkU2Z6d1UwNWZtd1NoUENBOWhoRWVkQ3Q0Y2FDZmRCTFJjalZTcktzVlBnbHJHdzZsUGJ2YmF0NGkxbHd4cDZwMVBHbXhxblRIdFJ2dnR1Yk1uMXJxeGlncFRENXZ0RGhDcDZ5Z3ZWWkFyWVdOWVctSG9WNGJuMGtHRFVIaE5zTncxWUpkQjNsYjBaU3ZINlZ3NGNVRUhVdWQwTVJrVTc0WjQtZHpB?oc=5",
               "source": "South China Morning Post"
-            },
-            {
-              "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall - صحيفة مال",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV2JDSG5KX2YwaTRwSjM4LXJHQlRiTk1HcG92MVFKdF9NSzVMTFlqV09mWkdOU2lWeHRxSXcxYTFJOEtDSDJiaGQwcjJ0RHJuUUVYUXZ2QTYxTXhTV2JyallBenkxTkJCUXo0STFEeUd6RUo5ZzhrNW0xU1Z3cXJpUjVKc1J2SVF3QngyYjVibUdPbm1aeUE?oc=5",
-              "source": "صحيفة مال"
             }
           ],
-          "title": "Stock markets, oil prices slump on growing AI fears - The Weekly Times"
+          "title": "Stocks and oil slump on growing AI fears - Bangkok Post"
         }
       ]
     },
@@ -7165,9 +7170,9 @@
             }
           ],
           "holidays": [],
-          "level": 84623.56,
-          "change": 783.79,
-          "changePct": 0.93,
+          "level": 84605.19,
+          "change": 765.41,
+          "changePct": 0.91,
           "asOf": "2026-12-11",
           "source": "https://finance.yahoo.com/quote/%5EBSESN",
           "note": ""

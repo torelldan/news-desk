@@ -1,9 +1,11 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Current war coverage is on the board: At scene of Kyiv car bomb attack that killed Ukrainian military chiefs - BBC. Global: Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters. Rising topic: ukraine war (4 outlets this window).",
-  "checkedAt": "2026-12-11T20:21:51-06:00",
-  "checkedLabel": "Dec 11, 2026 8:21 PM CT",
-  "errors": [],
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Current war coverage is on the board: At scene of Kyiv car bomb attack that killed Ukrainian military chiefs - BBC. Global: Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters. Rising topic: midterm election results senate (US daily list 100+).",
+  "checkedAt": "2026-12-12T03:21:07-06:00",
+  "checkedLabel": "Dec 12, 2026 3:21 AM CT",
+  "errors": [
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it."
+  ],
   "retainDays": 120,
   "spikes": {
     "labs": [],
@@ -103,6 +105,11 @@
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1hENFBZNHRtaFNuOGFqWjRhR2F4UnZRYS02RVhZWXR3aV9iVlZfWnFPVnNGQXFzdldIOWtHaXdldVlfMDJnZmRMYmd3QTRUQ1N6UFF6WEpubzFFR1NfVWlzYVVJUlhPa1lsa0U5TTRhZlhWcWxRZXVia0U3b3NDWFc5X3dXTW5FRzNGanpqZTFKaFhNMTBXSGQ3enpsWkN5M2Q5dm0yVDJRUQ?oc=5"
           },
           {
+            "source": "WSJ",
+            "title": "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW1mT2RSLVZ0VlB2NTY0MUxBa0c2VFJNMHp0RXRCSDN6OGU1S3BCMXVHMnh5YXlrUGZ0NHBrbVhlM3Bjd3hPai0xTTlpV25XbXZIYUEtbnh5dGhxOFJkUzMtQkdMaVFCcDU0NVpwdUpjZld3eENGMHhnV0hlWW5ScTZKTGducUpCSVVlbFM0X0FxeVEzc2s0dmx3cWc1QnlfR0loQ2E3S0dacmlVUXpDbUtQZXo?oc=5"
+          },
+          {
             "source": "Bloomberg",
             "title": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide - Bloomberg",
             "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0xJblJRV1ZwTGJGN2V6eDZIWEhNODRWRS1YVU05VW9rWVFuc1FJVUcxem1tR2dPdUpmalVVOGkzdzVfM21mdy05LTIydFBCWWY4RWJjb0QtSENFRzhKRFBYNzhIY0JYNzFSNkcxM0VydHYxNWRxNUlXckdHaEl3ekI1UEtFZWcybi1MLUlidWxlUzh5VXFENHAwUjQ4bGNQNDVVaTZZbDBSc2E4bkFmZ1pkNWFmWDF5VmtyMXpibTBFZw?oc=5"
@@ -113,7 +120,7 @@
             "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHpsN1lBTWFjNUhFb0pFeXVOQXlMaWU3d3NvSlVCdnR6djB4YS1IdDV3Q2c3ZzZMOVZoQU1zWmI3ZC1oNVJrQ0piMzJBMkRwNVB5RG5aQ25jdWViSFpzOVZaeE1EMW52OUUyWWZhcXZVbnU2emVMengtWkU1N0IwTlJRUmR1akg1ZDVpYzd0RnVMcFlxeERzQ0Z4QmxaQVJwLUxlbFFTVGhxR3VTYllPWGwxRi1VdXZuYnYxWUJjVnJjSEZyLUE?oc=5"
           }
         ],
-        "outlets": 3,
+        "outlets": 4,
         "region": "North America",
         "state": "RISING",
         "title": "Bank Of Canada Says Inflation Remains Too High - TradingView",
@@ -146,6 +153,11 @@
       {
         "links": [
           {
+            "source": "Bangkok Post",
+            "title": "Stocks and oil slump on growing AI fears - Bangkok Post",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUFwWEZMRXpoOVFnQkx2WVUzenBZLV9leF9VNW5OOTNkbThuMGJCcm5SX2xvYzFZbVlsandXT2gyRFktckJ1VzFSWXhmV211MzBsdnB1OWMwdWtPYnFybGxZdTBlZmxxRFFiemt5YmZqSGtvSzlLNWVnc1YyVTBOeFpjMXV6akRISnM3aW5UZ085OXQ2VkpkUw?oc=5"
+          },
+          {
             "source": "The Weekly Times",
             "title": "Stock markets, oil prices slump on growing AI fears - The Weekly Times",
             "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQckhIZlhfR3hEMlJNcl9XQlA4Tm5LTC0zcWJGU1ppTUxoWFgxTzRvMkd1emZHQk9fNGJsMl9KaUd6T3g0NlV4MmRmWkdaRUxaTzFmdGhBc1A4b2tZZUQ2dF9MdmJfMDI5TWJqN0VrRzg2Q1pra0UwTGxTRkpqbVFHTXhOa1BZSE5CNWJLU2dRSnZ4VjljXzRHTWZpVElqdWJNUU5BRnhaT2hLNzhYYUFvcFctN1J2bk9KQ3hfdURoQVNjempEZE9Rc3BWd0gyN2YtYTliRlZHWmFrRlJ4c0NuQw?oc=5"
@@ -159,17 +171,12 @@
             "source": "South China Morning Post",
             "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters - South China Morning Post",
             "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZDczMlhxTGo0bUxpa2c1SkpmNzRSUjJSUFZpQVZKSjVwSVlWU25TbjFFcVhHNlJjTjJWcTUwbWRNb0tkS3l1a01SS2t0Y0E5bUllalRJSExEVDFha2VEa19jZlQwdEZibFpTWkZVVmg3elNqQzg5VTlRb3J1MjBpT2Q5VUh5M0xOYjJrLTZnYVNsU3hncm1VTGYtMGhKSnBwNXBoLUU1dHB0dmdybzdGZU9UUDhHc1RWalU4dEhfRk13dl9YOFNhTFcySWNnZEhkUnfSAdIBQVVfeXFMTUVVV1U0ZlRuLW5HY2pvMnJYczVWeWpacWFpQjZNbDlhMTVzX1RkU2Z6d1UwNWZtd1NoUENBOWhoRWVkQ3Q0Y2FDZmRCTFJjalZTcktzVlBnbHJHdzZsUGJ2YmF0NGkxbHd4cDZwMVBHbXhxblRIdFJ2dnR1Yk1uMXJxeGlncFRENXZ0RGhDcDZ5Z3ZWWkFyWVdOWVctSG9WNGJuMGtHRFVIaE5zTncxWUpkQjNsYjBaU3ZINlZ3NGNVRUhVdWQwTVJrVTc0WjQtZHpB?oc=5"
-          },
-          {
-            "source": "صحيفة مال",
-            "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall - صحيفة مال",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV2JDSG5KX2YwaTRwSjM4LXJHQlRiTk1HcG92MVFKdF9NSzVMTFlqV09mWkdOU2lWeHRxSXcxYTFJOEtDSDJiaGQwcjJ0RHJuUUVYUXZ2QTYxTXhTV2JyallBenkxTkJCUXo0STFEeUd6RUo5ZzhrNW0xU1Z3cXJpUjVKc1J2SVF3QngyYjVibUdPbm1aeUE?oc=5"
           }
         ],
         "outlets": 4,
         "region": "Asia",
         "state": "RISING",
-        "title": "Stock markets, oil prices slump on growing AI fears - The Weekly Times",
+        "title": "Stocks and oil slump on growing AI fears - Bangkok Post",
         "topic": "oil"
       }
     ],
@@ -196,6 +203,24 @@
         "state": "RISING",
         "title": "#2594 - Luke Reagan",
         "topic": "Luke Reagan"
+      },
+      {
+        "links": [
+          {
+            "source": "Julian Dorey",
+            "title": "Ex-Terror Chief on Wife’s Direct Energy Attack & CIA Coverup | Joe Kent",
+            "url": "https://pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/JULIANDOREYPODCAST4618587038.mp3"
+          },
+          {
+            "source": "Shawn Ryan Show",
+            "title": "#356 Joe Kent - Susie Wiles, Stephen Miller, Midterms and the AIPAC Problem",
+            "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pdrl.fm/55dc8e/pscrb.fm/rss/p/mgln.ai/e/433/www.claritaspod.com/measure/arttrk.com/p/QCDM1/traffic.megaphone.fm/QCD1115845843.mp3"
+          }
+        ],
+        "outlets": 2,
+        "state": "RISING",
+        "title": "Ex-Terror Chief on Wife’s Direct Energy Attack & CIA Coverup | Joe Kent",
+        "topic": "Joe Kent"
       },
       {
         "links": [
@@ -232,30 +257,12 @@
         "state": "RISING",
         "title": "#449 - \"They Broke Reality\" NASA Physicist WARNS of 100-Year Cover-Up | Thomas Campbell",
         "topic": "Thomas Campbell"
-      },
-      {
-        "links": [
-          {
-            "source": "Huberman Lab",
-            "title": "Unlocking Persistent Motivation & Extreme Resilience | Ross Edgley",
-            "url": "https://www.hubermanlab.com/episode/unlocking-persistent-motivation-and-extreme-resilience-ross-edgley"
-          },
-          {
-            "source": "Joe Rogan Experience",
-            "title": "#2568 - Ross Edgley",
-            "url": "https://traffic.megaphone.fm/GLT2760842155.mp3"
-          }
-        ],
-        "outlets": 2,
-        "state": "RISING",
-        "title": "Unlocking Persistent Motivation & Extreme Resilience | Ross Edgley",
-        "topic": "Ross Edgley"
       }
     ]
   },
-  "today": "2026-12-11",
+  "today": "2026-12-12",
   "trends": {
-    "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
+    "google": "Google Trends US daily list answered (10 topics). 1 of 10 Google trends matched today's board.",
     "mode": "trends",
     "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board. The endpoint answered and none of the names matched."
   },

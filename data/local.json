@@ -1,20 +1,20 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "TDOT: curl: (22) The requested URL returned error: 500\n",
+    "TDOT: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\n",
     "TEMA news page answered with no dated notices."
   ],
   "items": [
     {
       "action": "no action needed",
       "confidence": "reported",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 11, 2026 8:21 PM CT",
+      "label": "Dec 12, 2026 3:21 AM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-11T20:21:51-06:00",
+      "published": "2026-12-12T03:21:07-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -33,7 +33,7 @@
       "kind": "na",
       "label": "n/a",
       "lane": "local",
-      "note": "n/a — curl: (22) The requested URL returned error: 500\n",
+      "note": "n/a — curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received\n",
       "published": "",
       "severity": "STANDBY",
       "source": "n/a",
