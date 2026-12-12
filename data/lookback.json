@@ -3,18 +3,11 @@
   "escalated": [
     {
       "note": "STANDBY → ALERT since 2026-12-04",
-      "related": 2,
+      "related": 3,
       "relatedSources": [],
       "severity": "ALERT",
       "sourceCount": 1,
-      "title": "CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
-    },
-    {
-      "note": "STANDBY → ALERT since 2026-12-04",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability"
+      "title": "CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability"
     }
   ],
   "fizzled": [
@@ -73,6 +66,13 @@
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Local protesters speak out against Putin, Xi possibly attending G20 summit in Doral - WSVN"
+    },
+    {
+      "note": "ALERT → STANDBY since 2026-12-04",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "title": "Trump says he doesn't expect Putin to attend Florida G20 summit but Russia will send a top official - AP News"
     }
   ],
   "newSince": [
@@ -102,14 +102,7 @@
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes - Reuters"
-    },
-    {
-      "note": "New since 2026-12-04 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Ganga: India-Bangladesh water treaty set to expire with no deal in sight - BBC"
+      "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters"
     },
     {
       "note": "New since 2026-12-04 · now STANDBY",
