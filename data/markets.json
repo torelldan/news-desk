@@ -101,6 +101,27 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:400062d864932584",
+          "kind": "headline",
+          "lane": "news",
+          "source": "PBS",
+          "sourceId": "headline",
+          "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert - PBS",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5",
+          "published": "2026-12-10T09:30:33-06:00",
+          "date": "2026-12-10",
+          "label": "Dec 10, 2026 9:30 AM CT",
+          "weekday": "Thu",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:e0df04e1235a10d5",
           "kind": "headline",
           "lane": "news",
@@ -855,27 +876,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:277bc74b84256bad",
-          "kind": "headline",
-          "lane": "news",
-          "source": "C-SPAN",
-          "sourceId": "headline",
-          "title": "Federal Reserve Chair Warsh Holds News Conference - C-SPAN",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdU5fbmtNLUVLOWdoTHk0NVBoUVd6NXRtaU4zVGIyckZvdlB6U242bVdQZEw5RHc4R3FWd2stY1FFZlRIeWNfT2l2YTFNYzRBNk83VXN6UlRpT0p6VmZteDlSM3pORjdNUkZlaGhZQWthT2ttVnlsYkJVbWtVeDJsNUFUczhhSUVDdmMtREJKMFVtd1E0aVZfbzBud3p1S29jUUJJ?oc=5",
-          "published": "2026-12-08T06:38:27-06:00",
-          "date": "2026-12-08",
-          "label": "Dec 8, 2026 6:38 AM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
@@ -909,9 +909,14 @@
         },
         {
           "topic": "Federal Reserve",
-          "outlets": 10,
+          "outlets": 9,
           "state": "RISING",
           "links": [
+            {
+              "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert - PBS",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5",
+              "source": "PBS"
+            },
             {
               "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
               "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
@@ -926,14 +931,9 @@
               "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
               "source": "BBC"
-            },
-            {
-              "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News - Breaking News, Latest News and Videos",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
-              "source": "ABC News - Breaking News, Latest News and Videos"
             }
           ],
-          "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS"
+          "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert - PBS"
         }
       ]
     },
@@ -994,6 +994,27 @@
           "published": "2026-12-11T17:04:30-06:00",
           "date": "2026-12-11",
           "label": "Dec 11, 2026 5:04 PM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:fbeef37ced9e6de6",
+          "kind": "headline",
+          "lane": "news",
+          "source": "RBC",
+          "sourceId": "headline",
+          "title": "Canadian inflation to ease in November as energy prices drop - RBC",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHVCcUZpM0ktbU5GWEp0c3gwQWk4THhXN3ZINmdQNHh1T29HM3QtOEpKOFV6aXFxX1RkNVY4Y1hGamZrOTJ4MXBsY2laWVBjZHVBYTJYdUplNTJYR21PMVdRUnhmSkpReXRuNTdoZUt1RVFkTklBalFCZHdWTFdQRjNSeXI1TUx6aGh6d0JTZWJnLWJpSG13eHdPRFNIeGc2RkRoRnAwUDRSSmNLTkFkdA?oc=5",
+          "published": "2026-12-11T08:34:40-06:00",
+          "date": "2026-12-11",
+          "label": "Dec 11, 2026 8:34 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -1108,6 +1129,27 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:45b32195c92a41d9",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Reuters",
+          "sourceId": "headline",
+          "title": "Mexico central bank warns of trade uncertainty, rising financial-market stress - Reuters",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbzM0bm1aU1djbWlvSlZiVTY4bGJ2dmkxZ21fcEVjX0xsRlNvRUtPZ0Y3RExROXNoXzZvd2NDRG5TakNqU204cVNTa0RWdDNBVlI5NnJXd1BVcWwtTEw5dEhVOFBjeFJJcHAxWkFod0g3LWRlbUppZTlWanQ5NkxBS0xaakdxWE4zQlVSZGUxLWdHbEZxRUFkN092NnZockE3dGhnRndnaXNuU1hkcE1HcUY1OGNFa3BZLXRxUFRQdUZQSVk?oc=5",
+          "published": "2026-12-09T16:22:25-06:00",
+          "date": "2026-12-09",
+          "label": "Dec 9, 2026 4:22 PM CT",
+          "weekday": "Wed",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:64e6f382ce68e2e6",
           "kind": "headline",
           "lane": "news",
@@ -1162,27 +1204,6 @@
           "published": "2026-12-09T14:22:02-06:00",
           "date": "2026-12-09",
           "label": "Dec 9, 2026 2:22 PM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:c27dbfbbdba49cd5",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Fresno Bee",
-          "sourceId": "headline",
-          "title": "Mexico central bank warns of trade uncertainty, rising financial-market stress - Fresno Bee",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPVnQtclhXbEdaMXN2M0p4bnpVRnJsWmxCNmZXX3NoQ2FuWDdTa24zVFVqM1hSalRwYzRrTjlMNktSdWpfVHBtOXVPeTY2NHA2LXZxdEEzUXpvRTlOUkJHaWlRUTBkNTRVNlpSNlNkU1BMakh0X0MweTZFSkMxQ2M?oc=5",
-          "published": "2026-12-09T14:05:07-06:00",
-          "date": "2026-12-09",
-          "label": "Dec 9, 2026 2:05 PM CT",
           "weekday": "Wed",
           "timeKnown": true,
           "tags": [
@@ -1799,27 +1820,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:9b3cb9e7d25ec090",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Global News",
-          "sourceId": "headline",
-          "title": "Bank of Canada seems set to hike interest rates Wednesday, economists say - Global News",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSN25KZDFobmowd09fbzg0bDdMaGZteXphTmZBS0JjYjZiSW1VREtqUEhCdTRYOXdieGpaYTBGTzhOb1lZeUVjRDFuMFZKYWU5S01QaWJ0R29kdDMyVml5N1lteXpacGlKc0NQNGU2SDJhcnlWRTdGaWNRNmE?oc=5",
-          "published": "2026-12-07T05:00:43-06:00",
-          "date": "2026-12-07",
-          "label": "Dec 7, 2026 5:00 AM CT",
-          "weekday": "Mon",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
@@ -1853,9 +1853,14 @@
         },
         {
           "topic": "inflation",
-          "outlets": 4,
+          "outlets": 5,
           "state": "RISING",
           "links": [
+            {
+              "title": "Canadian inflation to ease in November as energy prices drop - RBC",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHVCcUZpM0ktbU5GWEp0c3gwQWk4THhXN3ZINmdQNHh1T29HM3QtOEpKOFV6aXFxX1RkNVY4Y1hGamZrOTJ4MXBsY2laWVBjZHVBYTJYdUplNTJYR21PMVdRUnhmSkpReXRuNTdoZUt1RVFkTklBalFCZHdWTFdQRjNSeXI1TUx6aGh6d0JTZWJnLWJpSG13eHdPRFNIeGc2RkRoRnAwUDRSSmNLTkFkdA?oc=5",
+              "source": "RBC"
+            },
             {
               "title": "Bank Of Canada Says Inflation Remains Too High - TradingView",
               "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1hENFBZNHRtaFNuOGFqWjRhR2F4UnZRYS02RVhZWXR3aV9iVlZfWnFPVnNGQXFzdldIOWtHaXdldVlfMDJnZmRMYmd3QTRUQ1N6UFF6WEpubzFFR1NfVWlzYVVJUlhPa1lsa0U5TTRhZlhWcWxRZXVia0U3b3NDWFc5X3dXTW5FRzNGanpqZTFKaFhNMTBXSGQ3enpsWkN5M2Q5dm0yVDJRUQ?oc=5",
@@ -1870,14 +1875,9 @@
               "title": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide - Bloomberg",
               "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0xJblJRV1ZwTGJGN2V6eDZIWEhNODRWRS1YVU05VW9rWVFuc1FJVUcxem1tR2dPdUpmalVVOGkzdzVfM21mdy05LTIydFBCWWY4RWJjb0QtSENFRzhKRFBYNzhIY0JYNzFSNkcxM0VydHYxNWRxNUlXckdHaEl3ekI1UEtFZWcybi1MLUlidWxlUzh5VXFENHAwUjQ4bGNQNDVVaTZZbDBSc2E4bkFmZ1pkNWFmWDF5VmtyMXpibTBFZw?oc=5",
               "source": "Bloomberg"
-            },
-            {
-              "title": "Bank of Canada rate hike expected as inflation fears persist - Mortgage Professional America",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHpsN1lBTWFjNUhFb0pFeXVOQXlMaWU3d3NvSlVCdnR6djB4YS1IdDV3Q2c3ZzZMOVZoQU1zWmI3ZC1oNVJrQ0piMzJBMkRwNVB5RG5aQ25jdWViSFpzOVZaeE1EMW52OUUyWWZhcXZVbnU2emVMengtWkU1N0IwTlJRUmR1akg1ZDVpYzd0RnVMcFlxeERzQ0Z4QmxaQVJwLUxlbFFTVGhxR3VTYllPWGwxRi1VdXZuYnYxWUJjVnJjSEZyLUE?oc=5",
-              "source": "Mortgage Professional America"
             }
           ],
-          "title": "Bank Of Canada Says Inflation Remains Too High - TradingView"
+          "title": "Canadian inflation to ease in November as energy prices drop - RBC"
         }
       ]
     },
@@ -2784,9 +2784,30 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2dqWXBsN2VCQkZRU1Brc0RNTVBIZmhRTGRvRVQzUzFyYUNERDNOVWtGbjBHX3hwbERPbnRFdEFGNW1TV0JvcDRhbUEtR1JLSF9XN3BFMTBER3pRSWFwOW1EQVhJYXFMODFNcS1Db3ptTHBSVzRNQmI1eGtxbzNqTEEyMmhScl80d3ZXaldJaEQ4MVlTY2xCdHJ2Uk1NUTJfbndsUTkyajZnbndUMUhaSHJzNU16elFMQ0dwcnpyTQ?oc=5",
-          "published": "2026-12-12T15:24:14-06:00",
+          "published": "2026-12-13T03:20:51-06:00",
+          "date": "2026-12-13",
+          "label": "Dec 13, 2026 3:20 AM CT",
+          "weekday": "Sun",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:d91dbbcef1151a87",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Investing.com India",
+          "sourceId": "headline",
+          "title": "Russia shares lower at close of trade; MOEX Russia Index unchanged - Investing.com India",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUp2T1B5VFRlNmlwdjRnUmwxUDV5RkNIa2hFS2t0ZkVXY1VLNndjaGxSOHoxRlZoaUZMYjFzUVgzd1p4Si1MN2EwT3hGZHlLTHZlTnhRMU41TzMyckhWZmNqaG9ubmdOcDhEaGRWRXZMTldLSFdmdTR1LWZfSi00LUpLaVQyZmdCdXdkM1RTREVTOWtwejMxbjFxQXFzOFUxcm54UTNpY0xCdHRLcjhMekJfbDNJektXYmJhQ2t3?oc=5",
+          "published": "2026-12-12T21:09:46-06:00",
           "date": "2026-12-12",
-          "label": "Dec 12, 2026 3:24 PM CT",
+          "label": "Dec 12, 2026 9:09 PM CT",
           "weekday": "Sat",
           "timeKnown": true,
           "tags": [
@@ -3468,27 +3489,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:2ef4771442b22904",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Investing.com India",
-          "sourceId": "headline",
-          "title": "Russia shares lower at close of trade; MOEX Russia Index unchanged - Investing.com India",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPXzFHeWpxbGtFLWpXaTFIRk10aFhpV1NLaVYwOHBFSHVwYktDMmRZN0xOWHNXLXNCdWY3R3U5TzlQdlhOcXJnM0ZBWEY4b1Y2cUtRb0NnUktPR05MTkQ1cnRXa1NjMWRYdDhGWUs3ZllzdmpnWVpHLWhvaW12MFZPR1AtVE96VXJ4TjJXYjBJSU1oNzR4Z2VjNENMV1ZhSWd4bExYTm52UVFVakJwcFhEVm5QQ2tzYWJfYUc1aHhn?oc=5",
-          "published": "2026-11-22T02:00:00-06:00",
-          "date": "2026-11-22",
-          "label": "Nov 22, 2026 2:00 AM CT",
-          "weekday": "Sun",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:7eb1e19dba82323e",
           "kind": "headline",
           "lane": "news",
@@ -3670,6 +3670,48 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline:b07e9f4d729158ca",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Yahoo Finance",
+          "sourceId": "headline",
+          "title": "Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests - Yahoo Finance",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVh5N1daMzRTTjRISDkwN2dhREwtN1RxdkZoeDRBS1IyQ3NRV2ZlQjFydzBhTi1xSjZrTzE0X2hSZG1IalVfZmRNSEZnYW9hd1FFeFRSWFBuX0pZZ2VOZU96QkRpeVlLa0VVWGpqTmcyVVhUSk03S2hkZUZua0hYbU9VMjBJbzZ6d29EdGZ0bUlHRjZYM3pUb1JFeHFKaVE?oc=5",
+          "published": "2026-12-13T03:38:35-06:00",
+          "date": "2026-12-13",
+          "label": "Dec 13, 2026 3:38 AM CT",
+          "weekday": "Sun",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:3f666a2fb222926f",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Bloomberg.com",
+          "sourceId": "headline",
+          "title": "AI Bust Threat Gets Xi’s Attention as China Faces Off Against US - Bloomberg.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzNGZ0NyVlpES01pQnpldktkRktHNzR1Tk5QWHduYVgwdXZrUU42LVg1YWxYRFFJdnVfYnlYZXlJVFZSaVZkdjM3UzRmZnQ2RFEwQlFHWGlBNGRPODdEMEJIT2xjdmFnMDU3SXRHUElieTl0SGVQckJybmFFMUtuMjhfdzhYbGE0T2dEcmc5a3FYU19hQU1GM1FVXzRYNUhWQlI0UGNBY2sydWFodmo1NTVEWllmdw?oc=5",
+          "published": "2026-12-12T23:00:00-06:00",
+          "date": "2026-12-12",
+          "label": "Dec 12, 2026 11:00 PM CT",
+          "weekday": "Sat",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:b3a2e1b9c0d42ef9",
           "kind": "headline",
@@ -3923,6 +3965,27 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:351ff398676f4cad",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Bloomberg.com",
+          "sourceId": "headline",
+          "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War - Bloomberg.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzgwUFhsakVyRVBZenVfWGZZYXNlbjdadUFDMGlJakZwVTBJOHZFX2M1dXBCMkhhYlozNm42U21HSXlSb2o0a2VldVlod1lNUHd3UmptT056Z3dRSzlobE92RG1zZk9uVVFvT3FfT0hSbzEwRk9jbGhBbnZWVDlYMmJFNEt0aGpYS1JNV01JMjFCYjR5NHpleDNzMlpZWjdBMzkydkdLQWhkbk9oeElNcVdn?oc=5",
+          "published": "2026-12-09T22:18:00-06:00",
+          "date": "2026-12-09",
+          "label": "Dec 9, 2026 10:18 PM CT",
+          "weekday": "Wed",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:acd8e202a297b158",
           "kind": "headline",
           "lane": "news",
@@ -4007,6 +4070,27 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:f80470574a53e5ef",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Investment Week",
+          "sourceId": "headline",
+          "title": "Market Movers blog: US futures down ahead of likely Fed hike - Investment Week",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+          "published": "2026-12-09T02:00:00-06:00",
+          "date": "2026-12-09",
+          "label": "Dec 9, 2026 2:00 AM CT",
+          "weekday": "Wed",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:6ca7ea7be3adb53e",
           "kind": "headline",
           "lane": "news",
@@ -4028,18 +4112,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:be4bf33720e388fc",
+          "id": "headline:bc8966440d6acf3c",
           "kind": "headline",
           "lane": "news",
-          "source": "Investment Week",
+          "source": "TVP World",
           "sourceId": "headline",
-          "title": "Market Movers blog: US markets fall as Nvidia dives another 7% after reporting delay - Investment Week",
+          "title": "LOT announces new China route during Tusk's diplomatic push in Beijing - TVP World",
           "guest": "",
           "note": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
-          "published": "2026-12-08T02:12:12-06:00",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkZrTUk5Vi05SXc4UXpTZldLX3EyWm5kSjNhcnUxTE1BcTJweTQ4al82eklnVGV6Y2xDbU5QMHdHZlFyZndHSDEzSTI2ZGJsOTVHb29ZaWJVeldUNzF1RWd6ajlQbEcwM3NqZGp1bmk0aDhudTdkVUYzdU94THZUTlBnT1hRZXc4TjVLVlljNE1VS3RRdDJXQw?oc=5",
+          "published": "2026-12-08T05:00:00-06:00",
           "date": "2026-12-08",
-          "label": "Dec 8, 2026 2:12 AM CT",
+          "label": "Dec 8, 2026 5:00 AM CT",
           "weekday": "Tue",
           "timeKnown": true,
           "tags": [
@@ -4385,48 +4469,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:e8845a90870c19b5",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Bloomberg.com",
-          "sourceId": "headline",
-          "title": "China Tries to Build a Floor Under Its Sliding Stock Market - Bloomberg.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5",
-          "published": "2026-12-03T22:33:00-06:00",
-          "date": "2026-12-03",
-          "label": "Dec 3, 2026 10:33 PM CT",
-          "weekday": "Thu",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:edc71532655baf79",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Yahoo Finance",
-          "sourceId": "headline",
-          "title": "China's central bank to assess AI impact, keep policy supportive - Yahoo Finance",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDI2OUFKVGV1SGhrN1UzV3k0SGprQzRJbXliMlVzVTVVaXVOSE1Ra2lIWjA2cTA5VDd5LUgwY1QxSkxKVUh3NVJmX3JpcTdqc0FjNVU0eGw1LS1xWmFWdEFiNFZNX3FZR3ZscG1oaEZhLTFkcXBtNkJ3akVnYmYxY1dEV3RlZnAyQzhWaF9RWnRfNzZkeGVKc093?oc=5",
-          "published": "2026-12-03T19:12:00-06:00",
-          "date": "2026-12-03",
-          "label": "Dec 3, 2026 7:12 PM CT",
-          "weekday": "Thu",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:07bd38671f6255ca",
           "kind": "headline",
           "lane": "news",
@@ -4448,60 +4490,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:fd14ac0324285f07",
+          "id": "headline:e8845a90870c19b5",
           "kind": "headline",
           "lane": "news",
-          "source": "The Economic Times",
+          "source": "Bloomberg.com",
           "sourceId": "headline",
-          "title": "Chinese stocks steady as rally fades; investors weigh growth concerns, US rates - The Economic Times",
+          "title": "China Tries to Build a Floor Under Its Sliding Stock Market - Bloomberg.com",
           "guest": "",
           "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaDhza3FORzhaejJ5YkZDS3VoUjRWeWRiZHp2Y25rUVRERVJjeVVybC15SlZzSHVyNFR3X040cUdRbk8wanVXYVFjQUhac2c3NThiZzZDZFpDSVNOc1BMRzJ1S0UzbHFtb1VGOXpUQURFcDFEekhlalZtNlVnOTJ4TjBZbXVkZFdLVmgtSlkyZmhLZDV6cHpHMVdxRmZRWHIwTld0dFlxSFdfS2htSVRldHh3MkZGdmZnRzN2dGhSQU9xOXg3RGFTMl9pbHlCSU9DcU5jNHJuRFJwSFUxM1Q3STZpQ2liRkVfMEHSAe8BQVVfeXFMTXdrZy14NzRFYnJmQnY5ckYwU3lxZkpCb0FJVlVRZmtxbHNEdFNndU9FM2NtM280bUhzMmpRNThabjgxdVkyNjRWRHptcmxQOXpWRWw3YTh5WTNwUk1obHhhTHRsMmI3U1Y3Y3NIUU03LVl1LXlLSGY1T3hQc2p4bm5hVkNGRjBmX1lkaC1NazNyVWpnekFYU0h3UnJOeWRxWFlNUDhJaVZId3ZwZmJHWl9VVzFlTjZxdEFYR0VHX3FUR1h4ZE9vMThBemNJNEM0M0JXY2V5RTBHLTFpVTZPc3QtaWQ0RTdfZlRkNFlZV28?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5",
           "published": "2026-12-03T02:00:00-06:00",
           "date": "2026-12-03",
           "label": "Dec 3, 2026 2:00 AM CT",
-          "weekday": "Thu",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:f4fb9b22a4ded52e",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Business Recorder",
-          "sourceId": "headline",
-          "title": "China stocks flat as policy-driven rally fades, economic health in focus - Business Recorder",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XRzFHNHVPR0FubUM5dU1hbWVKSzg3ZC1BR0I1WTFrcUM1Rm5Ga25SLVZBR0NUODQ1LVZ5Y1A5dVI2UldnbU5sWGVHUUVEa2o0dTZwMjNn0gFWQVVfeXFMT1dHMUc0dU9HQW5tQzl1TWFtZUpLODdkLUFHQjVZMWtxQzVGbkZrblItVkFHQ1Q4NDUtVnljUDl1UjZSV2dtTmxYZUdRRURrajR1NnAyM2c?oc=5",
-          "published": "2026-12-03T00:47:55-06:00",
-          "date": "2026-12-03",
-          "label": "Dec 3, 2026 12:47 AM CT",
-          "weekday": "Thu",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:6936b8560296db50",
-          "kind": "headline",
-          "lane": "news",
-          "source": "TradingView",
-          "sourceId": "headline",
-          "title": "China Services PMI rises to 51.4 in November, beating market expectations - TradingView",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZHFLRThVaE9LWWs2THh4dmVmY3ZmVWQ2TFpBaG9KVjQyS1JuX21XOXY1U2plOUoyNjVGQzItRmtqQjd6U2FJU1d2b3BhR082Z3Zid3VENVlwbTdZd3E3a0RlMmIxU1lTV0VCbWtBaFZtQnRmaGQ4X04yOUtpMExXN3lLbFNFU0VJSnlUcWVtalZYZ1FYVVlPbldYUDVnb2dVUmY0VnRjdlVhYXhJRzQxeG91dmd1OEs0QTI3ZVRneEFqZkxBSTBtR1BSQTZPc0tK?oc=5",
-          "published": "2026-12-03T00:25:00-06:00",
-          "date": "2026-12-03",
-          "label": "Dec 3, 2026 12:25 AM CT",
           "weekday": "Thu",
           "timeKnown": true,
           "tags": [
@@ -4539,12 +4539,33 @@
       ],
       "headlines": [
         {
-          "id": "headline:0d4c3e321a13bd61",
+          "id": "headline:900849847aacfdd7",
           "kind": "headline",
           "lane": "news",
-          "source": "Bloomberg",
+          "source": "bloomingbit",
           "sourceId": "headline",
-          "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg",
+          "title": "BOE, ECB and BOJ Poised to Raise Rates This Week, Deepening G-7 Tightening - bloomingbit",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JSjNEY1dJY1FIVC1jSUxBSV9GUG9KaElDak5JUVo5UzR4UTJLY1FrWmJtQ0FiMFpmZDNOM2VZX3VPaDFicVRFSTA5MVhrdzRkYWFKWg?oc=5",
+          "published": "2026-12-12T18:43:08-06:00",
+          "date": "2026-12-12",
+          "label": "Dec 12, 2026 6:43 PM CT",
+          "weekday": "Sat",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:91d954a09f07df58",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Bloomberg.com",
+          "sourceId": "headline",
+          "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg.com",
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
@@ -4803,6 +4824,27 @@
           "published": "2026-12-09T20:26:03-06:00",
           "date": "2026-12-09",
           "label": "Dec 9, 2026 8:26 PM CT",
+          "weekday": "Wed",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:5b8c28d32d47355e",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Nation Thailand",
+          "sourceId": "headline",
+          "title": "Europe's economic weakness puts Thai exporters on alert - Nation Thailand",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lOTRjQ3ZJTFlzWTRJcVNOa0R3U3IwOFRoMlRJNEFjcnBaN2RhZE5VMUEtcG1WWmt5X0hjeGhCOWlXWHAtNTYwdi1RVk1wWDducUI0Y3gxVFFJODJLbU9jRnBrV3E4alk?oc=5",
+          "published": "2026-12-09T19:39:00-06:00",
+          "date": "2026-12-09",
+          "label": "Dec 9, 2026 7:39 PM CT",
           "weekday": "Wed",
           "timeKnown": true,
           "tags": [
@@ -5335,48 +5377,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:e21411cccdfe7734",
-          "kind": "headline",
-          "lane": "news",
-          "source": "EUbusiness.com",
-          "sourceId": "headline",
-          "title": "Eurozone Economic Calendar - EUbusiness.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fM2hLY0ZSOUstVW9hYU9yWFJ5QmtLNWRxbjNwOFluNkV1eWx5MnRLQ0JEc1lRTGZlSWVNTlY1aUkteXI1NThhWlVJZTJhZUlNa2VHYmFtOS0xMjlIZHlz?oc=5",
-          "published": "2026-12-06T08:00:00-06:00",
-          "date": "2026-12-06",
-          "label": "Dec 6, 2026 8:00 AM CT",
-          "weekday": "Sun",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:dc79bf72f17b2a50",
-          "kind": "headline",
-          "lane": "news",
-          "source": "FOREX.com",
-          "sourceId": "headline",
-          "title": "EUR JPY maintains strength ahead of BoJ ECB - FOREX.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3hWVkNkdTIxQ3cycjAtT1RsOW5VTTMzS3hQT3hTcGFqQXFLYXFvX2xoNThnaURPUmJUX0RjOHUyc3dReVlPc0tfdERDX3NodEJpQzY4X1dHdDZFYjZLdlF0WHJQMzlYRlFBaEFKTkk5YVFKMkNBblU3OGdBUXZraEY2bnVBLXFleHA1N0xCMDA?oc=5",
-          "published": "2026-12-05T11:48:53-06:00",
-          "date": "2026-12-05",
-          "label": "Dec 5, 2026 11:48 AM CT",
-          "weekday": "Sat",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
@@ -5434,6 +5434,27 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline:4d207f6151193780",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Yahoo! Finance Canada",
+          "sourceId": "headline",
+          "title": "Fosun International Limited (0656.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ia2xqRUFHSDdUc29ac0F5OXFWLTIxbGszcDZwb2t1anVIUmJyd3lQM3FBUTQwWWlXMVJuM2lCamdicUFnMXg2UEdRbTM1U1dmTjRlOUxB?oc=5",
+          "published": "2026-12-11T22:00:17-06:00",
+          "date": "2026-12-11",
+          "label": "Dec 11, 2026 10:00 PM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:a8d0e4007a05411e",
           "kind": "headline",
@@ -6233,39 +6254,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:62ff8e058ff7bf8e",
+          "id": "headline:457837d5d42dd371",
           "kind": "headline",
           "lane": "news",
-          "source": "BNN Bloomberg",
+          "source": "The Times of India",
           "sourceId": "headline",
-          "title": "World stocks advance after Nvidia and other AI stocks drag Wall Street lower - BNN Bloomberg",
+          "title": "Global stocks rise but Wall Street reels from Nvidia-led AI selloff - The Times of India",
           "guest": "",
           "note": "",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNblNodVVlRVVheDdNQl80eHBGbVdhRHM2eXNYTkRiUGh5WnE2MVpHN2VJREtHTlloVGFFdWd1T3N0Z2I2VlRZeWJkRHozamlEekd6aDhZd0s2QkdmLURQREJpUDVIWUFnc2JwS1E5VTRBUXFRcWZhbE1rdnlQNENoZnBiWWdHd1plR1JPbnN0cF90d05RVUh4UWQ0U0hYVGQ4TDdWU3dtYWFYSHQxNG9vckRjT0MwT05IcGZqSmRvUmhqa01Gcy1YdW9HLUpwcEE?oc=5",
-          "published": "2026-12-08T05:24:37-06:00",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX2VoNzNFY01YYTRoYnhXVlpNSjNYVXZ4elRvMHBSSk5pR0U3MjlHd3F6bHQyQU5HbE1UaXczTjJOTlhFaDBmd3hwRGpqZlM0U2p0MmtJaVVOVmNzd0ZvTGcwQjhMS3k0eURxZU52YkllSEctQmN4R2tuQ3NNYWVYQ1VoblNCbTZ4RThPM3BTeS12VU5jeHc5emZmdDJROThTazJQQVdHUk9TR2lYY0lIZU82Zk91ZFFheVFxRU1yN0h2dGxKZ0o1bmRQd0E5UWluSEhHbkJ5VXYxNmtiNUsyUVp4NzZ5UDdobmMtTDVFeTJmM1HSAfgBQVVfeXFMTzV1SDJLSlZkOUo0aktlYUcxOWhWZnVjQkIxdkdmWGFtU24xVU95UTljM3lpU0Q4LWptbmxRWHZneGR3bFkwbnhRbXRJd1FQbE5VUVFZVk9xVlRBYWZJZHc4Yy1lcERLdVhHNHVmeGhaRGY5ZmsweTdGS21PaXdrMmxIY1Q4em9sN2VxWW9hbEd6b3NRTzc1Rzc1SHRodzR1czkyUEx4Wkl6ZGtYZzZTcDl1aGR2UjFJQWpuY3dCanVjMVB1TGVBMXJWRFl4VmM4OXFWMVV2dW9kX0daR0xRMnlJUDJhYzdCWWM5amVuUTN2ZnhkV3d5TGM?oc=5",
+          "published": "2026-12-08T05:31:00-06:00",
           "date": "2026-12-08",
-          "label": "Dec 8, 2026 5:24 AM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:1bf1eafddd0ea479",
-          "kind": "headline",
-          "lane": "news",
-          "source": "The Globe and Mail",
-          "sourceId": "headline",
-          "title": "World stocks advance after Nvidia and other AI stocks drag Wall St lower - The Globe and Mail",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPajFWWTkxLXNtR2pmWVdDb0phVW1WYjdSZUJ5cWpZeXhnX3ViY2duaG4xOVpaakNabUU2eEVUcGFXUHN6UFRhMTFXZS1GZ2NHcFVoWWh3U2xCZnk5cEt1WkRQMmFBeUpVVTVGS3FzV3E3M0pnancwU3NMVGRWR05YR0wyYnY1ZWpwdGJNX2ZtTjM1b1NPRFF2aDlreGZLcEF2Tnd6cERFcEF0SzJIUDFqUUVNeE9wR0VZejMxaFFMWnRyU3d0Ml9rUHZ5c2hYbkVBLTBqQ2NUdG5GOWZIN2dySWZKTFlUUHVoc2l5andINA?oc=5",
-          "published": "2026-12-08T05:13:33-06:00",
-          "date": "2026-12-08",
-          "label": "Dec 8, 2026 5:13 AM CT",
+          "label": "Dec 8, 2026 5:31 AM CT",
           "weekday": "Tue",
           "timeKnown": true,
           "tags": [
@@ -7988,9 +7988,9 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPc0dnUnJvZzFpSmNKRUdFSnFKeUp6RG1JaVh1V2J3S2tzNEtOci1VcVZQWElBcERLQ2pPQUVuM0N4RkhQa3VGSTlqY2pWQ0JXZjJndU5Ma2ZlakRPV292QTZzTkNHWk94aDQtcDBEcWp1enEzRGlzZENaRk1ZUGJQTGx6YWQteDJNWWhoZ3RMM3ctcjBfczNpelgxc2RCbzNUUXZER2JzOURMSDR1UDhEMGFlM2hHbnVfVk9YQndJb1JUbFJFeEpMV0R5enlMLU5TOWtsTW5GWEpWTzdkTkZZYjdVNS1UaUR1dnVqa1NDeWtURVdJTDV0S1RRYk1aTV9ua2dkajFvWktmY0U4Q0xrUmVTak9sS25PNW9GTndqdmtlVW1oWXJKZkFLUHFzRjlQMTFJMtIBugJBVV95cUxPRlNqQ25CYVY4eE9LRWhIMVpnTDhSQ1NEbmdua3F5MzZOdDNqdGdnVlF2cjFON25FTFhaZGd4VXNXMkFmc0dmcEx6d2VuQ1owcVpSb2ZZbUpDVjBScVYyRmZyUzRGNEl4UUtReERHazhFdVVMNXl2SkVtaWdYc3kxR2l2LV8wVWhFdkFMS3hHaXQ4VlZLanNHOUlQT0dyTjRfbFpRNDVsWTJWMEFkM0M3WERHVU5JMlRXOElIdDd0R3VYMlY3ZEc5WnFaT0Z0NnZLT0VFd0hUdFhxdmVYYmYzUHU2aEs1U3pJcHBqZ21reXFNYTJZa2ZKNkJTZEFRU0JGTUhycFlBUjlaNE9MamppYVpZN0JDOGlrU2dITjRPWEY5UThCcFRGaGxoRHlRWUdGMlk5S05nN3pYQQ?oc=5",
-          "published": "2026-12-04T01:29:17-06:00",
+          "published": "2026-12-04T02:00:00-06:00",
           "date": "2026-12-04",
-          "label": "Dec 4, 2026 1:29 AM CT",
+          "label": "Dec 4, 2026 2:00 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -8000,18 +8000,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:6548adf09067b40a",
+          "id": "headline:ba7fc5946bce9697",
           "kind": "headline",
           "lane": "news",
-          "source": "ET Now",
+          "source": "Telegraph India",
           "sourceId": "headline",
-          "title": "RBI hikes repo rate by 50 bps: What it means for stock market, bond yields, Indian rupee | Experts decode - ET Now",
+          "title": "Sensex rallies 430 points, Nifty ends higher after RBI rate hike; bank stocks lead recovery - Telegraph India",
           "guest": "",
           "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRVNmYUc2YXhLYm1QM0pWSHgzSnRHNjFlRjVmRU9MbVN5QTAwaDNxcmpEM2J0VnVwbHZtb0ZDS0Nad3M4TWFGcG9WV2ZjVWFhbnlueE9NUFpzSGg3VW5DeVVnS3ZzQzQ3U0pza1NFUy1VRDFhLXdzNVM5Nl9NdGJtUWRPRERFTzliM0RJWHJzNV8zbklHaGtoQlVCaHNKZTNsT3dTZ1lwVjdzMklkZUFLbjZUc0lQYjVnaEdKMWNTcm5iZGNyUWJyUDd5T1MwbW93RkdQTDl5cDBvU0lOSi1XdGNXQy1ick3SAewBQVVfeXFMTzc0QUh4b29nMEw1Z2dGSGVOOHk1UjVVRUNPRzJqU0kyQWN2THQ0LUxsUVdLQUZvZnVuSlB0RWFXd2pXYmpidGJsSzZsRndUbFJ0QWhDZ3ZlZUN2dWp6ODhWQWhwTXFpb0RDSWNOaktrU0hYYk5JVWFKc0NIUlRUQXZhdVViNmpGRVJ6VURkdUNrZ1lvRGFLWldtUGlzaTFqNVFnenZTajg1dEpqMnhoRGtJeGE4bzktcTNqODcwX2RiRk01a1VkUHhpa2JnSXFYU3ppUzFjR0hKTVgyVmt6LU9DZTZFMGZXR3cyTm4?oc=5",
-          "published": "2026-12-04T00:53:19-06:00",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2txZDRKVnFaTzMwejdZZGtTeGFHQzZnd2hiZnpSTi16R0JPdkM4blNxbTZ2UDloaVBQZTJXeS00VVpFbC1WTkFaaDBmWHJsSVRtOW1rbXVRYTlWMEVJX2xNVVl4SkhScDd5SFBGMXZGSUV5UldBVjgtUHNPSlhpaEdVdFNUNE9KZW9iLTF5NnFQMXByNW5OZVV4QndDYzlWLUN5SDUzMlhZWW11VHprWk9tM2F5MHRoY19Qa2JYdUlPWW5i0gHKAUFVX3lxTE91dTZnWjAxZngwcUVRaHdrX3VyYk5DUFJZemlPMmh1ZDIwbnBSdmdyZUNha1BKYUpURzFISkdfemZjM1NxMzRUaTJIZEp6Wmw5bFV2dVUwVldqc2gybVAwSGxtTmlfZnZZSHZpRnk0VVh5RVVDN1ZvdkxUaVpsbDVrcDRkUHNMNTd3SUJ3b1pWX2pYaXpnRS1lekxIR2s5Tk9BTjl0WmFva0NxSno5NkFINXdWSHBiTXpoMGtZdXgzdXR0ZVlTbzk1Nnc?oc=5",
+          "published": "2026-12-04T02:00:00-06:00",
           "date": "2026-12-04",
-          "label": "Dec 4, 2026 12:53 AM CT",
+          "label": "Dec 4, 2026 2:00 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -8021,18 +8021,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:c1227a49b07e45ad",
+          "id": "headline:33454e175736d1fa",
           "kind": "headline",
           "lane": "news",
-          "source": "Free Press Journal",
+          "source": "Business Standard",
           "sourceId": "headline",
-          "title": "RBI Raises Indias FY27 GDP Growth Forecast To 7.5% From 7.1%, Citing Economic Resilience And Investment - Free Press Journal",
+          "title": "RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance - Business Standard",
           "guest": "",
           "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaUtjTUxkWXdQblE0UTA1Tmk3aUU4WFRoMVRWTFZJT3VPRFAtdE1NU0dUX1l2a1JHUTczRkhldW5XREFrRHRHMlVCbnlzbU5LME9kY2w5NURqRGVwSTJLYkFzOWlEdzV3TW9qSWt2Q3pnajZ1YTF6cVNYWE10dkJsZVV5aXFaVVJKc3F2ZGhGb3V4VUozVWZ1OFY3Z2lMZHBQWEJsYmlEcHU5WkcxZmhEVjd6T0xPcVJiUDluTXV1WjdvN05QaHRrV3pBNTcwajVCNFhsZHBTVUN5bGZxR04wbG9B0gHnAUFVX3lxTFBINkpYLU94X3FaTWxvNm1LbGo5cXVwaEEwSk1qZ0UxMjdRck54czJJRWF6MDh4V19nQnRraTNaREVkRXM0Z0FVRDNpSXFJM0hzNVR3TGhMdHV4bWhDazlWNWlJS1lBZkt5MFhVdE5WQlJSWDgySTkzS1BPT3FDcVA3d3V5TWtleWlsMk1aSHFnS1VrV3NPUHZIQ180SjRRZGJjZGxNc2UtT2NzeVpGTTJpS1gxS0JqU3l2SDBRWW1kaFZ3RTNBWldBT196LVRReHVRV2I0Ulp4dkhYdU5aUFQ2RDBuLUNySQ?oc=5",
-          "published": "2026-12-04T00:33:08-06:00",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGZVcm5xdzdmOW5DOE1vWHNueGNpNldHT0xKOEtQRHhPVXlVWGF1UHAtM1lZZWJKYTBCcGJvazhhTFBZblB3cHMwMDFVZHV0NHpvYUhsVWlvcjZScUJvT0RXVEI5U1BvbHFfbG8wQ01OYm53UnA3ZkNVbU5McXRXWllNNXlEX3p0NEJ0TUptalg3MnpOWUI3bG1GTEZvaFpwUW44N3dJRTNPS3JGamItYTQtU2QtcmJxVnpyN3NqdTB1anhPV1FzTjBFZlRNNzZ5VWdLT2FlNNIB3AFBVV95cUxNUEc5Wnd1RGpmU1NIOUktNG52UUJDVzVtZk05RjJVVWppWmduNEh6akd2RTFBU3N2WVZZQUJxUU41dTBWeUMyS3FRWkJEWXJfaEdHNXZTNmFqUTdqVU0wdWJfWEdRbm4yeHhiaEZmWFBwUElxZW5kZThGdzZIWHh3djlJODd6c2tEYUhCTVgwTFI3dDdHemtsbmFtV2I3T0xLMGE1YnRmUllmMnkteGZGWmZLcHhIX1RLaGlFaWUxVHBqdEVYQmR2ZWJNdUhtS1VOSVJrbk5fZG1KSXNj?oc=5",
+          "published": "2026-12-04T02:00:00-06:00",
           "date": "2026-12-04",
-          "label": "Dec 4, 2026 12:33 AM CT",
+          "label": "Dec 4, 2026 2:00 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -8042,18 +8042,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:b936bb85dd5be24e",
+          "id": "headline:f80ddde8c372a5dd",
           "kind": "headline",
           "lane": "news",
-          "source": "OrissaPOST",
+          "source": "The Economic Times",
           "sourceId": "headline",
-          "title": "Sensex gains nearly 800 points as markets rally after RBI’s rate hike - OrissaPOST",
+          "title": "Nifty, Sensex fall marginally ahead of RBI MPC decision; rate sensitive banks, auto, realty decline - The Economic Times",
           "guest": "",
           "note": "",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkRpVnByS2ZtMEZQY21QMVQ5NEw3c2pwMV9sT2xsMWQxR2RSOURpV0lCcHV1My00QVhQNk9yc0ZpeEh0ZElDT2tnOHFUZXZXdEVsWkxBRU4yUVhBRERQdXZRVXR3UEhwSzNBb1ZMWkdIa2Q0ME85dXZ6aDQxaXc5UFZKMUFiclJTT29vd2h5TTNJcXhwWm1mQW9pU0PSAZwBQVVfeXFMTW5EaVZwcktmbTBGUGNtUDFUOTRMN3NqcDFfbE9sbDFkMUdkUjlEaVdJQnB1dTMtNEFYUDZPcnNGaXhIdGRJQ09rZzhxVGV2V3RFbFpMQUVOMlFYQUREUHV2UVV0d1BIcEszQW9WTFpHSGtkNDBPOXV2emg0MWl3OVBWSjFBYnJSU09vb3doeU0zSXF4cFptZkFvaVND?oc=5",
-          "published": "2026-12-04T00:27:42-06:00",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc3FCLUY1SU9VYTdCMEZScy1VWjEtZkxxVUxfZU9SQURqTWp5ZlZieDZFZjBCeHByRDQyRHE2NnZGTXZfSF9JSnM5QW1KQUdtVW54RmdiTmVjQnRPR3RrZVNtaDhGR0dkYzFvTjJVM2VXaWtwVHVpbkdwZ3FhYVd6OFFNWVJQbTFiTGdZUloweklwQzRwODhQaC1lelkyZHMtMy1XMGRvY3BNdnVHZ3RoWnZXMkhEVTNZODlFZ2R6QTBSU0xtOTJFV3M5V3ljTGhBcDB3aTg3aElKekpNZDFxYndHRUpJZzZpcTJRbGx5ai1RWmdwS0Nwa3hqXzV4QdIBgwJBVV95cUxPczlrcFFqQnJXNWZFSFF0bzA3YUEzSXdzOFlQUXRwdnNqQlUzWkRqTWdaNEdWVDVMeTIxM19ITHdZM3UwZThCZklSRWhUUUg4S3B3QXdTZDlyd2UyMl95dldLNnFseXJra092QzJjOVR1eE1MMVRma3E5TkJqRnNDQXFVdVZmV0VCV1FwaE1UbElZZFh3TnlIWFZsZHFkVmI1MXJRcjNwTnltemU4VEh6eWR2X2c0NmV3TnJVc3dwTVJ4UTJTdEo3Tll5UC1oMlQ5LUlQeVVzcDAtTDk2VkN1VUp0Z2ZMZmxxXzNNMHFlYWNOR1lrQUkwZkxvdXo2bzZaSVVF?oc=5",
+          "published": "2026-12-04T02:00:00-06:00",
           "date": "2026-12-04",
-          "label": "Dec 4, 2026 12:27 AM CT",
+          "label": "Dec 4, 2026 2:00 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
