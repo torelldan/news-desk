@@ -14731,7 +14731,7 @@
     },
     {
       "date": "2026-12-14",
-      "label": "Dec 14, 2026 4:40 AM CT",
+      "label": "Dec 14, 2026 8:49 AM CT",
       "outlooks": [
         {
           "id": "quake:695fd751ee22b748",
@@ -14774,7 +14774,12 @@
           "severity": "ACTION"
         },
         {
-          "id": "nws:2183a20df1bce125",
+          "id": "nws:e54ec1102ca7a23a",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:88da86f9704b4351",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14804,11 +14809,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:0e649edb6a6394a2",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "cyber:a0047f6b3a60aa46",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
@@ -14819,14 +14819,14 @@
           "severity": "ALERT"
         },
         {
-          "id": "cyber:c04f10ac61593e4a",
+          "id": "headline:51c96f813d432663",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
         },
         {
-          "id": "cyber:3730a4bac501d46d",
-          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
-          "severity": "STANDBY"
+          "id": "cyber:c04f10ac61593e4a",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "ALERT"
         },
         {
           "id": "cyber:01dbc7ca45d4e7c3",
@@ -14854,28 +14854,123 @@
           "severity": "STANDBY"
         },
         {
+          "id": "cyber:e06c80d1813d2be0",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "cyber:191250098b40157f",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "cyber:5700cce153e199a3",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "cyber:bf38f639c31c16a9",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "cyber:4c4af9c3ea2d62ad",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:d6c25b5c46686a64",
+          "id": "headline:7b1b7113d48499f3",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:a4c8406f4a3857e5",
+          "id": "headline:32fae8aac86477e4",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:4cd6d73d04b8769e",
+          "id": "headline:158b81fa9f9451e5",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:b95ea20b4479b951",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:2a7d6b586651bbfc",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:64411bdca3f85429",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:ffbeafff26b8798b",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:f58a755f483bf2bb",
+          "id": "headline:52ab09ebc69bf5a5",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:b4827b9b99849cd1",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:a497fb205d8f9217",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:be8c2070950ff19d",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:7bdb559a2955785a",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:96702b46dd644d02",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:b893efad8b55d6f3",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:7e23157462d369f3",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:6e42f9d90c932b95",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:b86c5619adc3895f",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:40145fbb0fe5f435",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:36b643da5f6215f3",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14895,6 +14990,46 @@
         },
         {
           "id": "clock:bulletin",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:e601c8e246244992",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:250215b59fc13e71",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
+        },
+        {
+          "id": "headline:bc3f6f5d153e1817",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:5c5e3e9e88859312",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:2b1ded29e61fd58f",
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:b89e54ca4999a468",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:32b3d5dfe9d390ef",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:c5a64f41baa39d08",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14954,10 +15089,16 @@
           "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th."
         },
         {
-          "id": "nws:2183a20df1bce125",
+          "id": "nws:e54ec1102ca7a23a",
           "kind": "nws",
           "severity": "STANDBY",
           "title": "Wind Advisory"
+        },
+        {
+          "id": "gdacs:88da86f9704b4351",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Indonesia"
         },
         {
           "id": "gdacs:867b203a3681b226",
@@ -14990,12 +15131,6 @@
           "title": "Earthquake in Solomon Islands"
         },
         {
-          "id": "gdacs:0e649edb6a6394a2",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in South Sandwich Islands Region"
-        },
-        {
           "id": "cyber:a0047f6b3a60aa46",
           "kind": "cyber",
           "severity": "ALERT",
@@ -15008,16 +15143,16 @@
           "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit"
         },
         {
+          "id": "headline:51c96f813d432663",
+          "kind": "cyber",
+          "severity": "ALERT",
+          "title": "Alaska state government payment system taken down amid multi-state cyberattack - Alaska Beacon"
+        },
+        {
           "id": "cyber:c04f10ac61593e4a",
           "kind": "cyber",
           "severity": "ALERT",
           "title": "CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability"
-        },
-        {
-          "id": "cyber:3730a4bac501d46d",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit"
         },
         {
           "id": "cyber:01dbc7ca45d4e7c3",
@@ -15050,34 +15185,148 @@
           "title": "CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability"
         },
         {
+          "id": "cyber:e06c80d1813d2be0",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Suspected Kazu Ransomware Operator Arrested in Morocco"
+        },
+        {
+          "id": "cyber:191250098b40157f",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "MedCom Solutions Data Breach Affects 500,000 People"
+        },
+        {
+          "id": "cyber:5700cce153e199a3",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Deloitte Notifies US Employees of Payroll Data Breach"
+        },
+        {
+          "id": "cyber:bf38f639c31c16a9",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks"
+        },
+        {
           "id": "cyber:4c4af9c3ea2d62ad",
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers"
         },
         {
-          "id": "cyber:d6c25b5c46686a64",
-          "kind": "cyber",
+          "id": "headline:7b1b7113d48499f3",
+          "kind": "war-ukraine",
           "severity": "STANDBY",
-          "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline"
+          "title": "At least 12 people killed in Russian attacks across Ukraine - Al Jazeera"
         },
         {
-          "id": "cyber:a4c8406f4a3857e5",
-          "kind": "cyber",
+          "id": "headline:32fae8aac86477e4",
+          "kind": "usgov",
           "severity": "STANDBY",
-          "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts"
+          "title": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News"
         },
         {
-          "id": "cyber:4cd6d73d04b8769e",
-          "kind": "cyber",
+          "id": "headline:158b81fa9f9451e5",
+          "kind": "attack",
           "severity": "STANDBY",
-          "title": "GitHub Confirms Customer Data Stolen in May Cyberattack"
+          "title": "British tourist shot in Krakow reveals he still has bullet fragments in chest - Sky News"
         },
         {
-          "id": "cyber:f58a755f483bf2bb",
-          "kind": "cyber",
+          "id": "headline:b95ea20b4479b951",
+          "kind": "windstorm",
           "severity": "STANDBY",
-          "title": "Authorities Dismantle Chaos Ransomware Infrastructure"
+          "title": "Storm Bruna is weakening in southern Gran Canaria, but weather warnings will return on Tuesday. - Maspalomas 24h"
+        },
+        {
+          "id": "headline:2a7d6b586651bbfc",
+          "kind": "climate",
+          "severity": "STANDBY",
+          "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates - Mongabay"
+        },
+        {
+          "id": "headline:64411bdca3f85429",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs - BBC"
+        },
+        {
+          "id": "headline:ffbeafff26b8798b",
+          "kind": "war-ukraine",
+          "severity": "STANDBY",
+          "title": "Christmas Markets in Poland 2026: Terrorist Attack Warning - Visit Ukraine.Today"
+        },
+        {
+          "id": "headline:52ab09ebc69bf5a5",
+          "kind": "israel",
+          "severity": "STANDBY",
+          "title": "Israel ushers in new government with new prime minister Gadi Eisenkot replacing Benjamin Netanyahu - Northeastern Global News"
+        },
+        {
+          "id": "headline:b4827b9b99849cd1",
+          "kind": "windstorm",
+          "severity": "STANDBY",
+          "title": "Storm Charles behind heavy rain and strong winds in Morocco - Yabiladi.com"
+        },
+        {
+          "id": "headline:a497fb205d8f9217",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Democrats in Congress want to investigate Trump. They could face legal roadblocks - Democracy Docket"
+        },
+        {
+          "id": "headline:be8c2070950ff19d",
+          "kind": "war-ukraine",
+          "severity": "STANDBY",
+          "title": "Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026] - U.S. Embassy in Ukraine (.gov)"
+        },
+        {
+          "id": "headline:7bdb559a2955785a",
+          "kind": "israel",
+          "severity": "STANDBY",
+          "title": "Israel/OPT: States must pressure newly formed Israeli government to end state-driven settler violence and impunity - Amnesty International"
+        },
+        {
+          "id": "headline:96702b46dd644d02",
+          "kind": "israel",
+          "severity": "STANDBY",
+          "title": "What to know about Israel’s new government - NPR"
+        },
+        {
+          "id": "headline:b893efad8b55d6f3",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "No More Red Lines: Iran’s Shifting Missile Doctrine and Its Technical Pathways - Al Jazeera Centre for Studies"
+        },
+        {
+          "id": "headline:7e23157462d369f3",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Secretary of State Marco Rubio Remarks to the Press - U.S. Department of State (.gov)"
+        },
+        {
+          "id": "headline:6e42f9d90c932b95",
+          "kind": "war-ukraine",
+          "severity": "STANDBY",
+          "title": "Rubio calls Zelenskyy 'ungrateful' and offers a grim view of talks on the Russia-Ukraine war - WRAL"
+        },
+        {
+          "id": "headline:b86c5619adc3895f",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "Rubio says US pressure will leave Iran unable to pay its security forces - Al-Monitor"
+        },
+        {
+          "id": "headline:40145fbb0fe5f435",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "Crow, Smith, Ryan, Meeks, and Himes Introduce Amendment to End Trump's Disastrous War in Iran - House Armed Services Committee - Democrats (.gov)"
+        },
+        {
+          "id": "headline:36b643da5f6215f3",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital - NPR"
         },
         {
           "id": "neo:eb81197a03fe3864",
@@ -15104,13 +15353,82 @@
           "title": "Doomsday Clock"
         },
         {
+          "id": "headline:e601c8e246244992",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "After the Antalya Climate Summit, UN Guidance on Climate Loss and Damage Still Fails to Account for Health Toll - Petrie-Flom Center"
+        },
+        {
+          "id": "headline:250215b59fc13e71",
+          "kind": "global",
+          "severity": "ALERT",
+          "title": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders - AP News"
+        },
+        {
+          "id": "headline:bc3f6f5d153e1817",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "G20: World leaders double down on diplomacy before summit begins - DW.com"
+        },
+        {
+          "id": "headline:5c5e3e9e88859312",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg"
+        },
+        {
+          "id": "headline:2b1ded29e61fd58f",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit - The Guardian"
+        },
+        {
+          "id": "headline:b89e54ca4999a468",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters"
+        },
+        {
+          "id": "headline:32b3d5dfe9d390ef",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters"
+        },
+        {
+          "id": "headline:c5a64f41baa39d08",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "What to expect from this week's G20 summit - Reuters"
+        },
+        {
           "id": "infra:3c654f05ccc8fe46",
           "kind": "infra",
           "severity": "STANDBY",
           "title": "Pakistan Sets December Maintenance Window for TW1"
         }
       ],
-      "trends": [],
+      "trends": [
+        {
+          "category": "ukraine-war",
+          "name": "ukraine war",
+          "volume": null
+        },
+        {
+          "category": "us-gov",
+          "name": "us gov",
+          "volume": null
+        },
+        {
+          "category": "iran-war",
+          "name": "iran war",
+          "volume": null
+        },
+        {
+          "category": "global",
+          "name": "global",
+          "volume": null
+        }
+      ],
       "triggers": []
     }
   ]

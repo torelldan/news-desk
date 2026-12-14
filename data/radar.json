@@ -1,55 +1,50 @@
 {
   "items": [
     {
-      "confidence": "rumor",
-      "drivers": [],
+      "call": "mixed",
+      "confidence": "reported",
+      "date": "2026-12-11",
+      "drivers": [
+        "social"
+      ],
       "followThrough": [],
       "id": "radar:577df950f7803bec",
       "kind": "radar",
+      "label": "Dec 11, 2026 3:02 AM CT",
       "lane": "news",
-      "note": "n/a — curl: (22) The requested URL returned error: 503\n",
-      "read": "The news search did not answer, so this track is n/a.",
-      "score": null,
+      "note": "Power Outages and Home Mechanical Ventilation: A Narrative Review of Clinical Vulnerability and Health System Disaster Preparedness - Cureus",
+      "published": "2026-12-11T03:02:41-06:00",
+      "read": "Several outlets are repeating it. No official step is in the sources.",
+      "samples": [
+        {
+          "source": "Cureus",
+          "title": "Power Outages and Home Mechanical Ventilation: A Narrative Review of Clinical Vulnerability and Health System Disaster Preparedness - Cureus",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVVllMDdfa2FTd0ZuZ2h5T3ZtT3pTSDUwRGZTeTVEdWpUU1lZcklfdUlmcXJJRkdzNmpYUHVjclpQVFVsZkZlVmh5amstR1c1U3B6QnVELUZ5aC1nRUIyZ3luVU8tSUdSdlZCNUd6dXp5dkVKNnZ5REprZ0pHMDF3cTJaS2twMnA2T1hfZldVRk5ZM3lhU1NENU9lX0Z0NUxMbXNBaGVQRmFKV3ZIdHBXMDdaM3VxOWpBSUlMNEtKZTFOSDdjLVdLWUVVS1R5dWZLRGVpc0pHUXlsTGZyZEhKei12dldJdExzYjA0cUlPbmNxWHRHV1piZERXZkRDZw?oc=5"
+        },
+        {
+          "source": "Texas Tech University",
+          "title": "Emergency Preparedness Was Her Life; Now It’s Her Thesis - Texas Tech University",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTGFlSnZpMzhsZ0xtSVFZOHFLTXVBcVpqWm9GQzdIMHQycEZRUGlTb1c5YjBRUFhGcVZUVUV3Wnl1NnNybko1N0tIZ19FSEhLd0d6ZDNJQ25zSWdEc3V2YnpjUEVPOGtMc3N5YnkyN0JLeVRFa1RWajYwbzFHWlJOTVBna1puY3NUWHlxY19CREVjM2U2bkd1am5rdkdEMEY4VExrbC1uc1UzQ0k5Vmc?oc=5"
+        },
+        {
+          "source": "Milbank Memorial Fund",
+          "title": "Funding Pandemic Preparedness With Reverse Catastrophe Bonds - Milbank Memorial Fund",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmhpa19RYnNZd2lvR0JUa2JvLXdXUWc5dmVHVDZiRlllM2RXUzlMNUxDZFlRSmIwa1JaVXpCV285VERiODlpc2lDOTduUGNWU3RCQ2h5UDEtU3JOZkR2U1BtbExickp6d29KWld3ck55RUtieXBLNG42OWp5ZjNibkxYZmh5ZGJGM2oxMWlyNzFIOUpLQ1F4UERENi1wd0t6eGNWd0c1OA?oc=5"
+        },
+        {
+          "source": "World Health Organization (WHO)",
+          "title": "Fifteen years of the PIP Framework: turning partnership funding into lasting preparedness - World Health Organization (WHO)",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2hBenhiRDl3ZXA2Q1VVdTA4b1RiQnBZWXVlcEZXR1I2NkhTNFU4S2d6b21DZWk1R3Q5dzctdW1keUY1YUd5RERfSEF0UFExWUE3SXNiV2M0WUFEbGNuN3M2WmZoQTQ2WGtYcjJRWGdRN3daV0RQZEhTcnFDNnlxMVNHeUFmQXpQQ08ySVFNUWNvRFFTNVA3eWJySGZFZmEyUm14Qk1JanlyQjU3RFJ4OTlnSDhzb1pGSmZKMFV0ODdRTks5TVZQZVdyT3plNFduaTFSTlF6T0hHVEJPcEE?oc=5"
+        }
+      ],
+      "score": 70,
       "severity": "STANDBY",
-      "source": "n/a",
-      "sourceCount": 0,
+      "soWhat": "",
+      "source": "Cureus",
+      "sourceCount": 8,
       "title": "US and Europe preparedness surge",
-      "url": "https://news.google.com/",
-      "velocity": "n/a"
-    },
-    {
-      "confidence": "rumor",
-      "drivers": [],
-      "followThrough": [],
-      "id": "radar:04a94119d0a7648b",
-      "kind": "radar",
-      "lane": "news",
-      "note": "n/a — curl: (22) The requested URL returned error: 503\n",
-      "read": "The news search did not answer, so this track is n/a.",
-      "score": null,
-      "severity": "STANDBY",
-      "source": "n/a",
-      "sourceCount": 0,
-      "title": "Pentagon off-grid and 90-day stories",
-      "url": "https://news.google.com/",
-      "velocity": "n/a"
-    },
-    {
-      "confidence": "rumor",
-      "drivers": [],
-      "followThrough": [],
-      "id": "radar:39da30b683ff4744",
-      "kind": "radar",
-      "lane": "news",
-      "note": "n/a — curl: (22) The requested URL returned error: 503\n",
-      "read": "The news search did not answer, so this track is n/a.",
-      "score": null,
-      "severity": "STANDBY",
-      "source": "n/a",
-      "sourceCount": 0,
-      "title": "Official follow-through",
-      "url": "https://news.google.com/",
-      "velocity": "n/a"
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVVllMDdfa2FTd0ZuZ2h5T3ZtT3pTSDUwRGZTeTVEdWpUU1lZcklfdUlmcXJJRkdzNmpYUHVjclpQVFVsZkZlVmh5amstR1c1U3B6QnVELUZ5aC1nRUIyZ3luVU8tSUdSdlZCNUd6dXp5dkVKNnZ5REprZ0pHMDF3cTJaS2twMnA2T1hfZldVRk5ZM3lhU1NENU9lX0Z0NUxMbXNBaGVQRmFKV3ZIdHBXMDdaM3VxOWpBSUlMNEtKZTFOSDdjLVdLWUVVS1R5dWZLRGVpc0pHUXlsTGZyZEhKei12dldJdExzYjA0cUlPbmNxWHRHV1piZERXZkRDZw?oc=5",
+      "velocity": "building"
     }
   ],
   "note": "Public news search only. Spread velocity is how many of those headlines are from the last 3 days. Score is a desk count, not a prediction. Tracks older than 7 days are left off."
