@@ -11,10 +11,9 @@
   "escalated": [
     {
       "note": "STANDBY → ALERT since 2026-12-06",
-      "related": 2,
+      "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "sourceCount": 1,
       "title": "CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability"
     }
   ],
@@ -28,9 +27,10 @@
     },
     {
       "note": "On the board 2026-12-06 at ALERT, absent now.",
-      "related": 0,
+      "related": 1,
       "relatedSources": [],
       "severity": "ALERT",
+      "sourceCount": 1,
       "title": "CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
     },
     {
