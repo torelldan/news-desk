@@ -1,118 +1,74 @@
 {
-  "calls": [
+  "calls": [],
+  "escalated": [],
+  "fizzled": [
     {
-      "note": "The stored outlook said higher, and the item left the board.",
-      "related": 0,
-      "relatedSources": [],
-      "title": "headline:5c3dd5ac33e60e5d",
-      "verdict": "wrong"
-    }
-  ],
-  "escalated": [
-    {
-      "note": "STANDBY → ALERT since 2026-12-06",
+      "note": "On the board 2026-12-07 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability"
-    }
-  ],
-  "fizzled": [
-    {
-      "note": "On the board 2026-12-06 at ACTION, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ACTION",
-      "title": "Flash Flood Warning"
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More"
     },
     {
-      "note": "On the board 2026-12-06 at ALERT, absent now.",
+      "note": "On the board 2026-12-07 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production"
+    },
+    {
+      "note": "On the board 2026-12-07 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day"
+    },
+    {
+      "note": "On the board 2026-12-07 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Polish gunman who killed 6 people in Krakow has 'ultranationalistic' views, authorities say - Dayton Daily News"
+    },
+    {
+      "note": "On the board 2026-12-07 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters"
+    },
+    {
+      "note": "On the board 2026-12-07 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida - AP News"
+    },
+    {
+      "note": "On the board 2026-12-07 at ALERT, absent now.",
       "related": 1,
       "relatedSources": [],
       "severity": "ALERT",
       "sourceCount": 1,
-      "title": "CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
-    },
-    {
-      "note": "On the board 2026-12-06 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks"
-    },
-    {
-      "note": "On the board 2026-12-06 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
-    },
-    {
-      "note": "On the board 2026-12-06 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "EU developing mechanism to swiftly reimpose sanctions if Russia breaches peace deal – Politico - Українська правда"
-    },
-    {
-      "note": "On the board 2026-12-06 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - AP News"
-    },
-    {
-      "note": "On the board 2026-12-06 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Zelensky Urges Trump to Change Tactics on Putin and Force Peace Talks - Kyiv Post"
-    },
-    {
-      "note": "On the board 2026-12-06 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "United States and Russia Block Mandate for Autonomous Weapons Treaty Negotiations - American Society of International Law"
-    },
-    {
-      "note": "ALERT → STANDBY since 2026-12-06",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "title": "Polish gunman who killed 6 people in Krakow has 'ultranationalistic' views, authorities say - Dayton Daily News"
+      "title": "Ukraine peace talks ‘stuck’ due to Russia, Rutte says - POLITICO.eu"
     }
   ],
   "newSince": [
     {
-      "note": "New since 2026-12-06 · now ALERT",
+      "note": "New since 2026-12-07 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Alaska state government payment system taken down amid multi-state cyberattack - Alaska Beacon"
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches"
     },
     {
-      "note": "New since 2026-12-06 · now ALERT",
+      "note": "New since 2026-12-07 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit"
-    },
-    {
-      "note": "New since 2026-12-06 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
-    },
-    {
-      "note": "New since 2026-12-06 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call - The Guardian"
+      "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit"
     }
   ],
-  "note": "Compared with the stored board on 2026-12-06.",
-  "since": "2026-12-06"
+  "note": "Compared with the stored board on 2026-12-07.",
+  "since": "2026-12-07"
 }

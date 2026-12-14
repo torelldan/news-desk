@@ -1,9 +1,26 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Burnham hopes to confront Putin over Ukraine at G20 summit - The Guardian. Rising topic: ukraine war (4 outlets this window).",
-  "checkedAt": "2026-12-13T18:44:50-06:00",
-  "checkedLabel": "Dec 13, 2026 6:44 PM CT",
-  "errors": [],
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th..",
+  "checkedAt": "2026-12-14T04:40:33-06:00",
+  "checkedLabel": "Dec 14, 2026 4:40 AM CT",
+  "errors": [
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
+    "Cyber news: curl: (22) The requested URL returned error: 503\n",
+    "Iran war: curl: (22) The requested URL returned error: 503\n",
+    "Ukraine war: curl: (22) The requested URL returned error: 503\n",
+    "US government: curl: (22) The requested URL returned error: 503\n",
+    "Israel: curl: (22) The requested URL returned error: 503\n",
+    "Climate summit: curl: (22) The requested URL returned error: 503\n",
+    "G7: curl: (22) The requested URL returned error: 503\n",
+    "Attack: curl: (22) The requested URL returned error: 503\n",
+    "European storm: curl: (22) The requested URL returned error: 503\n",
+    "Global news: curl: (22) The requested URL returned error: 503\n",
+    "AP: curl: (22) The requested URL returned error: 503\n",
+    "Reuters: curl: (22) The requested URL returned error: 503\n",
+    "Infrastructure news: curl: (22) The requested URL returned error: 503\n",
+    "Gassco: curl: (22) The requested URL returned error: 503\n",
+    "BSEE: curl: (22) The requested URL returned error: 503\n"
+  ],
   "retainDays": 120,
   "spikes": {
     "labs": [],
@@ -306,7 +323,7 @@
       }
     ]
   },
-  "today": "2026-12-13",
+  "today": "2026-12-14",
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
