@@ -1,101 +1,77 @@
 {
   "calls": [],
-  "escalated": [],
+  "escalated": [
+    {
+      "note": "STANDBY → ALERT since 2026-12-08",
+      "related": 1,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "sourceCount": 1,
+      "title": "G20 Summit: Germany's Merz calls out Russia over Ukraine war - DW.com"
+    }
+  ],
   "fizzled": [
     {
-      "note": "On the board 2026-12-07 at ALERT, absent now.",
+      "note": "On the board 2026-12-08 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production"
+      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day"
     },
     {
-      "note": "On the board 2026-12-07 at ALERT, absent now.",
+      "note": "On the board 2026-12-08 at ALERT, absent now.",
+      "related": 1,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "sourceCount": 1,
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack"
+    },
+    {
+      "note": "On the board 2026-12-08 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day"
+      "title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters"
     },
     {
-      "note": "On the board 2026-12-07 at ALERT, absent now.",
+      "note": "On the board 2026-12-08 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters"
+      "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters"
     },
     {
-      "note": "On the board 2026-12-07 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida - AP News"
-    },
-    {
-      "note": "On the board 2026-12-07 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "80% of Ukrainians doubt Trump's peace talks, and most won't hand Russia the rest of the Donbas - Euromaidan Press"
-    },
-    {
-      "note": "ALERT → STANDBY since 2026-12-07",
+      "note": "ALERT → STANDBY since 2026-12-08",
       "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
       "title": "CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
-    },
-    {
-      "note": "ALERT → STANDBY since 2026-12-07",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "title": "Polish gunman who killed 6 people in Krakow has 'ultranationalistic' views, authorities say - Dayton Daily News"
     }
   ],
   "newSince": [
     {
-      "note": "New since 2026-12-07 · now ALERT",
+      "note": "New since 2026-12-08 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June"
     },
     {
-      "note": "New since 2026-12-07 · now ALERT",
+      "note": "New since 2026-12-08 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches"
     },
     {
-      "note": "New since 2026-12-07 · now ALERT",
-      "related": 0,
+      "note": "New since 2026-12-08 · now ALERT",
+      "related": 1,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Alaska state government payment system taken down amid multi-state cyberattack - Alaska Beacon"
-    },
-    {
-      "note": "New since 2026-12-07 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters"
-    },
-    {
-      "note": "New since 2026-12-07 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - Reuters"
-    },
-    {
-      "note": "New since 2026-12-07 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine - DW.com"
+      "sourceCount": 1,
+      "title": "US and India announce trade deal at G20 summit - Al Jazeera"
     }
   ],
-  "note": "Compared with the stored board on 2026-12-07.",
-  "since": "2026-12-07"
+  "note": "Compared with the stored board on 2026-12-08.",
+  "since": "2026-12-08"
 }

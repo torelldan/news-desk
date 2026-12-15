@@ -1,10 +1,11 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters. Rising topic: us gov (4 outlets this window).",
-  "checkedAt": "2026-12-14T14:55:26-06:00",
-  "checkedLabel": "Dec 14, 2026 2:55 PM CT",
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters. Rising topic: ukraine war (3 outlets this window).",
+  "checkedAt": "2026-12-15T00:29:43-06:00",
+  "checkedLabel": "Dec 15, 2026 12:29 AM CT",
   "errors": [
-    "GDACS: curl: (28) Operation timed out after 40002 milliseconds with 0 bytes received\n"
+    "GDACS: curl: (28) Operation timed out after 40000 milliseconds with 0 bytes received\n",
+    "European storm: curl: (22) The requested URL returned error: 429\n"
   ],
   "retainDays": 120,
   "spikes": {
@@ -28,9 +29,9 @@
             "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5"
           },
           {
-            "source": "PBS",
-            "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5"
+            "source": "Facebook",
+            "title": "The U.S. Federal Reserve raised interest rates to combat spiking prices and signaled at least two more hikes in the offing, in defiance of intense pressure from US President Donald Trump. | via ANC 24/7 Link to the full story in the comments section. - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3dzallzSTZBZzVkSW5lWVEwc1laN0tYbnlMRjQ2bE9qVm5SellBUHBERXdXN0VDYnJXWW9XTjRrX0ZHRDRhVVJwc0lPS1V0bkY2NUV2bVFfT19xdDZPZmhJLU5Zc0tmcUQ2a3dObmVHbXlRMjAtU201b1RodVJZM3JrS1lrVVBXV1pLNTRLRnVCMlVBN2dYRTNEbEYxM1hCZTF4TEtGSG0wYWEzZzUta1Q0d0RUbzU5dkZhc25qSTdZWkxqcElkOU1HVnBzMzB0S0lIa0s0bw?oc=5"
           }
         ],
         "outlets": 12,
@@ -91,7 +92,7 @@
             "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtRDBZOEttRDF5Y2tQeHl0QlRtQnZmZ3N6M0pHZEdhOC14dUQ4X3VUc0NnRl9XU2V3blcwQnh1QUlwdnVPbGNBRktwUlJlMFowelBOMHEyS0xIbmdkMWtwZmRJSmhtQmxMRUVjY242Tlg?oc=5"
           }
         ],
-        "outlets": 8,
+        "outlets": 7,
         "region": "North America",
         "state": "RISING",
         "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank - Yahoo! Finance Canada",
@@ -99,6 +100,11 @@
       },
       {
         "links": [
+          {
+            "source": "CBC",
+            "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say - CBC",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GMUFucFJIaU5BemtlQ3l4QlhRZ0hUNG1tZHFsb1RTaEpmeUtfUG5BVkx5N25yVUdXUDluOS1pbEYxVEQ3ck9MaUJqc2MydnJYUzVlY2pjUWtUTzZpTFpkbWdTSzJvOGZaRXlDLUg0ZHluVDA?oc=5"
+          },
           {
             "source": "WSJ",
             "title": "Canada Inflation Cools to 2.4% in November - WSJ",
@@ -113,17 +119,12 @@
             "source": "TradingView",
             "title": "Bank Of Canada Says Inflation Remains Too High - TradingView",
             "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1hENFBZNHRtaFNuOGFqWjRhR2F4UnZRYS02RVhZWXR3aV9iVlZfWnFPVnNGQXFzdldIOWtHaXdldVlfMDJnZmRMYmd3QTRUQ1N6UFF6WEpubzFFR1NfVWlzYVVJUlhPa1lsa0U5TTRhZlhWcWxRZXVia0U3b3NDWFc5X3dXTW5FRzNGanpqZTFKaFhNMTBXSGQ3enpsWkN5M2Q5dm0yVDJRUQ?oc=5"
-          },
-          {
-            "source": "富途牛牛",
-            "title": "Bank of Canada Raises Rates to 2.75%: Economic Resilience Supports Preemptive Tightening Amid Policy Trade-offs Between Inflation Transmission and External Risks - 富途牛牛",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORDZ4WjJfUHVsellXTURWQkxrZFc1TS1DaGU5dWUyYU9mNzRXY1Jsc2tsS21fbnJaTFhTOFlld1FXZVpodFlJMDlId1pmRFM1YmtjeE56bkhIeENRY0Rld0swQVVvVV9iLXRFZUU0azJ2ZnE5dDFhS0hUeDJUNzBXQlNiX0ZqdnFLb1ptVFhlN2FQbjZRaS1uamJvbmtZaWs?oc=5"
           }
         ],
-        "outlets": 5,
+        "outlets": 6,
         "region": "North America",
         "state": "RISING",
-        "title": "Canada Inflation Cools to 2.4% in November - WSJ",
+        "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say - CBC",
         "topic": "inflation"
       },
       {
@@ -260,7 +261,7 @@
       }
     ]
   },
-  "today": "2026-12-14",
+  "today": "2026-12-15",
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
