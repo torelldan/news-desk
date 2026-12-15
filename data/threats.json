@@ -1,8 +1,5 @@
 {
-  "gaps": [
-    "GDACS: curl: (28) Operation timed out after 40002 milliseconds with 0 bytes received\n",
-    "The Record: curl: (22) The requested URL returned error: 520\n"
-  ],
+  "gaps": [],
   "items": [
     {
       "action": "no action needed",
@@ -205,11 +202,11 @@
       "guest": "",
       "id": "storm:9f0cf7b61579bc1c",
       "kind": "storm",
-      "label": "Dec 15, 2026 4:16 AM CT",
+      "label": "Dec 15, 2026 10:40 AM CT",
       "lane": "threat",
       "note": "The Atlantic hurricane season runs from June 1st through November 30th.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-15T04:16:03-06:00",
+      "published": "2026-12-15T10:40:14-06:00",
       "severity": "ACTION",
       "soWhat": "The Atlantic hurricane season runs from June 1st through November 30th.. What to do: follow that warning if you are in the named area.",
       "source": "NHC",
@@ -233,11 +230,11 @@
       "guest": "",
       "id": "storm:bb432672452e0376",
       "kind": "storm",
-      "label": "Dec 15, 2026 4:16 AM CT",
+      "label": "Dec 15, 2026 10:40 AM CT",
       "lane": "threat",
       "note": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-15T04:16:03-06:00",
+      "published": "2026-12-15T10:40:14-06:00",
       "severity": "ACTION",
       "soWhat": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.. What to do: follow that warning if you are in the named area.",
       "source": "NHC",
@@ -251,6 +248,126 @@
       "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th.",
       "url": "https://www.nhc.noaa.gov/",
       "weekday": "Tue"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-14",
+      "guest": "",
+      "id": "gdacs:26db0e8f0c1f2c69",
+      "kind": "gdacs",
+      "label": "Dec 14, 2026 6:00 PM CT",
+      "lane": "threat",
+      "lat": -60.2537,
+      "lon": -27.2548,
+      "note": "Green alert. South Sandwich Islands Region",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-14T18:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "GDACS",
+      "sourceCount": 1,
+      "sourceId": "gdacs",
+      "tags": [
+        "gdacs",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Earthquake in South Sandwich Islands Region",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1582749&episodeid=1752660&eventtype=EQ",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-14",
+      "guest": "",
+      "id": "gdacs:22332530d74a1109",
+      "kind": "gdacs",
+      "label": "Dec 14, 2026 6:00 PM CT",
+      "lane": "threat",
+      "lat": 5.6486,
+      "lon": 125.4073,
+      "note": "Green alert. Philippines",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-14T18:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "GDACS",
+      "sourceCount": 1,
+      "sourceId": "gdacs",
+      "tags": [
+        "gdacs",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Earthquake in Philippines",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1582734&episodeid=1752644&eventtype=EQ",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-14",
+      "guest": "",
+      "id": "gdacs:43687645739372c9",
+      "kind": "gdacs",
+      "label": "Dec 14, 2026 6:00 PM CT",
+      "lane": "threat",
+      "lat": -22.9821,
+      "lon": -66.6082,
+      "note": "Green alert. Argentina",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-14T18:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "GDACS",
+      "sourceCount": 1,
+      "sourceId": "gdacs",
+      "tags": [
+        "gdacs",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Earthquake in Argentina",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1582697&episodeid=1752623&eventtype=EQ",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-14",
+      "guest": "",
+      "id": "gdacs:9db86ffd32c4141c",
+      "kind": "gdacs",
+      "label": "Dec 14, 2026 6:00 PM CT",
+      "lane": "threat",
+      "lat": 1.2987,
+      "lon": 126.378,
+      "note": "Green alert. Indonesia",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-14T18:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "GDACS",
+      "sourceCount": 1,
+      "sourceId": "gdacs",
+      "tags": [
+        "gdacs",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Earthquake in Indonesia",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1582691&episodeid=1752638&eventtype=EQ",
+      "weekday": "Mon"
     },
     {
       "action": "no action needed",
@@ -315,53 +432,26 @@
       "confidence": "reported",
       "date": "2026-12-14",
       "guest": "",
-      "id": "cyber:7a76983e81d49195",
+      "id": "headline:08b0227679c2135a",
       "kind": "cyber",
-      "label": "Dec 14, 2026 5:00 AM CT",
+      "label": "Dec 14, 2026 6:51 AM CT",
       "lane": "threat",
       "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-14T05:00:00-06:00",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-14T06:51:30-06:00",
       "severity": "ALERT",
       "soWhat": "no action needed",
-      "source": "SecurityWeek",
+      "source": "PBS",
       "sourceCount": 1,
       "sourceId": "cyber-news",
       "tags": [
+        "headline",
         "cyber",
         "alert"
       ],
       "timeKnown": true,
-      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-      "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-14",
-      "guest": "",
-      "id": "cyber:a0047f6b3a60aa46",
-      "kind": "cyber",
-      "label": "Dec 14, 2026 1:48 AM CT",
-      "lane": "threat",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-14T01:48:35-06:00",
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "The Hacker News",
-      "sourceCount": 1,
-      "sourceId": "cyber-news",
-      "tags": [
-        "cyber",
-        "alert"
-      ],
-      "timeKnown": true,
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY05WaXA3YkJTQzNXOTZPempXb0JOUldqRVFBczd1QkRBVmJ6aFRlTm1VcU5xWVpNQXFxUGxUa2J5LUNrc2dHVVNWQXBlNnkyUWVHaXctWVJkSTBYSnkxN3R6MW9uNWYtaElZeHVEaldxWFR3VE9LbFBMNlhOX0FBb1RNaWd0c2xabG9BdnFXUGNSazJSdTJ2aUp6cndOa1BKU2I2Q3lEaFVySnFOWDBuVjE2UWd0MlRiR2c?oc=5",
       "weekday": "Mon"
     },
     {
@@ -573,6 +663,118 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
+      "date": "2026-12-15",
+      "guest": "",
+      "id": "cyber:896ecbde0acae563",
+      "kind": "cyber",
+      "label": "Dec 15, 2026 7:24 AM CT",
+      "lane": "threat",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-15T07:24:51-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "SecurityWeek",
+      "sourceCount": 1,
+      "sourceId": "cyber-news",
+      "tags": [
+        "cyber",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "weekday": "Tue"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-15",
+      "guest": "",
+      "id": "cyber:ddc08b03ca4c3e44",
+      "kind": "cyber",
+      "label": "Dec 15, 2026 5:29 AM CT",
+      "lane": "threat",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-15T05:29:22-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "SecurityWeek",
+      "sourceCount": 1,
+      "sourceId": "cyber-news",
+      "tags": [
+        "cyber",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+      "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+      "weekday": "Tue"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-14",
+      "guest": "",
+      "id": "cyber:b12ab05ed366fb06",
+      "kind": "cyber",
+      "label": "Dec 14, 2026 2:00 PM CT",
+      "lane": "threat",
+      "note": "",
+      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+      "published": "2026-12-14T14:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "The Record",
+      "sourceCount": 1,
+      "sourceId": "cyber-news",
+      "tags": [
+        "cyber",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+      "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-14",
+      "guest": "",
+      "id": "cyber:17fa378716496565",
+      "kind": "cyber",
+      "label": "Dec 14, 2026 11:09 AM CT",
+      "lane": "threat",
+      "note": "",
+      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+      "published": "2026-12-14T11:09:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "The Record",
+      "sourceCount": 1,
+      "sourceId": "cyber-news",
+      "tags": [
+        "cyber",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "International law enforcement maneuver takes down Akira ransomware gang",
+      "url": "https://therecord.media/akira-ransomware-takedown",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
       "date": "2026-12-14",
       "guest": "",
       "id": "cyber:2e5e080df96b7f08",
@@ -601,121 +803,75 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "guest": "",
-      "id": "headline:6131930eb3893833",
-      "kind": "cyber",
-      "label": "Dec 14, 2026 10:46 AM CT",
-      "lane": "threat",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-14T10:46:24-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Cybersecurity Dive",
-      "sourceCount": 1,
-      "sourceId": "cyber-news",
-      "tags": [
-        "headline",
-        "cyber",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Principal Financial cyberattack aftermath drags into second week - Cybersecurity Dive",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDhuWmJlcHZEMnh3SzVBN3p3LXNxMXpiY2owMW1mSXNiNzljOHViMDNXczJYaExIWXNZWkIwZ2ljaFk2akREWDQzZ2o5dUZKZjBaSmFEdGlGOVd2UjZRaTBKSGQ3cVBuLWExRk5GRkdEdG12SnVsaDJiaVV5Y0trdEhoQ2lHN2FNeElScE5MVW8xSnpNbzZyeXZNQQ?oc=5",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-14",
-      "guest": "",
-      "id": "cyber:e06c80d1813d2be0",
-      "kind": "cyber",
-      "label": "Dec 14, 2026 8:27 AM CT",
-      "lane": "threat",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-14T08:27:10-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "SecurityWeek",
-      "sourceCount": 1,
-      "sourceId": "cyber-news",
-      "tags": [
-        "cyber",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-14",
-      "guest": "",
-      "id": "cyber:191250098b40157f",
-      "kind": "cyber",
-      "label": "Dec 14, 2026 6:19 AM CT",
-      "lane": "threat",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-14T06:19:01-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "SecurityWeek",
-      "sourceCount": 1,
-      "sourceId": "cyber-news",
-      "tags": [
-        "cyber",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "MedCom Solutions Data Breach Affects 500,000 People",
-      "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-14",
-      "guest": "",
-      "id": "headline:0281b891cf8ef2f1",
+      "id": "headline:6af4b96c540a6abd",
       "kind": "attack",
-      "label": "Dec 14, 2026 6:40 AM CT",
+      "label": "Dec 15, 2026 8:32 AM CT",
       "lane": "news",
       "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-14T06:40:58-06:00",
-      "related": 4,
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-15T08:32:04-06:00",
+      "related": 6,
       "relatedSources": [
+        "The Sun",
         "Sky News",
         "The Independent",
         "Yorkshire Post",
+        "The Mirror",
         "BBC"
       ],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "ITVX",
-      "sourceCount": 5,
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "Facebook",
+      "sourceCount": 7,
       "sourceId": "headline",
       "tags": [
         "headline",
         "attack",
+        "alert"
+      ],
+      "timeKnown": true,
+      "title": "Harry Marchant mistook gunfire for fireworks during a deadly terror attack in Poland and only knew he had been shot when he looked down and saw blood. The 20-year-old an apprentice flooring fitter was caught up in the attack in Krakow on November 7. Six people were killed, including 32-year-old Scottish DJ James Campbell, while members of the attacker's family were also found dead before the gunman died. Harry initially mistook the sound of gunfire for fireworks while out with his mates. He said: “I didn’t feel the bullet hit me.” He added: “It was only when I looked down and saw the blood that I realised what had happened.” Surgeons in Poland operated to remove part of Harry's lung before his mum Fran Talbot, 54, flew out to be by his bedside. Fran said: “We’d been given the impression his injuries weren’t as serious as they were, so walking into the hospital and seeing him on a ventilator was an awful shock.” Harry returned to the UK last month following a two-day ambulance j - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONWFydjZRZEpha2Y5UTNpT0FoLUVnWi05dkJ2T3AwNEtRNUM1cnZ4NmszWXNMRUgxNGt5b2I3SWJCZlJQeFhBalF5WXkwNlJtazhRcGh0ODRnRldrUFZSSkU5bF81aWg5OWpsTzYyT0FoTTdQaV9WWXBLX1RPeUlSa3o4ZnhxeTNFdWRCcWpUaVBUTTNXVTdZYWhCaEQ4Z3JpTHk5R3NYQ2g1U21lWTJ0VURjbW42Q29KaDRWVXpsNlRPUnFJbEM3RGdoNHN1a3JzQk04Y1RPTGlXNXJhSVhHZm00S0ExUQ?oc=5",
+      "weekday": "Tue"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-15",
+      "guest": "",
+      "id": "headline:aa20327478b4c0ec",
+      "kind": "climate",
+      "label": "Dec 15, 2026 2:57 AM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-15T02:57:33-06:00",
+      "related": 5,
+      "relatedSources": [
+        "Good Authority",
+        "The Guardian",
+        "Penn Today",
+        "Reuters",
+        "flow – Deutsche Bank"
+      ],
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "Columbia University",
+      "sourceCount": 6,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "climate",
         "standby"
       ],
       "timeKnown": true,
-      "title": "'A lot of uncertainty' for Brit shot in Krakow | ITV News - ITVX",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWTJicDlfWTN5VUdjdzFTbVRITC10OTIydVU0VTlFQmp0cE5CVk9saWczUGZDTVJScEEwcTZiSUpPZEV6VFBUQjZDX2hNTWQ5RVhyZlV0YnYyLWpId1RMS2lLS193T3cwTkkxalRaVGU1c0E4Ri1KMkZSWVRzeEVCZC10Rk1SR1p5Tlo0YVZQN3I4LTg?oc=5",
-      "weekday": "Mon"
+      "title": "‘Digger’ Meets the New World Disorder at COP31 - Columbia University",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbnczZlZsV0tjWlZ6czhNamhNVFQ4QmV2ekc4UDAwcVJWbktDVDZOc081blRzakhGVjVQZmF4MDZHSDFwaERPVlhqQWZJQ2hrV0xNTldfRUk0MDU2UzFwcW9nSnRNbnEyZWRGRUk1SWVhMzNTdXJMdkdhc2hJalBMdWY1RVZsQ3l1MUFaUFVmWmJybnNF?oc=5",
+      "weekday": "Tue"
     },
     {
       "action": "No action for 37179. This is a European named storm, not an Atlantic hurricane.",
@@ -747,43 +903,6 @@
       "title": "Storm Bruna is weakening in southern Gran Canaria, but weather warnings will return on Tuesday. - Maspalomas 24h",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0tCaC04bDRGQjBhTUNyUV83YThnR08xOUQwZHBtU1E3cFBkdzRCOHZ1YThKb2ZhZU0zaVNsTTlkYUF4QmZnaVFXRHVZTzR5RHJNQzd3ZmVOSG92QlhubG5TbGZjYWNDUnd2SmdCVVNvVFctaGNseXc1ZkRrWWs3bmJtcVhUczNZeVJYR3RDeWFnLUcwMUMwbHdYNjk2aHJsN0FVRXBfNldBUQ?oc=5",
       "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-13",
-      "guest": "",
-      "id": "headline:2a7d6b586651bbfc",
-      "kind": "climate",
-      "label": "Dec 13, 2026 7:05 PM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-13T19:05:21-06:00",
-      "related": 5,
-      "relatedSources": [
-        "Global Sisters Report",
-        "The Guardian",
-        "Penn Today",
-        "Reuters",
-        "flow – Deutsche Bank"
-      ],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Mongabay",
-      "sourceCount": 6,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "climate",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates - Mongabay",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSG1WMXZVU0xZYjNvbGpxVTVYNGhLck92VWdRaFdXM1lWdDlBWktKTF8yb3RWeWJpeXJtZm1pWmRGUTZFZDh6MzNYZ0c5X0dhQTFVaXFrUjgxNjZFTk9Dbm9feXFfcXd3eGJrZ3NWNHZpUk1PN2N4M3BVdUlCTDNEUkFKc1VYc0NlQ1ZYamV4T0M1M2lhdU5KMFBVRHlGbVFCakdKYTBkTGNKQdIBrwFBVV95cUxOYkFGU3dZQ2NMcFVSS0daWU81RFA0Ni1NQTlIVV8xZWFNTnlKWjB0ZHh2UU9PTXJ3WTRiRk1XS1JNa0hNWmd2dUcyN3JUcUROZURXcHhXNVlXVVhySEZyZlJ4SmZVWDlyV1ZSZ0g4TGRhVENFRk05OTg5Mmo4Q3VFRmUwcWZXMi1yenFNdFpKR2NhMjFybGVqa2RmZnIzcXhDRkdjM0J0SERZRGVjRUt3?oc=5",
-      "weekday": "Sun"
     },
     {
       "action": "No action for 37179. This is a European named storm, not an Atlantic hurricane.",
@@ -898,11 +1017,11 @@
       "related": 6,
       "relatedSources": [
         "NBC News",
-        "Center for American Progress",
         "PBS",
         "American Jewish Committee",
         "Al Jazeera",
-        "BBC"
+        "BBC",
+        "Politico"
       ],
       "severity": "STANDBY",
       "soWhat": "",
@@ -1058,41 +1177,6 @@
       "confidence": "reported",
       "date": "2026-12-09",
       "guest": "",
-      "id": "headline:ca8881418ed4ea0b",
-      "kind": "usgov",
-      "label": "Dec 9, 2026 6:43 PM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-09T18:43:46-06:00",
-      "related": 3,
-      "relatedSources": [
-        "PBS",
-        "Audacy",
-        "FOX 2"
-      ],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Daily Sitka Sentinel",
-      "sourceCount": 4,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "usgov",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "The Latest: Rubio plans year-end news conference as the Trump administration juggles crises - Daily Sitka Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSDUtcmc2UlFlSTlzMjFQM05UaXJsTVV3ZE4wdGFTOWpwNWNDSFJtMnVTNk5wcnVjZlF1eG5OZ3lidE1lR19MLWJheWV3X0xNcUwyc2dEREowLVhQZUt0TnRwRjBoSkNEaFFyVUx1SmdfNVdfOXJISVJ5SEJaOERYeEdPQ1dmWExfV29iRnEtazZQLTN3WTRrX1c1YW9yVFdfOExCaVhYREJUVEpyU1BRbGlWVURkZEkyelNvVHJoM1dTQVk5YjNuY3FtTQ?oc=5",
-      "weekday": "Wed"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-09",
-      "guest": "",
       "id": "headline:83283e6df46f55fa",
       "kind": "usgov",
       "label": "Dec 9, 2026 5:16 PM CT",
@@ -1126,11 +1210,11 @@
       "guest": "",
       "id": "headline:b86c5619adc3895f",
       "kind": "war-iran",
-      "label": "Dec 9, 2026 4:01 PM CT",
+      "label": "Dec 9, 2026 4:03 PM CT",
       "lane": "news",
       "note": "",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-09T16:01:40-06:00",
+      "published": "2026-12-09T16:03:14-06:00",
       "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
@@ -1146,6 +1230,37 @@
       "timeKnown": true,
       "title": "Rubio says US pressure will leave Iran unable to pay its security forces - Al-Monitor",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0d6dnJmNmdRTEFGVlJwRmcwSFhhU1NoNFRNaWhxa1lpTnFoR0FQRWI1cGdXY1h4RXpkcmdIem9keDMyY01QTm42T3FyRnhTZzBld0RSekoybTR6TklNV3NnNDZHRTFRQUwtdFk2T19xOERxRWZYaVJiaGdPcEkxV2dkWXZsbVNPSGNBTEVHcWhDMi11MjMycDNDM2RBWEdBYVpUYWl2cWtRTFRadFZWNTdKdXY?oc=5",
+      "weekday": "Wed"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-09",
+      "guest": "",
+      "id": "headline:5d4a957459f2b30b",
+      "kind": "usgov",
+      "label": "Dec 9, 2026 2:50 PM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-09T14:50:19-06:00",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "NBC News",
+      "sourceCount": 1,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "usgov",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Rubio calls Zelenskyy’s comments ‘ungrateful’ - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2x3NXBKS1doR2tmR25DYUxsa2MzLTV2VG1WamxVZm54ZW53dDNpWDNTUGtSdTVYYkpaQ2djUm9mR19UbmdxWUppMU5vNkhSWHNEVEhaTTYzSzhXY3Q2QVo1YUk0YkN4VjcwOW5BZ0J4RXRVSnloT1pjVmg0c0poWEI2UXk2Wk93ZDY3aFpnRF9JM3RBZXpPdjNhSGZTQm1NYUlQTTlXRQ?oc=5",
       "weekday": "Wed"
     },
     {
@@ -1219,12 +1334,12 @@
       "guest": "",
       "id": "neo:2e05f383a6fc4bef",
       "kind": "neo",
-      "label": "Dec 15, 2026 4:17 AM CT",
+      "label": "Dec 15, 2026 10:43 AM CT",
       "lane": "threat",
       "lunar": 2.18,
       "note": "Miss distance about 519,402 miles (2.2 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-15T04:17:56-06:00",
+      "published": "2026-12-15T10:43:24-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1248,12 +1363,12 @@
       "guest": "",
       "id": "neo:7b85606f3b77e4fb",
       "kind": "neo",
-      "label": "Dec 15, 2026 4:17 AM CT",
+      "label": "Dec 15, 2026 10:43 AM CT",
       "lane": "threat",
       "lunar": 3.71,
       "note": "Miss distance about 885,670 miles (3.7 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-15T04:17:56-06:00",
+      "published": "2026-12-15T10:43:24-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1275,13 +1390,42 @@
       "confidence": "reported",
       "date": "2026-12-15",
       "guest": "",
+      "id": "neo:b838d4412d8dcd19",
+      "kind": "neo",
+      "label": "Dec 15, 2026 10:43 AM CT",
+      "lane": "threat",
+      "lunar": 4.74,
+      "note": "Miss distance about 1,131,102 miles (4.7 lunar distances). No Torino or Palermo impact risk on this flyby.",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-15T10:43:24-06:00",
+      "severity": "STANDBY",
+      "soWhat": "no action needed",
+      "source": "NASA/JPL CNEOS",
+      "sourceCount": 1,
+      "sourceId": "neo",
+      "tags": [
+        "neo",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Close approach 2026 XH7",
+      "url": "https://cneos.jpl.nasa.gov/ca/",
+      "weekday": "Tue"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-15",
+      "guest": "",
       "id": "clock:bulletin",
       "kind": "clock",
-      "label": "Dec 15, 2026 4:17 AM CT",
+      "label": "Dec 15, 2026 10:43 AM CT",
       "lane": "threat",
       "note": "The official setting is published by the Bulletin. This row is only the link.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-15T04:17:56-06:00",
+      "published": "2026-12-15T10:43:24-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "Bulletin of the Atomic Scientists",
@@ -1295,77 +1439,6 @@
       "title": "Doomsday Clock",
       "url": "https://thebulletin.org/doomsday-clock/",
       "weekday": "Tue"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-14",
-      "guest": "",
-      "id": "headline:4e48ca2709d7c796",
-      "kind": "global",
-      "label": "Dec 14, 2026 3:58 PM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "Reuters",
-          "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5"
-        },
-        {
-          "source": "CBS News",
-          "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbmZDQWx3SlVfRkNlb3JNbldIRzRrQkJhZDNQMGFTLUpOS0Z3bUs4c1d2RHNvZF9rVThadGwtNXFJbFA5R3Z6R2RxeWxTeUlLX1R1bVZnVVlMMFVYWTlQR2N0U0Frd3FVM2VNWGJ1SGcyczFaRlBPR3cycHJXaEh1cU54S3g2MHpYeVVMY2Jraw?oc=5"
-        },
-        {
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUENpeF9qZEUzUkk4VV9wUk9QSGVfUDhZNzMzQjJldDNXN0lId2RaWUgwQXZNMmhVWDRGWUFhV0M4U2llOUI4Mm5PMWs4akEzVzBJa1dDVXMyT1RYaS1HczkzVVNubTdtdURPdk9Zby1XSHZBRThQWVdkSlU1aFRlZmd2Yng0MUpwZ3o2RWpkbGlNVFFpZ0swQjhhSy1zNzTSAaQBQVVfeXFMTkRpZVNaeVprMUk2ZFpEVDZ0OU1xYmxLbmJWYjRtMkdsdjBUZ0UtSFFUTTI4X2Y0S3Q0MWlwRF95eG1SN3lxeHdMMkFCSDdPSlBWQWFRenFfeF9DRWRxRUR6THprYUY2dmxiLTF3dktJamVobDNQVzNsYTlYaWRKaUZ4RndkMnZSMExwcnR0N25yeVd6YmhRUHk0RDl1Mnhsd2NETWQ?oc=5"
-        },
-        {
-          "source": "Axios",
-          "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine - Axios",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnVmRklsWWF3Z3ZPN3hvZEdBckFzdzU1Yi1waGY4RFNfYVhSX0R2N3BVRDFWR0JmRms3d3NXamd2c3h2OGpQTGdEaXNzQ0dTR0pXVDZTekN0c0NYWjRjYkVqZVRsM3NhcjhUbjV2MUUwRzc0dF8taTNHRnMycFl3LQ?oc=5"
-        },
-        {
-          "source": "Politico",
-          "title": "Russia says it is on board with Trump's Christmas ceasefire plan - Politico",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFd2anZTZWtMVkZXejVjc3lDNllaQ2o5a2p0OHpQU3dGNUZUNmRxaUJoQjQwUVdiazZVX1YzckZQZXV6cUxPN1Nya1h0ZWhNYlUtUTdWZXdWdzgzS2x6UnJXTk1pY1VfUU4wZ3Y2aU1kNEN0TC1KeWhIR0FTYmdyemVIeDdOMkFGNDM1SDlyWERHQmVPc0xLc3Bn?oc=5"
-        },
-        {
-          "source": "Al Jazeera",
-          "title": "Ukraine, US and Europe weigh peace talks with Russia - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-14T15:58:22-06:00",
-      "related": 8,
-      "relatedSources": [
-        "Al Jazeera",
-        "CBS News",
-        "ABC News - Breaking News, Latest News and Videos",
-        "Axios",
-        "Politico",
-        "PBS",
-        "CNBC",
-        "Atlantic Council"
-      ],
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "Reuters",
-      "sourceCount": 9,
-      "sourceId": "headline",
-      "tags": [
-        "global",
-        "alert"
-      ],
-      "timeKnown": true,
-      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-      "weekday": "Mon"
     },
     {
       "action": "no action needed",
@@ -1390,19 +1463,24 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWnktU3dyODR1MElNUGhWZmJqN294SkpRNUlDUTZSaVNtNHFjRnJUaGE3UzBuMmFJYWM5dlkzVVg1dmMtRmp1TXdnSzJrX0J5LUc3alF2Mm9YTExVTmxVd0l5eG1NMFRIYlgxY05hZ0JobHJIQ2hOTnU4WEt1TWdKMERGUDdndGxaTXFmSEstOU5LSzBkSWdWUmJFRl9sZmp6OUh4S1NtS3U2anc?oc=5"
         },
         {
-          "source": "The New York Times",
-          "title": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNnZxVkRNM1NMd2o0MkRMVFlGYmtMRjR4cGVVZ0o0elF4QlN2ckVQRTZMeERhRDhKWjlhYzA5NHg2NjNmZkNFblBCRWxWMUlKSGN3S01wQzVINXpfdUtnVlIzY2xfUmdkM3FOZU14WW5FQ1BJOWV4LUlrTmJNRDdPNUtuT25PNng3ZXc?oc=5"
+          "source": "中华人民共和国外交部",
+          "title": "Chinese President Xi Jinping Attends the 21st G20 Summit and Delivers Important Remarks - 中华人民共和国外交部",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yWngyUEs4SDE1NEY1Z05hNm9vUGRPUnpaSHhXZGI0RTVGSV9SSUtGeVU2RWJPYUdWWmxEZkYyZ2JrV3c0aHl0VHBBQXltMWE1dGotclVCYy1qZjI2TVd4U0pwRXNZclBYOGJEb2E2NUtJbTYwZ0k1RGV3VQ?oc=5"
         },
         {
-          "source": "Reuters",
-          "title": "Trump, Vietnamese President Lam sign trade document at G20 summit - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUxaazUyN2lKRTJyS21aN1d0c2F4S0pGNnJ4bGVHLW5hSXhXekxHNTZoNVNGY3k0OGxnZmNSOEQ1ZjFmMkZKSGhGZ2hqQmwtT3dBSHJtUkliR2VTNkl3TVlqaUd5QnphZDFGeVlPdWpEZ1FXWDNOcS1IVlRxSzhnb2JjazFScG5pWThuUjJCVHhzY0hVd25yNg?oc=5"
+          "source": "NPR",
+          "title": "All eyes are on Trump and Xi at the Miami G20 summit - NPR",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX3FLQTRkbnAxdUgzZng2cEtwc0hMSVE2cE5xR2VvcEEyUXByRHpPRnJqNmRveWVkQmU3d0E0NHJvNUU4UEJRTldHM19VV0hScmFEOHkzZGtDVlVOMlQ3NUVpNXJveVZyUnYtQk5JOTdjWUdXME5nYW12ZTdmeld5a1BHRS1BQVFHTWhrU3hIQmhEUUNZR0lUQlR5NzlpZw?oc=5"
         },
         {
           "source": "AP",
           "title": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says - AP News",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlh5XzNsRlJYTGktWDJLOEFDemlSZnNQZFhpaFBVMDl1bnZxbGUwbTVrMG0xZFlvMWZWSkF4akpTbnJWQzlxMFJKTVIxWXphclE1UWt6ZnVEVXVXOHBER1A1VmlQY0l2dTB6WDI5YXdhZWxOWEdLMjZPU3QxSFQyYlhPVEFQbldfR3U0dEZR?oc=5"
+        },
+        {
+          "source": "Reuters",
+          "title": "Trump, Vietnamese President Lam sign trade document at G20 summit - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUxaazUyN2lKRTJyS21aN1d0c2F4S0pGNnJ4bGVHLW5hSXhXekxHNTZoNVNGY3k0OGxnZmNSOEQ1ZjFmMkZKSGhGZ2hqQmwtT3dBSHJtUkliR2VTNkl3TVlqaUd5QnphZDFGeVlPdWpEZ1FXWDNOcS1IVlRxSzhnb2JjazFScG5pWThuUjJCVHhzY0hVd25yNg?oc=5"
         },
         {
           "source": "Reuters",
@@ -1413,17 +1491,18 @@
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
       "published": "2026-12-15T03:14:46-06:00",
-      "related": 4,
+      "related": 5,
       "relatedSources": [
         "Reuters",
         "PBS",
-        "The New York Times",
+        "中华人民共和国外交部",
+        "NPR",
         "AP"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "Al Jazeera",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "sourceId": "global",
       "tags": [
         "global",
@@ -1439,17 +1518,122 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
+      "guest": "",
+      "id": "headline:32b3d5dfe9d390ef",
+      "kind": "global",
+      "label": "Dec 15, 2026 4:01 AM CT",
+      "lane": "news",
+      "links": [
+        {
+          "source": "Reuters",
+          "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5"
+        },
+        {
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUENpeF9qZEUzUkk4VV9wUk9QSGVfUDhZNzMzQjJldDNXN0lId2RaWUgwQXZNMmhVWDRGWUFhV0M4U2llOUI4Mm5PMWs4akEzVzBJa1dDVXMyT1RYaS1HczkzVVNubTdtdURPdk9Zby1XSHZBRThQWVdkSlU1aFRlZmd2Yng0MUpwZ3o2RWpkbGlNVFFpZ0swQjhhSy1zNzTSAaQBQVVfeXFMTkRpZVNaeVprMUk2ZFpEVDZ0OU1xYmxLbmJWYjRtMkdsdjBUZ0UtSFFUTTI4X2Y0S3Q0MWlwRF95eG1SN3lxeHdMMkFCSDdPSlBWQWFRenFfeF9DRWRxRUR6THprYUY2dmxiLTF3dktJamVobDNQVzNsYTlYaWRKaUZ4RndkMnZSMExwcnR0N25yeVd6YmhRUHk0RDl1Mnhsd2NETWQ?oc=5"
+        },
+        {
+          "source": "Axios",
+          "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine - Axios",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnVmRklsWWF3Z3ZPN3hvZEdBckFzdzU1Yi1waGY4RFNfYVhSX0R2N3BVRDFWR0JmRms3d3NXamd2c3h2OGpQTGdEaXNzQ0dTR0pXVDZTekN0c0NYWjRjYkVqZVRsM3NhcjhUbjV2MUUwRzc0dF8taTNHRnMycFl3LQ?oc=5"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Ukraine, US and Europe weigh peace talks with Russia - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5"
+        }
+      ],
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-15T04:01:51-06:00",
+      "related": 7,
+      "relatedSources": [
+        "Al Jazeera",
+        "ABC News - Breaking News, Latest News and Videos",
+        "Axios",
+        "AP News",
+        "CNBC",
+        "Dayton Daily News",
+        "Atlantic Council"
+      ],
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "Reuters",
+      "sourceCount": 8,
+      "sourceId": "global",
+      "tags": [
+        "global",
+        "alert"
+      ],
+      "timeKnown": true,
+      "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
+      "weekday": "Tue"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-15",
+      "guest": "",
+      "id": "headline:a6d6824638a70430",
+      "kind": "global",
+      "label": "Dec 15, 2026 10:27 AM CT",
+      "lane": "news",
+      "links": [
+        {
+          "source": "United States Mission to the United Nations (.gov)",
+          "title": "Remarks at UNSC Briefing on Haiti Sanctions - United States Mission to the United Nations (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IT0hzV3p1TWhLRkI1SVZTYmZMb1NydEk0bm1wQnBDSVhFNkprVnVGRzhEaEdOYXRlUFB1a2hnU19Eb09uZmxlVzNLdWNjRGs1bXUxbEhoYXRqWTNsLVlOd3A1Nk8wZGxLcFZQbzgzX2laUEZYa0g4eEZIUQ?oc=5"
+        }
+      ],
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-15T10:27:17-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "United States Mission to the United Nations (.gov)",
+      "sourceCount": 1,
+      "sourceId": "global",
+      "tags": [
+        "global",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Remarks at UNSC Briefing on Haiti Sanctions - United States Mission to the United Nations (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IT0hzV3p1TWhLRkI1SVZTYmZMb1NydEk0bm1wQnBDSVhFNkprVnVGRzhEaEdOYXRlUFB1a2hnU19Eb09uZmxlVzNLdWNjRGs1bXUxbEhoYXRqWTNsLVlOd3A1Nk8wZGxLcFZQbzgzX2laUEZYa0g4eEZIUQ?oc=5",
+      "weekday": "Tue"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-15",
       "guest": "",
       "id": "headline:a04521b04bbb27ef",
       "kind": "global",
-      "label": "Dec 14, 2026 7:09 PM CT",
+      "label": "Dec 15, 2026 4:55 AM CT",
       "lane": "news",
       "links": [
+        {
+          "source": "AP",
+          "title": "Kagame promotes Rwanda’s mining chief to Cabinet despite EU sanctions - AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVF4a2ljdW4zd3ZsWWR5c0MtcWc3bF9xNjJtWHVxa3NxdnRiOFh6cmQzTVc4RHNtRlpBMXVhQ0g1Z2thYXhkYUJxVU9meGdITmRTaW9ZaXpKSnpfWHJhUWlEVzlWV1VfTWhrMFZXRk82NktSR2RVSWpHVWo1NE83Y1VFSnI4WGpSY2RsWUUxLTIyalFxbnRvYmwzb2N0eUtOb0J5bTA1SQ?oc=5"
+        },
         {
           "source": "The Guardian",
           "title": "Ukraine war briefing: Fresh EU sanctions take aim at Russia’s version of Starlink - The Guardian",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHBIaWE3S2JEdWVtNXBQYXVnaTFOUGtLclV1alRVTDh3bk1aWWFjc2EtaWV3QVJkVXoxcXJhY2ZUalFoSUhsbTlrdHhjVmpBMjVjZFd4YmlJMnI4WGg5Q0dadmxBbnFndUh1aG1ybmpaRmVEVXo3UVdjWWlnU29iaTM5OFBRM1FiMkpnSHhzSG5yaW9CSk8yaUNBMEhHN3ljQVR2a3ZUdV8wdXE2cElVMHB6cUY3UFVP?oc=5"
+        },
+        {
+          "source": "Radio Free Europe/Radio Liberty",
+          "title": "Wider Europe Briefing: More EU Sanctions On Russia, And Brussels Looks To Target Organized Crime - Radio Free Europe/Radio Liberty",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNkpHRnFLXzFMWTJiU0p1cVVzS1RTd3ZyXzc3U3VFYXptUERPODJMYU9XaElKU3Z6c1FIMWNVaHpjdktBUkhBUWpfTzVZNDI0bFRqdnhHSThwdUVGbkV0a3BJZnV5Z3NJRkI5eDEyX1dEblJNaXc5R2hXc08tblJfMmI3VGNwMFhHcGV4OVNHYXZ3UWZV0gGXAUFVX3lxTE1GQjFiOXJCcDIyc2lhZjBKMEItREtiVldyVEVyZFlMVzdpN1lRY2lkaTdQU09nUWJ2UWRLTHRWSHVRblBZd3VDVFRNWWFocEtXcVpuR18wQUVsN29Ha1dzWDBLVXc2TnJjUS1IRnRNM3lLZXpUb09MWld1dzViSDNIaTNUN0J2eXdYTnpLNXhfamQ2ZGdrWFU?oc=5"
         },
         {
           "source": "Time Magazine",
@@ -1457,9 +1641,9 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLVM0U2Q4U2NKNEtnSzZKU3dadzVhNE5kRDlDS2JJeTFWTFlrVTk1MGFzWnhZNjlBcWo1UmxoLWNGb3ZZYk1PbTRwM1NrYk5vbzlzcDVreHlka0pjdVNEdU5sMEtXckhmWWxWeHBZMGc2LWpSZjUxRmdoWEpHYWtHbDBqMllwOVRfMERwVmkwT1ZQQ0dZaXBGcEdiVm8zcjFsZ3JR?oc=5"
         },
         {
-          "source": "Reuters",
-          "title": "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcElOa001RzlkbEpuXzVGMzVrOTZwSEdjQlZnRVBBbGxvdHRYcV9tY2toSmQ0b1dVbjZGQktTRXJBb1BGWmRSQkJOSk1yOXg1NzhGY1lfbi1kOU4yNGZtMUJfOXRhaS1IQURRMFo4cUxMX1UwVTFKUTF1WExaZGxqUlcxYmE3M0ZKaW1ST3Y2ekRsNFB0bnFuRFA0VUtFV0Y4TlJKVUJwVWs2Yy04MktKSVpUSE1vX0w5cUFUZWx1SUJ1amp0SkVLS2pWcmZ2TnpuTHByWQ?oc=5"
+          "source": "AP",
+          "title": "EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package - AP News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObnd2ZEk3X0JlOU4xQzRMNGtQcnluZVV1bDlZWmF5MlViOTBicEZEOHBIUXYxTG03a0JPTWQ3NzdfbWJQeVc1YUQxZkFkWWMwUFVXbVZOTWsxa3ZGdWd1b3otcFpkUkV1TEJsSnNUUjBXc1JrZUNPVllkYklzTUNPSzktVGtlRHJqRjNwU0xYZ3VwWVoyUDUwbmFWZ1ZVa0J0dVJ2VnhfWmR0d1dxRUE?oc=5"
         },
         {
           "source": "AP",
@@ -1467,42 +1651,38 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1hIMm5hZk8wU2hsR0VyNGcwcDFUajhkY3FScUR5TmNHbEZ6d1o4QTdZVWNDdVpIQ0dLWDJ3UXlXZkVIR2NpZlVyRnN3Zk1vZHlpNEhXMTdEbU1xbURUVTlfR0FPS3lfd0laVHZHR0kwaFpZTG53QWxyY1IyeEJOZUxhVHR4cENDekdwQ2VNTlhPVTJNZUEybE83SWZ4WGxoTlhULQ?oc=5"
         },
         {
-          "source": "AP",
-          "title": "EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package - AP News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObnd2ZEk3X0JlOU4xQzRMNGtQcnluZVV1bDlZWmF5MlViOTBicEZEOHBIUXYxTG03a0JPTWQ3NzdfbWJQeVc1YUQxZkFkWWMwUFVXbVZOTWsxa3ZGdWd1b3otcFpkUkV1TEJsSnNUUjBXc1JrZUNPVllkYklzTUNPSzktVGtlRHJqRjNwU0xYZ3VwWVoyUDUwbmFWZ1ZVa0J0dVJ2VnhfWmR0d1dxRUE?oc=5"
+          "source": "Reuters",
+          "title": "EU sanctions on Russian athletes deepen crisis in international sport - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5"
         },
         {
           "source": "Reuters",
           "title": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say - Reuters",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlpSdHgtekZRTmhYS2Z3eWhpZnFCQXByTDZKcFlDckZzYzRTbnZNaG1CY1NKc3lKaHFkOXVOV3VTQ2FyRjdQbFphV1QyZzFWQXZFczMxcjJEbkpoRHl1RlRvME9QNGRkdGVQZmJDMWRWeDBpNVFlTFdzSEFkaWdzcGhKd2pldmhUUERscmZZOWxybXU0c1oxZ3pWQVhxRGlJRTJQNGYzOUsxSXVTdWFZR3lvYTNINVE?oc=5"
-        },
-        {
-          "source": "Reuters",
-          "title": "EU sanctions on Russian athletes deepen crisis in international sport - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTZHenRnZGl0Yjg2SjNDd0pWc3lKMG5FbmFpVFV4dlYxaGtQb08wdzlpMXYxcXZ4ZVM2cHFGekp0RjYyVU8wS0xwd3lZekFmeTNTNGhZV1JnVy1NV2cwTFdfRy1zWEVMazliNGFyNmZjS2xfRHBlYS1relItdG96Q3h5TXNPQWxuWWZua19fSDk3cDRkRjBoYXk4RmFiR3BwRVgycE9Fb0tqY00?oc=5"
         }
       ],
       "note": "",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-14T19:09:00-06:00",
-      "related": 3,
+      "published": "2026-12-15T04:55:00-06:00",
+      "related": 4,
       "relatedSources": [
         "Reuters",
-        "Time Magazine",
-        "AP"
+        "The Guardian",
+        "Radio Free Europe/Radio Liberty",
+        "Time Magazine"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
-      "source": "The Guardian",
-      "sourceCount": 4,
+      "source": "AP",
+      "sourceCount": 5,
       "sourceId": "global",
       "tags": [
         "global",
         "alert"
       ],
       "timeKnown": true,
-      "title": "Ukraine war briefing: Fresh EU sanctions take aim at Russia’s version of Starlink - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHBIaWE3S2JEdWVtNXBQYXVnaTFOUGtLclV1alRVTDh3bk1aWWFjc2EtaWV3QVJkVXoxcXJhY2ZUalFoSUhsbTlrdHhjVmpBMjVjZFd4YmlJMnI4WGg5Q0dadmxBbnFndUh1aG1ybmpaRmVEVXo3UVdjWWlnU29iaTM5OFBRM1FiMkpnSHhzSG5yaW9CSk8yaUNBMEhHN3ljQVR2a3ZUdV8wdXE2cElVMHB6cUY3UFVP?oc=5",
+      "title": "Kagame promotes Rwanda’s mining chief to Cabinet despite EU sanctions - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVF4a2ljdW4zd3ZsWWR5c0MtcWc3bF9xNjJtWHVxa3NxdnRiOFh6cmQzTVc4RHNtRlpBMXVhQ0g1Z2thYXhkYUJxVU9meGdITmRTaW9ZaXpKSnpfWHJhUWlEVzlWV1VfTWhrMFZXRk82NktSR2RVSWpHVWo1NE83Y1VFSnI4WGpSY2RsWUUxLTIyalFxbnRvYmwzb2N0eUtOb0J5bTA1SQ?oc=5",
       "weekday": "Mon"
     },
     {
@@ -1512,15 +1692,20 @@
       "confidence": "reported",
       "date": "2026-12-15",
       "guest": "",
-      "id": "headline:f721a35e24285b45",
+      "id": "headline:b7666ae1cb37f48f",
       "kind": "global",
-      "label": "Dec 15, 2026 3:09 AM CT",
+      "label": "Dec 15, 2026 6:36 AM CT",
       "lane": "news",
       "links": [
         {
-          "source": "NPR",
-          "title": "Former U.S. ambassador Michael McFaul on Russia's inclusion at the G20 summit - NPR",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmlxb3haQnNuQmtXNHNBdnNWMW9ZSE81d2RCSldPUGJPWXkwYURCY1lIcGNxSlViRnVGNndpdGlycjNjRjRZX3hXaWFRWE1Eai1CQ0RuR1ZwSWVWUDBBSU80Tm9FZmVhVVh3bkJhNEotc05UN0M4RWxyVnlIU0xuaTdzZ0swdGd6TkpIZ1R3dTFVQWQxazFYQjNzRjVfX3JLQTJRQ05kVlFpSm04SG9vVXR6R3FZbGlvZUVyLQ?oc=5"
+          "source": "DW.com",
+          "title": "Even Trump noticed Merz's tough talk on Russia at G20 summit - DW.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeC1ELUtXc0hXcUg1NTRibFBVNlhKTHotTEVsdE1xbUpNTEhGVWZ5Ymg0aXZGNzQ3TVllYmhQS2dzVnJRWUdSV1NJeUFDNDY1SWExVnlpbHhFMFZUMFVKdkNRcFpnVHZYeHNkTE4xZUdOc3lxVUZfM2oya3BvLW1xRnpwaXh6TlI2Wk50THo1WnBRdlota0VpMHBGclk?oc=5"
+        },
+        {
+          "source": "The New York Times",
+          "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04?oc=5"
         },
         {
           "source": "The New York Times",
@@ -1531,24 +1716,19 @@
           "source": "The Guardian",
           "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine - The Guardian",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbXdKcEZuN3BsSXl6aXVuQnRwMUs5dmFxaDdlaXFNMEFFcXJ3VWtUNEx1ZHI2dHpDVGN1dmxtNnMyYnFzT3hzV3pMX0lvdEdORHA4b0NOQmlnaG15M1Y0V3dGdnl5d05KT2tRUk80ZTdQY0F1dXhLQlc0a3hZVEtocDR6cW1ONENmWXdqNlUybjBYcGhMT1BndVZOTGRuMDBlU2ZHakJrT3BBR3J0cFhUSTZaSQ?oc=5"
-        },
-        {
-          "source": "The New York Times",
-          "title": "G20 Summit Live Updates: Putin and Trump Spark Divisions Over Ukraine - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04?oc=5"
         }
       ],
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-15T03:09:28-06:00",
+      "published": "2026-12-15T06:36:15-06:00",
       "related": 2,
       "relatedSources": [
-        "The New York Times",
-        "The Guardian"
+        "The Guardian",
+        "The New York Times"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
-      "source": "NPR",
+      "source": "DW.com",
       "sourceCount": 3,
       "sourceId": "global",
       "tags": [
@@ -1556,9 +1736,9 @@
         "alert"
       ],
       "timeKnown": true,
-      "title": "Former U.S. ambassador Michael McFaul on Russia's inclusion at the G20 summit - NPR",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmlxb3haQnNuQmtXNHNBdnNWMW9ZSE81d2RCSldPUGJPWXkwYURCY1lIcGNxSlViRnVGNndpdGlycjNjRjRZX3hXaWFRWE1Eai1CQ0RuR1ZwSWVWUDBBSU80Tm9FZmVhVVh3bkJhNEotc05UN0M4RWxyVnlIU0xuaTdzZ0swdGd6TkpIZ1R3dTFVQWQxazFYQjNzRjVfX3JLQTJRQ05kVlFpSm04SG9vVXR6R3FZbGlvZUVyLQ?oc=5",
-      "weekday": "Mon"
+      "title": "Even Trump noticed Merz's tough talk on Russia at G20 summit - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeC1ELUtXc0hXcUg1NTRibFBVNlhKTHotTEVsdE1xbUpNTEhGVWZ5Ymg0aXZGNzQ3TVllYmhQS2dzVnJRWUdSV1NJeUFDNDY1SWExVnlpbHhFMFZUMFVKdkNRcFpnVHZYeHNkTE4xZUdOc3lxVUZfM2oya3BvLW1xRnpwaXh6TlI2Wk50THo1WnBRdlota0VpMHBGclk?oc=5",
+      "weekday": "Tue"
     },
     {
       "action": "no action needed",
@@ -1611,41 +1791,6 @@
       "confidence": "reported",
       "date": "2026-12-14",
       "guest": "",
-      "id": "headline:dfdf88f72ce3fc8d",
-      "kind": "global",
-      "label": "Dec 14, 2026 1:09 PM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "Президент России",
-          "title": "G20 Summit - Президент России",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TQ2ZUOVUzc1lwNXFlc0ZiUjR5R2VMU2VBcEt3ZEk3SnotNkF5dU53MURhbmlnRUM0ZHZIeUM3bURVU1NYSHBUd2dUM3lmM3NzNjBrZUJpbDliX3RE?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-14T13:09:28-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Президент России",
-      "sourceCount": 1,
-      "sourceId": "global",
-      "tags": [
-        "global",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "G20 Summit - Президент России",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TQ2ZUOVUzc1lwNXFlc0ZiUjR5R2VMU2VBcEt3ZEk3SnotNkF5dU53MURhbmlnRUM0ZHZIeUM3bURVU1NYSHBUd2dUM3lmM3NzNjBrZUJpbDliX3RE?oc=5",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-14",
-      "guest": "",
       "id": "headline:0786624dbce7e5bd",
       "kind": "global",
       "label": "Dec 14, 2026 5:03 PM CT",
@@ -1672,41 +1817,6 @@
       "timeKnown": true,
       "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce - PBS",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSzJkMzBWWXl4bjd0aTZCdXp0dEtsbGh1Z2xlRjBsaDhBZmtLZ1V0TGRMdENVUFI4YmdYbVktRE9QbXhxRXNjcTJkVXJrWXBIMTBzU2tWeEUxMUludVdENk9DSkpqN0Rzb21pQzRpallzUTU3NldIVTZ5VktVMWZ0SHFmYlZRWXBLUkhjNnJfOURBSUxPSDZjNjJxT25KZkNuekw5d3haSW1SQ25ZU2xv?oc=5",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-14",
-      "guest": "",
-      "id": "global:0786466ae684d053",
-      "kind": "global",
-      "label": "Dec 14, 2026 6:25 PM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "BBC World",
-          "title": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-14T18:25:06-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "BBC World",
-      "sourceCount": 1,
-      "sourceId": "global",
-      "tags": [
-        "global",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
       "weekday": "Mon"
     }
   ]

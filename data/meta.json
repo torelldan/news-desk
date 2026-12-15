@@ -1,13 +1,9 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters. Rising topic: us gov (4 outlets this window).",
-  "checkedAt": "2026-12-15T04:17:56-06:00",
-  "checkedLabel": "Dec 15, 2026 4:17 AM CT",
-  "errors": [
-    "GDACS: curl: (28) Operation timed out after 40002 milliseconds with 0 bytes received\n",
-    "The Record: curl: (22) The requested URL returned error: 520\n",
-    "SubTel Forum: mismatched tag: line 93, column 2"
-  ],
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Trump-Xi meeting, regulation of AI in focus on final day of G20 summit - Al Jazeera. Rising topic: Mpox (matches: outbreak).",
+  "checkedAt": "2026-12-15T10:43:24-06:00",
+  "checkedLabel": "Dec 15, 2026 10:43 AM CT",
+  "errors": [],
   "retainDays": 120,
   "spikes": {
     "labs": [],
@@ -35,7 +31,7 @@
             "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3dzallzSTZBZzVkSW5lWVEwc1laN0tYbnlMRjQ2bE9qVm5SellBUHBERXdXN0VDYnJXWW9XTjRrX0ZHRDRhVVJwc0lPS1V0bkY2NUV2bVFfT19xdDZPZmhJLU5Zc0tmcUQ2a3dObmVHbXlRMjAtU201b1RodVJZM3JrS1lrVVBXV1pLNTRLRnVCMlVBN2dYRTNEbEYxM1hCZTF4TEtGSG0wYWEzZzUta1Q0d0RUbzU5dkZhc25qSTdZWkxqcElkOU1HVnBzMzB0S0lIa0s0bw?oc=5"
           }
         ],
-        "outlets": 12,
+        "outlets": 11,
         "region": "USA",
         "state": "RISING",
         "title": "How Well Do Fed Districts Reflect National Conditions? - Federal Reserve Bank of San Francisco",
@@ -151,30 +147,6 @@
         "state": "RISING",
         "title": "UK, EU and US sanctions on Russia - Fieldfisher",
         "topic": "sanctions"
-      },
-      {
-        "links": [
-          {
-            "source": "Bangkok Post",
-            "title": "Stocks and oil slump on growing AI fears - Bangkok Post",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUFwWEZMRXpoOVFnQkx2WVUzenBZLV9leF9VNW5OOTNkbThuMGJCcm5SX2xvYzFZbVlsandXT2gyRFktckJ1VzFSWXhmV211MzBsdnB1OWMwdWtPYnFybGxZdTBlZmxxRFFiemt5YmZqSGtvSzlLNWVnc1YyVTBOeFpjMXV6akRISnM3aW5UZ085OXQ2VkpkUw?oc=5"
-          },
-          {
-            "source": "The Weekly Times",
-            "title": "Stock markets, oil prices slump on growing AI fears - The Weekly Times",
-            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQckhIZlhfR3hEMlJNcl9XQlA4Tm5LTC0zcWJGU1ppTUxoWFgxTzRvMkd1emZHQk9fNGJsMl9KaUd6T3g0NlV4MmRmWkdaRUxaTzFmdGhBc1A4b2tZZUQ2dF9MdmJfMDI5TWJqN0VrRzg2Q1pra0UwTGxTRkpqbVFHTXhOa1BZSE5CNWJLU2dRSnZ4VjljXzRHTWZpVElqdWJNUU5BRnhaT2hLNzhYYUFvcFctN1J2bk9KQ3hfdURoQVNjempEZE9Rc3BWd0gyN2YtYTliRlZHWmFrRlJ4c0NuQw?oc=5"
-          },
-          {
-            "source": "Newswav",
-            "title": "Further sell-off in tech stocks as anxiety grows over the future of AI and oil drops 5% - Newswav",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTmN6N0k0bnZ5S3NSQ0pEVG5FdURBXzg0SkN4cGh6d1NEUjJuak1zYW1mZWdPYnItb2VWUk93c2VqRERBR1VSZ0xXQWhBcm9TZDlHeFhVSDFhRnQ2STBXc3hQdWRSbngtQkdIYUpzU0tnTGc5YlZ4d19Ob21kSmdkbEc5UTd1RVluYkllZzlRdWtrb0hzSXJZSkc4Q3JYQWpyTWxNbU5hRXdqY0ZIMUNSTk5UZV9RUQ?oc=5"
-          }
-        ],
-        "outlets": 3,
-        "region": "Asia",
-        "state": "RISING",
-        "title": "Stocks and oil slump on growing AI fears - Bangkok Post",
-        "topic": "oil"
       }
     ],
     "podcasts": [
@@ -261,7 +233,7 @@
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
-    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board. The endpoint answered and none of the names matched."
+    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board."
   },
   "x": {
     "detail": "",
