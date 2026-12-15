@@ -1,12 +1,40 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Trump-Xi meeting, regulation of AI in focus on final day of G20 summit - Al Jazeera. Rising topic: Mpox (matches: outbreak).",
-  "checkedAt": "2026-12-15T10:43:24-06:00",
-  "checkedLabel": "Dec 15, 2026 10:43 AM CT",
-  "errors": [],
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters. Rising topic: Mpox (matches: outbreak).",
+  "checkedAt": "2026-12-15T13:24:20-06:00",
+  "checkedLabel": "Dec 15, 2026 1:24 PM CT",
+  "errors": [
+    "Sentry: curl: (22) The requested URL returned error: 500\n",
+    "CNEOS close approaches: curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received\n"
+  ],
   "retainDays": 120,
   "spikes": {
-    "labs": [],
+    "labs": [
+      {
+        "field": "ai",
+        "links": [
+          {
+            "source": "DeepMind",
+            "title": "How Gemini 4 is helping scientists accelerate their research",
+            "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+          },
+          {
+            "source": "Google AI blog",
+            "title": "How Gemini 4 is helping scientists accelerate their research",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+          },
+          {
+            "source": "Google Cloud",
+            "title": "Whats new with the Gemini agent - Google Cloud",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDA4cXkzajMyekJXaXJtaDF3VkZSYUtYVkVoMG5SZWk1VWpjVk91UERfLUVLY1ZCdmNBZktDSnNfcWFzc0R0OTd6RGp4NEhfc0lVYVBkZ1Z4YXBIMmRBdlBjdTJ4cEw4eUtVM1IxTUQ1dTV0Q2E5bUtGLXlmYllpR25nT05Db2M1?oc=5"
+          }
+        ],
+        "outlets": 3,
+        "state": "RISING",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "topic": "Gemini"
+      }
+    ],
     "markets": [
       {
         "links": [
@@ -50,17 +78,17 @@
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTJnLXA5T1NpTGF3X3lFTnJqT0RFdnVkQl9nMm9kUFI3MFM1UDNpcUZybzVvaVpOM05oWF9sQk9SVjdBWE55U3lmaUh1MFJpd0dlZThGdnpUR25JSkJtNFlsNGxxMzdJR0ZPTkp5RWpUWmdfRXkxRTQzYmRhclVBME51RTJBeHpPcjhTaFFhRTZjTmhz?oc=5"
           },
           {
+            "source": "The National",
+            "title": "US Fed raises interest rates by 25 basis points and signals two more next year - The National",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORktJQlJmRncwWF9FWXFVTGhMQ21xa05vZklKeFhJclFGd29TMTU2TkV4M25ySkFiMkdUdjliMHVlMWtscUpkTmdJRE5iSlhuUGNLeWt0Q3RLTExZRTE0N2JOeWVuOUJwRDRNdF9qeUpNLUJIeXgzX1RjX21VdXpIX0pMTHQ5aGNTUnNlRV9XMFZUTl95?oc=5"
+          },
+          {
             "source": "AFP.com",
             "title": "US Fed raises interest rates despite extraordinary Trump pressure - AFP.com",
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWgwU09sZFV6cGU3MUhMd1I1aGllVy15NkVyTmpkZnFDQjNSSTY4ZkNPekNob2UtaU53c3pHVTByc1FpdnRyeFRLRzhUT2ZGSVJCQzQ1UkJUTTNDMDRnMms5Rm4tZjRkbVZOY0dvbXl2MGJQT2hCVUdrdEdOTFRpc09kNHRDcUFLajROX1E4TXBzdw?oc=5"
-          },
-          {
-            "source": "Le Monde.fr",
-            "title": "US Fed raises interest rates again despite intense Trump pressure - Le Monde.fr",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNjV5VUE2UjlQUEtaVGdiZkJmd1F0S3p2NUhsUFRPRVRhRF91cDROYy1aVnRTVGdIcE5fSGlfemtXdWZNcVgtX2xXY3o0YXB0aFFOTWlzZnNWSVQ4eGxiMExiUUZQampHb2xwTjc4SnkwbXNkb0t4OFByRWMwaktLRHlKQzJmYUo3WnZJcjBFaDJnSkttaHVFblBKX3FDUk9GUjdoSGVpeWpxNTRYQndSN1Z1LXQ5alRsZG1UZElXTHFDem1BbHJZd2oyeTU1elBTbWxXSnRSamg?oc=5"
           }
         ],
-        "outlets": 9,
+        "outlets": 8,
         "region": "USA",
         "state": "RISING",
         "title": "Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
@@ -74,6 +102,11 @@
             "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2ZOMjBhUFFDRk9nbkFmU003MklUR19MWk9qUnNNYk1mUVVqZk9iZnFEWHpKbklBa0pmSmxoS3I0ZXNQd2YtTk9DZURoTDJLcWl4Yms5ZGMxLUttTGE0T3dGcFZwY2FKUW03b1UxRUdnbFhlaWY1bFkteHZNZWh3eU1iSWtZTkJwRHlTOQ?oc=5"
           },
           {
+            "source": "Financial Post",
+            "title": "Bank of Canada raises interest rates: Read the official statement - Financial Post",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkgzUkdSWE1MUm01cGtDZ0V5b0VCVDFmRW5Xc3ZOakJ0TTkwdE9MSHJNZUljODJYZFNDemNPakVRN2JoaXpLV2tUc1YwRVlXVlJpQXdHTmZBSkxtUXZUV1I0anRPVkdDWkV5Q0M0Yks2aVBOcjRpeE96NUhKZzhSQ3BIWXhsdVBucFJCMXRzZDNBT2lwSTZVNXZsbi0?oc=5"
+          },
+          {
             "source": "The Real Economy Blog",
             "title": "Bank of Canada raises interest rate to 2.75% to curb spread of inflation - The Real Economy Blog",
             "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEtxQTZzSThwNTFXZW05Mkt4cGhUeTZ6eWpEd2pxRFFPN09ZTnNHQ3FMNnphTjkycURqVVU1M2RFWVd1b0JrNl8yN3o2NFhQSGkzczNZdFc4VEhwbnRUQVBRWGVzWWVweXZpeGQ1NWRxRko0N1FrZjY5M0tXT3pLTnZzUXdWNUJmbXNQWjNjTkl1NFBJZGNRTTlYQXJDWTg3aDA2WA?oc=5"
@@ -82,11 +115,6 @@
             "source": "Investing.com",
             "title": "Bank of Canada hikes interest rates as economic resilience revives inflation fears - Investing.com",
             "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlhtZTZvX1EyZDhEN1VWRVg5Y0F6YVdJQkFRRGs2YS11UG03VUJ6cXNjeDBfWWVPS3ItZVhONG1ZWlZ3UHEteW1aMnlhbmZtRm5tU1FvQnIzRzlvT3JhcHlXcjNoMElXaFZrNkU3MDE3OURUbTI0Tzhrc2ZqWEtweU5JSFBJODhHWmJxVDB2YW5ubF9pSGYyd1FtMTJpR2l2UEQ0NkdNYkFIc2NmS1RER01BUV9MTVdFR3h6YU00ZjhISWlEa0R4bE41WXlxQVk?oc=5"
-          },
-          {
-            "source": "The Logic",
-            "title": "Bank of Canada hikes key interest rate again as it moves to rein in inflation - The Logic",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtRDBZOEttRDF5Y2tQeHl0QlRtQnZmZ3N6M0pHZEdhOC14dUQ4X3VUc0NnRl9XU2V3blcwQnh1QUlwdnVPbGNBRktwUlJlMFowelBOMHEyS0xIbmdkMWtwZmRJSmhtQmxMRUVjY242Tlg?oc=5"
           }
         ],
         "outlets": 7,
