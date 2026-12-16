@@ -5,7 +5,7 @@
       "assetId": "dxy",
       "category": "attack",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -19,7 +19,7 @@
       "assetId": "dxy",
       "category": "climate",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -59,42 +59,14 @@
     {
       "asset": "DXY",
       "assetId": "dxy",
-      "category": "earthquake",
+      "category": "economic",
       "days": 30,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored DXY days beside earthquake events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "DXY",
-      "assetId": "dxy",
-      "category": "economic",
-      "days": 30,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
         "text": "Not enough stored DXY days beside economic events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "DXY",
-      "assetId": "dxy",
-      "category": "election",
-      "days": 30,
-      "eventDays": 0,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored DXY days beside election events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -131,7 +103,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -173,7 +145,7 @@
       "assetId": "dxy",
       "category": "attack",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -187,7 +159,7 @@
       "assetId": "dxy",
       "category": "climate",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -227,42 +199,14 @@
     {
       "asset": "DXY",
       "assetId": "dxy",
-      "category": "earthquake",
+      "category": "economic",
       "days": 90,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored DXY days beside earthquake events in this 90-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "DXY",
-      "assetId": "dxy",
-      "category": "economic",
-      "days": 90,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
         "text": "Not enough stored DXY days beside economic events in this 90-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "DXY",
-      "assetId": "dxy",
-      "category": "election",
-      "days": 90,
-      "eventDays": 0,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored DXY days beside election events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -299,7 +243,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -369,7 +313,7 @@
       "assetId": "gold",
       "category": "cyber",
       "days": 30,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -395,42 +339,14 @@
     {
       "asset": "Gold",
       "assetId": "gold",
-      "category": "earthquake",
+      "category": "economic",
       "days": 30,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored Gold days beside earthquake events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "Gold",
-      "assetId": "gold",
-      "category": "economic",
-      "days": 30,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
         "text": "Not enough stored Gold days beside economic events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "Gold",
-      "assetId": "gold",
-      "category": "election",
-      "days": 30,
-      "eventDays": 0,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored Gold days beside election events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -495,7 +411,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -537,7 +453,7 @@
       "assetId": "gold",
       "category": "cyber",
       "days": 90,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -563,42 +479,14 @@
     {
       "asset": "Gold",
       "assetId": "gold",
-      "category": "earthquake",
+      "category": "economic",
       "days": 90,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored Gold days beside earthquake events in this 90-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "Gold",
-      "assetId": "gold",
-      "category": "economic",
-      "days": 90,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
         "text": "Not enough stored Gold days beside economic events in this 90-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "Gold",
-      "assetId": "gold",
-      "category": "election",
-      "days": 90,
-      "eventDays": 0,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored Gold days beside election events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -663,7 +551,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -705,7 +593,7 @@
       "assetId": "silver",
       "category": "cyber",
       "days": 30,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -731,42 +619,14 @@
     {
       "asset": "Silver",
       "assetId": "silver",
-      "category": "earthquake",
+      "category": "economic",
       "days": 30,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored Silver days beside earthquake events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "Silver",
-      "assetId": "silver",
-      "category": "economic",
-      "days": 30,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
         "text": "Not enough stored Silver days beside economic events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "Silver",
-      "assetId": "silver",
-      "category": "election",
-      "days": 30,
-      "eventDays": 0,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored Silver days beside election events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -831,7 +691,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -873,7 +733,7 @@
       "assetId": "silver",
       "category": "cyber",
       "days": 90,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -899,42 +759,14 @@
     {
       "asset": "Silver",
       "assetId": "silver",
-      "category": "earthquake",
+      "category": "economic",
       "days": 90,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored Silver days beside earthquake events in this 90-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "Silver",
-      "assetId": "silver",
-      "category": "economic",
-      "days": 90,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
         "text": "Not enough stored Silver days beside economic events in this 90-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "Silver",
-      "assetId": "silver",
-      "category": "election",
-      "days": 90,
-      "eventDays": 0,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored Silver days beside election events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -999,7 +831,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1041,7 +873,7 @@
       "assetId": "btc",
       "category": "cyber",
       "days": 30,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1067,42 +899,14 @@
     {
       "asset": "BTC",
       "assetId": "btc",
-      "category": "earthquake",
+      "category": "economic",
       "days": 30,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored BTC days beside earthquake events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "BTC",
-      "assetId": "btc",
-      "category": "economic",
-      "days": 30,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
         "text": "Not enough stored BTC days beside economic events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "BTC",
-      "assetId": "btc",
-      "category": "election",
-      "days": 30,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored BTC days beside election events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -1209,7 +1013,7 @@
       "assetId": "btc",
       "category": "cyber",
       "days": 90,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1235,42 +1039,14 @@
     {
       "asset": "BTC",
       "assetId": "btc",
-      "category": "earthquake",
+      "category": "economic",
       "days": 90,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored BTC days beside earthquake events in this 90-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "BTC",
-      "assetId": "btc",
-      "category": "economic",
-      "days": 90,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
         "text": "Not enough stored BTC days beside economic events in this 90-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "BTC",
-      "assetId": "btc",
-      "category": "election",
-      "days": 90,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored BTC days beside election events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1377,7 +1153,7 @@
       "assetId": "eth",
       "category": "cyber",
       "days": 30,
-      "eventDays": 3,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1403,42 +1179,14 @@
     {
       "asset": "ETH",
       "assetId": "eth",
-      "category": "earthquake",
+      "category": "economic",
       "days": 30,
       "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside earthquake events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "ETH",
-      "assetId": "eth",
-      "category": "economic",
-      "days": 30,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
         "text": "Not enough stored ETH days beside economic events in this 30-day window to separate a link from coincidence."
-      },
-      "window": 30
-    },
-    {
-      "asset": "ETH",
-      "assetId": "eth",
-      "category": "election",
-      "days": 30,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored ETH days beside election events in this 30-day window to separate a link from coincidence."
       },
       "window": 30
     },
@@ -1516,13 +1264,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "attack",
-      "days": 89,
+      "days": 90,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside attack events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside attack events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1530,13 +1278,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "climate",
-      "days": 89,
+      "days": 90,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside climate events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside climate events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1544,13 +1292,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "cyber",
-      "days": 89,
-      "eventDays": 3,
+      "days": 90,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside cyber events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside cyber events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1558,27 +1306,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "disaster",
-      "days": 89,
+      "days": 90,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside disaster events in this 89-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "ETH",
-      "assetId": "eth",
-      "category": "earthquake",
-      "days": 89,
-      "eventDays": 2,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored ETH days beside earthquake events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside disaster events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1586,27 +1320,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "economic",
-      "days": 89,
-      "eventDays": 1,
+      "days": 90,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside economic events in this 89-day window to separate a link from coincidence."
-      },
-      "window": 90
-    },
-    {
-      "asset": "ETH",
-      "assetId": "eth",
-      "category": "election",
-      "days": 89,
-      "eventDays": 1,
-      "r": null,
-      "read": {
-        "call": "n/a",
-        "confidence": "n/a",
-        "text": "Not enough stored ETH days beside election events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside economic events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1614,13 +1334,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "existential",
-      "days": 89,
+      "days": 90,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside existential events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside existential events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1628,13 +1348,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "hurricane",
-      "days": 89,
+      "days": 90,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside hurricane events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside hurricane events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1642,13 +1362,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "israel",
-      "days": 89,
+      "days": 90,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside israel events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside israel events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1656,13 +1376,13 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "outbreak",
-      "days": 89,
+      "days": 90,
       "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside outbreak events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside outbreak events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     },
@@ -1670,31 +1390,31 @@
       "asset": "ETH",
       "assetId": "eth",
       "category": "war",
-      "days": 89,
+      "days": 90,
       "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
         "confidence": "n/a",
-        "text": "Not enough stored ETH days beside war events in this 89-day window to separate a link from coincidence."
+        "text": "Not enough stored ETH days beside war events in this 90-day window to separate a link from coincidence."
       },
       "window": 90
     }
   ],
   "drivers": {
     "copperGold": {
-      "ratio": 0.001442,
-      "yield10": 4.839
+      "ratio": 0.00144,
+      "yield10": 4.859
     },
     "correlations": [
       {
-        "d30": -0.11,
+        "d30": -0.12,
         "d90": -0.26,
         "driver": "DXY",
         "metal": "Gold"
       },
       {
-        "d30": 0.06,
+        "d30": 0.07,
         "d90": -0.04,
         "driver": "10Y",
         "metal": "Gold"
@@ -1706,8 +1426,8 @@
         "metal": "Gold"
       },
       {
-        "d30": 0.54,
-        "d90": 0.49,
+        "d30": 0.56,
+        "d90": 0.51,
         "driver": "S&P",
         "metal": "Gold"
       },
@@ -1718,20 +1438,20 @@
         "metal": "Gold"
       },
       {
-        "d30": 0.69,
-        "d90": 0.58,
+        "d30": 0.68,
+        "d90": 0.57,
         "driver": "Copper",
         "metal": "Gold"
       },
       {
         "d30": -0.01,
-        "d90": -0.17,
+        "d90": -0.18,
         "driver": "DXY",
         "metal": "Silver"
       },
       {
-        "d30": 0.21,
-        "d90": 0.07,
+        "d30": 0.23,
+        "d90": 0.08,
         "driver": "10Y",
         "metal": "Silver"
       },
@@ -1742,20 +1462,20 @@
         "metal": "Silver"
       },
       {
-        "d30": 0.58,
-        "d90": 0.53,
+        "d30": 0.62,
+        "d90": 0.56,
         "driver": "S&P",
         "metal": "Silver"
       },
       {
         "d30": -0.42,
-        "d90": -0.41,
+        "d90": -0.42,
         "driver": "VIX",
         "metal": "Silver"
       },
       {
-        "d30": 0.84,
-        "d90": 0.72,
+        "d30": 0.82,
+        "d90": 0.71,
         "driver": "Copper",
         "metal": "Silver"
       }
@@ -1960,24 +1680,24 @@
     ],
     "funds": {
       "dff": 4.14,
-      "zqf": 4.17,
+      "zqf": 4.165,
       "zqh": 4.42
     },
     "gaps": [],
     "oil": {
-      "brent": 82.49,
+      "brent": 82.33,
       "energyStrikes": 0,
-      "wti": 76.63
+      "wti": 76.47
     },
     "rows": [
       {
         "changes": {
-          "1M": -3.7,
-          "1W": -2.4,
-          "1Y": -14.41,
-          "3M": -15.66
+          "1M": -4.35,
+          "1W": -3.06,
+          "1Y": -14.99,
+          "3M": -16.23
         },
-        "level": 3710.5,
+        "level": 3685.5,
         "name": "Gold",
         "spark": [
           {
@@ -2068,19 +1788,19 @@
             "price": 3738.1001
           },
           {
-            "price": 3710.5
+            "price": 3685.5
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": -8.25,
-          "1W": -5.59,
-          "1Y": -31.8,
-          "3M": -34.44
+          "1M": -9.82,
+          "1W": -7.21,
+          "1Y": -32.97,
+          "3M": -35.56
         },
-        "level": 42.925,
+        "level": 42.19,
         "name": "Silver",
         "spark": [
           {
@@ -2171,19 +1891,19 @@
             "price": 42.938
           },
           {
-            "price": 42.925
+            "price": 42.19
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": 2.49,
-          "1W": 1.19,
-          "1Y": 7.71,
-          "3M": 5.66
+          "1M": 2.71,
+          "1W": 1.41,
+          "1Y": 7.94,
+          "3M": 5.88
         },
-        "level": 105.983,
+        "level": 106.212,
         "name": "DXY",
         "spark": [
           {
@@ -2274,21 +1994,24 @@
             "price": 105.92
           },
           {
-            "price": 105.983
+            "price": 106.212
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": -31.5,
-          "1W": -16.5,
-          "1Y": 64.5,
-          "3M": -16.7
+          "1M": -24.4,
+          "1W": -14.5,
+          "1Y": 71.8,
+          "3M": -13.7
         },
-        "level": 4.839,
+        "level": 4.859,
         "name": "10Y",
         "spark": [
+          {
+            "price": 4.894
+          },
           {
             "price": 4.952
           },
@@ -2375,9 +2098,6 @@
           },
           {
             "price": 4.859
-          },
-          {
-            "price": 4.839
           }
         ],
         "unit": "bp"
@@ -2487,14 +2207,17 @@
       },
       {
         "changes": {
-          "1M": -8.84,
-          "1W": -5.01,
-          "1Y": 0.97,
-          "3M": -8.72
+          "1M": -8.01,
+          "1W": -3.29,
+          "1Y": 1.21,
+          "3M": -7.92
         },
-        "level": 6893.46,
+        "level": 6984.5801,
         "name": "S&P",
         "spark": [
+          {
+            "price": 7541.3999
+          },
           {
             "price": 7568.9199
           },
@@ -2581,21 +2304,18 @@
           },
           {
             "price": 6984.5801
-          },
-          {
-            "price": 6893.46
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": 10.87,
-          "1W": 16.35,
-          "1Y": 44.15,
-          "3M": 64.51
+          "1M": 6.77,
+          "1W": 12.05,
+          "1Y": 38.82,
+          "3M": 58.42
         },
-        "level": 25.4,
+        "level": 24.46,
         "name": "VIX",
         "spark": [
           {
@@ -2686,19 +2406,19 @@
             "price": 24.61
           },
           {
-            "price": 25.4
+            "price": 24.46
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": -10.77,
-          "1W": -4.07,
-          "1Y": 0.24,
-          "3M": -18.75
+          "1M": -11.49,
+          "1W": -4.84,
+          "1Y": -0.56,
+          "3M": -19.4
         },
-        "level": 5.3515,
+        "level": 5.3085,
         "name": "Copper",
         "spark": [
           {
@@ -2789,19 +2509,19 @@
             "price": 5.2435
           },
           {
-            "price": 5.3515
+            "price": 5.3085
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": 4.96,
-          "1W": 3.38,
-          "1Y": 25.5,
-          "3M": 28.63
+          "1M": 6.07,
+          "1W": 4.47,
+          "1Y": 26.82,
+          "3M": 29.99
         },
-        "level": 86.4415,
+        "level": 87.3548,
         "name": "Gold/silver",
         "spark": [
           {
@@ -2889,10 +2609,10 @@
             "price": 88.416
           },
           {
-            "price": 87.0845
+            "price": 87.0581
           },
           {
-            "price": 86.4415
+            "price": 87.3548
           }
         ],
         "unit": "%"
@@ -2911,20 +2631,20 @@
       },
       {
         "name": "GOLDBEES",
-        "price": 103.2,
-        "volume": 2263208
+        "price": 102.36,
+        "volume": 25527520
       }
     ]
   },
   "events": [
     {
       "category": "hurricane",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "id": "storm:9f0cf7b61579bc1c",
       "moves": [
         {
           "id": "dxy",
-          "m1": 0.39,
+          "m1": 0.0,
           "name": "DXY",
           "p1": null,
           "p3": null,
@@ -2932,7 +2652,7 @@
         },
         {
           "id": "gold",
-          "m1": -1.45,
+          "m1": 1.31,
           "name": "Gold",
           "p1": null,
           "p3": null,
@@ -2940,7 +2660,7 @@
         },
         {
           "id": "silver",
-          "m1": -3.61,
+          "m1": 2.89,
           "name": "Silver",
           "p1": null,
           "p3": null,
@@ -2948,7 +2668,7 @@
         },
         {
           "id": "btc",
-          "m1": -5.43,
+          "m1": 0.62,
           "name": "BTC",
           "p1": null,
           "p3": null,
@@ -2956,7 +2676,7 @@
         },
         {
           "id": "eth",
-          "m1": -6.36,
+          "m1": 2.1,
           "name": "ETH",
           "p1": null,
           "p3": null,
@@ -2969,12 +2689,12 @@
     },
     {
       "category": "hurricane",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "id": "storm:bb432672452e0376",
       "moves": [
         {
           "id": "dxy",
-          "m1": 0.39,
+          "m1": 0.0,
           "name": "DXY",
           "p1": null,
           "p3": null,
@@ -2982,7 +2702,7 @@
         },
         {
           "id": "gold",
-          "m1": -1.45,
+          "m1": 1.31,
           "name": "Gold",
           "p1": null,
           "p3": null,
@@ -2990,7 +2710,7 @@
         },
         {
           "id": "silver",
-          "m1": -3.61,
+          "m1": 2.89,
           "name": "Silver",
           "p1": null,
           "p3": null,
@@ -2998,7 +2718,7 @@
         },
         {
           "id": "btc",
-          "m1": -5.43,
+          "m1": 0.62,
           "name": "BTC",
           "p1": null,
           "p3": null,
@@ -3006,7 +2726,7 @@
         },
         {
           "id": "eth",
-          "m1": -6.36,
+          "m1": 2.1,
           "name": "ETH",
           "p1": null,
           "p3": null,
@@ -3019,12 +2739,12 @@
     }
   ],
   "explainer": [
-    "Gold/silver ratio 86.4 (1-month change 4.96%) and copper -10.77%. Association, not proof: industrial worry is hitting silver harder."
+    "Gold/silver ratio 87.3 (1-month change 6.07%) and copper -11.49%. Association, not proof: industrial worry is hitting silver harder."
   ],
   "infra": [],
   "infraGaps": [
     "SubTel Forum: mismatched tag: line 93, column 2"
   ],
   "note": "-1d is the move into the day before the event. +1d and +3d are moves from that same close to the stored close on or after those days. Correlation is Pearson between a category event-day (1/0) and that asset's daily percent change. Fewer than 5 paired days, or fewer than 3 event days, is n/a.",
-  "vixZone": "above 25"
+  "vixZone": "15 to 25"
 }

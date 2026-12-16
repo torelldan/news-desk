@@ -1,15 +1,45 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: The G-20 Summit Was the Trump Show—but Some World Leaders Tuned Out - WSJ. Rising topic: iran war (4 outlets this window).",
-  "checkedAt": "2026-12-15T22:15:21-06:00",
-  "checkedLabel": "Dec 15, 2026 10:15 PM CT",
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Ukraine and Russia swap prisoners ahead of ceasefire - NPR. Rising topic: us gov (4 outlets this window).",
+  "checkedAt": "2026-12-16T04:11:00-06:00",
+  "checkedLabel": "Dec 16, 2026 4:11 AM CT",
   "errors": [
-    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
+    "GDACS: curl: (28) Connection timed out after 40002 milliseconds\n",
     "SubTel Forum: mismatched tag: line 93, column 2"
   ],
   "retainDays": 120,
   "spikes": {
-    "labs": [],
+    "labs": [
+      {
+        "field": "ai",
+        "links": [
+          {
+            "source": "DeepMind",
+            "title": "How Gemini 4 is helping scientists accelerate their research",
+            "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+          },
+          {
+            "source": "Google AI blog",
+            "title": "How Gemini 4 is helping scientists accelerate their research",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+          },
+          {
+            "source": "DeepMind",
+            "title": "Gemini Decision 2: A frontier decision model",
+            "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+          },
+          {
+            "source": "Google Cloud",
+            "title": "Whats new with the Gemini agent - Google Cloud",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDA4cXkzajMyekJXaXJtaDF3VkZSYUtYVkVoMG5SZWk1VWpjVk91UERfLUVLY1ZCdmNBZktDSnNfcWFzc0R0OTd6RGp4NEhfc0lVYVBkZ1Z4YXBIMmRBdlBjdTJ4cEw4eUtVM1IxTUQ1dTV0Q2E5bUtGLXlmYllpR25nT05Db2M1?oc=5"
+          }
+        ],
+        "outlets": 3,
+        "state": "RISING",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "topic": "Gemini"
+      }
+    ],
     "markets": [
       {
         "links": [
@@ -34,7 +64,7 @@
             "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3dzallzSTZBZzVkSW5lWVEwc1laN0tYbnlMRjQ2bE9qVm5SellBUHBERXdXN0VDYnJXWW9XTjRrX0ZHRDRhVVJwc0lPS1V0bkY2NUV2bVFfT19xdDZPZmhJLU5Zc0tmcUQ2a3dObmVHbXlRMjAtU201b1RodVJZM3JrS1lrVVBXV1pLNTRLRnVCMlVBN2dYRTNEbEYxM1hCZTF4TEtGSG0wYWEzZzUta1Q0d0RUbzU5dkZhc25qSTdZWkxqcElkOU1HVnBzMzB0S0lIa0s0bw?oc=5"
           }
         ],
-        "outlets": 11,
+        "outlets": 10,
         "region": "USA",
         "state": "RISING",
         "title": "How Well Do Fed Districts Reflect National Conditions? - Federal Reserve Bank of San Francisco",
@@ -174,6 +204,30 @@
         "state": "RISING",
         "title": "UK, EU and US sanctions on Russia - Fieldfisher",
         "topic": "sanctions"
+      },
+      {
+        "links": [
+          {
+            "source": "Bloomberg.com",
+            "title": "Watch Markets Expect ECB Hike Thursday as Europe's Inflation Climbs - Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeEt2YjJTcUhlcTVvamprUE1DMGQxN1dfeExXUXpQN2J6TXIyN21TOXluQ3RSdHY4YlAzblpuMDJxY2ZLWGFLYWlQOS1Ga3FFNGlJNF8yZnV6VFJBZUF4d0xWUVJ5X0pLYjhjNFZnYnlnd3B6cW0ySDVPSW1DYVVxN0tuOUl6eWt5N1FqclUxempTTkNLQVlqNmpSNkZuQld2Q0FGbDFUc1FsR1k?oc=5"
+          },
+          {
+            "source": "Bloomberg",
+            "title": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates - Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5"
+          },
+          {
+            "source": "Anadolu Ajansı",
+            "title": "Stagflation risks loom amid cooling job markets, stubborn inflation - Anadolu Ajansı",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR1U2dXBLZ1RxX0VYLWs2OTJ1MGRDRnI5UTRZVURka2tNcDdkb3FMV2VnV2llVXZTRE9CaXdkLUxpYS1jUEpzTGFVSWZ3ZDM1VXE5NFg2ckdDWTQ0T0M1dWdWUnRrN1hZMmM1TVp4QnphNlpLeFhjLWlaUnM3X2pkM0o1akZvOE9TbUFwdXNXUWdfV2tmZ1Q0dGhMcWIyWFdBd0FNWVpB?oc=5"
+          }
+        ],
+        "outlets": 3,
+        "region": "Europe",
+        "state": "RISING",
+        "title": "Watch Markets Expect ECB Hike Thursday as Europe's Inflation Climbs - Bloomberg.com",
+        "topic": "inflation"
       }
     ],
     "podcasts": [
@@ -256,7 +310,7 @@
       }
     ]
   },
-  "today": "2026-12-15",
+  "today": "2026-12-16",
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
