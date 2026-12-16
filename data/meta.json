@@ -1,40 +1,15 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters. Rising topic: Mpox (matches: outbreak).",
-  "checkedAt": "2026-12-15T13:24:20-06:00",
-  "checkedLabel": "Dec 15, 2026 1:24 PM CT",
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: The G-20 Summit Was the Trump Show—but Some World Leaders Tuned Out - WSJ. Rising topic: iran war (4 outlets this window).",
+  "checkedAt": "2026-12-15T22:15:21-06:00",
+  "checkedLabel": "Dec 15, 2026 10:15 PM CT",
   "errors": [
-    "Sentry: curl: (22) The requested URL returned error: 500\n",
-    "CNEOS close approaches: curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received\n"
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
+    "SubTel Forum: mismatched tag: line 93, column 2"
   ],
   "retainDays": 120,
   "spikes": {
-    "labs": [
-      {
-        "field": "ai",
-        "links": [
-          {
-            "source": "DeepMind",
-            "title": "How Gemini 4 is helping scientists accelerate their research",
-            "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
-          },
-          {
-            "source": "Google AI blog",
-            "title": "How Gemini 4 is helping scientists accelerate their research",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-          },
-          {
-            "source": "Google Cloud",
-            "title": "Whats new with the Gemini agent - Google Cloud",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcDA4cXkzajMyekJXaXJtaDF3VkZSYUtYVkVoMG5SZWk1VWpjVk91UERfLUVLY1ZCdmNBZktDSnNfcWFzc0R0OTd6RGp4NEhfc0lVYVBkZ1Z4YXBIMmRBdlBjdTJ4cEw4eUtVM1IxTUQ1dTV0Q2E5bUtGLXlmYllpR25nT05Db2M1?oc=5"
-          }
-        ],
-        "outlets": 3,
-        "state": "RISING",
-        "title": "How Gemini 4 is helping scientists accelerate their research",
-        "topic": "Gemini"
-      }
-    ],
+    "labs": [],
     "markets": [
       {
         "links": [
@@ -88,11 +63,64 @@
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWgwU09sZFV6cGU3MUhMd1I1aGllVy15NkVyTmpkZnFDQjNSSTY4ZkNPekNob2UtaU53c3pHVTByc1FpdnRyeFRLRzhUT2ZGSVJCQzQ1UkJUTTNDMDRnMms5Rm4tZjRkbVZOY0dvbXl2MGJQT2hCVUdrdEdOTFRpc09kNHRDcUFLajROX1E4TXBzdw?oc=5"
           }
         ],
-        "outlets": 8,
+        "outlets": 7,
         "region": "USA",
         "state": "RISING",
         "title": "Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
         "topic": "interest rates"
+      },
+      {
+        "links": [
+          {
+            "source": "Yahoo Finance",
+            "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0dJMjZia0VLSzk2V0J3NjZsQUtkVmZvd2I3eWExVW5ib2xGQ0FUdjVSaTZrdlZfZnhpYmo1ZmN0NjlTVEszYlpXcTdtQ3F5YVp5T3NZLXBKSGYwQ1AydjJXdXdBa2tFQ0xGY2V4SUlFbkkyYlFQMUQ5NlBvSkNaUGhpMjJvTXh5ZjJrSkpGT01LZHhwS0szRUZVUUNzVUkx?oc=5"
+          },
+          {
+            "source": "Fortune",
+            "title": "Bill Ackman is worried the Fed’s rate hike is a recession-size mistake—and some on Wall Street are inclined to agree - Fortune",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlFWTW1yTkczd0dnZ2M5N2szR05LUG5sU1dHMENDQkdZZ0hjejVWQm1JOURNeVh1UWlaaU5vUjhUc0wxM0VRWkpFV01DS2xLSXRuM3VBaEUyVzVld211WFB0emJPUHBPZUZlcmlCU3BsVWV2ckdmZXA2QjVmbEppMGs5RjVRMUhYS01EaUVR?oc=5"
+          },
+          {
+            "source": "UBS",
+            "title": "Is the Fed risking recession? - UBS",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLS1UX29ycERfWmstaWFIS1N1ZFF1TmhYcFZOQWtEaS1qV3h3TVdnN1BaWmZnVTJFV0VMYTBaTU9IMHRfMWFMbjhXUkhhMGNBTVlsOGpJbnl6NGJJc0VNcnQyVUV2TG1keGhuLVcyRzVTaGNsb0lReTRUbmZ0ZmdnZXNzelM1VXUzblY5Ry1IRzg0RHNnbnNWdE5ZazEtMmNNUUcxQjdUOVVJVVBsTGVEdnRielZ4Tmc4bkxHNTJJY0xDRUI5cGdvNzkzenc4TUxXbHNQS2ZadkY0aU9LZGF3TQ?oc=5"
+          }
+        ],
+        "outlets": 3,
+        "region": "USA",
+        "state": "RISING",
+        "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
+        "topic": "recession"
+      },
+      {
+        "links": [
+          {
+            "source": "WSJ",
+            "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU216WHpKQkRfVnRiUnBaelk0WXprQ1lhUWVIU19ESTVGV1Vsb3BEVDh1RnluVmhqSklXaGI4VzdiWHpZOXZXWnhmaVR2OXVOWWNSaHNZWmVfZkcwTmoyekNvRjB2RDhndmV6ZjZ1REgxQkdYSjJDWnJza3BRUlNHQ2N1OVNfbE1mN00wOUlyaWtXM0p3MEZvdFhEVGh4YmhmMWhFZGY4d1FSX2doNVZTMzlXR0U4QWRKNm9jS3A1M0FlLVluNkE?oc=5"
+          },
+          {
+            "source": "CBC",
+            "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say - CBC",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GMUFucFJIaU5BemtlQ3l4QlhRZ0hUNG1tZHFsb1RTaEpmeUtfUG5BVkx5N25yVUdXUDluOS1pbEYxVEQ3ck9MaUJqc2MydnJYUzVlY2pjUWtUTzZpTFpkbWdTSzJvOGZaRXlDLUg0ZHluVDA?oc=5"
+          },
+          {
+            "source": "WSJ",
+            "title": "Canada Inflation Cools to 2.4% in November - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXBkQ3QyR1lvLVZWdFBwVi11N3RRcEdJdndnRjhVNmVyblV0V1lGSDZfSV93dzRSbVBZMWxZSTJHYW9YNmlmVU1sZS13QWkyU2RvTkhzcnRacF9DLXo2NTNSRmdxVUFPd0xTUEt0cDJXV2lHNWxrZW8wQnhQcVE1cllTdkd4MjlYdThpcnV2YVpVeFBaVF9aSnd3?oc=5"
+          },
+          {
+            "source": "RBC",
+            "title": "Canadian inflation to ease in November as energy prices drop - RBC",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHVCcUZpM0ktbU5GWEp0c3gwQWk4THhXN3ZINmdQNHh1T29HM3QtOEpKOFV6aXFxX1RkNVY4Y1hGamZrOTJ4MXBsY2laWVBjZHVBYTJYdUplNTJYR21PMVdRUnhmSkpReXRuNTdoZUt1RVFkTklBalFCZHdWTFdQRjNSeXI1TUx6aGh6d0JTZWJnLWJpSG13eHdPRFNIeGc2RkRoRnAwUDRSSmNLTkFkdA?oc=5"
+          }
+        ],
+        "outlets": 6,
+        "region": "North America",
+        "state": "RISING",
+        "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says - WSJ",
+        "topic": "inflation"
       },
       {
         "links": [
@@ -117,40 +145,11 @@
             "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlhtZTZvX1EyZDhEN1VWRVg5Y0F6YVdJQkFRRGs2YS11UG03VUJ6cXNjeDBfWWVPS3ItZVhONG1ZWlZ3UHEteW1aMnlhbmZtRm5tU1FvQnIzRzlvT3JhcHlXcjNoMElXaFZrNkU3MDE3OURUbTI0Tzhrc2ZqWEtweU5JSFBJODhHWmJxVDB2YW5ubF9pSGYyd1FtMTJpR2l2UEQ0NkdNYkFIc2NmS1RER01BUV9MTVdFR3h6YU00ZjhISWlEa0R4bE41WXlxQVk?oc=5"
           }
         ],
-        "outlets": 7,
+        "outlets": 6,
         "region": "North America",
         "state": "RISING",
         "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank - Yahoo! Finance Canada",
         "topic": "interest rates"
-      },
-      {
-        "links": [
-          {
-            "source": "CBC",
-            "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say - CBC",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GMUFucFJIaU5BemtlQ3l4QlhRZ0hUNG1tZHFsb1RTaEpmeUtfUG5BVkx5N25yVUdXUDluOS1pbEYxVEQ3ck9MaUJqc2MydnJYUzVlY2pjUWtUTzZpTFpkbWdTSzJvOGZaRXlDLUg0ZHluVDA?oc=5"
-          },
-          {
-            "source": "WSJ",
-            "title": "Canada Inflation Cools to 2.4% in November - WSJ",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXBkQ3QyR1lvLVZWdFBwVi11N3RRcEdJdndnRjhVNmVyblV0V1lGSDZfSV93dzRSbVBZMWxZSTJHYW9YNmlmVU1sZS13QWkyU2RvTkhzcnRacF9DLXo2NTNSRmdxVUFPd0xTUEt0cDJXV2lHNWxrZW8wQnhQcVE1cllTdkd4MjlYdThpcnV2YVpVeFBaVF9aSnd3?oc=5"
-          },
-          {
-            "source": "RBC",
-            "title": "Canadian inflation to ease in November as energy prices drop - RBC",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHVCcUZpM0ktbU5GWEp0c3gwQWk4THhXN3ZINmdQNHh1T29HM3QtOEpKOFV6aXFxX1RkNVY4Y1hGamZrOTJ4MXBsY2laWVBjZHVBYTJYdUplNTJYR21PMVdRUnhmSkpReXRuNTdoZUt1RVFkTklBalFCZHdWTFdQRjNSeXI1TUx6aGh6d0JTZWJnLWJpSG13eHdPRFNIeGc2RkRoRnAwUDRSSmNLTkFkdA?oc=5"
-          },
-          {
-            "source": "TradingView",
-            "title": "Bank Of Canada Says Inflation Remains Too High - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ1hENFBZNHRtaFNuOGFqWjRhR2F4UnZRYS02RVhZWXR3aV9iVlZfWnFPVnNGQXFzdldIOWtHaXdldVlfMDJnZmRMYmd3QTRUQ1N6UFF6WEpubzFFR1NfVWlzYVVJUlhPa1lsa0U5TTRhZlhWcWxRZXVia0U3b3NDWFc5X3dXTW5FRzNGanpqZTFKaFhNMTBXSGQ3enpsWkN5M2Q5dm0yVDJRUQ?oc=5"
-          }
-        ],
-        "outlets": 6,
-        "region": "North America",
-        "state": "RISING",
-        "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say - CBC",
-        "topic": "inflation"
       },
       {
         "links": [
@@ -261,7 +260,7 @@
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
-    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board."
+    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board. The endpoint answered and none of the names matched."
   },
   "x": {
     "detail": "",
