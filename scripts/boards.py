@@ -834,7 +834,7 @@ def _storm_severity(title: str, note: str) -> str:
         return "STANDBY"
     if "hurricane warning" in blob or "tropical storm warning" in blob:
         return "CRITICAL" if "hurricane warning" in blob else "ACTION"
-    if re.search(r"\bhurricane\s+[a-z]", blob):
+    if re.search(r"\bhurricane\s+(?!season\b)[a-z]", blob):
         return "ACTION"
     return "STANDBY"
 
@@ -855,6 +855,8 @@ def _try_nhc(now):
                 published = d.parse_pubdate(node.findtext("pubDate") or "") or now
                 note = d.clean_note(node.findtext("description") or "")
                 extra = {"severity": _storm_severity(title, note)}
+                if re.search(r"hurricane season runs from", title, re.I):
+                    continue
                 if extra["severity"] == "STANDBY" and ("outlook" in title.lower() or "no tropical cyclones" in title.lower()):
                     continue
                 point = _point_from(node)
@@ -1140,10 +1142,17 @@ def describe_storm(storm: dict, advisory: str = "", positions=None) -> dict:
 
 
 def _quiet_tropical(now) -> dict:
+    day = now.strftime("%Y-%m-%d") if hasattr(now, "strftime") else str(now or "")
+    try:
+        month, dom = int(day[5:7]), int(day[8:10])
+    except (TypeError, ValueError):
+        month, dom = 11, 30
+    in_season = (month, dom) >= (6, 1) and (month, dom) <= (11, 30)
+    season = "runs through Nov 30" if in_season else "is over until June 1"
     return _storm_row(
         now,
         "No active tropical systems",
-        "NHC reported no active tropical cyclones. The Atlantic hurricane season runs through Nov 30.",
+        f"NHC reported no active tropical cyclones. The Atlantic hurricane season {season}.",
         "https://www.nhc.noaa.gov/",
         "STANDBY",
         "tropical",
