@@ -1,9 +1,13 @@
 {
   "baseline": false,
-  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: World Leaders Push Back on Trump Policies at G20 Summit - The New York Times. Rising topic: us gov (4 outlets this window).",
-  "checkedAt": "2026-12-16T18:36:26-06:00",
-  "checkedLabel": "Dec 16, 2026 6:36 PM CT",
-  "errors": [],
+  "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: EU adopts new Russia sanctions package targeting athletes and crypto - Reuters. Rising topic: Senate Banking Committee (also showing up off X).",
+  "checkedAt": "2026-12-17T09:42:06-06:00",
+  "checkedLabel": "Dec 17, 2026 9:42 AM CT",
+  "errors": [
+    "GDACS: curl: (28) Connection timed out after 40002 milliseconds\n",
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
+    "SubTel Forum: mismatched tag: line 93, column 2"
+  ],
   "retainDays": 120,
   "spikes": {
     "labs": [],
@@ -16,6 +20,11 @@
             "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV09mWDVUd3dIU1g0OExESzd1aURpLVlSUl83V0xzVnIyQ1o2SEVuWmZZbkdmY2V0bmpKMzE2aG0zdGYxWHFIMFI0WDdGaTNWVmNSaE1hUFpzOThRUVpoaU9ESDhSNERzT0lNbm94VFVXajlnd2l3eHJldFZqLThIbDdOTUpyQjlvQ2JhQUxjYUx4OXlZNDlZUWhLbW84cndqeG1qSktiVTBxd04tdzJvaUFSdlZJYzB6WEY4d3NqekVfSzJzWEF3cHFWeFdxTGF5?oc=5"
           },
           {
+            "source": "Federal Reserve Bank of Dallas",
+            "title": "Mexico’s data center export boom masks weak investment - Federal Reserve Bank of Dallas",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rajJKSEFTWHpYN1lhVXRhZkc3bUdRTEdNcXlGZ19rbktkOXVLd2dXLWtuNmtCajVBWDI4OXQ5THFYWHUtdGFCR1ZiRW1kUzRsa1lOYmZzWlpCQl9CNUVERQ?oc=5"
+          },
+          {
             "source": "Source ONE News",
             "title": "Federal Reserve raises key interest rate, signals more hikes in 2027 - Source ONE News",
             "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdmgwaDdBNERaX0tqY1k5OTRLaW11MXBpUHJvd2Z2RjBBdVF1UDZ3VTI2QS1NcFNNOC1ET0FFdWRyVFB0VzNaQlF2X242cGU2QVFTM3R5NC1sMGFtcXNoUFhwbFl3R3FlU0FNYVhkZmJiZXMtZWVCUnR6NHNJR2tfcnJUaUd2QXpSQk0zdTBBVk5ial9SdVZ3ZldwN2toeXJrOUkycXlLc19FMEc4UlFhUDFZSlh0NTYyUFlGblZVeTh2TDl3dkRVa3FQa09QeUFuYVU2QmE5c3RzQWNxV05Ja25DUkJNTUFKQVp0Y1V6dEZwbDdo?oc=5"
@@ -24,14 +33,9 @@
             "source": "PBS",
             "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert - PBS",
             "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5"
-          },
-          {
-            "source": "Facebook",
-            "title": "The U.S. Federal Reserve raised interest rates to combat spiking prices and signaled at least two more hikes in the offing, in defiance of intense pressure from US President Donald Trump. | via ANC 24/7 Link to the full story in the comments section. - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3dzallzSTZBZzVkSW5lWVEwc1laN0tYbnlMRjQ2bE9qVm5SellBUHBERXdXN0VDYnJXWW9XTjRrX0ZHRDRhVVJwc0lPS1V0bkY2NUV2bVFfT19xdDZPZmhJLU5Zc0tmcUQ2a3dObmVHbXlRMjAtU201b1RodVJZM3JrS1lrVVBXV1pLNTRLRnVCMlVBN2dYRTNEbEYxM1hCZTF4TEtGSG0wYWEzZzUta1Q0d0RUbzU5dkZhc25qSTdZWkxqcElkOU1HVnBzMzB0S0lIa0s0bw?oc=5"
           }
         ],
-        "outlets": 10,
+        "outlets": 12,
         "region": "USA",
         "state": "RISING",
         "title": "How Well Do Fed Districts Reflect National Conditions? - Federal Reserve Bank of San Francisco",
@@ -60,7 +64,7 @@
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWgwU09sZFV6cGU3MUhMd1I1aGllVy15NkVyTmpkZnFDQjNSSTY4ZkNPekNob2UtaU53c3pHVTByc1FpdnRyeFRLRzhUT2ZGSVJCQzQ1UkJUTTNDMDRnMms5Rm4tZjRkbVZOY0dvbXl2MGJQT2hCVUdrdEdOTFRpc09kNHRDcUFLajROX1E4TXBzdw?oc=5"
           }
         ],
-        "outlets": 7,
+        "outlets": 6,
         "region": "USA",
         "state": "RISING",
         "title": "Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
@@ -113,7 +117,7 @@
             "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHVCcUZpM0ktbU5GWEp0c3gwQWk4THhXN3ZINmdQNHh1T29HM3QtOEpKOFV6aXFxX1RkNVY4Y1hGamZrOTJ4MXBsY2laWVBjZHVBYTJYdUplNTJYR21PMVdRUnhmSkpReXRuNTdoZUt1RVFkTklBalFCZHdWTFdQRjNSeXI1TUx6aGh6d0JTZWJnLWJpSG13eHdPRFNIeGc2RkRoRnAwUDRSSmNLTkFkdA?oc=5"
           }
         ],
-        "outlets": 6,
+        "outlets": 7,
         "region": "North America",
         "state": "RISING",
         "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says - WSJ",
@@ -142,7 +146,7 @@
             "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlhtZTZvX1EyZDhEN1VWRVg5Y0F6YVdJQkFRRGs2YS11UG03VUJ6cXNjeDBfWWVPS3ItZVhONG1ZWlZ3UHEteW1aMnlhbmZtRm5tU1FvQnIzRzlvT3JhcHlXcjNoMElXaFZrNkU3MDE3OURUbTI0Tzhrc2ZqWEtweU5JSFBJODhHWmJxVDB2YW5ubF9pSGYyd1FtMTJpR2l2UEQ0NkdNYkFIc2NmS1RER01BUV9MTVdFR3h6YU00ZjhISWlEa0R4bE41WXlxQVk?oc=5"
           }
         ],
-        "outlets": 6,
+        "outlets": 5,
         "region": "North America",
         "state": "RISING",
         "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank - Yahoo! Finance Canada",
@@ -151,26 +155,26 @@
       {
         "links": [
           {
-            "source": "Fieldfisher",
-            "title": "UK, EU and US sanctions on Russia - Fieldfisher",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkR0OE4zakg3ajgzTUI1UTg0cnk5LUlWU3VfcmdYb3VwSWJYVE43U3lXWHBGb0Vza0huN2xZN1BOM1dtZFg5YWFSYUU4T3p2TlRuUUl4RlB2cDV1QjdNVGJ3SDRTOWZkUUFpMVByc1F5TV9GWHFNV2REempsczhtRlFzNUJKZ093WTJVX0I2bDlDRl9IbGJ2NjhPbXZHV3JZRWQ5cXpJakpWYlRSVnpOSGlJbw?oc=5"
+            "source": "Bloomberg.com",
+            "title": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation - Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5"
           },
           {
-            "source": "Menafn",
-            "title": "Sanctions Risk Casts A Shadow Over Russia's Regulated Crypto Launch - Menafn",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1E4Y3J0M2o5ekNVM1BJNFBzN0Y0ZWhnNURZU2w3elMwMkViTE45ekJIaG4zb3A2NGltV25Gd2x3TlpybXhoOEM1cnB3ZjRjWnFzMnliV1pjLTJKbHlXaTN0Y3h0RW5iMGkyYUFtSTlQYnBxeUZuZjc5eVYtY1pCczJHTDJ5TF9wQVNyd01VSXNaUEpLUVpiTnVPYU8?oc=5"
+            "source": "The Tribune-Democrat",
+            "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - The Tribune-Democrat",
+            "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQandaQm05VDhGNHZiMmFJWnhfOURjV01VWWpqN2FzOFFHbnFBLVlvNXVPY3MxU1Jjajk2dVdCbHE3aDBpMDB3MVd2WnNmZ3ZWaTJMcmtCX21leVY2T1BUa1ZEbEdjTkhxbU00LUpMNFl5Y2FIQjNUaDgzbFdORG5BdHJCa2VOcTNJb3dWbTMtREtrSWZtMnFaZTlfYzJlUU9FZTdtYzhwZk5lNEkzSDRrbUN3cWtTNWY2RkhsV0JORGRfclBmeFVzeGZKM1dDNFQwdF90djJmRV9RUTNRZU85b2dod1ZKOFNtejNMalNCbEh4VEkxaVF3bnhfSHJ1ZVU3UWxGTGY4REdBTklMSDB2RTR2VQ?oc=5"
           },
           {
-            "source": "TradingView",
-            "title": "Sanctions fears loom over Russia’s regulated crypto trading launch - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdHZZQklYMWEzaTcwelNfS1dKYWpORkVrbG1hYzVuQjFwZ3plWVoxakNsWUNNalBGeUcxdjBkWFdXWllrQWlPd1VMSjBSTUF6bHRlTUVxVWtJMGdrQzY5aEJlNzg3bGVTWFo2SE4ydTBhRFdWX296aVZicGxnOWdYRzVodzU5VEM5V2dIbGpTX1NEREp4b0JPSE1yU2F6cUJicHlYSnRJXzFfd1FtMU1LYlB0dG56eTN0R3hyZjlrUjRfeUl0cFFVQ0V3?oc=5"
+            "source": "The Globe and Mail",
+            "title": "European Central Bank raises rates by a quarter point to contain inflation from Iran war - The Globe and Mail",
+            "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOamN3UUhzdmoyVHprTks0VXAycXpvNkwzZWkwelVfRXRTb1kzWjJLNTYxdklnOVJWYkN5R29IMTFFMUtHandMMWdnb2VMS3hZb3p3Vi1QRzYyZzR5eXg1cmd1UjFNUzNiRmprcjlsLXFLLThGcTBGendvaUpCRHRvZEpOTkxWMnJNYmZVZ2IxWVdkaF9HSTk4Vlc1QzhjeFhDUjhaT0pySldjaTIxMzlRNzM1dm5oWTh2NHRubG1xaV81OEFJNUxKVDRsUTlsY1c2TDUxbUtTMHFLQjJnQVJUUUFIQm1nSkFWV3VkQnltcGQyb0NuakpxRW45Um02NW5YUGdv?oc=5"
           }
         ],
         "outlets": 3,
-        "region": "Russia",
+        "region": "Europe",
         "state": "RISING",
-        "title": "UK, EU and US sanctions on Russia - Fieldfisher",
-        "topic": "sanctions"
+        "title": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation - Bloomberg.com",
+        "topic": "inflation"
       }
     ],
     "podcasts": [
@@ -236,28 +240,28 @@
       {
         "links": [
           {
-            "source": "Danny Jones",
-            "title": "#449 - \"They Broke Reality\" NASA Physicist WARNS of 100-Year Cover-Up | Thomas Campbell",
-            "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/433/claritaspod.com/measure/traffic.megaphone.fm/QCD4993240466.mp3"
+            "source": "Huberman Lab",
+            "title": "Unlocking Persistent Motivation & Extreme Resilience | Ross Edgley",
+            "url": "https://www.hubermanlab.com/episode/unlocking-persistent-motivation-and-extreme-resilience-ross-edgley"
           },
           {
             "source": "Joe Rogan Experience",
-            "title": "#2541 - Thomas Campbell",
-            "url": "https://traffic.megaphone.fm/GLT7603949559.mp3"
+            "title": "#2568 - Ross Edgley",
+            "url": "https://traffic.megaphone.fm/GLT2760842155.mp3"
           }
         ],
         "outlets": 2,
         "state": "RISING",
-        "title": "#449 - \"They Broke Reality\" NASA Physicist WARNS of 100-Year Cover-Up | Thomas Campbell",
-        "topic": "Thomas Campbell"
+        "title": "Unlocking Persistent Motivation & Extreme Resilience | Ross Edgley",
+        "topic": "Ross Edgley"
       }
     ]
   },
-  "today": "2026-12-16",
+  "today": "2026-12-17",
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
-    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board. The endpoint answered and none of the names matched."
+    "note": "X trends by WOEID (US 23424977 and worldwide 1). Kept when the name matches a threat theme or a name on today's board."
   },
   "x": {
     "detail": "",
