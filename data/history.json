@@ -14247,7 +14247,7 @@
     },
     {
       "date": "2026-12-17",
-      "label": "Dec 17, 2026 11:17 AM CT",
+      "label": "Dec 17, 2026 12:01 PM CT",
       "outlooks": [
         {
           "id": "quake:f5301090f8e3010a",
@@ -14290,11 +14290,6 @@
           "severity": "ACTION"
         },
         {
-          "id": "nws:6c57eb17318fddb8",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "nws:204518df156187af",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14303,6 +14298,16 @@
           "id": "who:d96caeccfd7334a6",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
+        },
+        {
+          "id": "cyber:5788a0a78368a55b",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
+        },
+        {
+          "id": "cyber:3a2f857a63654c5d",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
         },
         {
           "id": "cyber:a83b8190ac4f0dfa",
@@ -14330,22 +14335,22 @@
           "severity": "ALERT"
         },
         {
-          "id": "cyber:57a94de507e020e9",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
-        },
-        {
-          "id": "cyber:311d1d9892ac349c",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
-        },
-        {
           "id": "headline:51c96f813d432663",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
+          "id": "cyber:7eac7456061e77e0",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "cyber:f122b65996cad827",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "cyber:6899ea1ff0d3f3cc",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14365,16 +14370,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:bb90483dbe0cd142",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:80ed06b99b282f39",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:74c743ecb5ad5ad2",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
@@ -14385,7 +14380,7 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:21cf52e25fa7f078",
+          "id": "headline:133be5536a4160c2",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14400,11 +14395,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:6d49bf3bf3ea855a",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:11de3f07a3336d19",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
@@ -14415,17 +14405,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:c2ba6b957c67a382",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:e5200dac9622b594",
+          "id": "headline:28da193cc1bfc251",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:cbc373e2a75cf7d2",
+          "id": "headline:e75e5b0237a80fe7",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14450,11 +14435,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:278a8660c840a3e5",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:be8c2070950ff19d",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
@@ -14462,6 +14442,11 @@
         {
           "id": "headline:c4aab24f35dcbe33",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:b893efad8b55d6f3",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14500,12 +14485,12 @@
           "severity": "ALERT"
         },
         {
-          "id": "headline:04cbe66c7d670cf2",
+          "id": "headline:a2a28d37110ac68d",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
         },
         {
-          "id": "headline:a2a28d37110ac68d",
+          "id": "headline:04cbe66c7d670cf2",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
         },
@@ -14580,12 +14565,6 @@
           "title": "The Eastern North Pacific hurricane season runs from May 15th through November 30th."
         },
         {
-          "id": "nws:6c57eb17318fddb8",
-          "kind": "nws",
-          "severity": "STANDBY",
-          "title": "Winter Weather Advisory"
-        },
-        {
           "id": "nws:204518df156187af",
           "kind": "nws",
           "severity": "STANDBY",
@@ -14596,6 +14575,18 @@
           "kind": "who",
           "severity": "STANDBY",
           "title": "WHO’s Global Public Health Intelligence Activities – 2025"
+        },
+        {
+          "id": "cyber:5788a0a78368a55b",
+          "kind": "cyber",
+          "severity": "ALERT",
+          "title": "CVE-2026-151754 Barracuda Networks Barracuda Email Security Gateway OS Command Injection Vulnerability"
+        },
+        {
+          "id": "cyber:3a2f857a63654c5d",
+          "kind": "cyber",
+          "severity": "ALERT",
+          "title": "CVE-2026-154269 Drupal Core Missing Authorization Vulnerability"
         },
         {
           "id": "cyber:a83b8190ac4f0dfa",
@@ -14628,28 +14619,28 @@
           "title": "CVE-2026-120017 SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
         },
         {
-          "id": "cyber:57a94de507e020e9",
-          "kind": "cyber",
-          "severity": "ALERT",
-          "title": "CVE-2025-29927 Vercel Next.js Improper Authorization Vulnerability"
-        },
-        {
-          "id": "cyber:311d1d9892ac349c",
-          "kind": "cyber",
-          "severity": "ALERT",
-          "title": "CVE-2026-86934 Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability"
-        },
-        {
           "id": "headline:51c96f813d432663",
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Alaska state government payment system taken down amid multi-state cyberattack - Alaska Beacon"
         },
         {
+          "id": "cyber:7eac7456061e77e0",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Canada’s Alberta province says citizen data stolen during cyberattack"
+        },
+        {
           "id": "cyber:f122b65996cad827",
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Redis Development Systems Hacked, Customer Data Exposed"
+        },
+        {
+          "id": "cyber:6899ea1ff0d3f3cc",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Italian luxury fashion houses investigating suspected ransomware attacks"
         },
         {
           "id": "cyber:89a03f535dd73eab",
@@ -14670,18 +14661,6 @@
           "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools"
         },
         {
-          "id": "headline:bb90483dbe0cd142",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Justice Department investigating cyberattack on legacy system - Politico"
-        },
-        {
-          "id": "headline:80ed06b99b282f39",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave - Forbes"
-        },
-        {
           "id": "headline:74c743ecb5ad5ad2",
           "kind": "attack",
           "severity": "ALERT",
@@ -14694,10 +14673,10 @@
           "title": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News"
         },
         {
-          "id": "headline:21cf52e25fa7f078",
+          "id": "headline:133be5536a4160c2",
           "kind": "diplomacy",
           "severity": "STANDBY",
-          "title": "Unlocking career progression: G7 Conference highlights labour mobility - EU Reporter"
+          "title": "State Minister for Foreign Affairs HORII’s Attendance at the G7 Trade Ministers’ Meeting (Online) (Results) - Ministry of Foreign Affairs of Japan"
         },
         {
           "id": "headline:aa5c8c806aeb74eb",
@@ -14712,12 +14691,6 @@
           "title": "What's next after COP31 ended without consensus? 5 outcomes to build on at Davos and beyond - World Economic Forum"
         },
         {
-          "id": "headline:6d49bf3bf3ea855a",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris - PBS"
-        },
-        {
           "id": "headline:11de3f07a3336d19",
           "kind": "usgov",
           "severity": "STANDBY",
@@ -14730,22 +14703,16 @@
           "title": "Congress’s Long History of Regulating the Supreme Court - Brennan Center for Justice"
         },
         {
-          "id": "headline:c2ba6b957c67a382",
+          "id": "headline:28da193cc1bfc251",
           "kind": "usgov",
           "severity": "STANDBY",
-          "title": "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social' - PBS"
+          "title": "Rubio defends Russia engagement after photos show chat with Lavrov - Reuters"
         },
         {
-          "id": "headline:e5200dac9622b594",
-          "kind": "war-iran",
-          "severity": "STANDBY",
-          "title": "Rubio Says No Need for Major Combat Operations on Iran Given US Economic Campaign - EnergyNow.com"
-        },
-        {
-          "id": "headline:cbc373e2a75cf7d2",
+          "id": "headline:e75e5b0237a80fe7",
           "kind": "israel",
           "severity": "STANDBY",
-          "title": "Israel’s 2026 Election: What to Know About Gadi Eisenkot’s New Government - American Jewish Committee"
+          "title": "A Guide to Gadi Eisenkot’s Policy Vision for Israel - Council on Foreign Relations"
         },
         {
           "id": "headline:b95ea20b4479b951",
@@ -14772,12 +14739,6 @@
           "title": "Storm Charles behind heavy rain and strong winds in Morocco - Yabiladi.com"
         },
         {
-          "id": "headline:278a8660c840a3e5",
-          "kind": "israel",
-          "severity": "STANDBY",
-          "title": "Israel Formed a New Government. Who’s in It? - Council on Foreign Relations"
-        },
-        {
           "id": "headline:be8c2070950ff19d",
           "kind": "war-ukraine",
           "severity": "STANDBY",
@@ -14788,6 +14749,12 @@
           "kind": "war-iran",
           "severity": "STANDBY",
           "title": "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC"
+        },
+        {
+          "id": "headline:b893efad8b55d6f3",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "No More Red Lines: Iran’s Shifting Missile Doctrine and Its Technical Pathways - Al Jazeera Centre for Studies"
         },
         {
           "id": "headline:25e8a6227b021824",
@@ -14832,16 +14799,16 @@
           "title": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters"
         },
         {
+          "id": "headline:a2a28d37110ac68d",
+          "kind": "global",
+          "severity": "ALERT",
+          "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times"
+        },
+        {
           "id": "headline:04cbe66c7d670cf2",
           "kind": "global",
           "severity": "ALERT",
           "title": "World Leaders Push Back on Trump Policies at G20 Summit - The New York Times"
-        },
-        {
-          "id": "headline:a2a28d37110ac68d",
-          "kind": "global",
-          "severity": "ALERT",
-          "title": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration - CNN"
         },
         {
           "id": "headline:6162a7a61b357b55",
@@ -14871,8 +14838,13 @@
       "trends": [
         {
           "category": "economic",
+          "name": "Congress",
+          "volume": 255719
+        },
+        {
+          "category": "economic",
           "name": "Senate Banking Committee",
-          "volume": 2204
+          "volume": 2438
         },
         {
           "category": "us-gov",
@@ -14895,7 +14867,9 @@
           "volume": null
         }
       ],
-      "triggers": []
+      "triggers": [
+        "silver-5"
+      ]
     }
   ]
 }
