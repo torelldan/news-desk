@@ -1,32 +1,17 @@
 {
   "baseline": false,
   "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: EU adopts new Russia sanctions package targeting athletes and crypto - Reuters. Rising topic: Senate Banking Committee (also showing up off X).",
-  "checkedAt": "2026-12-17T10:10:09-06:00",
-  "checkedLabel": "Dec 17, 2026 10:10 AM CT",
-  "errors": [],
+  "checkedAt": "2026-12-17T11:17:43-06:00",
+  "checkedLabel": "Dec 17, 2026 11:17 AM CT",
+  "errors": [
+    "GDACS: curl: (28) Connection timed out after 40002 milliseconds\n",
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
+    "The Record: curl: (22) The requested URL returned error: 520\n",
+    "SubTel Forum: mismatched tag: line 93, column 2"
+  ],
   "retainDays": 120,
   "spikes": {
-    "labs": [
-      {
-        "field": "ai",
-        "links": [
-          {
-            "source": "NPR",
-            "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5"
-          },
-          {
-            "source": "OpenAI",
-            "title": "Introducing GPT-6 Sol and Luna - OpenAI",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5"
-          }
-        ],
-        "outlets": 2,
-        "state": "EVENT",
-        "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
-        "topic": "OpenAI"
-      }
-    ],
+    "labs": [],
     "markets": [
       {
         "links": [
@@ -51,7 +36,7 @@
             "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5"
           }
         ],
-        "outlets": 12,
+        "outlets": 11,
         "region": "USA",
         "state": "RISING",
         "title": "How Well Do Fed Districts Reflect National Conditions? - Federal Reserve Bank of San Francisco",
@@ -80,7 +65,7 @@
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWgwU09sZFV6cGU3MUhMd1I1aGllVy15NkVyTmpkZnFDQjNSSTY4ZkNPekNob2UtaU53c3pHVTByc1FpdnRyeFRLRzhUT2ZGSVJCQzQ1UkJUTTNDMDRnMms5Rm4tZjRkbVZOY0dvbXl2MGJQT2hCVUdrdEdOTFRpc09kNHRDcUFLajROX1E4TXBzdw?oc=5"
           }
         ],
-        "outlets": 6,
+        "outlets": 7,
         "region": "USA",
         "state": "RISING",
         "title": "Why is the US Fed raising interest rates and will it curb inflation? - Al Jazeera",
