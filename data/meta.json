@@ -1,16 +1,32 @@
 {
   "baseline": false,
   "brief": "Open risk: ACTION The Atlantic hurricane season runs from June 1st through November 30th.. Global: EU adopts new Russia sanctions package targeting athletes and crypto - Reuters. Rising topic: Senate Banking Committee (also showing up off X).",
-  "checkedAt": "2026-12-17T09:42:06-06:00",
-  "checkedLabel": "Dec 17, 2026 9:42 AM CT",
-  "errors": [
-    "GDACS: curl: (28) Connection timed out after 40002 milliseconds\n",
-    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
-    "SubTel Forum: mismatched tag: line 93, column 2"
-  ],
+  "checkedAt": "2026-12-17T10:10:09-06:00",
+  "checkedLabel": "Dec 17, 2026 10:10 AM CT",
+  "errors": [],
   "retainDays": 120,
   "spikes": {
-    "labs": [],
+    "labs": [
+      {
+        "field": "ai",
+        "links": [
+          {
+            "source": "NPR",
+            "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5"
+          },
+          {
+            "source": "OpenAI",
+            "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5"
+          }
+        ],
+        "outlets": 2,
+        "state": "EVENT",
+        "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
+        "topic": "OpenAI"
+      }
+    ],
     "markets": [
       {
         "links": [
@@ -155,14 +171,19 @@
       {
         "links": [
           {
-            "source": "Bloomberg.com",
-            "title": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation - Bloomberg.com",
+            "source": "Bloomberg",
+            "title": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation - Bloomberg",
             "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkhzc3hvWEUtQ3RKNWRCR1ZvTERGQU1ta1NyNm9rcHBDN3lpYnlaQWo4Zk5GajhjTS13TndVcDFSOGFjZ1lYMUpZQkE3ZXJla1V3dGx1RC1aUzVrSjFIczRuazhPZ09HSWdfdTBHcU9IaGE0Q0o1emk3cDFQRE5ORmR5TmpJRzhPZ2tqTVhXSVpQNXVydHozS0MteEg2MTQ1SmkzZjZ4cmMxVmZzMlNjdzlIQQ?oc=5"
           },
           {
             "source": "The Tribune-Democrat",
             "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - The Tribune-Democrat",
             "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQandaQm05VDhGNHZiMmFJWnhfOURjV01VWWpqN2FzOFFHbnFBLVlvNXVPY3MxU1Jjajk2dVdCbHE3aDBpMDB3MVd2WnNmZ3ZWaTJMcmtCX21leVY2T1BUa1ZEbEdjTkhxbU00LUpMNFl5Y2FIQjNUaDgzbFdORG5BdHJCa2VOcTNJb3dWbTMtREtrSWZtMnFaZTlfYzJlUU9FZTdtYzhwZk5lNEkzSDRrbUN3cWtTNWY2RkhsV0JORGRfclBmeFVzeGZKM1dDNFQwdF90djJmRV9RUTNRZU85b2dod1ZKOFNtejNMalNCbEh4VEkxaVF3bnhfSHJ1ZVU3UWxGTGY4REdBTklMSDB2RTR2VQ?oc=5"
+          },
+          {
+            "source": "Bloomberg",
+            "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide - Bloomberg",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWWRtX3hQUlZxZE40SjlWb3hwanZPNWJXNEtLZ3ZseXVEOGhvYXpfVEc0TGp4RXl0S0Z6S0xDemdOSDEzaV9XVjJDOHN2VGNFR3hRVFY3endGb3hCMGZ6RWNsQkRiU0tCSEs1Qm5yZjRZTHJ3ZFAyQzB3MjRKRWZadFVkNmt4WlpRSXM5TmxVbGUycEJpRFh1SC11dXBmRVVXN1MxMUxn?oc=5"
           },
           {
             "source": "The Globe and Mail",
@@ -173,7 +194,7 @@
         "outlets": 3,
         "region": "Europe",
         "state": "RISING",
-        "title": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation - Bloomberg.com",
+        "title": "ECB Hikes for Third Time to Combat Iran-War Boost to Inflation - Bloomberg",
         "topic": "inflation"
       }
     ],

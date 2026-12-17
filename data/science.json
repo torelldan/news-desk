@@ -10,9 +10,9 @@
       "guest": "",
       "note": "",
       "url": "https://www.nature.com/articles/d41586-026-04072-1",
-      "published": "2026-12-17T09:42:06-06:00",
+      "published": "2026-12-17T10:10:09-06:00",
       "date": "2026-12-17",
-      "label": "Dec 17, 2026 9:42 AM CT",
+      "label": "Dec 17, 2026 10:10 AM CT",
       "weekday": "Thu",
       "timeKnown": true,
       "tags": [
@@ -34,9 +34,9 @@
       "guest": "",
       "note": "",
       "url": "https://www.nature.com/articles/d41586-026-03873-8",
-      "published": "2026-12-17T09:42:06-06:00",
+      "published": "2026-12-17T10:10:09-06:00",
       "date": "2026-12-17",
-      "label": "Dec 17, 2026 9:42 AM CT",
+      "label": "Dec 17, 2026 10:10 AM CT",
       "weekday": "Thu",
       "timeKnown": true,
       "tags": [
@@ -58,9 +58,9 @@
       "guest": "",
       "note": "",
       "url": "https://www.nature.com/articles/d41586-026-03975-3",
-      "published": "2026-12-17T09:42:06-06:00",
+      "published": "2026-12-17T10:10:09-06:00",
       "date": "2026-12-17",
-      "label": "Dec 17, 2026 9:42 AM CT",
+      "label": "Dec 17, 2026 10:10 AM CT",
       "weekday": "Thu",
       "timeKnown": true,
       "tags": [
@@ -82,9 +82,9 @@
       "guest": "",
       "note": "",
       "url": "https://www.nature.com/articles/d41586-026-04134-4",
-      "published": "2026-12-17T09:42:06-06:00",
+      "published": "2026-12-17T10:10:09-06:00",
       "date": "2026-12-17",
-      "label": "Dec 17, 2026 9:42 AM CT",
+      "label": "Dec 17, 2026 10:10 AM CT",
       "weekday": "Thu",
       "timeKnown": true,
       "tags": [
@@ -1089,6 +1089,32 @@
       "severity": ""
     },
     {
+      "id": "headline:1aac1b7fc63fbfc8",
+      "kind": "paper",
+      "lane": "science",
+      "source": "OpenAI",
+      "sourceId": "headline",
+      "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+      "guest": "",
+      "note": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+      "published": "2026-12-15T12:00:00-06:00",
+      "date": "2026-12-15",
+      "label": "Dec 15, 2026 12:00 PM CT",
+      "weekday": "Tue",
+      "timeKnown": true,
+      "tags": [
+        "headline",
+        "standby",
+        "science",
+        "ai",
+        "news"
+      ],
+      "severity": "STANDBY",
+      "field": "ai",
+      "review": "NEWS"
+    },
+    {
       "id": "paper:69b0f9e3da4c2433",
       "kind": "paper",
       "lane": "science",
@@ -1413,32 +1439,6 @@
       "field": "technology",
       "review": "NEWS",
       "severity": ""
-    },
-    {
-      "id": "headline:41d60e8f9d10e783",
-      "kind": "paper",
-      "lane": "science",
-      "source": "OpenAI",
-      "sourceId": "headline",
-      "title": "Meet Skydive - OpenAI",
-      "guest": "",
-      "note": "",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5",
-      "published": "2026-12-14T10:47:37-06:00",
-      "date": "2026-12-14",
-      "label": "Dec 14, 2026 10:47 AM CT",
-      "weekday": "Mon",
-      "timeKnown": true,
-      "tags": [
-        "headline",
-        "standby",
-        "science",
-        "ai",
-        "news"
-      ],
-      "severity": "STANDBY",
-      "field": "ai",
-      "review": "NEWS"
     },
     {
       "id": "headline:d3c38c9a4a8322a6",
@@ -1969,5 +1969,25 @@
       "review": "NEWS"
     }
   ],
-  "spikes": []
+  "spikes": [
+    {
+      "topic": "OpenAI",
+      "outlets": 2,
+      "state": "EVENT",
+      "links": [
+        {
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5",
+          "source": "NPR"
+        },
+        {
+          "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+          "source": "OpenAI"
+        }
+      ],
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
+      "field": "ai"
+    }
+  ]
 }
