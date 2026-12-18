@@ -28,15 +28,36 @@
             "2026-11-26",
             "2026-12-25"
           ],
-          "level": 7252.78,
-          "change": 56.18,
-          "changePct": 0.78,
+          "level": 7291.25,
+          "change": 94.65,
+          "changePct": 1.32,
           "asOf": "2026-12-18",
           "source": "https://finance.yahoo.com/quote/%5EGSPC",
           "note": ""
         }
       ],
       "headlines": [
+        {
+          "id": "headline:af5ef6fcd7c68d78",
+          "kind": "headline",
+          "lane": "news",
+          "source": "George W. Bush Presidential Center",
+          "sourceId": "headline",
+          "title": "The Federal Reserve Act of 1913: A milestone in building the world’s best financial system - George W. Bush Presidential Center",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3FhREg5amNlTmx6SkdVcmU5MTRhNTVYdlVtVklZbEdPcnlUMy1xd1A0TGc5Y21CdTlId01ra2xnUmxTc1NHZ3dCeWR1WjJkZlB4Q0hWRUNhanBPZXBVOEl0RHY3MWVwWUVFUnduUUJ3WDlIdkJGZVIyVlNRQWlWSEVIcFA1VlM4a2NhM3FZRG9IR2dVVGpuZTYzZURiLXlLaExsTEVVc3UyRmpUbU5GR1pnNWVEdUczcU80SGZ5d2JYUkdoWTg4?oc=5",
+          "published": "2026-12-18T12:02:11-06:00",
+          "date": "2026-12-18",
+          "label": "Dec 18, 2026 12:02 PM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:ddc87f60c0a05f4f",
           "kind": "headline",
@@ -855,35 +876,19 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:08a5d942f00e60f8",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Reuters",
-          "sourceId": "headline",
-          "title": "Fed policymakers see two more rate hikes in 2027, forecasts show - Reuters",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjlTN2lGRGw5TG9RVFJhX1VVbmN1NElUemx5U3NDUU05dFFvN1R4UlB0bmo3VWVoQkR5cExqQ3dud1JaM2t3d0dGXy1hVmxuSWVILVRXV2tYWFQtUzVTR21iemtRQU1fLWRQamt0dUw0RlpJaVk3bFZiV0l5aWhkY1BSejJyaVkzNjIzV20tbHJDYmx4Q3pmV29XZnJod1dIUHozWlBLbXY?oc=5",
-          "published": "2026-12-09T02:00:00-06:00",
-          "date": "2026-12-09",
-          "label": "Dec 9, 2026 2:00 AM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
         {
           "topic": "Federal Reserve",
-          "outlets": 11,
+          "outlets": 12,
           "state": "RISING",
           "links": [
+            {
+              "title": "The Federal Reserve Act of 1913: A milestone in building the world’s best financial system - George W. Bush Presidential Center",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3FhREg5amNlTmx6SkdVcmU5MTRhNTVYdlVtVklZbEdPcnlUMy1xd1A0TGc5Y21CdTlId01ra2xnUmxTc1NHZ3dCeWR1WjJkZlB4Q0hWRUNhanBPZXBVOEl0RHY3MWVwWUVFUnduUUJ3WDlIdkJGZVIyVlNRQWlWSEVIcFA1VlM4a2NhM3FZRG9IR2dVVGpuZTYzZURiLXlLaExsTEVVc3UyRmpUbU5GR1pnNWVEdUczcU80SGZ5d2JYUkdoWTg4?oc=5",
+              "source": "George W. Bush Presidential Center"
+            },
             {
               "title": "How Well Do Fed Districts Reflect National Conditions? - Federal Reserve Bank of San Francisco",
               "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV09mWDVUd3dIU1g0OExESzd1aURpLVlSUl83V0xzVnIyQ1o2SEVuWmZZbkdmY2V0bmpKMzE2aG0zdGYxWHFIMFI0WDdGaTNWVmNSaE1hUFpzOThRUVpoaU9ESDhSNERzT0lNbm94VFVXajlnd2l3eHJldFZqLThIbDdOTUpyQjlvQ2JhQUxjYUx4OXlZNDlZUWhLbW84cndqeG1qSktiVTBxd04tdzJvaUFSdlZJYzB6WEY4d3NqekVfSzJzWEF3cHFWeFdxTGF5?oc=5",
@@ -898,14 +903,9 @@
               "title": "Federal Reserve raises key interest rate, signals more hikes in 2027 - Source ONE News",
               "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdmgwaDdBNERaX0tqY1k5OTRLaW11MXBpUHJvd2Z2RjBBdVF1UDZ3VTI2QS1NcFNNOC1ET0FFdWRyVFB0VzNaQlF2X242cGU2QVFTM3R5NC1sMGFtcXNoUFhwbFl3R3FlU0FNYVhkZmJiZXMtZWVCUnR6NHNJR2tfcnJUaUd2QXpSQk0zdTBBVk5ial9SdVZ3ZldwN2toeXJrOUkycXlLc19FMEc4UlFhUDFZSlh0NTYyUFlGblZVeTh2TDl3dkRVa3FQa09QeUFuYVU2QmE5c3RzQWNxV05Ja25DUkJNTUFKQVp0Y1V6dEZwbDdo?oc=5",
               "source": "Source ONE News"
-            },
-            {
-              "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert - PBS",
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5",
-              "source": "PBS"
             }
           ],
-          "title": "How Well Do Fed Districts Reflect National Conditions? - Federal Reserve Bank of San Francisco"
+          "title": "The Federal Reserve Act of 1913: A milestone in building the world’s best financial system - George W. Bush Presidential Center"
         },
         {
           "topic": "interest rates",
@@ -976,9 +976,9 @@
             }
           ],
           "holidays": [],
-          "level": 34776.53,
-          "change": 246.43,
-          "changePct": 0.71,
+          "level": 34886.66,
+          "change": 356.56,
+          "changePct": 1.03,
           "asOf": "2026-12-18",
           "source": "https://finance.yahoo.com/quote/%5EGSPTSE",
           "note": ""
@@ -995,15 +995,57 @@
             }
           ],
           "holidays": [],
-          "level": 68317.57,
-          "change": 119.14,
-          "changePct": 0.17,
+          "level": 69520.23,
+          "change": 1321.8,
+          "changePct": 1.94,
           "asOf": "2026-12-18",
           "source": "https://finance.yahoo.com/quote/%5EMXX",
           "note": ""
         }
       ],
       "headlines": [
+        {
+          "id": "headline:9cf12dc101a434fa",
+          "kind": "headline",
+          "lane": "news",
+          "source": "WSJ",
+          "sourceId": "headline",
+          "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says - WSJ",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU216WHpKQkRfVnRiUnBaelk0WXprQ1lhUWVIU19ESTVGV1Vsb3BEVDh1RnluVmhqSklXaGI4VzdiWHpZOXZXWnhmaVR2OXVOWWNSaHNZWmVfZkcwTmoyekNvRjB2RDhndmV6ZjZ1REgxQkdYSjJDWnJza3BRUlNHQ2N1OVNfbE1mN00wOUlyaWtXM0p3MEZvdFhEVGh4YmhmMWhFZGY4d1FSX2doNVZTMzlXR0U4QWRKNm9jS3A1M0FlLVluNkE?oc=5",
+          "published": "2026-12-18T12:10:10-06:00",
+          "date": "2026-12-18",
+          "label": "Dec 18, 2026 12:10 PM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:ba55d5242c5e1ffc",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Mexico News Daily",
+          "sourceId": "headline",
+          "title": "Bancio survey: Analysts predict modest peso gains by year-end, despite recent losses - Mexico News Daily",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVktybTVQZWJjMU1ONXRaaW8xbk41bVlNRnQ3OUhacUhuUzI5REZnTk54QjA0dE5PMWRpT240TEVZcnlkaXBRbmZOWVp3S3Zsdm1TSXRmMjduNndUdzFla3RnZjJzSkV2QXQ0SkJ0cF92Y1JxVld3cVQzb1lRc0ppaUJ0Y25BZw?oc=5",
+          "published": "2026-12-18T10:31:39-06:00",
+          "date": "2026-12-18",
+          "label": "Dec 18, 2026 10:31 AM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:311d87e5f49b8377",
           "kind": "headline",
@@ -1089,33 +1131,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:9cf12dc101a434fa",
+          "id": "headline:1b8354f5269b27f6",
           "kind": "headline",
           "lane": "news",
-          "source": "WSJ",
+          "source": "Bloomberg.com",
           "sourceId": "headline",
-          "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says - WSJ",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU216WHpKQkRfVnRiUnBaelk0WXprQ1lhUWVIU19ESTVGV1Vsb3BEVDh1RnluVmhqSklXaGI4VzdiWHpZOXZXWnhmaVR2OXVOWWNSaHNZWmVfZkcwTmoyekNvRjB2RDhndmV6ZjZ1REgxQkdYSjJDWnJza3BRUlNHQ2N1OVNfbE1mN00wOUlyaWtXM0p3MEZvdFhEVGh4YmhmMWhFZGY4d1FSX2doNVZTMzlXR0U4QWRKNm9jS3A1M0FlLVluNkE?oc=5",
-          "published": "2026-12-15T16:08:00-06:00",
-          "date": "2026-12-15",
-          "label": "Dec 15, 2026 4:08 PM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:8ed3d90b529c7b3e",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Bloomberg",
-          "sourceId": "headline",
-          "title": "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff - Bloomberg",
+          "title": "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff - Bloomberg.com",
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZDZsWVBZLV9EU3pVaEFwZUFYRkhaeU0zamRKOHBCOFBpRTY5UVBBcU1aN3dNLUtkckwwVjlhWGg2LVVwTEh2RzVhMVZOQ1pTRDIxaVQtRGJMWFFLc29wN19HdWN1dzZIU1MyUVJyb2FheEVXZnZaUW5xQTM0U0xBR0h5eEZrNU41endTYURDWGhIYXloVExTcUthR0hmUG5HTVRvMWZ2dHF3SFJU?oc=5",
@@ -1614,27 +1635,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:d622890b83d6054f",
-          "kind": "headline",
-          "lane": "news",
-          "source": "The Logic",
-          "sourceId": "headline",
-          "title": "Bank of Canada hikes key interest rate again as it moves to rein in inflation - The Logic",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtRDBZOEttRDF5Y2tQeHl0QlRtQnZmZ3N6M0pHZEdhOC14dUQ4X3VUc0NnRl9XU2V3blcwQnh1QUlwdnVPbGNBRktwUlJlMFowelBOMHEyS0xIbmdkMWtwZmRJSmhtQmxMRUVjY242Tlg?oc=5",
-          "published": "2026-12-09T09:10:26-06:00",
-          "date": "2026-12-09",
-          "label": "Dec 9, 2026 9:10 AM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:b187f2e0c93d3b80",
           "kind": "headline",
           "lane": "news",
@@ -1668,6 +1668,27 @@
           "published": "2026-12-09T08:45:18-06:00",
           "date": "2026-12-09",
           "label": "Dec 9, 2026 8:45 AM CT",
+          "weekday": "Wed",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:d622890b83d6054f",
+          "kind": "headline",
+          "lane": "news",
+          "source": "The Logic",
+          "sourceId": "headline",
+          "title": "Bank of Canada hikes key interest rate again as it moves to rein in inflation - The Logic",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtRDBZOEttRDF5Y2tQeHl0QlRtQnZmZ3N6M0pHZEdhOC14dUQ4X3VUc0NnRl9XU2V3blcwQnh1QUlwdnVPbGNBRktwUlJlMFowelBOMHEyS0xIbmdkMWtwZmRJSmhtQmxMRUVjY242Tlg?oc=5",
+          "published": "2026-12-09T02:00:00-06:00",
+          "date": "2026-12-09",
+          "label": "Dec 9, 2026 2:00 AM CT",
           "weekday": "Wed",
           "timeKnown": true,
           "tags": [
@@ -1822,27 +1843,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:6472feb4ed5c0926",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Bloomberg",
-          "sourceId": "headline",
-          "title": "Read BOC Governor Tiff Macklem’s Opening Remarks on Decision to Hike Rates - Bloomberg",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHZXQmhjTXZONEt4d3ZPZTR4OXV6QkVIUmxPSlBqNFJPOUxQejJjZ3RpOGYxamV3bHJ4N2RwZlB2WkVlU3hTRjJ2Ulh5NWMzVF9EZTN2Vno1Y0NjeVNQbl9vYkFmbGV1emY0OVBFajVSOUl1STRYcmpFbHBacENvX2lGS0xDWWwyZzk3MGdZQ1JPaDRydzhYdFdrM2hsMktiTDUtNXRTUnFtV0FZN2dNcw?oc=5",
-          "published": "2026-12-09T02:00:00-06:00",
-          "date": "2026-12-09",
-          "label": "Dec 9, 2026 2:00 AM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
@@ -1895,9 +1895,9 @@
               "source": "The Real Economy Blog"
             },
             {
-              "title": "Bank of Canada hikes key interest rate again as it moves to rein in inflation - The Logic",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtRDBZOEttRDF5Y2tQeHl0QlRtQnZmZ3N6M0pHZEdhOC14dUQ4X3VUc0NnRl9XU2V3blcwQnh1QUlwdnVPbGNBRktwUlJlMFowelBOMHEyS0xIbmdkMWtwZmRJSmhtQmxMRUVjY242Tlg?oc=5",
-              "source": "The Logic"
+              "title": "Bank of Canada raises interest rate to 2.75%, saying economy can absorb the hike - Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGptY1k1VG5nN09lXzJPZE5kbjNxdTZ1ekxtdHdVTjlrU0Nmc1czN0NRazlWU2EzN0VWQ3BuWDVYZF9QN0lkWHpucjZyZE95OV8wOGQzVXRrWDVnQmFUc3c2dU42RU83STRwMDE4VGlMWmcwZExZX090b1RXTHRJYTJtZ0Z2RWZV?oc=5",
+              "source": "Yahoo! Finance Canada"
             }
           ],
           "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ"
@@ -1920,9 +1920,9 @@
             }
           ],
           "holidays": [],
-          "level": 164407.17,
-          "change": -618.83,
-          "changePct": -0.37,
+          "level": 164902.22,
+          "change": -123.78,
+          "changePct": -0.08,
           "asOf": "2026-12-18",
           "source": "https://finance.yahoo.com/quote/%5EBVSP",
           "note": ""
@@ -2891,9 +2891,9 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMlc3MC1ZQWJiVDhtZTZtVHVsQUhKWkJsTGNYMlNQREhFZmZCLTRKcEd3Tmo5cDJHVDdXcjJDWXExWW8xYzUtM1pHU2dqTXJRZUNGZ0FYbkplNnVZWXBlYTllSjVMWWt4NUxvT211ZmtMTXRSeFJYV3UybkFNYjlDYVZjWnc0QXNWTHU3RVQ1bVdoZ1NUUEhINGllbl93TnlXU095YnBPbUJWLXg0UzNkRkVPRm1ieXRJZkk1OVFR?oc=5",
-          "published": "2026-12-15T23:19:56-06:00",
+          "published": "2026-12-15T15:28:41-06:00",
           "date": "2026-12-15",
-          "label": "Dec 15, 2026 11:19 PM CT",
+          "label": "Dec 15, 2026 3:28 PM CT",
           "weekday": "Tue",
           "timeKnown": true,
           "tags": [
@@ -3670,12 +3670,12 @@
       ],
       "headlines": [
         {
-          "id": "headline:384b48f54bea1a00",
+          "id": "headline:efe06ce95b5ca5ba",
           "kind": "headline",
           "lane": "news",
-          "source": "Bloomberg.com",
+          "source": "Bloomberg",
           "sourceId": "headline",
-          "title": "China Returns to Fiscal Austerity With 2026 Growth Goal in Reach - Bloomberg.com",
+          "title": "China Returns to Fiscal Austerity With 2026 Growth Goal in Reach - Bloomberg",
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnpOSENxQ3NYUlhPUWh4bDJHUHMyQW0zZU9BVUxEdk9Ud1NmTmdqVGQ0MkNCbUtqdDBhTDM4R1Qxc0FkQ0VUaG9vWFZUaHNyZDExSVlvS2pKRllZUjlrY0MxQ01ZZkpERkJCRUtwZHZLTTBOdjZkSGxuSEgzcElPOHl2YmdONGlwb3hLOEEtcFZxbTVnVmpNRVlicWV4MDU1bk5IS2lMVF9iejUyMUptUEVWSUJZUQ?oc=5",
@@ -3703,6 +3703,27 @@
           "published": "2026-12-18T02:36:28-06:00",
           "date": "2026-12-18",
           "label": "Dec 18, 2026 2:36 AM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:5dc8c1d1cb081cdf",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Rock Hill Herald",
+          "sourceId": "headline",
+          "title": "Analysis-China stocks lose their lustre as AI euphoria gives way to hard reality - Rock Hill Herald",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZldpc3BTeEZXVE9PWHF4aG10eC1QSUVha21IT2VYQkFVd1hUcUZiOXl0ekJMWmUxUU8tNkh3RVBTSTJJU0NxeWZyMmJzVVE3Mmk0T250ekhmN05SZkE0RkxucmJXNExEQ0c5MmRmOGtURHZCNjJ6Q2dFX0JyU1lqME9FQQ?oc=5",
+          "published": "2026-12-18T02:35:00-06:00",
+          "date": "2026-12-18",
+          "label": "Dec 18, 2026 2:35 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -4487,27 +4508,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:5f6b32a183368b91",
-          "kind": "headline",
-          "lane": "news",
-          "source": "The Economic Times",
-          "sourceId": "headline",
-          "title": "China stocks rise as chipmakers rally on fresh US tech curbs; CSI300 gains over 1% - The Economic Times",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOEkxMHA3VkVranZSQVc0RmI2RzZEcnhZdXEteVZpeTJZMXNGWkdoVlFyM0FSR3NLMVBtdjdfZHdRZUk5LUVHNE1fN2hTNEl5VE53YVdzNGNaR1lVdlh2XzIzVFRvdERpc1dOcmpSeEdMWW9PY1FMbHRCSDgtLUFTZWo3UzdSd3RMX0RYNHJxZ2JGUnIxdGJmSUdyU3BHS0V1OGFiVnR6UC0tZTQ2SGxoQ0VPX2FfYzhSOG1SVFdLeGZOOU91LUc4aW14N0w0VGpCcm5qbHQ1TnlvZ1VVT00yenBqSEhYZ3JINDJBMFB30gHzAUFVX3lxTE9TbUxkUUwxRHlKaEFjSTdiV3hmSGNCTnB5M0dBclo1am9XR2xIb1dRT0NCLV9nekF4QXFqeHQ0c092S2N3RWlFNERfblpsLWNSTlNGdkFpa216UENUZmlFRkkwa05ubGFQT2NYREdqNlNZMldyRF9pTTNmalkzWm5SZnFxRmJXZWU5U3FWVkxLZFJMWGdjQ0tjYUhzZGtvU0E0TVhnaHIxYXI4eEQ1RDdtWGo3cHFaYm55QnVTa05tZF9MaDkxWVJXc0thZDNyajNsVUFiYjNWN2w2cmV5eEZYODFyamp2azZuNE50aG9zTTJSYw?oc=5",
-          "published": "2026-12-10T01:23:16-06:00",
-          "date": "2026-12-10",
-          "label": "Dec 10, 2026 1:23 AM CT",
-          "weekday": "Thu",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": []
@@ -4528,9 +4528,9 @@
             }
           ],
           "holidays": [],
-          "level": 6109.07,
-          "change": 57.79,
-          "changePct": 0.96,
+          "level": 6120.59,
+          "change": 69.31,
+          "changePct": 1.15,
           "asOf": "2026-12-18",
           "source": "https://finance.yahoo.com/quote/%5ESTOXX50E",
           "note": ""
@@ -4550,6 +4550,27 @@
           "published": "2026-12-18T08:58:00-06:00",
           "date": "2026-12-18",
           "label": "Dec 18, 2026 8:58 AM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:0bc06d7472bd9dfd",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Investing.com",
+          "sourceId": "headline",
+          "title": "European shares rise on financials, industrials strength By Reuters - Investing.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMnpvQWxnWTRudDZENkxpeUNqQjFBcXZudDJKdkM3N29Wcm16d2dCZy1Zc0pmT3ROOXJiYlVadG81a2ltNTEtcE1GQ3JkTnlrakRFZEx6NnVlMU9uazBSZ1hmWk9tTGcwblViYzhBeVFHTGRRVldqcFdRbl93Nldtc1dIbGYtMjFyXzlyT3Z4Unp0SmVEbHViTnI1Uk8xbVhOYm5fdVpKOEQ1eVBVYjk4WXhPUWJZUmJsWldKY3FBVDdoTlk3?oc=5",
+          "published": "2026-12-18T08:42:45-06:00",
+          "date": "2026-12-18",
+          "label": "Dec 18, 2026 8:42 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -4592,6 +4613,27 @@
           "published": "2026-12-18T04:03:19-06:00",
           "date": "2026-12-18",
           "label": "Dec 18, 2026 4:03 AM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:b2422c4ff502c1f6",
+          "kind": "headline",
+          "lane": "news",
+          "source": "The Corner .eu",
+          "sourceId": "headline",
+          "title": "The ECB meets expectations and raises rates to 2.75%, the highest level since February 2025 - The Corner .eu",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSU9Fci1NS3ByOXFtaFJyOXY4R2plMlpIRGV1cGhQM0oyakdJX1ZoYnNLTkduRGhvMUx4cGttZXJ2TWpYckNfYWtPbjBtbmJiTGVKVzRtQkd0aERNd1RmZEh5WjNSTDZDbHA3XzVGOUNIZEpNSVhEYXdTVTF2MDMtdVhRb3JsN2p1eVJWUFkzWTJUVFNrM2gwZldjQkhIc3BhQ3V0R2p5VWEtOWs0dWhqX1JGa1VncVFDTmZlbTJCOVpTdDAwbjg2YXVOVG5vMXpNNmpETXNrNlF6cDRnVHBVeQ?oc=5",
+          "published": "2026-12-18T03:56:47-06:00",
+          "date": "2026-12-18",
+          "label": "Dec 18, 2026 3:56 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -5327,48 +5369,6 @@
           "published": "2026-12-15T16:36:05-06:00",
           "date": "2026-12-15",
           "label": "Dec 15, 2026 4:36 PM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:2801500282dc75c9",
-          "kind": "headline",
-          "lane": "news",
-          "source": "www.tmgm.com",
-          "sourceId": "headline",
-          "title": "Euro posts eighth consecutive weekly decline ahead of expected ECB rate rise - www.tmgm.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUkRBaDZYUXlNSlhGNEY2TTNuaHdPRkh6VEszR0dHcGVOcWNYamNYWnprVTl4YkZ3RU5qVk84V09oWHNzMW1uOXdoNExfV2VUeVVlWFYzX0s3M0M2cF9FUFRJT2tPYl91R09jaDdoUTNOcktlWU5kVFU5UmRGdkU1OHRBOC10VmZVOVFlM281azdGaTFhVjRsRjhzQktLLUJkQnJsbDNZV3hNQ1pqSzB6ZjZ5TUlDdFFVUFpUbzRpUWtPZVg1T3hNTQ?oc=5",
-          "published": "2026-12-15T16:32:08-06:00",
-          "date": "2026-12-15",
-          "label": "Dec 15, 2026 4:32 PM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:b4da5afa720c8008",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Markets.com",
-          "sourceId": "headline",
-          "title": "US Dollar Hits 21-Month High as EUR/USD Slides to 1.0720 Ahead of ECB Decision - Markets.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kdDE5QmtET3FpOTZnMGtMR1BzR0t3djVvOGQwa09SSGNMazhONWZKNkxxNzlWNXhmZWZhMUtfZmRaVjR0UG9sTS1sZHhBSklMMlQ2ZHlTVlhKNFYtaUtQb1dHd1F2OUpPMl90VExnSVNEVWhtNnc?oc=5",
-          "published": "2026-12-15T10:01:00-06:00",
-          "date": "2026-12-15",
-          "label": "Dec 15, 2026 10:01 AM CT",
           "weekday": "Tue",
           "timeKnown": true,
           "tags": [
@@ -6334,6 +6334,27 @@
       ],
       "headlines": [
         {
+          "id": "headline:9ea192c7a23f6b41",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Kotak Neo",
+          "sourceId": "headline",
+          "title": "Japan Stock Market Today – Nikkei 225 Gains 1.2% as Bank of Japan Raises Interest Rates to 31-Year High - Kotak Neo",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdmx2WEVQSmZONU1zUmFScHFzQ29lZzZTZ192bGFhcXFaLUJNM1Nkb2w0RzZ6TmtaWk9nVTJrMmxMU2QtVTZxLUs3ZXZEUDBEWEZJNUdEUUQxUDFvYkNRcmVWRW4tV0c1aW9yUlVOQ3RuSk5hWUZpVm5GR2pmVXJoNTliVlNULTdLS0lLcUdJYVVHaTI2azNJeW5zNTdRS1FxM2tldEpwVEIycG5JM3d4UW9HVnoxNE9aUVZZUE9ucl9PbUI2RDk5TGVZOWJnM1BrNDdLYldyaEJ0SkFQNHpWb3hiNS14V3EzQ1E?oc=5",
+          "published": "2026-12-18T05:13:53-06:00",
+          "date": "2026-12-18",
+          "label": "Dec 18, 2026 5:13 AM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:eac03f4edd79bccd",
           "kind": "headline",
           "lane": "news",
@@ -7151,35 +7172,19 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:09ec4bec1f50a389",
-          "kind": "headline",
-          "lane": "news",
-          "source": "아시아경제",
-          "sourceId": "headline",
-          "title": "Business Sentiment at Major Japanese Manufacturers Hits Highest Since 1991... Will It Bolster the Case for a BOJ Rate Hike? - 아시아경제",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yUHU2VHBQTWVlaWxsWDJyaV9ObkJ6ZHFVRi1qWE9nZDJNSEt2bHN4VTNpcDFpbzg5WTJjOURoc2l0Tm5XN0Q5aTJjX1lQeUxlLUNSb1RFOFhHeldEbzVianJlRi0?oc=5",
-          "published": "2026-12-13T23:32:08-06:00",
-          "date": "2026-12-13",
-          "label": "Dec 13, 2026 11:32 PM CT",
-          "weekday": "Sun",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
         {
           "topic": "interest rates",
-          "outlets": 3,
+          "outlets": 4,
           "state": "RISING",
           "links": [
+            {
+              "title": "Japan Stock Market Today – Nikkei 225 Gains 1.2% as Bank of Japan Raises Interest Rates to 31-Year High - Kotak Neo",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdmx2WEVQSmZONU1zUmFScHFzQ29lZzZTZ192bGFhcXFaLUJNM1Nkb2w0RzZ6TmtaWk9nVTJrMmxMU2QtVTZxLUs3ZXZEUDBEWEZJNUdEUUQxUDFvYkNRcmVWRW4tV0c1aW9yUlVOQ3RuSk5hWUZpVm5GR2pmVXJoNTliVlNULTdLS0lLcUdJYVVHaTI2azNJeW5zNTdRS1FxM2tldEpwVEIycG5JM3d4UW9HVnoxNE9aUVZZUE9ucl9PbUI2RDk5TGVZOWJnM1BrNDdLYldyaEJ0SkFQNHpWb3hiNS14V3EzQ1E?oc=5",
+              "source": "Kotak Neo"
+            },
             {
               "title": "Japan's central bank raises its benchmark interest rate to around 1.5% - Ottumwa Courier",
               "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUExPclhtaGMtMGpBa3FBTV9WdGFTTTIyMTI2ejRGTTRPUmlZRDZtZy1TNFpJMEZZelFJOW16eHhBa094MGUtMllZOUhQV2dxVUtpWjhLcVBxSUEyckFjQVhqclZqdFlXOFF6eENoN18xY3JKZDRjVjhtdmhRWTNySEoyQTRiaGZNNnc1MTc2NU9RUnpGbXZ0cm5tZVowMFFsUTJXQ2VOZXA2X216QVhPN29IeTNFRWEyLU5VR1U5NnBXZFdfM1Z6NEZ0OXVzRXVpejRZM2xwNFRwcTBoalhMMzkzaEhCN2g2LUZ2NWQyakpURnRBSUs1ZU5ZSmQ?oc=5",
@@ -7196,7 +7201,7 @@
               "source": "Nikkei Asia"
             }
           ],
-          "title": "Japan's central bank raises its benchmark interest rate to around 1.5% - Ottumwa Courier"
+          "title": "Japan Stock Market Today – Nikkei 225 Gains 1.2% as Bank of Japan Raises Interest Rates to 31-Year High - Kotak Neo"
         }
       ]
     },
@@ -7455,6 +7460,27 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:6013a94c4996bfbe",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Deccan Chronicle",
+          "sourceId": "headline",
+          "title": "Sensex, Nifty Reverse Early Gains, Trade Lower Amid Rising Retail Inflation - Deccan Chronicle",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFhYRkZ4MUpHVi1Ud2pqTG52RzZuR2lNeWFzeEhSTUpDMk43Z1Q3TzlhVVJmRV9NM3d6VEtXNnlsenVINWxfSjktamwyLU14X3pmekx2RzlJNm1BQ1hxbGFUUUpHZ1RpcXl3eURsVnVuNVNzV09WOG54WHV4ZXBNSnRwMTVfWFpFQkdRNlV0TkdpSXlXQVMwbkJxY3E4VjcyX3RXaXM0UW5iajFBVTVXbVQ3MnBIbVNjR29neW1zeVdZWnZDU05ZY25WSkrSAdIBQVVfeXFMTmFYaWtfWm1ZX3cyT0hOamo3UHFOQm1kN2ZOcm0wT05fN3Z3Z2p0amdYRFZ2c3BsV1V5eGdib1pkUXIwUkN1aHh1a0lUcHVDOThNbDRwTEdtaTdQM2trVWNiaVlXS3JLZXN4TWcyUGhxT2MxRkI1Zl85R1pLM1Q4VEkyYlpURExmMVdWNnJaMmRqbC1tYWVXcWI0UXM1RkJtdGV4SGJnVENtbWctRHJLMUJWel9xaTFPbjI2VUFKMWliOTB4eklDV0NVeXgycGZraFV3?oc=5",
+          "published": "2026-12-14T23:15:55-06:00",
+          "date": "2026-12-14",
+          "label": "Dec 14, 2026 11:15 PM CT",
+          "weekday": "Mon",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:69449a1cf7928491",
           "kind": "headline",
           "lane": "news",
@@ -7594,6 +7620,27 @@
           "date": "2026-12-11",
           "label": "Dec 11, 2026 1:47 PM CT",
           "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:153ee7216a807623",
+          "kind": "headline",
+          "lane": "news",
+          "source": "The Economic Times",
+          "sourceId": "headline",
+          "title": "Tata Investment Corp, Tata Chemicals, Tata Motors PV gain up to 2% as Tata Sons to list within 180 days of - The Economic Times",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxONmI3YUFWVnFOallFQzlVbERhMERQYUZHSGRIa3JidDhrMWhYM0oxeGdkNzRQQWIwNF94TG5wTUZXMEZaODFISlBEeGdxZWNfNVdYbkxGM0w4OFJpekFjMlAyV1YtRXNKZWRwNzEtN0Q4eS1qemFNNkkxa1ZsM1FZcjRPNE1ia3BvRjBLVEtRRWlKd1p0clp1Z2dSaVJVX1pGdGhleG1tanc4U3FPNTF0ZEZSM3NWV1RyWG1Qc3VkNEpnSDJtSEFpRWhieXRjekVCZ1RSSUthYWhvdUJvYXhjZGswZktuaVNjYjgxTmJiMVlvcVNfeURVUXNJWmJ3Ty0xNUVPUGdUSUVqank3VTBaWlJFUnE1NGhpclVCdlhBYW5mbXBS0gGqAkFVX3lxTE1TTE1fVWNOUWtVOWZYRVBJOFAwbHBfR0ZYSl8zMEZtRDMwaTVaTGtrQ2lIdHdqaWRUMjNwY25YajZveFoxSzI5NnVuM3hxU3BCZHB0OUFmSTZjODg1ak9RSl84S3V3TlNGWTlIYWtVRFI2dTBTQzZINnRYdldhU2JkYkxCdXVpeVBXeWYwdGRVN0piT3ZtOVRtVTRPSjltR1F3UG56N2hUU2tKRlNiYjVNUmZHZGhfLUJRUFowbFV1NXpHNjc4bGdmc1hnNmZpQkstT2dKTUdVMkpoMUF2NHRlV3BaLVNUVXVTQkhiYW5vRUVjZjM1RmVkNnhQcEgwcEliTVlrN3VaN19wc29mQ3VrcnQtM21rekVCYU1BMzFack5jZ3lEbXJIUWc?oc=5",
+          "published": "2026-12-10T21:59:38-06:00",
+          "date": "2026-12-10",
+          "label": "Dec 10, 2026 9:59 PM CT",
+          "weekday": "Thu",
           "timeKnown": true,
           "tags": [
             "headline",
@@ -8041,54 +8088,12 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:e523fd3410351c60",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Livemint",
-          "sourceId": "headline",
-          "title": "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaXNaN3AwaE5LVDdTcFltdTlrM0ZFN3RXRl9rRXNDa2xINmFpQUVKNmFpV3VYTk12LXFOcEV4dVFaSllSbDZCNnJLaFNGYkZBWU9DMVd5SHlwaVRjMlV2QTB2bGhCR1pJenNKVWhQRVFGSEQ4cUpabktTa082aVhhUEtiSkw3c2F6dVB6TGc0ZFhJY1ZqUnlhT0JNdE1oX1VnbDdhdFJfWGZkSjdkS0VfNmtZeHd3UE1EeEQ1MU9XYm5kWXFCVkZiMXl6eWVLQk5hWThCSUtlYmhuWHRfcEJzbGZoaDdTUVZNTkhGWUZCRHh5WVE1LTRHNHJuMWtUWkFMdGMtS1lvVGRfQdIBjwJBVV95cUxORzZWc0Y3Y0dPX1lET0NhZDgyVGE1NDF6ZElKeGZuckd3dnJfdnRIVklZY3VpNl9ZdHY0eWdmRnFPVE1KSEZZVHNwWXphdy0wQ2N2Y0o5M2Y4bjd0WEpod0I2TDk1eE9tNEk3dFM3NU9pS3pBMXprQjVfbEZ0X2JwWFhyZjhfU0VieGNYTVZtQlB2eHlWTUNXSTJYMmtZX19DZmhRY2FJM3FvaXE5X1dydDlvYU1KVDBZTkdLd0VKZ1h0ck9jcHIwSGxPZ0d0ZUs0OWRmeWthV1hOSlMwWDZMRTBsRlhpOUxaNmZ4S1NnTzNxS0loUjYxQUd5RlJYLW9UZzVHLS1XS01OSDIza2dZ?oc=5",
-          "published": "2026-12-06T19:12:00-06:00",
-          "date": "2026-12-06",
-          "label": "Dec 6, 2026 7:12 PM CT",
-          "weekday": "Sun",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:20dad0e02e5455ed",
-          "kind": "headline",
-          "lane": "news",
-          "source": "The Economic Times",
-          "sourceId": "headline",
-          "title": "Sensex and Nifty pre-opening: Trading setup for the day - The Economic Times",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLUliMDZGaXF4bkpxbVVSUktWOXRDOXZwMERTWE1tdGt4ZlN5Tk81d3BFbjZJYmhPc1d6bk9qZkVoRjl0RGxCUTFlRlJPdGNENFFLREVlS2F1WkZPbjZ6MXBGbXFYSml4S1JJYUVLWmpKT3M4WHBaX2FXU1ZFcUJOYkxOYXNoVkw3V0ViaE9jVVZuN1RJMHFUM0V3NVhOR0k2TFp0dnZ1MzdtQWt6QjctOFVUUk1qUnk4cFg3MGdYQ3NTMXdJYmpfLTd0cmJ4WnRNd3Bn0gHMAUFVX3lxTFB3Q0w2alpnV2QyLWprUV9BZ0JJZnB5d0RYVmhwTkMxTzQ0am1TcFM5a05oLUNFaFpQZWNQTVBtSkJWS19Sb0lONGVwSlZ0U3ktaVdNUVc0MXFORHNPdm5PNUU0ZERaZUhLU3QtY3lWbmMxQ0hZcU05NmtOdXUyZ21Nbnpxb2NaVTZuQTNoMklOZDhpOTVuME9QTlVqYXJmU3l6cGNPVEV2RmFadzc0V3d2ZHhxMm52WTZ4eVVmMUJ2QjkyTUlHNDdONWJDTw?oc=5",
-          "published": "2026-12-06T18:30:00-06:00",
-          "date": "2026-12-06",
-          "label": "Dec 6, 2026 6:30 PM CT",
-          "weekday": "Sun",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
         {
           "topic": "inflation",
-          "outlets": 5,
+          "outlets": 6,
           "state": "RISING",
           "links": [
             {
@@ -8107,9 +8112,9 @@
               "source": "Rediff.com"
             },
             {
-              "title": "Indian Stocks Pare Gains Amid High Inflation, Global Weakness - Rediff Money",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXlNYlE1NGQtR1pxVHRhSmp5OHNiOWgtNzktMjlWYWlPTXByM1lyZ0V3ZmppaV95dEY5MFlDZmI2NDVyaTZVRloxUGxxbWwwdGlWZ0tSUmZuVFlXdE9ydzh4U2VjR0JEYjVpSkRHSGZnMEM4MEFrNlRXZF85ajFlRGF1cWYtYVpZaVdOUWdQbzBfQTE4bVh1alZldHBOUUdnbjg4ZE1OelNxNm9QMXRzYm9n0gG3AUFVX3lxTE02UmlqUWE3cDFVbHF1ekcySE9UWXR0anh5elhwMGJjN1dJOXQ2NDNnMlU2RVZSVFg1emxpZjIzSG9rNG9CZU9sMWw5MFQ0OWtjRWxPTmM3bGNQYzFSTzNKMHlLWVFjaHVXREE5cDFZa3RYVXJLU1VfY3Etd25tUl9VOHNIR25hdUVWX3RDRzg3ZTFwTXZONlR5em1JRnExTm53eEoyUkNuLTRrcXlzRnFieXVLbU80Zw?oc=5",
-              "source": "Rediff Money"
+              "title": "Sensex, Nifty Reverse Early Gains, Trade Lower Amid Rising Retail Inflation - Deccan Chronicle",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFhYRkZ4MUpHVi1Ud2pqTG52RzZuR2lNeWFzeEhSTUpDMk43Z1Q3TzlhVVJmRV9NM3d6VEtXNnlsenVINWxfSjktamwyLU14X3pmekx2RzlJNm1BQ1hxbGFUUUpHZ1RpcXl3eURsVnVuNVNzV09WOG54WHV4ZXBNSnRwMTVfWFpFQkdRNlV0TkdpSXlXQVMwbkJxY3E4VjcyX3RXaXM0UW5iajFBVTVXbVQ3MnBIbVNjR29neW1zeVdZWnZDU05ZY25WSkrSAdIBQVVfeXFMTmFYaWtfWm1ZX3cyT0hOamo3UHFOQm1kN2ZOcm0wT05fN3Z3Z2p0amdYRFZ2c3BsV1V5eGdib1pkUXIwUkN1aHh1a0lUcHVDOThNbDRwTEdtaTdQM2trVWNiaVlXS3JLZXN4TWcyUGhxT2MxRkI1Zl85R1pLM1Q4VEkyYlpURExmMVdWNnJaMmRqbC1tYWVXcWI0UXM1RkJtdGV4SGJnVENtbWctRHJLMUJWel9xaTFPbjI2VUFKMWliOTB4eklDV0NVeXgycGZraFV3?oc=5",
+              "source": "Deccan Chronicle"
             }
           ],
           "title": "India's FY28 growth seen at 7.2%; inflation, global rate risks may prompt another 50 bps hike: Axis Bank - bfsi.economictimes.indiatimes.com"
