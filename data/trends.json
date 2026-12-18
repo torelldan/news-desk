@@ -1,16 +1,102 @@
 {
   "bySection": {
-    "09 Intel briefs": {
-      "Julian Dorey": [
+    "01 Economic watch": {
+      "North America": [
         {
           "matched": "",
-          "name": "Secret Wars",
+          "name": "México y Cuba",
           "place": "US",
           "source": "X US",
           "terms": [
-            "secret"
+            "mexico"
           ],
-          "volume": 141167
+          "volume": 1181
+        }
+      ]
+    },
+    "04 What changed": {
+      "new": [
+        {
+          "matched": "matches: Hokkaido",
+          "name": "Hokkaido",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "hokkaido"
+          ],
+          "volume": 6090
+        },
+        {
+          "matched": "matches: Hokkaido",
+          "name": "Hokkaido",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "hokkaido"
+          ],
+          "volume": 6090
+        }
+      ],
+      "prices": [
+        {
+          "matched": "",
+          "name": "México y Cuba",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "mexico"
+          ],
+          "volume": 1181
+        }
+      ]
+    },
+    "05 World threat board": {
+      "quake": [
+        {
+          "matched": "matches: Hokkaido",
+          "name": "Hokkaido",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "hokkaido"
+          ],
+          "volume": 6090
+        },
+        {
+          "matched": "matches: Hokkaido",
+          "name": "Hokkaido",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "hokkaido"
+          ],
+          "volume": 6090
+        }
+      ],
+      "strike": [
+        {
+          "matched": "",
+          "name": "Florida Atlantic",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "florida"
+          ],
+          "volume": null
+        }
+      ]
+    },
+    "07 Frontier lab": {
+      "propulsion": [
+        {
+          "matched": "",
+          "name": "Florida Atlantic",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "florida"
+          ],
+          "volume": null
         }
       ]
     },
@@ -18,13 +104,13 @@
       "Danny Jones": [
         {
           "matched": "",
-          "name": "tulsa king episode 10",
+          "name": "Brian Thompson",
           "place": "US",
-          "source": "Google US",
+          "source": "X US",
           "terms": [
-            "episode"
+            "thompson"
           ],
-          "volume": "200+"
+          "volume": 1316
         }
       ],
       "Joe Rogan": [
@@ -36,7 +122,55 @@
           "terms": [
             "finally"
           ],
-          "volume": 2535
+          "volume": 3224
+        }
+      ]
+    },
+    "Storms": {
+      "tropical": [
+        {
+          "matched": "",
+          "name": "Florida Atlantic",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "atlantic"
+          ],
+          "volume": null
+        },
+        {
+          "matched": "",
+          "name": "uconn vs fl atlantic",
+          "place": "US",
+          "source": "Google US",
+          "terms": [
+            "atlantic"
+          ],
+          "volume": "5000+"
+        }
+      ]
+    },
+    "Weekly look-back": {
+      "fizzled": [
+        {
+          "matched": "",
+          "name": "Florida Atlantic",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "atlantic"
+          ],
+          "volume": null
+        },
+        {
+          "matched": "",
+          "name": "uconn vs fl atlantic",
+          "place": "US",
+          "source": "Google US",
+          "terms": [
+            "atlantic"
+          ],
+          "volume": "5000+"
         }
       ]
     }
@@ -48,250 +182,257 @@
     {
       "headlines": [
         {
-          "source": "ESPN",
-          "title": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
-          "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos"
+          "source": "Hartford Courant",
+          "title": "Without the chaos, UConn faces FAU in program’s latest bowl adventure: What to know, how to watch",
+          "url": "https://www.courant.com/2026/12/18/without-the-chaos-uconn-faces-fau-in-programs-latest-bowl-adventure-what-to-know-how-to-watch/"
         },
         {
-          "source": "WSJ",
-          "title": "He Was Barred From College Football on Tuesday. Now He’ll Play on Saturday.",
-          "url": "https://www.wsj.com/sports/football/thomas-castellanos-texas-tech-playoff-2f0cfab8"
+          "source": "Yahoo Sports",
+          "title": "UConn vs. Florida Atlantic Prediction: Can the Owls Overcome Coaching Changes To Win the Boca Raton Bowl?",
+          "url": "https://sports.yahoo.com/college-football/articles/uconn-vs-florida-atlantic-prediction-144839930.html"
         },
         {
-          "source": "College Football Playoff",
-          "title": "CFP Issues Update on Student-Athlete Eligibility",
-          "url": "https://collegefootballplayoff.com/news/2026/12/17/student-athlete-eligibility"
+          "source": "Action Network",
+          "title": "UConn vs FAU Prediction, Odds, Time: Expert Picks for 2026 Boca Raton Bowl",
+          "url": "https://www.actionnetwork.com/ncaaf/uconn-huskies-vs-fau-owls-prediction-pick-odds-boca-raton-bowl-friday-december-18"
         }
       ],
-      "hits": [],
+      "hits": [
+        {
+          "section": "Weekly look-back",
+          "sub": "fizzled",
+          "terms": [
+            "atlantic"
+          ]
+        },
+        {
+          "section": "Storms",
+          "sub": "tropical",
+          "terms": [
+            "atlantic"
+          ]
+        }
+      ],
       "matched": "",
-      "name": "cfp games",
+      "name": "uconn vs fl atlantic",
       "place": "US",
       "volume": "5000+"
     },
     {
       "headlines": [
         {
-          "source": "Reuters",
-          "title": "Ban on Chinese cars makes US auto market envy of the world",
-          "url": "https://www.reuters.com/legal/government/ban-chinese-cars-makes-us-auto-market-envy-world-2026-12-17/"
+          "source": "Bleacher Report",
+          "title": "Roberto Martinez Reportedly Set to Replace Mauricio Pochettino as USMNT Head Coach",
+          "url": "https://bleacherreport.com/articles/25546652-roberto-martinez-reportedly-set-replace-mauricio-pochettino-usmnt-head-coach"
         },
         {
-          "source": "CNBC",
-          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
-        },
-        {
-          "source": "BBC",
-          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-          "url": "https://www.bbc.com/news/articles/c6g7llryv48ko"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "elissa slotkin",
-      "place": "US",
-      "volume": "1000+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "Robinhood",
-          "title": "December 18, 2026: Hiroki Moriya vs Ognjen Milic Tennis Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/faed0f1c-5392-49f3-9a4d-e86fe87c4878/"
-        },
-        {
-          "source": "Robinhood",
-          "title": "December 16, 2026: Max Purcell vs Hayato Matsuoka Tennis Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/76a81b39-7f43-4a5c-bc79-451795d93082/"
-        },
-        {
-          "source": "Robinhood",
-          "title": "December 16, 2026: Buvaysar Gadamauri vs Benjamin Willwerth Tennis Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/4e571555-3dd1-4e0b-aa75-353c49710749/"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "joanna garland",
-      "place": "US",
-      "volume": "1000+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "The Nation",
-          "title": "The Illusions of Nathan Fielder and Lance Oppenheim’s “You Can See Everything”",
-          "url": "https://www.thenation.com/article/culture/nathan-fielder-lance-oppenheim-you-can-see-everything-theranos/"
-        },
-        {
-          "source": "Consequence of Sound",
-          "title": "Nathan Fielder’s You Can See Everything Makes Oscars Documentary Shortlist",
-          "url": "https://consequence.net/2026/12/you-can-see-everything-oscars-documentary-shortlist/"
-        },
-        {
-          "source": "Vulture",
-          "title": "The Documentary Branch Could Still Embrace You Can See Everything",
-          "url": "https://www.vulture.com/article/academy-award-shortlists-2027.html"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "elizabeth holmes documentary",
-      "place": "US",
-      "volume": "200+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "Men's Journal",
-          "title": "‘Tulsa King’ Season 4 Finale Is a Can’t-Miss Showdown Before NYC Switch",
-          "url": "https://www.mensjournal.com/entertainment/tulsa-king-season-4-finale-preview-streaming-time-release-date"
-        },
-        {
-          "source": "Parade Magazine",
-          "title": "‘Tulsa King’ Season 4 Ending Explained: Who Betrays Dwight? Is Dwight the New Mafia Boss?",
-          "url": "https://parade.com/entertainment/tulsa-king-season-4-ending-explained-who-betrays-dwight-is-dwight-the-new-mafia-boss"
-        },
-        {
-          "source": "Yahoo",
-          "title": "'Tulsa King' Showrunner Teases Season 5's Move To New York Ahead Of Season 4 Finale",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/tulsa-king-showrunner-teases-season-231650099.html"
-        }
-      ],
-      "hits": [
-        {
-          "section": "Situation log",
-          "sub": "Danny Jones",
-          "terms": [
-            "episode"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "tulsa king episode 10",
-      "place": "US",
-      "volume": "200+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "ESPN",
-          "title": "NBA to hold preseason games in Doha amid Europe league ambitions",
-          "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions"
+          "source": "Sports Illustrated",
+          "title": "USMNT Stars Unite Behind Growing Favorite for Mauricio Pochettino’s Successor",
+          "url": "https://www.si.com/soccer/usmnt-stars-unite-behind-growing-favorite-for-mauricio-pochettino-s-successor-01m9tstj8hr5"
         },
         {
           "source": "The New York Times",
-          "title": "NBA, Qatar investment fund announce plans for preseason game amid NBA Europe negotiations",
-          "url": "https://www.nytimes.com/athletic/7870289/2026/12/17/nba-qatar-preseason-game-europe-league/"
-        },
-        {
-          "source": "Eurohoops",
-          "title": "NBA announces a multiyear collaboration with Qatar Sports Investments",
-          "url": "https://www.eurohoops.net/en/nba-news/2051309/nba-announces-a-multiyear-collaboration-with-qatar-sports-investments/"
+          "title": "Who should be USMNT’s next coach? Depends which stakeholder you ask - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7865898/2026/12/16/usmnt-coaching-search-pochettino-replacement-american-richards-cherundolo-pep/"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "qatar",
+      "name": "roberto martinez",
+      "place": "US",
+      "volume": "2000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "WTHR",
+          "title": "Richard Allen's convictions overturned by state appeals court in Delphi murders case",
+          "url": "https://www.wthr.com/article/news/crime/delphi-girls-murdered/richard-allen-convictions-overturned-by-state-appeals-court-delphi-murders-case/531-470becdd-1b4e-42ae-99ee-c95f558aab83"
+        },
+        {
+          "source": "Fox 59",
+          "title": "Indiana Court of Appeals overturns Richard Allen conviction, says Allen is ‘entitled to’ new trial",
+          "url": "https://fox59.com/news/indycrime/indiana-court-of-appeals-overturns-richard-allen-conviction-says-allen-is-entitled-to-new-trial/"
+        },
+        {
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "title": "Convictions in Delphi murder case overturned by appeals court",
+          "url": "https://abcnews.com/US/convictions-delphi-murder-case-overturned-appeals-court/story?id=139037868"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "richard allen",
+      "place": "US",
+      "volume": "2000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Yahoo Finance",
+          "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pltr-stock-rises-overnight-alex-083745314.html"
+        },
+        {
+          "source": "CNBC",
+          "title": "Inside Palantir’s sovereign AI ‘revolution’",
+          "url": "https://www.cnbc.com/video/2026/12/14/palantir-ceo-alex-karp-on-the-sovereign-ai-revolution-and-enterprise-adoption.html"
+        },
+        {
+          "source": "Barchart.com",
+          "title": "Michael Burry Says Anthropic Is ‘Eating Palantir’s Lunch.’ Alex Karp Just Made the Case Against Anthropic. What It Means for PLTR Stock.",
+          "url": "https://www.barchart.com/story/news/9314870/michael-burry-says-anthropic-is-eating-palantirs-lunch-alex-karp-just-made-the-case-against-anthropic-what-it-means-for-pltr-stock"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "pltr",
+      "place": "US",
+      "volume": "1000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Yahoo",
+          "title": "Sydney Sweeney's 8-Episode HBO Thriller Deserves Its Masterpiece Status",
+          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/sydney-sweeneys-8-episode-hbo-041518952.html"
+        },
+        {
+          "source": "MovieWeb",
+          "title": "All 8 Episodes of HBO’s Gritty Thriller Miniseries Are Perfect From Start to Finish",
+          "url": "https://movieweb.com/sharp-objects-perfect-hbo-thriller/"
+        },
+        {
+          "source": "Peradaban.id",
+          "title": "Sharp Objects Highlights Sydney Sweeney in an Eight Episode Thriller",
+          "url": "https://peradaban.id/en/sharp-objects-sydney-sweeney-performance"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "sydney sweeney",
+      "place": "US",
+      "volume": "1000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Pitchfork",
+          "title": "Charli XCX Shortlisted for 2027 Oscars",
+          "url": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/"
+        },
+        {
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "title": "Taylor Swift, Noah Kahan, Lady Gaga make Oscar shortlist for best original song",
+          "url": "https://abcnews.com/GMA/Culture/taylor-swift-noah-kahan-lady-gaga-make-oscar-shortlist/story?id=138950688"
+        },
+        {
+          "source": "Billboard",
+          "title": "2027 Oscar Shortlists Revealed for Best Original Song & Score: Full Lists",
+          "url": "https://www.billboard.com/lists/2027-oscar-shortlist-best-original-song-score/"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "egot",
+      "place": "US",
+      "volume": "500+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Mashable",
+          "title": "Best Pokémon TCG deal: 30th Celebration ETB is almost $60 off at Walmart",
+          "url": "https://mashable.com/life/dec-18-pokemon-tcg-30th-celebration-elite-trainer-box-deal"
+        },
+        {
+          "source": "Joseph Writer Anderson",
+          "title": "Pokémon 30th Celebration Mewtwo Figure Collection Hits Amazon Before Christmas",
+          "url": "https://www.josephwriteranderson.com/blog/get-the-30th-celebration-mewtwo-figure-collection-from-amazon-by-christmas"
+        },
+        {
+          "source": "Peradaban.id",
+          "title": "Pokémon 30th Celebration Boxes Reach Holiday Deals at Walmart",
+          "url": "https://peradaban.id/en/pokemon-30th-celebration-holiday-deals"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "30th celebration etb deal",
+      "place": "US",
+      "volume": "500+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "WSJ",
+          "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
+          "url": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15"
+        },
+        {
+          "source": "Barron's",
+          "title": "Cars Are Like Phones, Which Is Bringing BlackBerry Back",
+          "url": "https://www.barrons.com/articles/blackberry-earnings-stock-price-d4aa0995"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "BlackBerry Shares Fall 3.5% as Fourth-Quarter Revenue Guidance Misses Estimates Despite Q3 Earnings Beat",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-shares-fall-3-5-111231869.html"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "bb stock",
       "place": "US",
       "volume": "200+"
     },
     {
       "headlines": [
         {
-          "source": "ge",
-          "title": "Bastidores: mulher de Jorginho, do Flamengo, testemunha em julgamento com decisão unânime",
-          "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/17/bastidores-mulher-de-jorginho-testemunha-em-julgamento-com-decisao-unanime.ghtml"
+          "source": "Battle Creek Enquirer",
+          "title": "City high school hoops teams get in final games before holiday break",
+          "url": "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/18/battle-creek-area-boysgirls-basketball-top-games-for-dec-18-22/93189144007/"
         },
         {
-          "source": "UOL",
-          "title": "Por que diuréticos são proibidos no futebol? Entenda o caso Jorginho",
-          "url": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/17/por-que-diureticos-sao-proibidos-no-futebol-entenda-o-caso-jorginho.ghtm"
+          "source": "Battle Creek Enquirer",
+          "title": "Road games dominate city schedule this week in boys basketball action",
+          "url": "https://www.battlecreekenquirer.com/story/sports/high-school/2026/12/11/battle-creek-area-boysgirls-basketball-top-games-for-dec-11-15/93083347007/"
         },
         {
-          "source": "Rádio 93 FM",
-          "title": "Esporte 93 – edição 17 de dezembro",
-          "url": "https://radio93.com.br/noticias/esporte/esporte-93-edicao-17-de-dezembro-3/"
+          "source": "KTLO",
+          "title": "Busy Friday basketball schedule has tournament, conference games",
+          "url": "https://www.ktlo.com/2026/12/18/busy-friday-basketball-schedule-has-tournament-conference-games/"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "flamengo",
+      "name": "basketball games",
       "place": "US",
-      "volume": "100+"
+      "volume": "200+"
     },
     {
       "headlines": [
         {
-          "source": "ge",
-          "title": "Vasco retira Lyncon do acordo com Goiás por Lucas Rodrigues",
-          "url": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/17/vasco-retira-lyncon-do-acordo-com-goias-por-lucas-rodrigues.ghtml"
+          "source": "CNBC",
+          "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+          "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html"
         },
         {
-          "source": "Jornal Metropolitan",
-          "title": "Volante Lucas Rodrigues recebe nova convocação para a Seleção sub-20 durante tratativas com o Vasco",
-          "url": "https://jornalmetropolitan.com.br/convocacao-lucas-rodrigues-convocado-selecao-sub-20-goias-vasco/"
+          "source": "Seeking Alpha",
+          "title": "Uber: The Market Is Pricing In Armageddon (NYSE:UBER)",
+          "url": "https://seekingalpha.com/article/4978956-uber-market-pricing-in-armageddon"
         },
         {
-          "source": "iG Esportes",
-          "title": "Zagueiro volta de empréstimo e será integrado no elenco do Vasco",
-          "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-17/zagueiro-volta-de-emprestimo-e-sera-integrado-no-elenco-do-vasco.html"
+          "source": "Yahoo Finance",
+          "title": "Bill Ackman Holds Uber Through a 29% Slide—Why George Soros Just Bailed",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-holds-uber-29-134529876.html"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "vasco da gama",
+      "name": "uber stock",
       "place": "US",
-      "volume": "100+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "Wordplay Magazine",
-          "title": "Snoop Dogg - Oh Christmas Trees! (EP)",
-          "url": "https://www.wordplaymagazine.com/blog-1/2026/12/18/snoop-dogg-oh-christmas-trees-ep"
-        },
-        {
-          "source": "Clash Magazine",
-          "title": "Snoop Dogg Shares Festival Release ‘Oh Christmas Trees’",
-          "url": "https://www.clashmusic.com/news/snoop-dogg-shares-festival-release-oh-christmas-trees/"
-        },
-        {
-          "source": "The Music Universe",
-          "title": "Snoop Dogg releases Christmas EP",
-          "url": "https://themusicuniverse.com/snoop-dogg-releases-christmas-ep/"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "snoop dogg oh christmas trees",
-      "place": "US",
-      "volume": "100+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "RallyFuel",
-          "title": "College Fencing Explained: Foil, Épée, Sabre and the 2027 NCAA Championships",
-          "url": "https://blog.rallyfuel.com/college-fencing-explained-foil-epee-sabre-and-the-2027-ncaa-championships/"
-        },
-        {
-          "source": "WPBN",
-          "title": "Traverse City teen comes up big at national fencing competition",
-          "url": "https://upnorthlive.com/sports/hometown-highlights/traverse-city-teen-comes-up-big-at-national-fencing-competition"
-        },
-        {
-          "source": "EventFAQs",
-          "title": "Chennai to Host Asian Cadet Cup 2026, Bringing Together 300+ Fencers from 10+ Countries",
-          "url": "https://in.eventfaqs.com/2026/12/18/chennai-to-host-asian-cadet-cup-2026-bringing-together-300-fencers-from-10-countries/"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "fencing",
-      "place": "US",
-      "volume": "100+"
+      "volume": "200+"
     }
   ],
   "items": [
@@ -305,22 +446,15 @@
       "look": "news",
       "name": "us gov",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-18T06:54:45-06:00",
+      "published": "2026-12-18T09:41:39-06:00",
       "rise": "4 outlets this window",
       "samples": [
         {
-          "date": "2026-12-17",
-          "published": "2026-12-17T20:30:22-06:00",
-          "source": "NBC News",
-          "text": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
-        },
-        {
-          "date": "2026-12-17",
-          "published": "2026-12-17T15:51:58-06:00",
-          "source": "The New York Times",
-          "text": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGp3ZmNuTS1iZVBZeklzOUppRExtZ3Vqem1oWHg5ZUV4bG81dkpTVnNCOVg1cjByQmw5cUZoZ0F0Z3lLS3RRZFZZWlZkREtZV1pmMGZLUHNfY2tjbzZlNF9TX3o3YVBDWUxhRXVNZkd6ZnBWZm8tM1RibUFaeXE4bVM4Q1FLQ1JjZkU4aVlPcmlSUQ?oc=5"
+          "date": "2026-12-18",
+          "published": "2026-12-18T09:33:49-06:00",
+          "source": "Українські Національні Новини (УНН)",
+          "text": "“I never called him”: Zelenskyy denied claims that Rubio was ignoring his calls - Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVWpfNzVJMjJaSzVJODhVNURGcDIxbHFtUXl5SjhjWFFlWHc4bDRmTjhzSllISmpVYVQ1NEtQMjE5MURQSVNJX2ZoeTF6QW9JbmJteUZ3NlMxV0VKVE9MUnFEaFBCQkxpZDJPamZqTWxqZjRTdFRSN0RoXzR3aUNiNC14MWo5dXFuWGhQdUx6bDQ0Rk5BaUdvSzluSUpPY1My0gGfAUFVX3lxTFB1Y1JWSS1sUldTa2JfTnRhOS1XVk9UcWg3N2RGUjdTcmUzOHV3dzV1ZVhmTzk0N1FLbEtxbTdGY2xEWlQtcEZyMEVHSURodHVJYXVmX250UTB1emVuNUF5RjJKVkhQTEpkcW9wSTMwcXBpQVk1NnJ3dTlJdUpDSXJ5b0ZTdlpfeGJCZ1lDQjVkZVJDb3dxaUo5ZVNfbGR3dw?oc=5"
         },
         {
           "date": "2026-12-17",
@@ -328,6 +462,13 @@
           "source": "PBS",
           "text": "What to expect from the 120th Congress starting in January, led by Democrats - PBS",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUt2eUl4UFgwR0FfS3NKTlZvbGYyNjBweVdyeUduZGR0WU9pRDkySFJNYXU2LXFmTGsxbXVNNENRSGpkbUJMZjhpWTg2SzJXNzluNHliX0NmQlJMbFpXcV8tNE5JTmNaczBNWDdiSnpqZzNQYy13Ykt1ZVdSUm5UTjRTbVlKNGl3NEdPZGZrbXZwQ1kzajkwZWlfdVVSMGFLRHVUQ0hreDUyUF9sMG5mNGw0QQ?oc=5"
+        },
+        {
+          "date": "2026-12-17",
+          "published": "2026-12-17T13:04:18-06:00",
+          "source": "NPR",
+          "text": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law - NPR",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUZZT3Z5ZHBVbk5nR2JYQW1sN24xZkZSc1Z3RzlEeFc0Z0ZtYmlyY05RV0tXcFhUQXhuVVdXWjE3TnBCN2FrV0xaQ05GekJ5eHJwTHdJb3ZQUVNLWWlva09pZ25VOE5nNjhYbFMwbUgtMGljYkUtS3B0Q3BRSTEyVVRHd2I4bTJ5aTFMUWRXdw?oc=5"
         }
       ],
       "severity": "ALERT",
@@ -335,7 +476,7 @@
       "source": "News velocity",
       "sourceCount": 4,
       "title": "us gov",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVWpfNzVJMjJaSzVJODhVNURGcDIxbHFtUXl5SjhjWFFlWHc4bDRmTjhzSllISmpVYVQ1NEtQMjE5MURQSVNJX2ZoeTF6QW9JbmJteUZ3NlMxV0VKVE9MUnFEaFBCQkxpZDJPamZqTWxqZjRTdFRSN0RoXzR3aUNiNC14MWo5dXFuWGhQdUx6bDQ0Rk5BaUdvSzluSUpPY1My0gGfAUFVX3lxTFB1Y1JWSS1sUldTa2JfTnRhOS1XVk9UcWg3N2RGUjdTcmUzOHV3dzV1ZVhmTzk0N1FLbEtxbTdGY2xEWlQtcEZyMEVHSURodHVJYXVmX250UTB1emVuNUF5RjJKVkhQTEpkcW9wSTMwcXBpQVk1NnJ3dTlJdUpDSXJ5b0ZTdlpfeGJCZ1lDQjVkZVJDb3dxaUo5ZVNfbGR3dw?oc=5"
     },
     {
       "category": "ukraine-war",
@@ -348,7 +489,7 @@
       "matched": "matches: Ukraine",
       "name": "ukraine war",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-18T06:54:45-06:00",
+      "published": "2026-12-18T09:41:39-06:00",
       "rise": "4 outlets this window",
       "samples": [
         {
@@ -390,15 +531,15 @@
       "look": "news",
       "name": "iran war",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-18T06:54:45-06:00",
+      "published": "2026-12-18T09:41:39-06:00",
       "rise": "4 outlets this window",
       "samples": [
         {
-          "date": "2026-12-13",
-          "published": "2026-12-13T00:15:00-06:00",
-          "source": "The Washington Post",
-          "text": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5"
+          "date": "2026-12-16",
+          "published": "2026-12-16T12:24:42-06:00",
+          "source": "Alaska Beacon",
+          "text": "Alaska projects enormous budget surplus due to Iran war’s high petroleum prices - Alaska Beacon",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNE8xNjRqaUhuNUNUaHcxWGpZX3o5UmttZkI4WTRHZGJoTTVLMkVqbGxCMy1FQ1otTkY5Rko2djFsTENua1Z5ZzVWbHh6SU9DQVMwX3p1ZndWTFdsSnI3YzRtYjh5em91V2x1b0Rqb19RTWtFLXFVZ2dLVjJWZ2VvR05VN0hiMnpmZmdPMzU3RjZ2aWZIRlB6Y2c4RWFnQThTVGNpdXdXemo4U1B3bkZWdWxuNGtBUQ?oc=5"
         },
         {
           "date": "2026-12-12",
@@ -409,10 +550,10 @@
         },
         {
           "date": "2026-12-10",
-          "published": "2026-12-10T17:44:00-06:00",
-          "source": "The Guardian",
-          "text": "US House passes fourth war powers resolution in effort to end Iran war - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1dhU0xQUE1pUGVaUERzZ0lVZm8tZU56QnYzZ0tyWXhDVE9XM0ZVVFlOdExQQXZ1N243TW5PSzEyN0pqanFIOGhPS3hNYmx0Z2FYUC02cFI5MF92Ny1iUkdzNmc4aEZraWZKeThXRnBmYzBhbVdlb25lQWNHd0J0dWRCd3N2RGVCNXdtTElQNFRPX0xpRzRZ?oc=5"
+          "published": "2026-12-10T02:00:00-06:00",
+          "source": "CNBC",
+          "text": "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5"
         }
       ],
       "severity": "ALERT",
@@ -420,7 +561,7 @@
       "source": "News velocity",
       "sourceCount": 4,
       "title": "iran war",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNE8xNjRqaUhuNUNUaHcxWGpZX3o5UmttZkI4WTRHZGJoTTVLMkVqbGxCMy1FQ1otTkY5Rko2djFsTENua1Z5ZzVWbHh6SU9DQVMwX3p1ZndWTFdsSnI3YzRtYjh5em91V2x1b0Rqb19RTWtFLXFVZ2dLVjJWZ2VvR05VN0hiMnpmZmdPMzU3RjZ2aWZIRlB6Y2c4RWFnQThTVGNpdXdXemo4U1B3bkZWdWxuNGtBUQ?oc=5"
     },
     {
       "category": "global",
@@ -432,8 +573,8 @@
       "look": "news",
       "name": "global",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-18T06:54:45-06:00",
-      "rise": "4 outlets this window",
+      "published": "2026-12-18T09:41:39-06:00",
+      "rise": "3 outlets this window",
       "samples": [
         {
           "date": "2026-12-18",
@@ -444,529 +585,545 @@
         },
         {
           "date": "2026-12-16",
+          "published": "2026-12-16T16:41:31-06:00",
+          "source": "The New York Times",
+          "text": "World Leaders Push Back on Trump Policies at G20 Summit - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0hXMGtUX3R2RF85dTRSSEo2WjUtdkpJNVNSYWVBU2xGNVRWU3NKSV9jZW0xQTUwR2JWZTh5QjFOZlhqcGx5NjltdlNWcGdfbmpic3hqUEgtbnd0SzU4bm1CX2llNk1HRmFJZEd1SHNKR1d5R2xuMzAxenZxdUo4b0NrMU5JSFJx?oc=5"
+        },
+        {
+          "date": "2026-12-16",
           "published": "2026-12-16T03:14:12-06:00",
           "source": "NPR",
           "text": "Ukraine and Russia swap prisoners ahead of ceasefire - NPR",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTNPNk1PSHJFX0ZUUlZfRkNKdFlSNnJFR00wamxLVnl0azJYMTRBMmN1dlNkR3dfa2x5NUVPVmh5dkRLUnRfOWhjRkZPVFBHXzJOdHM3WDFvc3JnakRaQ3Z3MHZrYkpqblF0a2lxWkphdnl1aUpEa00temdsZzRjeVd2VUdTcG5UZkFIaEZiX3dFODBwWmdpXzBOdUVVUQ?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "published": "2026-12-16T15:01:00-06:00",
-          "source": "AP",
-          "text": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit - AP News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmtYQnhiVzM3RHY0cmpZSzlycmJ3elR1aG85S2xFX2U3V3FCN21jOVFFek5SNkNCRU4wV3VQZmRrTmxydjVRbV9vSUZoMHZnOWJNajE3bmdxQlM3V194TC1ES1oyMGhiblBmemtmc3FHdDdsVU5kREs1dGt0YXFtdnBVR0xLZFlFYzRZdV9MbjdVMnhVZDd2TDZybEZFX2xCeWc?oc=5"
         }
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "News velocity",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "title": "global",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5"
+    },
+    {
+      "category": "board",
+      "id": "trend:7921211c7bb80fe2",
+      "kind": "trend",
+      "lane": "x",
+      "matched": "matches: Hokkaido",
+      "name": "Hokkaido",
+      "note": "US trend · matches: Hokkaido",
+      "place": "US",
+      "samples": [],
+      "severity": "STANDBY",
+      "source": "X trends",
+      "title": "Hokkaido",
+      "url": "https://x.com/search?q=Hokkaido&src=typed_query&f=live",
+      "volume": 6090
     }
   ],
   "mode": "trends",
-  "note": "X trends by WOEID (US 23424977 and worldwide 1). The endpoint answered and none of the names matched.",
+  "note": "X trends by WOEID (US 23424977 and worldwide 1). 1 of 98 X trends matched today's board.",
   "raw": [
     {
       "place": "US",
       "trend_name": "Good Friday",
-      "tweet_count": 46296
+      "tweet_count": 61559
+    },
+    {
+      "place": "US",
+      "trend_name": "Roberto Martinez",
+      "tweet_count": null
     },
     {
       "place": "US",
       "trend_name": "RED Friday",
-      "tweet_count": 2809
+      "tweet_count": 5238
     },
     {
       "place": "US",
-      "trend_name": "Happy Birthday Mike",
-      "tweet_count": null
+      "trend_name": "Miyamoto",
+      "tweet_count": 10102
     },
     {
       "place": "US",
-      "trend_name": "#adsareahere",
-      "tweet_count": null
+      "trend_name": "Richard Allen",
+      "tweet_count": 1150
     },
     {
       "place": "US",
       "trend_name": "#FridayVibes",
+      "tweet_count": 1200
+    },
+    {
+      "place": "US",
+      "trend_name": "#LastFourWatched",
       "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "#AvengersDoomsday",
-      "tweet_count": 252752
+      "trend_name": "Happy Birthday Mike",
+      "tweet_count": 1262
+    },
+    {
+      "place": "US",
+      "trend_name": "#LetterboxdFriday",
+      "tweet_count": null
     },
     {
       "place": "US",
       "trend_name": "Happy Friyay",
+      "tweet_count": 1236
+    },
+    {
+      "place": "US",
+      "trend_name": "México y Cuba",
+      "tweet_count": 1181
+    },
+    {
+      "place": "US",
+      "trend_name": "#FursuitFriday",
+      "tweet_count": 12131
+    },
+    {
+      "place": "US",
+      "trend_name": "Luigi Mangione",
+      "tweet_count": 2239
+    },
+    {
+      "place": "US",
+      "trend_name": "Tierra la Granja",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Remember Everyone Deployed",
+      "tweet_count": 1094
+    },
+    {
+      "place": "US",
+      "trend_name": "Jeezy",
+      "tweet_count": 4191
+    },
+    {
+      "place": "US",
+      "trend_name": "#FridayFeeling",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Boca Raton Bowl",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Aguascalientes",
       "tweet_count": null
     },
     {
       "place": "US",
       "trend_name": "Finally Friday",
-      "tweet_count": 2535
+      "tweet_count": 3224
     },
     {
       "place": "US",
-      "trend_name": "Remember Everyone Deployed",
-      "tweet_count": null
+      "trend_name": "First Light",
+      "tweet_count": 9520
     },
     {
       "place": "US",
-      "trend_name": "#FridayMotivation",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Efron",
-      "tweet_count": 1187
-    },
-    {
-      "place": "US",
-      "trend_name": "#AskSRK",
-      "tweet_count": 22568
-    },
-    {
-      "place": "US",
-      "trend_name": "Secret Wars",
-      "tweet_count": 141167
-    },
-    {
-      "place": "US",
-      "trend_name": "Jeezy",
-      "tweet_count": 3680
-    },
-    {
-      "place": "US",
-      "trend_name": "Ethan",
-      "tweet_count": 119997
-    },
-    {
-      "place": "US",
-      "trend_name": "Loki",
-      "tweet_count": 149396
-    },
-    {
-      "place": "US",
-      "trend_name": "Thor",
-      "tweet_count": 150928
-    },
-    {
-      "place": "US",
-      "trend_name": "Tamara",
-      "tweet_count": 39600
-    },
-    {
-      "place": "US",
-      "trend_name": "Steve Rogers",
-      "tweet_count": 110386
-    },
-    {
-      "place": "US",
-      "trend_name": "Thanos",
-      "tweet_count": 28999
+      "trend_name": "Shabbat Shalom",
+      "tweet_count": 1977
     },
     {
       "place": "US",
       "trend_name": "Keith Richards",
-      "tweet_count": 4744
+      "tweet_count": 5596
     },
     {
       "place": "US",
-      "trend_name": "XRP GUIDE",
+      "trend_name": "Happy 70th",
       "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Dennis Prager",
-      "tweet_count": 2230
+      "trend_name": "Brian Thompson",
+      "tweet_count": 1316
     },
     {
       "place": "US",
-      "trend_name": "Infinity War",
-      "tweet_count": 20468
+      "trend_name": "Florida Atlantic",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Reed",
-      "tweet_count": 64482
+      "trend_name": "Gypsy Rose",
+      "tweet_count": 3061
     },
     {
       "place": "US",
-      "trend_name": "Gambit",
-      "tweet_count": 41237
+      "trend_name": "Toys for Tots",
+      "tweet_count": 3139
     },
     {
       "place": "US",
-      "trend_name": "Accident",
-      "tweet_count": 43926
+      "trend_name": "Nintendo Direct",
+      "tweet_count": 17053
     },
     {
       "place": "US",
-      "trend_name": "Tulsi",
-      "tweet_count": 5353
+      "trend_name": "Prager",
+      "tweet_count": 3606
     },
     {
       "place": "US",
-      "trend_name": "Erika Kirk",
-      "tweet_count": 6155
+      "trend_name": "Kadokawa",
+      "tweet_count": 9425
     },
     {
       "place": "US",
-      "trend_name": "Biboo",
-      "tweet_count": 2673
+      "trend_name": "Thanos",
+      "tweet_count": 30059
     },
     {
       "place": "US",
-      "trend_name": "Tony Stark",
-      "tweet_count": 54442
-    },
-    {
-      "place": "US",
-      "trend_name": "Tobey",
-      "tweet_count": 58722
+      "trend_name": "Go Hoosiers",
+      "tweet_count": null
     },
     {
       "place": "US",
       "trend_name": "Laken Riley Act",
-      "tweet_count": 4904
+      "tweet_count": 5591
     },
     {
       "place": "US",
-      "trend_name": "Magneto",
-      "tweet_count": 42339
+      "trend_name": "Quinn Ewers",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Myron",
-      "tweet_count": 9552
+      "trend_name": "Tulsi",
+      "tweet_count": 6431
     },
     {
       "place": "US",
-      "trend_name": "Grok 4.8",
-      "tweet_count": 3316
+      "trend_name": "Robert Horry",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Namor",
-      "tweet_count": 20739
+      "trend_name": "Ray Gunn",
+      "tweet_count": 9475
     },
     {
       "place": "US",
-      "trend_name": "Channing Tatum",
-      "tweet_count": 3386
+      "trend_name": "Triads",
+      "tweet_count": 1792
     },
     {
       "place": "US",
-      "trend_name": "Sue Storm",
-      "tweet_count": 23739
+      "trend_name": "Erika Kirk",
+      "tweet_count": 7357
     },
     {
       "place": "US",
-      "trend_name": "Russo",
-      "tweet_count": 92372
+      "trend_name": "Wil Wheaton",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Valko",
-      "tweet_count": 28594
+      "trend_name": "Hokkaido",
+      "tweet_count": 6090
     },
     {
       "place": "US",
-      "trend_name": "Bezos",
-      "tweet_count": 8199
+      "trend_name": "Gasparilla Bowl",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Quentin Johnston",
-      "tweet_count": 3797
+      "trend_name": "Elain",
+      "tweet_count": 9730
     },
     {
       "place": "US",
-      "trend_name": "Shang Chi",
-      "tweet_count": 89456
+      "trend_name": "Donahue",
+      "tweet_count": 1310
     },
     {
       "place": "US",
-      "trend_name": "Age of Ultron",
-      "tweet_count": 3865
+      "trend_name": "Steven Spielberg",
+      "tweet_count": 3369
     },
     {
       "place": "US",
-      "trend_name": "Yelena",
-      "tweet_count": 30915
+      "trend_name": "Seedance 2.6",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Yakuza",
-      "tweet_count": 12613
+      "trend_name": "Accident",
+      "tweet_count": 45209
     },
     {
       "place": "US",
-      "trend_name": "Deadpool",
-      "tweet_count": 31498
+      "trend_name": "Scholars",
+      "tweet_count": 6132
     },
     {
       "place": "US",
-      "trend_name": "Endrick",
-      "tweet_count": 58377
-    },
-    {
-      "place": "US",
-      "trend_name": "Palworld",
-      "tweet_count": 8411
+      "trend_name": "Shang-Chi",
+      "tweet_count": 90730
     },
     {
       "place": "worldwide",
-      "trend_name": "#それスノ",
-      "tweet_count": 63217
+      "trend_name": "#LOST10",
+      "tweet_count": 34322
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "#キテレツANNX",
+      "tweet_count": 11184
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "#えいラジ",
+      "tweet_count": 19625
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "地震大丈夫",
+      "tweet_count": 15941
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "#LoversAndGangstersEP8",
+      "tweet_count": 167508
     },
     {
       "place": "worldwide",
       "trend_name": "#ホロ年末CUP2026",
-      "tweet_count": 25489
+      "tweet_count": 46036
     },
     {
       "place": "worldwide",
-      "trend_name": "#まぜべやクリパ",
-      "tweet_count": 14025
+      "trend_name": "北海道・三陸沖後発地震注意情報",
+      "tweet_count": 12372
     },
     {
       "place": "worldwide",
-      "trend_name": "#ミッキーのクリスマススペシャル",
-      "tweet_count": 5278
+      "trend_name": "北海道の地震",
+      "tweet_count": 2946
     },
     {
       "place": "worldwide",
-      "trend_name": "#usmileXOrmLOLO",
-      "tweet_count": 79697
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "USMILE WITH ORM LOLO",
-      "tweet_count": 85643
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "松岡くん",
-      "tweet_count": 4959
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "グーフィー",
-      "tweet_count": 3442
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "PERTH WITH APEX THIRTYONE",
-      "tweet_count": 60700
+      "trend_name": "震度5強",
+      "tweet_count": 18041
     },
     {
       "place": "worldwide",
       "trend_name": "FORCEBOOK LAG EP8",
-      "tweet_count": 49318
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Kok Baru Tau",
-      "tweet_count": 1109
+      "tweet_count": 126783
     },
     {
       "place": "worldwide",
       "trend_name": "ドゥームズデイ",
-      "tweet_count": 107660
+      "tweet_count": 93805
     },
     {
       "place": "worldwide",
-      "trend_name": "JEOLEE FRIendly DEBATE",
-      "tweet_count": 7417
+      "trend_name": "USMILE WITH ORM LOLO",
+      "tweet_count": 196888
     },
     {
       "place": "worldwide",
-      "trend_name": "EX PHOTO 1",
-      "tweet_count": 49561
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "スノーピンク",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "SKYNANI WITH BLACKMORES",
-      "tweet_count": 53202
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "マックス",
-      "tweet_count": 6295
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "ホワイトクリスマス賞",
-      "tweet_count": 11263
+      "trend_name": "緊急地震速報",
+      "tweet_count": 16664
     },
     {
       "place": "worldwide",
       "trend_name": "チーター",
-      "tweet_count": 4486
+      "tweet_count": 8273
     },
     {
       "place": "worldwide",
-      "trend_name": "TOKIO",
-      "tweet_count": 6410
+      "trend_name": "亜矢先生",
+      "tweet_count": 4939
     },
     {
       "place": "worldwide",
-      "trend_name": "ドナルド",
-      "tweet_count": 4116
+      "trend_name": "深田くん",
+      "tweet_count": 6981
     },
     {
       "place": "worldwide",
-      "trend_name": "理々杏ちゃん",
-      "tweet_count": 4706
+      "trend_name": "北海道東方沖",
+      "tweet_count": 32136
     },
     {
       "place": "worldwide",
-      "trend_name": "GEHLEE ACE THE DEBATE",
-      "tweet_count": 2861
+      "trend_name": "JEOLEE FRIendly DEBATE",
+      "tweet_count": 48225
     },
     {
       "place": "worldwide",
-      "trend_name": "ABHISHEK OUTSMART OTHERS",
-      "tweet_count": 1439
+      "trend_name": "シンクロ度",
+      "tweet_count": 3572
     },
     {
       "place": "worldwide",
-      "trend_name": "時津風改二",
-      "tweet_count": 3367
+      "trend_name": "M7.2",
+      "tweet_count": 3109
     },
     {
       "place": "worldwide",
-      "trend_name": "メドレー",
-      "tweet_count": 37297
+      "trend_name": "濵ちゃん",
+      "tweet_count": 3771
     },
     {
       "place": "worldwide",
-      "trend_name": "カウコン",
-      "tweet_count": 27906
+      "trend_name": "松下洸平",
+      "tweet_count": 8305
     },
     {
       "place": "worldwide",
-      "trend_name": "ジャンフェス",
-      "tweet_count": 10903
+      "trend_name": "わたしの地元",
+      "tweet_count": 2958
     },
     {
       "place": "worldwide",
-      "trend_name": "アベンジャーズ",
-      "tweet_count": 92283
+      "trend_name": "ホロメン",
+      "tweet_count": 9208
     },
     {
       "place": "worldwide",
-      "trend_name": "SMAP",
-      "tweet_count": 7718
+      "trend_name": "北海道大丈夫",
+      "tweet_count": 13093
     },
     {
       "place": "worldwide",
-      "trend_name": "SAVEWRG AT DESTINY CLINIC",
-      "tweet_count": 9841
+      "trend_name": "最高の相棒",
+      "tweet_count": 2958
     },
     {
       "place": "worldwide",
-      "trend_name": "会社の忘年会",
-      "tweet_count": 2858
+      "trend_name": "北海道の方",
+      "tweet_count": 2956
     },
     {
       "place": "worldwide",
-      "trend_name": "テイフェス",
-      "tweet_count": 2211
+      "trend_name": "PERTH WITH APEX THIRTYONE",
+      "tweet_count": 97176
     },
     {
       "place": "worldwide",
-      "trend_name": "ふっかさん",
-      "tweet_count": 5231
+      "trend_name": "キャラ診断",
+      "tweet_count": 6225
     },
     {
       "place": "worldwide",
-      "trend_name": "J-FRIENDS",
-      "tweet_count": 2147
+      "trend_name": "松岡くん",
+      "tweet_count": 7400
     },
     {
       "place": "worldwide",
-      "trend_name": "猪狩くん",
-      "tweet_count": 2862
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "シンクロニシティ",
-      "tweet_count": 5888
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "ダメコピ",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "六花ちゃん",
-      "tweet_count": 3640
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "محمد",
-      "tweet_count": 366096
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "俳優チーム",
-      "tweet_count": 10315
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "バラエティチーム",
-      "tweet_count": 7013
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "ファンミ生配信",
-      "tweet_count": 3167
+      "trend_name": "Los Tigres del Norte",
+      "tweet_count": 1421
     },
     {
       "place": "worldwide",
       "trend_name": "साधना टीवी",
+      "tweet_count": 2313
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "アンバサ",
       "tweet_count": null
     },
     {
       "place": "worldwide",
-      "trend_name": "バイメイニャン",
+      "trend_name": "くまだまさき",
+      "tweet_count": 2940
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "上田くん",
+      "tweet_count": 4738
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Día Internacional del Migrante",
+      "tweet_count": 1629
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "緒方さん",
+      "tweet_count": 9444
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "アンジャッシュ",
+      "tweet_count": 1471
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "シークレットウォーズ",
+      "tweet_count": 4743
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Kok Baru Tau",
+      "tweet_count": 1459
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Hokkaido",
+      "tweet_count": 6090
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "NATHLEE FRIYAY",
+      "tweet_count": 8033
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "영현아 생일",
       "tweet_count": null
     },
     {
       "place": "worldwide",
-      "trend_name": "如恵留くん",
-      "tweet_count": 5467
+      "trend_name": "津波の心配",
+      "tweet_count": 2958
     },
     {
       "place": "worldwide",
-      "trend_name": "Cグループ",
-      "tweet_count": 4359
+      "trend_name": "ジムシャニ",
+      "tweet_count": 1569
     },
     {
       "place": "worldwide",
-      "trend_name": "原則補償",
-      "tweet_count": 13255
+      "trend_name": "冬の地震",
+      "tweet_count": 2958
     },
     {
       "place": "worldwide",
-      "trend_name": "Good Friday",
-      "tweet_count": 46296
+      "trend_name": "Miyamoto",
+      "tweet_count": 10102
     },
     {
       "place": "worldwide",
-      "trend_name": "さっくん体調不良",
-      "tweet_count": 3072
+      "trend_name": "あや先生",
+      "tweet_count": 2933
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "グーフィー",
+      "tweet_count": 5285
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "マグニチュード",
+      "tweet_count": 4278
     }
   ],
   "sources": {
@@ -978,265 +1135,9 @@
     {
       "headlines": [
         {
-          "source": "Facebook",
-          "title": "'Avengers: Doomsday' has unseated 'Spider-Man: Brand New Day' with the best previews ever at $72M+, with 'Dune: Part Three' up to $19M+ \n\nRead more below. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTjlKRmcxUTJJYVh6WmVYa2hOUWt5c2Z1X2MyQUxpRzZkZVVGb2tpcmlnY3BPcGJXZjdXNDFHWWpva3dVRy1XWEZmVGRlaVdCcXk4LTRvazhiaGZ2el9tQzFycmYxRDhuQ1ZFcUxBLXc0Mlc4SERvUWQ2SHZseV93NG9GdTlIM1NrNVZpTFVMNWVnTFc4ZXhEZUsxMl9zT1ZnQnZzZG00QjBGandieEdYTFdPb2pMZC13MU42Y2kwLVNjY245MmxGRHd4dmJnZ0JkM2JkV1VB?oc=5"
-        },
-        {
-          "source": "LinkedIn",
-          "title": "\"Avengers: Doomsday\" has the lowest Rotten Tomatoes score of any Avengers movie. Could the reviews hurt Disney’s stock? Executive Editor Joe Ciolli breaks down why Marvel still mat",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZC1qcUdDTVc1T2Z6ejYyaHM2Snk5dUEwcXBMcWtQc0oxb0VfSDNSaGhYdWpUbTUzQXd4OVBQaWtYU192UkdlcC1pMThQdVplbC1XMnpGQVpzcEsxZUN0c09qeXZiRm42SS1zT1BlZ1pnaE1OUFhodmlZLUxhSGxPb19RSHEtUm5aVHhoQVp5d29BSkJiUnBpV2p6enB2YWRYcUxnY2Nqa1FOWkhpNHhoUQ?oc=5"
-        },
-        {
-          "source": "Facebook",
-          "title": "Deadline Hollywood. LISA · SaWaDiKa. Kathryn Newton takes the carpet for the #AvengersDoomsday LA premiere - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQckVJTkx0UkZSVXdkX3JINXBSUjJXa1dOaWF5R3E0MUZ6aUFDWmU1VzduekVvc2U4aG9OMHRuMDczeTdCRXZtNUVEcmFaU21iamNWcGZLZjhLdTJUckRRMWhqc1M3QVpXbFJnZ0podmpid0p6QUtSbWd6Uy0xVy1YZk9JVTg1Qk1pQkFuYzJZcmIxRG9yalpOSlJMZ0FNbnQwcUt2UGRuOHdZaHhtS05vdUppWkZyQTZQSTE0RFhBZXNDNWdOcmc?oc=5"
-        },
-        {
-          "source": "Facebook",
-          "title": "Deadline Hollywood. The White Stripes · Seven Nation Army. Simu Liu on the carpet for the #AvengersDoomsday LA premiere - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTTJ1eU90N3BFNzVBWFlKTXRyS1BUMEFSXzYtR214ZGxBbmtIODFLakpyQTdkbDJobGdCR0hzRUkzc0Z2eVRrVEJWZW5aMkU2c25xUnFzZEJnLXNsZlR5NVA2ZFJJbWpNZ3JRcW5mNmVzX1pOcV9NWW9Cbld3Q3VtWExKOXZiUHkxNlhhano2bTVCcnVkS2dTNjBPZ1lpcHE4SU1tZl9BbGpkS250T05QTGI4Ni01ZG54UFE?oc=5"
-        },
-        {
-          "source": "Facebook",
-          "title": "Deadline Hollywood. Don Toliver · E85. Chris Evans at the #AvengersDoomsday LA premiere - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa01semUwT1VacjJSa3ZrZWRrNElwaGJwSWR2blVuZk16NlIycEhuTUMxZjJaa0J5a055QU02b3FBUnBpRUp4RFJrLTdBcE8xZHd6WHRqckZIbmNpSjdlOU9HTEo0RkFyZzZnZFBYWUhmRld4RGVoNHFEQ2RQT29qUk9FdlpIdFBKdVlqTGhSc0t3dVg0M3FJeEFJZDNHOHByZXc1aVY1XzhJQQ?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "#AvengersDoomsday",
-      "place": "US",
-      "volume": 252752
-    },
-    {
-      "headlines": [
-        {
-          "source": "Variety",
-          "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’ - Variety",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3YktrX1BPM212RDZmcUhvRm1mYWRHaE1peDkzUjRuNDdvbnlydnhQWTg4WklCOFphNjNhZDQ0VWpka1pwQmdOdlJhcWFQcjFVUUR0MmJTQlhfYms4Zk13eXNmMDZGTFFrdzVScmdvd2VMWElfZ1R2bA?oc=5"
-        },
-        {
-          "source": "Parade Magazine",
-          "title": "Is Chris Hemsworth Returning as Thor in ‘Avengers: Secret Wars’? - Parade Magazine",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFNnltS2NlRTRMT1pFbWdXUUJUY2dTcnotV3RiVjZ2cmJkQ3VWZDFBY3VBTDI2WGR6M20yVDFsUUFIdlJaWUNEQXpJR3dUcXc4ZVp6WEpYMDYxeHdfblRNc0ZhUEJzZUM2X0RHdEpTaExwRXJTQ3M1cWNPby1DQmM?oc=5"
-        },
-        {
-          "source": "Comic Book Resources",
-          "title": "15 Years Later, Chris Hemsworth's Thor Takes on a New Role in the Avengers - Comic Book Resources",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEpSc1lhWTlOVHhBU0JYR1pNRExvV2RsenVIdldrOW5jaWR3MkJRbG41c2Frdi1FMGpmeGRDcXZacW01VllaMzVpMlVIUy13MGdqMVhORzMtcVNlMXJTRVF0di1xUzlkS25JcDNnRlZpUko5aUEzYUVyTm1BX0VkS0NIU05QRFowT3c?oc=5"
-        },
-        {
-          "source": "Yahoo",
-          "title": "Avengers: Doomsday might've killed [SPOILER], but they could return stronger than ever - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUE1laFZvTXgxV2pWLWltUkNWZFdiOW1WWG5KSlZTRlZtWTBxUmJQQVZqaW1PV1BEY3RqV29LVmhBTnpiOXZmc18xZ1RCOEY4dWJOT0hyS0g3bU1YVTFkdlgyNEl0NXFUQU9fYlFyX1RiOHpFTTZINk5LTUZSSG1oVlhJVjV3dUktWTdWSTBKaEIzdEJLUml5TTl4YjNXMFpCcVBvZFh5eDlrUVU?oc=5"
-        },
-        {
-          "source": "Houston Chronicle",
-          "title": "Thor, Mr. Fantastic and two Captain Americas can't save 'Avengers: Doomsday' - Houston Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajdiV0ZyNFY5Y2I2SXlWcVBHMnhBSUVyRTFhLU9EdXZvMUQzcmpQYThZYlc3OWVXUmUtM2d1d0ZxUWNiZzdLd0x4S20wR09HeFU0ZFBFWUhDNTEzc1lsMXVKTzlhczZTcl9RdjNHQXBWSkJoTzVqYzN6UkRyemk2Q0d3c0xpdm5lNzh2N1hUdnUzMy0wbkE3cjlMUmJvSlUzWjlIVA?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Thor",
-      "place": "US",
-      "volume": 150928
-    },
-    {
-      "headlines": [
-        {
-          "source": "Mental Floss",
-          "title": "10 MCU Characters With Roots in Real-World Mythology - Mental Floss",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeUtNSjdsMjQzcWtHWHR1cDZWaXd5RWxkMVBqb1ZlMm1rcUJIZUVuODUxZ3lxcEk4cjNKSE1UMVFkVGl5YVM3OHpCSEZGNjZIOWZBQTRXaEs3SVVQbG9qVzRsYXNRcmhJQzFueUlCaUxHTk03bDRiRmxzdXM3NVF1SmFubHdheHRaQnFBN0ZTbTRHbmJs?oc=5"
-        },
-        {
-          "source": "SlashFilm",
-          "title": "What Happens To Loki In Avengers: Doomsday? - SlashFilm",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEWlc3Wm5YQzU1amVkQ0FhNDBBdFpxdmJqRmtfdlZoVDhJSlNldHF0THdJWk5ZRkM2S2MtTFU3U3NMeGlXSUU3eFcxUDZiZjZPYklIQkZ4QjZnZG1ra1lyVGQ5d0hqY3lBQnFmeUlHczJCM3E3ZGJHMHhJeFh5Zw?oc=5"
-        },
-        {
-          "source": "Entertainment Weekly",
-          "title": "Every MCU character who died (but didn’t stay dead) - Entertainment Weekly",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9McGlrQm9VSWZabDhfZ21PRkZfaGMwdk9VeDZtaW1jaHkxS012Z0hlQVdKUGNXRzlSeVR2N0t0T3FtcFFKODBHYVlUakpPWEV3T2psNzk4NGI3M0xQUTFCVzNyWXRwYTVlelNEV29n?oc=5"
-        },
-        {
-          "source": "Deadline",
-          "title": "Julie Plec's Prime Video YA Tennis Series 'Rally' Sets Cast, Photos - Deadline",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVVOQUJHbVNhdzdoV1RCWWVaMS0yZjJHUHVvZEhBdnM0WHlZU3dVd01YTVFjZVZ0QllNY2M0UFdDR21XN2xjTVF3ZHJodVZkSERWdS1SS2hobkxjM1RsZC1GQ0dib0N2Yjh4eVV6ZGJUS040MkdQejhpWmc0eDVETk8xODI0WjNWcmhfWjF1a25ncUNJZXZadnpNN3Q?oc=5"
-        },
-        {
-          "source": "ComicBook.com",
-          "title": "15 Years Ago, Marvel Started Its Rehabilitation of Loki & Introduced His Greatest Form - ComicBook.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3lyUHg2cDU2T0hWWThfcjJ3SG9CYk81TnotRDdWNjNLVXMzZXNvOV85aEYtWFY5WFp6a0hpZDVjZU9PaEhhdnZGUVJJR3pKSzRLZExVYm1ybW9kcU9YU0FiOW1KZnpCX1FjWkRCTnIyOVZ6X2JQZllhWWlVc3RGOEJRNVl1ak5tRnFMbEJyUmptcFR3WkJMdmlRdFRRWldYYVVZTUZKVk1jMmt3VXNuVXI0RmdwLTdOSU1yWkJn?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Loki",
-      "place": "US",
-      "volume": 149396
-    },
-    {
-      "headlines": [
-        {
-          "source": "Variety",
-          "title": "‘Avengers: Doomsday’ Stars and Russo Brothers on Honoring Patrick Stewart and the X-Men, How Parenthood Raises the Stakes and Prepping ‘Secret Wars’ - Variety",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeUpjSDVPcGJOa0NrWG16RkJ4VF9Ddk1CN0llX2N3ZjdQNWVXQWpvVWJBOVV4eXFTdFo4cEQ2ZEVsNEsyckNWcFJJZTJ5Q1NCb0J5QUIya0tFOTFEZV81cERGV2VPdmNCQkRkejR2TUdYMHV3blZoY240S1pNUE9pVkttQ0VTV0llZ0N3UzZRcEN0eHQ0Vlp4QVRtRlpvNzUzLTZscnFsdjhJYzlsYnU3eXhnOVpMOE9fYmpfUUY0dlNqQXpiX3E2cA?oc=5"
-        },
-        {
-          "source": "Gizmodo",
-          "title": "The Russo Brothers Defend ‘Avengers: Doomsday’ by Plugging ‘Secret Wars’ - Gizmodo",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQlNZalRfdW14MnRMeFdybW9Fd3h6b3RFNElERkxhZV81NUQ0b3B5dHFhX3JtcnBhQ01hV2g5Tk85R0dncy1VS3h6MVNMSFZHS3lDNVM0Rm52LTBmdTZJanV3ekZaXzY2aVFfNVF4MzdxdXJZLWdocDQ4d3NNdGN5a1Rkb2lLSzlWb19Xb3JmeWp1Z1RuU1R4ejhOV0hmYlU?oc=5"
-        },
-        {
-          "source": "Hypebeast",
-          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start - Hypebeast",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYkhsVFFqaWdpbGxyTkVLVjBEYVh3amwxN2w2S0dxTUI2UzJDQVczcVd2OUxfVU9ObWVTOE1nY2kwSlJacU9UWXhjMVhNS2Rsc1MxY0JlRDhQa29yTGU3NEJKenFEeWo5dUs5NXJMT3FvTEhYTWdpR2phYm5UV1AtbDYxVnZ3dEtIM2UyaEVVSTZBd3NDbVhqTHNrelhWOGRINEdrcVpBc0VhNGRnSzY1TFB5VE9XUUdwUmpkQ09sNXNpdw?oc=5"
-        },
-        {
-          "source": "The Hollywood Reporter",
-          "title": "Beyond Dunesday: Studios Fight for Imax Screens Before Movies Even Shot - The Hollywood Reporter",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3BiQXpsQVJBU2FFRVJiaWlaVHJMODJaMjdaeVZFMWJOY0VVbWtqTk9wTG1pemVxNEVVb1A5X3h0bGtXbDJXbW9zNkF6empqZkg4VHVqV2RrTTZVN01MUzQ2U2VXZzRfU0xkaUhocUc5MHpqc0pyZnZEV3d3SkdidkNiTGRRd01NYzZOWlFYSmpEM1RBQ1dHSExwcG9iNkUzaTRyTE5n?oc=5"
-        },
-        {
-          "source": "Variety",
-          "title": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’ - Variety",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlh0YW9lbk9DSmJ5YmVhbDFabHdoY1dralc1eFZNTC13djhMdFRtOUJXU282T0U1QTJmYU94WmVHUXVBS2JEc0RBTkNkbk00Zy1jTFNyQmdWeGVoUE5oZHBqWVZwUmFwUUNxUm9ZUmFhR0lfc0tkRl9QQzltOVVGYUE0anFjTHNVbWRNWXJWVVQyUXV1eGQwX0dzTQ?oc=5"
-        }
-      ],
-      "hits": [
-        {
-          "section": "09 Intel briefs",
-          "sub": "Julian Dorey",
-          "terms": [
-            "secret"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "Secret Wars",
-      "place": "US",
-      "volume": 141167
-    },
-    {
-      "headlines": [
-        {
-          "source": "USA Today",
-          "title": "'H3' podcast's Tamara Joseph speaks out after alleged Ethan Klein affair - USA Today",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOREEwZWlpWjQ0NzhDNm41dFNHRXFXVDhFWi00OU14eW9HWTFfLVdabGVzWWtWR1FnQ3NlX3p0bWYtWU4tX1ZJSnRDdjdqeWoxQW1SU3pLUG96elNLQVN5YjM2RGlZZEIxN1hEMWY2UkM0RVMxWGxEUlhUTHMzMDNxOUNYYzRTLVFLSUJ2b1JvdEJnVGFiTTRmeXZUbEU0eG1kYnU5Q0prd2g5cm13NUdLMy1RTVkzR2R6ZVpvcHA0ZXNzdTR1VFg2Tm1ZU1NBV3I2bks5ckFnUWhvTlQwdEhoSllNM2M5MHZuWWl2YlpXai1Mdw?oc=5"
-        },
-        {
-          "source": "Fighting Gobbler",
-          "title": "CFB insider said what no Virginia Tech fan wanted to hear about Ethan Grunkemeyer - Fighting Gobbler",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR1AwVlpZSDdjTFZZaDlGYjFHT3dsRW5aeU84YlQtOTZLanpwd1E3WDFOamVuV1czVXFuelAweGZhR0tBTmNRNER1MTNJZzFTZUg5bEdtN2k4SU52QU94VzRtQURURHBqZjNJcjVpemtYZkF1eXQtOVFPQ29xeW5vV1lSWWNzYTVtOHA5dmF1cmIzcmdDRFhfZkszTGxWbXFpTlo5UUg4cDI0bmUybHc?oc=5"
-        },
-        {
-          "source": "Detroit Free Press",
-          "title": "Ethan Taylor continues to grow, learn for Michigan State basketball - Detroit Free Press",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWmZUUy1WV1psN0RCY1V2M0JtZ2ZQZ0wzbXhJendQcGtwQmN3QXBrUUNBQjdOdDFnRmRFUlBjNkN0RmI2OTBCMk0zemdoTS1xbGxENlZvSktSbUd5NjAxYzhxT2xmRXhVSHM0RGhDenVJeXJxSC05R1duSWtCZ2pJY29QN0YzNHNraDdKdXo4ek9oQW4xVUZvTS14RXRfZXVSNTkxa1ZYenI2LW41V2ZnOWVuRGFLRS05bTJMdTVBbS1vSWliaEowcV80cEItUnlMelliSjVQUzltMVQ3dlZXZ1NwTkNseUY3NE5qRzBHYjJtUFdRamU0?oc=5"
-        },
-        {
-          "source": "The Owensboro Times",
-          "title": "Daniel Ethan Woodman Obituary 2026 - The Owensboro Times",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LT2JWOEJjcGRuYlNrVi1TOGpPazB1MUh5TTRCTEN0TnZIUHRLd0UtWjBDVlE4clRuOGVlMTdnVGpoSE1qb0tfZlNzMmFPZjhMWkFpNWxKeGJvUzN5Tm14UE5UQmNGM1B0cXNvUEstZHo2NWM3ZkZUbHdn?oc=5"
-        },
-        {
-          "source": "Daily Faceoff",
-          "title": "How Flames prospect Ethan Wyttenbach used unwavering confidence to become USA’s next top World Junior star - Daily Faceoff",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdEtvSGdYeDNBYnc0UGhKN3B1NEtHUy1HVEZLUHhfMnNUN2hSczdIOWdfX0ZlX3k3TjAyaEptSzljUmUwR1c5c0JwbkVmLUwwR0lyOS1raFV3VENoenAyV1hOY2ZYVGtxWHBqNmhILUtkS2x1VVJhb3VDNlZVM21Xc0FXczNxaVR4bllyN1MzSkNvNVZrZ2dJaEtpUGs0dzlqR2FiSg?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Ethan",
-      "place": "US",
-      "volume": 119997
-    },
-    {
-      "headlines": [
-        {
-          "source": "People.com",
-          "title": "Paul Rudd Trains ‘So Hard’ to Be in Avengers Shape Only to Compare Himself to Chris Evans and Chris Hemsworth: ‘What’s the Point?’ (Exclusive) - People.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMVp5YW5DVzdHaExJd1pGaU5uaVFNdVVMeG5BbVROV2dheVZwbjdDTVNnRnNlSGs2UFhjMEFQWWNTOWY0cWU0LW1vazZnMjl6cWU4dVdHTVhnRTJic3RmajdKMlU1bHp5TG84cWZRaXk3Tl90SmlGZmdURFM2M2NRcnkzeG5rYWtaVWJrWmVITVhsaFcwLW55OXFoYlNuWkh5X0xDOTBhN2tyZ0VIcG9rLWFsWQ?oc=5"
-        },
-        {
-          "source": "The Direct",
-          "title": "Steve Rogers Loses A Key Ability In Avengers: Doomsday, Here’s Why - The Direct",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaS1VM0tSRXNjREhtZUp2N1gwMEFSQVlfMjI1NnN6aHI2UHNTa3NLWEx3eFZIdFhJYmNJWEZhUkgxRWUxVW02VmdnMXBSWV9IdzBXNkNrSl9ZS0YxbkxvVm9uSG4zZUZZU1ItcUJqS0ZIUmlOTENLd2xxTDQwSE9qZmpKdzRTNXV6?oc=5"
-        },
-        {
-          "source": "MovieWeb",
-          "title": "Who Died and Who Survived In 'Avengers: Doomsday' - MovieWeb",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93clh1Ml9Vc2RKeFlQWlM2N3JGWnRzVlUzaURJWElEYWU0VmdmNlFnd3g1UnZ1VXB1dTJhTWF0Mzc5NkhWM1NuVEIzaGc1WmhZcGFwaE9VY0s2VDRKZm94Smp2V0pEMHU4Z0V5Tw?oc=5"
-        },
-        {
-          "source": "ScreenRant",
-          "title": "12 Biggest Spoilers In Avengers: Doomsday, Ranked By Shock Factor - ScreenRant",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzTnozekJlbHQzWVZaaDl0b2lwT3ZDZFNnLWdFWVZoVGpNd2Y4b1B5TG1RZlJ0LVI2MHdqOVpWMDRvR19KTkVCa0JycEZuejB1V2MtWnZCMlQwRmt1T3dndmdHa2VqTFU?oc=5"
-        },
-        {
-          "source": "ComicBook.com",
-          "title": "The Worst Captain America Just Achieved His Ultimate Dream, But What Does This Mean for the Marvel Universe? - ComicBook.com",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWkFCYU9nYXAyblJRZm9uZVN2bVUwOUVIeGUwdGszVDE4UE1mZlo4YVFKYWNHcl9DQ2V4ZndZakJxbTRqNVNFcGk1OE12cDNUaGwyVkhHVFhWdUFwYzV2ZFVaOUhQa0c3OG02MVVPU1l2ek1ocFM1dkU0V09ncktSVkI4c1ZsQkdBUW9jZ1U1WEU5aGNpQ1Ywd19rZnJ1SXNibndkbVRfZE9uOENJMTRuYllQMm03Y1ZGRzRnOW1mTW9OeTBmc2xaUUszS09PTUZybWdMSVJBWGg3TGY2?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Steve Rogers",
-      "place": "US",
-      "volume": 110386
-    },
-    {
-      "headlines": [
-        {
-          "source": "BBC",
-          "title": "Avengers director tells fans to 'form your own opinions' following poor reviews - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hNDZfRE9OMEx0MWVtNTJ4QVdUUGFxdEd0VWUyU3BBLU9pcHZkOVlQdGJBWUc5N19HUEdGWndQbWoxd2xlLVhjODlRWHNnY3AtSUx2RlA0aDl4SDA?oc=5"
-        },
-        {
-          "source": "BBC",
-          "title": "Inter Milan 1-6 Arsenal: Alessia Russo hits hat-trick in Women's Champions League - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDMlpwWXV6SHVBeHhuR2JnSjAwNEFwNlBSVjV6S0xFSjQwZkNFUjZ2elBNSXZfZ3A0NFUxeGx5ci11Nk01TFJzMUJtbGVkNUhRT2dOV1BMdWstdENtTTloMGQ0bw?oc=5"
-        },
-        {
-          "source": "In Review Online",
-          "title": "Avengers: Doomsday — Joe Russo & Anthony Russo [Review] - In Review Online",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xMVh5QUFlN0JyVU0zN0hvNXI1c1BZTndhTmpDSFZWdnAwVFZtNnplSUxhUkJkSEpaa25SUmNqd25uOGx6QjMzMm5tanFLbEFFQTJKbkUxVmY4ZERoZWhacnBnajBVNHJCcWFsQnk1UW4?oc=5"
-        },
-        {
-          "source": "The News-Enterprise",
-          "title": "Duvall, Russo share final Radcliff council meeting - The News-Enterprise",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeTJYeWdXakZlUmpiN0xTNDdJSXpWZm10ZXNFOUt1OVNIeURaMlVfVEZ3UXdWSmhUbnBfUUEwbU5ZTlFhS00yUS1NcngyOTRySThsRHhRV0xuaWgyTFg0b1NsQnNjYTRRX0ZCd3pUTk1wWkZMTWNZWDhUR3dDR1gzTVZWMWVvdjFDRGd0TFZIZDJNTnZ0NzA0YjRKb19vRUlIWUNJSi10SU44bjMtQVhLa0VNejdkcmNEcWllNjJWYlpVdzZEOTFpc2lsc1NNUkR0R2tmRGJ4b3hJQk5z?oc=5"
-        },
-        {
-          "source": "Chronicle Telegram",
-          "title": "Ralph W. Russo, Jr. - Chronicle Telegram",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BMnJIUkZnRmEwQmRRMWlMVm9rTWYtMFd0dnJKSGVBWG94WFA0S0RDLWtBZDhkbFdsc2M3bHJFWnljTE5mWlFva3ltUWJwTHV2OU5XbzlWT3V0SE5fTmR2Y213?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Russo",
-      "place": "US",
-      "volume": 92372
-    },
-    {
-      "headlines": [
-        {
-          "source": "Comic Book Resources",
-          "title": "Simu Liu's 132-Minute Martial Arts Fantasy Is a Global Streaming Hit 1 Day Before Return - Comic Book Resources",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGNjby1KQ2g1T2xHa0xJdDYyUGlVRldnTm5ya2pBbmFxNW1JdnVyZWZLZlIyUndTRUhoaFYta1U2UDl3MVRYYTNwdVVOMWJxTC1zQUV0SDRfRFpMUGRoMDl0Y2hXNWJfenRsVkRvckJsQjlNcDllSTBDMVd3ZG83OW85U1VrOFB1WnBfdzFlMGNHdEVzcVViQzRTN3lmcElNc3BUdGNPSQ?oc=5"
-        },
-        {
-          "source": "FandomWire",
-          "title": "Shang-Chi Officially Beats Brand New Day as #1 Disney+ Solo Superhero Movie - FandomWire",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXFKM19hajVaYWpybEhDdXQ0Q3JvYjlpb2k4QjcwNmMzQm5DbUF0RmpzSkc5WmpsdW0xX1VZTV9TdXRtMVR6WW1kNmdDZnpLeGVTX2prZUUzVFVhX1BKa0stM1JhNV9KQ1gyX3dsdkd5bk42THJCUm0xNUJUVmVCU1pFLUxablhFSjFTVFJWaw?oc=5"
-        },
-        {
-          "source": "Time Magazine",
-          "title": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies - Time Magazine",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2x0TU5sdXlocHpFSXEtcDZSeFk4c3B0c0F0MjN4YlJmNHdyMWUteDd2SUtvQ1RiX1l2bEZ0dVhIajZQX25OWW1OTG9uZ0IwaVZSOThCSkJjV2JybGppSVNDY1l6clZMcmVIaGtPbjcwQWdyLVB0VGRmbWZ2VVFLMg?oc=5"
+          "source": "IMDb",
+          "title": "Shang-Chi Officially Beats Brand New Day as #1 Disney+ Solo Superhero Movie - IMDb",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TbUw4U1RsQUxqa3E2aHlhLXNIRmQ2RlZHZko4YjQ5Vm11SVNhbWtCRW9SdFJ2OGVOWXY0c3ZFNTJqR2d6Z3poQkhLSmhlajJaNVBWMWNBVmJ3czNUdTdhVUozTlRZbXM?oc=5"
         },
         {
           "source": "USA Today",
@@ -1244,155 +1145,34 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSlNSN3U0MTByeTNkSlBKUmRBdzFCYjVCLUVzbnlScW9yM0ZrWlBUVDBaNGhfUVhGenJmZlEwczJTN0ktWVdOeGU4ZUtBQkVuMnJMRmc4VEt2TFBhczExV1ZGTGI4am44S2dPY0did2VTWHVqV0lEOVhiS1VuUEZhWHRNT3FIZ2c3ay1uTzk0cHlqM0V6RjliVEdFdi1aV3hiSWZHQmNCVlkzWno3dmVSS3F3?oc=5"
         },
         {
-          "source": "Wyoming County Examiner",
-          "title": "A look back at “Shang-Chi” and “Spider-Man: No Way Home” - Wyoming County Examiner",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkRocEtSaHlOV1ZfSGRuUXNJdGtUTm5OMGxDcGhHUmhBeU5YdmhXZVg2QUhKOVZJUkhyZGF4UEo5NWNBd0hWc0czQ2FHZm9HREp4UVpaVV9lZDdjSkIzVEJLUE5UTU5TZ0p2MlZPOUlPazZ1aU5rLThHU29xcklFTVBqODY3LXFnSjRuaE9LQV9fVXM2?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Shang Chi",
-      "place": "US",
-      "volume": 89456
-    },
-    {
-      "headlines": [
-        {
-          "source": "Star Tribune",
-          "title": "Reusse: Remembering Vikings great Oscar Reed and how the NFL fails its players - Star Tribune",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOThERnUxbWJxTGRCcTEyb05Pb0FweVF5MVBlWWJ2N0ZEWFp6d2JUYkpva0Uyb1ZNSDAySTd1SFJTc0VkQkFudlp3V2tPT2FmNTF1dmlVVXpXSVNsM0Q4b2s2amVHUEVSRXkyLWRqS29keUc3TnZZTFpkbThqNk0zdS1nVW9LNk9MRDVENWt3a21Yam1seUszM0pNa0c5U0prODVZVV9CNG5JSFZ4UmJXdjBPRnFVV2hnWUR0cHh4aVM0SFoxbmxqVGVEVlR6SGpZ?oc=5"
-        },
-        {
-          "source": "ESPN",
-          "title": "Patrick Reed to make PGA Tour return at The American Express - ESPN",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnhwVHQ1SWhsY0tweFVXQlRwNjJDRURxdlg0bDAzQTY4NUc3clJwVU1pcFpGcnZ4VG5hX3lLNFh0czd3WVp4MVBwdXhvYWRraENJX0dLeUFFLTZYbjJ3eVJmbE1OSXVpYUxqaUszY1VQOGJ2T3dfMWNFZlNtUl9SNmJJRTR3TEtRY1VwR21mS1ljSV9zZXM2bXhoRnY?oc=5"
-        },
-        {
-          "source": "Golf Channel",
-          "title": "Patrick Reed will tee it up at The American Express in return to PGA Tour - Golf Channel",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONktwYWphekp5RWlKNG1PTm9tMGNpejA3bHlGNEJHMjdEeWhhUXZoRDg3N2dhcUhCMjdqUUpWVVI2Zmctc3N5M3M5UjZ1dzNhTlM0MWZEWFNSbjFoOVV0TkdRUHVHNkxTb0xja3JiWDZWREN2VnVvOU12a0pfYy1hSGsySDhXOGNPeFJCWmp5Vm1CeHYwSE85b1p3U1NWaTlPX0JKajlYSjBEcnY2cEE0UkZLSHhVQQ?oc=5"
-        },
-        {
-          "source": "Golfweek",
-          "title": "Patrick Reed is back: Former LIV Golf star to make PGA Tour return at 2027 American Express - Golfweek",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXgxU1dqejItYXNHam9Xa21ZQW9iRWJXdk1sZ19EN3ZjbEVkTUlGRlllRjJJN1JhUVhqTVI3LWo5YkY5SUNKS2N5clN3UG5hV3d1TmRjVEZKQzdqclRabnNTMkloNmt3TkI2dTBLNGxGYzFFdDdOaHY2NXRBTDdjVURLYml6V0xNNC1uWk9xVTVkX09LRGJSX0tiTnhjQVFNclRuUkhhemRUOVhuX1drSl9ZaVgwMDdQOC1GWnFpZXFoaUtv?oc=5"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Apollo's $44B SpaceX deal and the 'anti-AI trade': Reed Rayman - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEwtRGZlN0lfOEJRUl9iSFhqSmN4RUN1c0dESmUtTjVQMHQtMjhWVmFpbncyNnkyV25TN3pwOG1zMjN6a25KZWhpdkdWSDkwNHU5MXVrVDZPclB0LW9xQVVnSW9RTGxMbTBmZDJETFdraWhEdmNGNm5uVl9BZTM4cVd3bUVJUlBaTzB1UWNyNlJkR0lLSGp5WHJKdWMwdlBXa1NFd3B4TQ?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Reed",
-      "place": "US",
-      "volume": 64482
-    },
-    {
-      "headlines": [
-        {
-          "source": "Variety",
-          "title": "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond - Variety",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ3ZQOVkxYU4xTThqZFBjVGRodm9MVE5HNUh1d0hJRjRhYzNKM0ZSbWtpcm0wcW5Kaml3SFpsdkdSTGNWM0hIVVpPUjl0UHhhME43WWRBMTlTa3VxQ1NWd2pNX2VtNXo0SUMydmZ1YzVMR01yY29BVGJBdXN0c3dDTA?oc=5"
-        },
-        {
-          "source": "Decider",
-          "title": "Is Tom Holland’s Spider-Man in ‘Avengers: Doomsday’? - Decider",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFc1V3FtQWVPSXFSb2I0elFibW1PYWxvMXdiUUc1cDM3S1JOaTZyYXBQbU1VYXI3MkdtakdNU0x2QldNOHZJOXNWT2lSYlpFYlZjRzVBempJOHpwSGg2YmJ1SHhIb3R5X05tbGdES3hibEdWQXBKR0ZrSi1CVFdLb3dpOXd2eUw1NzFRdFBQdGJVMV9rdFBkdi1uWV9qTWVKRWc?oc=5"
-        },
-        {
-          "source": "Yahoo",
-          "title": "The 1 Clue That Basically Confirms [Spoiler] Is Dead for Good in Avengers: Doomsday - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZGNXREgweF85V0dKcEpTRVZMYy1uSXdMS0ptSEdMdnV6a1d5dWdwMktmenRYSE1TYTlheVdOYXhERmIxd1JXYWlmdmJfTUZlLWF3WFI5NUtKcW94cXpob1Jmc19hZVVPeWY4emF0Rk05bmstLXRwdno1dm1vcllQeGtDYTdOdEI1R1EybUdMYUNxbjBEQnNmdkU2TlkxbmZ3Smc?oc=5"
+          "source": "Comic Book Resources",
+          "title": "Simu Liu's 132-Minute Martial Arts Fantasy Is a Global Streaming Hit 1 Day Before Return - Comic Book Resources",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGNjby1KQ2g1T2xHa0xJdDYyUGlVRldnTm5ya2pBbmFxNW1JdnVyZWZLZlIyUndTRUhoaFYta1U2UDl3MVRYYTNwdVVOMWJxTC1zQUV0SDRfRFpMUGRoMDl0Y2hXNWJfenRsVkRvckJsQjlNcDllSTBDMVd3ZG83OW85U1VrOFB1WnBfdzFlMGNHdEVzcVViQzRTN3lmcElNc3BUdGNPSQ?oc=5"
         },
         {
           "source": "SuperHeroHype",
-          "title": "Avengers: Doomsday Finally Answers the Big Question About Tobey Maguire - SuperHeroHype",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzdXY3pQUHVKRHAyc2JRbnQ1eXpVWC1uNG1wX3Vhdk8xSXdNZVFHcGQ3d2MtMFVrNHV4dFFSQWpNdVh6Y1hwWjdjTXdITS1teXk2MVJac3JPeHlKZ3JpYmpSSlRBdDYxel83TUk4QW9VNHBBaDFldzBMV0xTdjhEbE83eWs1RFlZ0gGOAUFVX3lxTFB1ZVRSZkR4LVJWYkh4T2w0Xy1FWVlnY252U0hZa0RGZjRxcmRyVEZ3eHROMV84RElWdzVXN0M3Rm05NWg4STNkMzExQWhNclRZc05LelJFSVg4NEpCazdaZjBuMTEzbE9VSDd5S3hnSm5jazdpNFIybThlNHVNTjhqYU5PdmtBOFpYbWpubWc?oc=5"
+          "title": "Shang-Chi Fans Finally Achieve a Major Streaming Victory as Avengers: Doomsday Arrives - SuperHeroHype",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTUVpOTd1MFpaZzhrX3p4LUhONnR4MWMyT3lCU1lMSFIxSkVXUUY1M2o1Z25jVTJrektJQjZza0xWV1lobDZNOFNpM2lncF81T3k0MEx5cmYzVjRJbjYydXhna1RrZG5HeklQRjdJbTd3UVZid0ZURTRtVjNkTG5EWXNOYml2cU5XamZXem5CNjA4S2lBRkxwdkZzSEx4eEFRVVJmQk5JRHlJTFV5blJj0gG0AUFVX3lxTE9weUVVRWZxeUg3TzJZckxvckM5VWpzbE5yYWhUdm8tcWZSTm9Td2VRNzhGNkdiLTREYXNjdGpFQUUweUQxS3ZkcUxjY3gwSVIzdWFXWXprSjFKTjhiaGZudkNSYXZwSzEycEJwdTBDaklkVWE5WUlkampzclJ1NWVKWlRaaDMwMzZyNmpqSFJQQ0ZDTjJfWXgzSVkxSk1VM3NYVi1tNFlZLVl2SmJreENBRmxnbg?oc=5"
         },
         {
-          "source": "The Direct",
-          "title": "The Spider-Man In Avengers: Doomsday Isn't Who You Think It Is (SPOILERS) - The Direct",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxTGE4bGZidklhaEhrV3k1M0RlMFNkRjdLRk5SMUIzMXBEV1lJX2lTN1ozd3NEbFlXOVJwdmhCWnpTWGZscTVSejVmemN2OWZDWTd6UGhObUY0d3hYaEs4ZmVpVl81TXdmNlM0NXJVNjRJemh2d2c?oc=5"
+          "source": "GamesRadar+",
+          "title": "Shang-Chi star Simu Liu says he had \"no idea\" what Avengers: Doomsday was about while promoting it, and was sure he'd been cut from the movie - GamesRadar+",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNRHh1X2NQaHAzV3cwX0l5cm9NR2hjUmZwVkJyNE1xV2ZfbUFxQWdhLUJnZzA1R3BPT3dudHU5TjgzUVdBSXlZZm9xNUJUWE1maDdvSmRwRnpFMTMtUmJybTh0bldRSEt3LVJPUXgwTW15TFdtT2QxY2dZV0ZQTWJrcTdzY2ktc0cwUUcwaG85MWhhaWkybW5SYU9IbFhKaEpqek9vQzhuVjhVdlFxdzY2dW1VVTBISTYxUV9kemx1cnRwVEVSRGRDRm5wTmJvUUt5aTRYYXdUaUMtV3V1TjJfQTAxR0duRzZSb3F5ZHZaOGYzQTc2azFSaWVUUDVldXNObVNDUl9wekttZlB4X1p1OXVoYzdZRFdqSDRnQg?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Tobey",
+      "name": "Shang-Chi",
       "place": "US",
-      "volume": 58722
+      "volume": 90730
     },
     {
       "headlines": [
         {
-          "source": "Reuters",
-          "title": "Endrick seeks Real Madrid exit as Mourinho praise fails to ease frustration - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGF5MXRyMGUyMVFQdUloTm5LWk10SjZSYjlFdFBvUzZsMWdJN2VvQU9KYVVIdnRSa3I4alQwR1lCSXRtc0xHMjUxNFdrYUgtVmNHOEQ2V2N0cFdualdSYUQzQjlqUDhqZFhlVGFrOTRUWFFyc1RhQVBQdk1vU0lIVkFBdzlsUnBqSDVadkFYUnB6M2RZSC1sNjlmX3c0bEVxa0c3MGFJaGxpd0JkYkszUkpKT3VkNjZyaU1z?oc=5"
+          "source": "WNKY",
+          "title": "FEEL GOOD FRIDAY: Metcalfe County High School senior designs hoodies for classmates - WNKY",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2tYOGRSQklYdThxRWRVMVZoNEN4Y2ExTVFMcVFVRzg2QllrbjZWa2k4cUMydzRmVnE1TW1tQVc0N3FwUFJ5LWdvUmdGVFRrTFlVX2dxZXJmdVZ1T28yeDd5UVgzbE4tVG9VVDJHdHpieU1Wazg5dXM5OVNvMUUwbnAwLU00ZWhHOUF2ZGdoMGpKZkh6WE9kUi1XczltMlpENE02dDFHRQ?oc=5"
         },
-        {
-          "source": "Yahoo Sports",
-          "title": "Endrick: Man United target provides bold update on his future - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWmp5RXh6WXNFZFhmby1qRUJsdUZ4dnIxWkJlbzRiNFNGaFFCQ0xXTFQyc0owNE9pLWRXSFZ0aGNmWDR1NEFvUEkzekQ4bGtscWdhZXYyYTM5YWY0T3M5bkg1RXRtc0RuOWpyU3BWVEpBeE9WVWpGcVM5bFExSWxxek9NY2Zja0VFNk1ta3lCWk91SW9V?oc=5"
-        },
-        {
-          "source": "Yahoo Sports",
-          "title": "Endrick reveals he wants to leave Real Madrid - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMk45NWN3QzJQYTFRU0NOTHRRTkd3Mml0NUc1NC00Y2JxN3g3SHpNaFlYSzN6RGF5WXFlMlJyTVFCSW1vNmc3WlpiamN0dUZaSXFqYW1WbHBpQXltQnZaNzg1UEd0bzFtTWszdDJmSlNxMTFMSldNdzZlSzlidEYydXFzSW5NeHJuaVVFVnFsdGRHdw?oc=5"
-        },
-        {
-          "source": "Bozeman Daily Chronicle",
-          "title": "Brazil forward Endrick wants to leave Real Madrid in search of more playing time - Bozeman Daily Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR3NaYXYtN3FKb0lQZk40eFhFMkZnQ0J0U0I2b25KVGI2WmVlb2JlZUxfdUZVR2V2U1ZlcWxrRnZNVVdfQXZRQTY2S0tPSkM3dlhlN1FNTFVVTTlWS2hocGRCUVYzalhENGRkTXRwRXM0UE1zWTYzdmRtMHBHOFJPSUoyaV9sMUtsTzdUcDlYYjF5QzE3MEJZX01ndlhZcVJmSUxFZVMtRndER0lGN2JIUkR6RXpzd1pZR3FWLXp4aWJBX0VJQnNrUTlFSDZIeEdWbG54RTd6YUZZOW1VNUlKcDNFYnV3aHBSQkZwaGxmNGlaUGthd0MzQVVTRjdwMFV1UjhVczNjdHF2alR0?oc=5"
-        },
-        {
-          "source": "ESPN",
-          "title": "Madrid's Mourinho blasts Endrick entourage: 'They are not helping him' - ESPN",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFoxaTQ4VUx4N2p1dmdPQl91b3lTMzE5cE9sQVNiZk13bDNnRVZjbDRkVzEwbHpaU1VmLW1Cb01ab2t5Y0xUMWJ3TmVCX1pDMmhEU0lQSVFNRkNrTHZkYVN5TFBLMU9kblJuRWV5aW1ZbFFHU2EwMEFNSG5rOXg5Yl9uS1ZOYW0tNGZUZ0w2TWtjWkFudlQ5Qm9VZ1J2dXJnWlM2Y0V5Zm5BeDBn?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Endrick",
-      "place": "US",
-      "volume": 58377
-    },
-    {
-      "headlines": [
-        {
-          "source": "SlashFilm",
-          "title": "Avengers: Doomsday Ending Explained: [SPOILER] Returns - SlashFilm",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEJFZmE0bC1YdUxSNWNzS0JwLUM5Szk2MFJ3NUdMWlV5WGpaUWE0SHIzRHJHMDZKNHQ1d0Q4YVFiODZYcDRnTnlvMUxrU0g5WDJjYU5QU0p1NnpjRXlSbl8zU0I4YkZ4dF9oTHRfejdQUHpfVmZEVjdTemhtUHBlSm81TjdqWXoxeVltQjJfakk?oc=5"
-        },
-        {
-          "source": "BGR",
-          "title": "Is Doctor Doom A Tony Stark Variant? What We Learn In Avengers: Doomsday - BGR",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmtuOWdFLXR1S1AzdWIzUGNoal9VRUtTTG4xWU9fUUlWLTR6NUhBRHR6dlhJSXhjaXJ5b2xVUTB5bG1KMzFpbTFpbmhNOW5SZWFidmRJWUxIdGdKMFd2a3g5VWxFekVGMGx1TnBCQ1ptSFE5Umh0dXUwR3NFdlNUSzFTZVppRndzS2xWTFEzZF8?oc=5"
-        },
-        {
-          "source": "Men's Health",
-          "title": "The ‘Avengers: Doomsday’ Ending Is the Worst Thing Marvel Has Ever Done - Men's Health",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOalFzRkotWGNrbnRkbTVTMWhnMGtfajE0T25pd1B2U1M0ay16eG40M2k3VHhsdDEyT0ZPOWlYd2xia3g2NUNIM3BhblZZcHVnM1dyTmN3U3VLbXl6blhzREF5aTRTMHpfYUE5cnJWd2FIdU9BajB2V0xwbnZIblZqMnlBbTJyOGFIQ3Z6QWU2QQ?oc=5"
-        },
-        {
-          "source": "Kotaku",
-          "title": "13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It - Kotaku",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXJUMmZRbWYxNWRyNTJOd0Itb3hjRHRlWG9acE95dDRYMlRCd1NDQWRJU051dElhOGdnN0xUbkVrbjI5STZsWTc0VjByYjhsMThkVHkyNkdGOC10Y1RFelBSQWtjc09vSUpKMjZ6Z3RjakdwZUhZeVRqYUNaT01kLWMtMlV4cnl2dEZ6TmZLdzRYM29hUGVKRk9mODhhNkpMVGQ3MXBn?oc=5"
-        },
-        {
-          "source": "Variety",
-          "title": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’ - Variety",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlh0YW9lbk9DSmJ5YmVhbDFabHdoY1dralc1eFZNTC13djhMdFRtOUJXU282T0U1QTJmYU94WmVHUXVBS2JEc0RBTkNkbk00Zy1jTFNyQmdWeGVoUE5oZHBqWVZwUmFwUUNxUm9ZUmFhR0lfc0tkRl9QQzltOVVGYUE0anFjTHNVbWRNWXJWVVQyUXV1eGQwX0dzTQ?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Tony Stark",
-      "place": "US",
-      "volume": 54442
-    },
-    {
-      "headlines": [
         {
           "source": "SteinbachOnline",
           "title": "Feel Good Friday blesses people from Steinbach to Malaysia - SteinbachOnline",
@@ -1404,230 +1184,463 @@
           "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYi1DZldkMzZycVFHR3dWbDZwUVdHQzVVeDhQQ3AxNnRmMFlxNThYQmtsdEk4RUhaQjdXU19TNnR3UldJUWluMnB1bHJOODA4MjVwd05aaC1CZDAwaVNEbXV6T1ZHeGswYVZLRUsySXZjb0YtMV9lelpLenJFT19POXhqNjZTYi0zUW11U0ZjRFQ0UndhTnVNblJPTl9wY2xuR2RxNm1EMWxhdW9MWXpHYWFhWmczTnN1UGktZmJWUzJpemJzUUpMRm9NUUNHTEl6dTltTGFtb1VyaEE1WlhwVWNhQ0dNOTVEX0V5WjFLZmlNQU5POTN1LXhoMllTTDZZUEdj?oc=5"
         },
         {
-          "source": "The Guardian",
-          "title": "Friday briefing: How good is Burnham’s 10-year plan, and can he deliver on it? - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUEzQTF4T3pkTUxOMVQ5a3JDV1JtcC1WLTNhbFFPaEY2RkN3TUJoa0V4YS1zOVlpRDBSSEJMTnoxRFVYMEFhZF9sWWtUYUwxTlRxQWJ2MmVqSkdMdTFqVl85UVhsOWJLV1Z6cXpqaUtoWTcxenRpQTVjcjFOUG9YMi00eDFVcFdBeWJzaV9FTGZta05wUnd5WGo2U3ZpSXNWd1JybVhPdF9WSkUzZE5adlBTM190eVA1R0E?oc=5"
+          "source": "EWTN News",
+          "title": "5 ways to solemnly celebrate Good Friday - EWTN News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wbnkzQ2dmOEd4a1ktYUNoTUpGczFaYUVxQmlfX0tHclZvTVZiVldlUVZXWDMzQWU4MlBNWWJsSGdRNC1kd0dGbEJzTkRldmIzWmE4NFdmeVJuUUVtMS1zMTNjN3RFSE56MUJpNWtGcXJhTHdWb0FjSUg1SDQzUFk?oc=5"
         },
         {
-          "source": "Tri-County Times",
-          "title": "A good Friday hoops night for the Blue Devils - Tri-County Times",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHVhUmR5OS1KTi1QUFVxcTU1Q0hOZVlleHR6NXpuY1FkX0JuX19fd2xBVVI3MDQ5bmZ1TUU5VEtiemQ2aC15ekpSQ2xyNlJUNFJKN1B6M3BVMFBPSXZ0d1d1dWZ3MkE4RHRhRUJRZHpJSHVnR1hmZVREU05FMF9QOU1WVmxiajNGSF9VWA?oc=5"
-        },
-        {
-          "source": "www.madridcitytourism.com",
-          "title": "Easter 2027 - www.madridcitytourism.com",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tUEhRNzAxS0VpUVNFNE14OWwxMGhMWS1NUF94b2hRMEFSY2U0ak5hWDBUb05sOWc1YzRYTmVQTWpaVXk5SHI4cV9LcGNjTUFxTXNDQjhXNUpmQTRRS3h0VTd1OXA0NmtmMXpv?oc=5"
+          "source": "The Harvard Crimson",
+          "title": "Good Friday Is No Day for Housing Day - The Harvard Crimson",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmo2c0lzeW9xLXhnTkhKUTQ3YWNHdjJsZ2J3cUp6TkJ3NXEwQTk4U0J1RHh3blc3LXVSSVdmeEkxaktVaVlrRzNXZm1sTkRObnRsYk1NaEpfWXBtU3Rkb1JDLU5tVnhzeE9mSGdXVm55RDRQRmpZeDBpeWlyX180SFZIVmNUaE5JTy1EbXE0NUI4QkhJM3ZIZm1YODVMRWc0bXc?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Good Friday",
       "place": "US",
-      "volume": 46296
+      "volume": 61559
     },
     {
       "headlines": [
+        {
+          "source": "Sports Illustrated",
+          "title": "Records Reveal Disturbing Details of Texas Tech Softball Jet Ski Accident - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYUtBT2pSZFFDblBveEtIN2lvV1NCZUtlV1AtTks0Q2JVWDhPcnIwNWNGQWtJa3BLMmxRcTI0ZFM2T3pmNjk5RENMRjNadUpQNjU5S255bnhpS2xPVllrYTM4QkJ6Rk8wTHBjaGxpdHpZY09fVk42ZEpZZFV2UDltNWVUYjFDVDNBYzdoS2dTYjkzYzQ3MU9qTHZYbnFYME9xc3pWck1KSmFLU0llV0t3MVhzNGhRVGx5bUN0SkVPMzhQUQ?oc=5"
+        },
         {
           "source": "Daily Bulletin",
           "title": "Beloved Claremont elementary school principal dies in accident - Daily Bulletin",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVdMcmtSWGN2NnhwRk9OUk5samxENk9BYTRpWWdGeUU2cjR2Tnl5V0lfQ2FZVF9PXzJSRHZOcVlqT1NjQlRqVk9ET0JIV0ZqcC1yaDdYNUR5TE42NjRjNExwUS02Q2l6MjF6WWJvbUtwN01UX2RSOXFDWVlZaFN4MEEteGR5NXBQeHBCMGdUSUhadjJPLW04?oc=5"
         },
         {
-          "source": "The Independent",
-          "title": "14-year-old dies in horrific accident by slipping on acorns and falling into path of oncoming school bus - The Independent",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjRhLWNyU3BXOHlnd1JTM293c1B0SjJNWDZ6UkZWTzB3ZjZwUkZZY1FaRzk5c2ExRldiUklWXzBWOGJoNjhUMWVIb3VyRk5fLVpqM3BkUDMxTkJmbnNBSHdHMjcwbFR0Rk4ySnhpYTczX2RZOXJId3pURE1vbjhHX0lfWFVNWmdoNEFzRkd3eWRpSzBaRmdKbUFod1JiLTdSRmRSWEppN09NT2Jr?oc=5"
+          "source": "People.com",
+          "title": "Death in Aspen: Michael Kennedy’s Shocking 1997 New Year’s Eve Ski Crash - People.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOellEMURuX1pkMGo1WDJwNkEtOXhHZHU1MWxPWlFQSHh1bmx4TWJlbHdOd0tsZTZvM1FyX0xvY2hMZXVRZTFoZjJXMG5VbW1Kd2VqSW9OZ2JsUVpNLWVScU0xaDYxeUNFMmhQMXVEWnV0cUlMOFlXMFNxLU8xRk4xY3dfX0RDcWJsM1ZGekE5Q2tNdFdacXhR?oc=5"
         },
         {
-          "source": "WFAA",
-          "title": "1 person critically injured after striking dog on Dallas highway, officials say - WFAA",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaTB2d1gxMnhqNW1VUnN5RW1IY3ZiNzM0TGlhOUV0eWsxaElEZmRkeHdpc0w2ekhreks2cW03SU1QRGpsLUkySDBQUjBaek9hTFJyQlJUYVZpM3ZmTWx3dXhiWldJc2dDdVlIaW9jUFhWX0F2NmExSUNuLUVWNnlseVVSR21fNmFodXVhczlMTTVJN2cxSXRjSFRNS3hGMloySlpiR1hFTldsU3FuenNWSHB2ekNkcjFJRUNYczI1UnM2N1lET2VwMWlSazZGZ0otSzhfUWFLQTNjcUQteThZUkNB?oc=5"
+          "source": "The Detroit News",
+          "title": "Expertise.com Recognizes Phillips Law Group on 18 Arizona Car Accident Lawyer Lists - The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWEx6bFB1U2E3THVZd1ZXQnVPNDd5SW53X00wTUM5ZmM0ODFoUU93ZVpGS3ZwdFhxUmJ4cjFDMXJlWG1RYnZkT2czYm1SaGtNM2VjOUZYa29BR2R1LVV2VUZtemthOWdFVHprdnozdnFPaXVWNG9ScEZ4bGpwak1LTjE0TFR6N0Jrd1dDM0IxVjBqZ3VZb0tYVktqeDF4VW0td05TRWxObTJ4SVB4MGpPV1hpbWs1QmRGTWZseWNfSGc0SWJjdzNVajF4SFdZd0dxNUZpMVRn?oc=5"
         },
         {
-          "source": "FOX Carolina News",
-          "title": "SAFETY ALERT: Highest number of accidents projected to happen Friday - FOX Carolina News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmU0cUtpa2kzMTBsYmpabEhJZEtSdUVpbndHRVFFZlJOMnR1UnFzek9pbFktRzg4ZHBwUnJfWFFDakE2enBHUExOZURGeXhOeWswR0JIZTVxTHNxZ1I0WldwbUZEZ0JKUEJ4cDE5a2FGMWRuTXhnZ0dtamJMQW85NnFGV0RLd0I5ajh1RkZyZXROWENkV24tc0NFcHZSQjl6dV90RlNtR2dEOFE?oc=5"
-        },
-        {
-          "source": "The Times",
-          "title": "How jet hunters solved a 150-year-old shipwreck mystery by accident - The Times",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNzRvOEtxeElmSUFmeFNQYWdDZk9oRVdsaV9TMEZ1aHE0M01FSkxzWFVXR0ozRFJuZ3p4UFZjY1JwaVFwSXRUel91YXp2T2swME01SjJUbWhGLXBqSVF5dk5sZHFDNi1iTFVxX0RrNmtwdzVaZ1hlV1YzT2FFdDllenNZVThtS1RqUTBmT0UtNA?oc=5"
+          "source": "St. Cloud Live",
+          "title": "42-year-old man killed in crash on Highway 15 south of St. Cloud - St. Cloud Live",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUElxZ0xVcmwxcF9KTjhBWXBjTmdZZHZicUV5emRyeVktMllCWkUyV0x3WlNtZjZyeDhQSjVUclNQdXNRMUVqTWFQTDJJeVJVOFlFSmlpSzVVMi0yNk1NdkUwNkJpNkZTMjRWbWpETDgwdk90ZjZiZHRqcllOR0lCUXk2UkVJc1RieVo4d0IycDFzZG9COHZEZmdlNkI3MHNkcmZkQUZFYVl0WU1iLTBqMTlUN1l1M0JROGp1akxhYw?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Accident",
       "place": "US",
-      "volume": 43926
+      "volume": 45209
     },
     {
       "headlines": [
         {
-          "source": "Entertainment Weekly",
-          "title": "Why Ian McKellen will skip ‘Avengers: Doomsday’ London premiere - Entertainment Weekly",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa2VyMzI4RXFfLVJZakxxS2RVOUlWeTN1YWItUFdnRUJGd3VlNFJ3S05xc3NuMUVjODF0NjNsLU9QX1RDMWxtR0R4SDQwVGNlT3BNVnpVR1drV3VSdDZJeGktakVYQy1PZV9JdVJwVUFPWG1ZME1kNnNQTUdySVEyY2daOXNhVXk4ODhZRw?oc=5"
+          "source": "Deadline",
+          "title": "'Avengers: Doomsday' Russos Q&A: Who's More Evil..Doom or Thanos? - Deadline",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRGZ5MGUwdVlEeUtqdy1oLWxMZ0xuNmtBcTlZX3otMGR2bEJ5U3ZCMkFuMnh3ZER2YVZ4ZEZUTHNVN2tJYzFNUlltd0dfTm1wdnBUR0hudi1Rc2d2ajNXWlJkNkZMU1otNlN6bDZzYWlyT1VuX0stdG5sSmpNLUsyRUhFSmdJc0owQmdR?oc=5"
         },
         {
-          "source": "Kotaku",
-          "title": "Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now? - Kotaku",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzFYR2dOd3dfdlNlcXl4YWt2cEQ4cEUxR1RMdEtjOVlGU1Ayb3I2NzRTTDZwU2lUeTdSY3NzczBiT0lBQ0d3bjhTYU9WZFdIS3BaMnNqRlVMZDZSdzRGRU0yWFZuQ1dobkdiRHo4MENmbENzTS1rUU14YlVmR1pLTlBWYnh3RWViS0Nr?oc=5"
+          "source": "ScreenRant",
+          "title": "Doctor Doom’s 1 Big Difference From Thanos Explained By Avengers: Doomsday Directors - ScreenRant",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTEVZV0ZjNGxhalZhVzg4ME51UHZ6bF96dzlnWUhXZi15VWF2RHBLUHhPdE0zTndHU2RXckFrRnpfSHJLZGwwaGhNOGJSR1NxY09JbG5kdzcza1ZaZnJWM08yM19WbWs2M204bHRKcjh2Zlg3TGtkUENwZlIxd3BOVVdyM0ZQVkxzLUE?oc=5"
         },
         {
-          "source": "Yahoo",
-          "title": "Before 'Avengers: Doomsday,' Paul McCartney Wrote a Masterpiece Song About Magneto - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaTQ4X3BTS1J1RkZTZ01aRzBrM1VnNFM1Mm1mV1lidGk3MHd6WGlXZWNFcGJYbFhWNXBFa195cTZQU0dCVUZ6YV8taEJBUGI2WnZlSDBoZWRRbEtYUVg1eFRUeVB1SXBoNl92anh4cVpPOUZndVV0UXFmUmtEdUlhWDgzZk8ybjhnMzB4dEJXelZrVXMtMVh3ZzFzS0E3eUstTXd4WU15RkIxTmV5c09CN3lFN25uUQ?oc=5"
+          "source": "Cosmic Book News",
+          "title": "Avengers: Doomsday First Reactions: Doctor Doom ‘Already Better Than Thanos’ - Cosmic Book News",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qc3pYNHNnZUdPVDRWeHRwWUY1SXRmd1ZYSlVuNGNSM29oLWl5TXFKTGViaDN5OFNUZUlQMXk0WkZrdS1mTDdEUWdxRDJpMWI3bVhUSU11UmRrQ3ZQ?oc=5"
         },
         {
-          "source": "TheWrap",
-          "title": "Ian McKellen Pokes Fun at ‘Avengers: Doomsday’ Reports That He Didn’t Understand the Plot - TheWrap",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNU5WTkN6V1p4ZjBQTnJwdTNxTmU2QnljRUl4Y19aRU00T0k4NjZvUmNmTmJUQ2ZBbTZVUVVpTmhjQWZqTXNPb0t0bzhDWWVjSGc5RmtuaWg0MVVtRV93dFdzRUdmSWU4Qzk3VFAxSUpPS2VhNUV0b2hRVXg3eFhxRUhyenpyMy1nZVVHcnppcW9uSmhXdzBRalpwXzNvVFV4UTl3?oc=5"
+          "source": "ComicBook.com",
+          "title": "This MCU Movie Had The Best Build-Up For Thanos & He Doesn’t Even Appear In It - ComicBook.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTlMUDlNUVA2QV9vNHBGdFozUm14Y0RteVQ2bFZwYWowNk81Smt5U1hTV05KRXRPMW5rRWhVdGk0UHpjTDhVR3JmeWxqem92d2lka3psS1U5aV9VOTJGUHVnVnhncnVOZUQyNTRPOVQtbFYwSFotMWxYbWY1ZFQxS25tTjFTSGZpeFd3SE1xanNQSFN0SlZUZ3ZXTnNxa2xtU2YtUy1FOHkyREQyMWk0ZC1qUQ?oc=5"
         },
         {
-          "source": "StyleCaster",
-          "title": "Does [Spoiler] Actually Die in Avengers: Doomsday? Here's What Could Happen After They Were Seemingly Killed Off-Screen - StyleCaster",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2V4bFZrblg2VmswS2t2OHZuck9YWVBRR090TDhvOUFnczVERk12NVBJa002UW9EbU5nMmlYbEZDZ3cwNjZmN2plX1FoWVRYVi1aRmNWLWgxMGZoWjMybUlfcUNSVmxDQ2pqVl9LVDRsdWk3NWFPQ1VjRktPbk5xTWFxZ3AtNGZIeHRsM1Y5cnBybjg?oc=5"
+          "source": "The Curb",
+          "title": "Avengers: Doomsday makes one long for Thanos to return and snap it out of existence - The Curb",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YaXkteWhaakZmRWY2ZUFncEc1R0ppYVZEM2wyQ0hIRjVUY25FdjBvS25jQUo3alBFdXJLRC12REtNVm9NUkFub1N2ME5oSnkyamtrWWRtWllGYlJIVF9XNlpR?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Magneto",
-      "place": "US",
-      "volume": 42339
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Gambit",
-      "place": "US",
-      "volume": 41237
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Tamara",
-      "place": "US",
-      "volume": 39600
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Deadpool",
-      "place": "US",
-      "volume": 31498
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Yelena",
-      "place": "US",
-      "volume": 30915
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
       "name": "Thanos",
       "place": "US",
-      "volume": 28999
+      "volume": 30059
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "Nintendo Life",
+          "title": "The Legend Of Zelda Movie Gets A Nintendo Direct Next Week, 22nd December - Nintendo Life",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZkT1hwOFhzaFRKRE1zNXJVdEJMSTJDNHdEalBHWEpaNmJrZkw3YkVRMTBDNWZMTEhTdmtNSVUyYjBmQTNfZ3A4ZUc1NlpzcHdubkg0Uy05cEU1bFdRQk5TOC1hWGZhSmVRN1lDdDBaNHNQS2RGM0lNVFZJM0stZURHcEtiZFhuXzRDQnozbk1TTnJ3TmxiYWMtY2N5UGRBRk9DOFJTWXo0UlpLYnBwNjlmUE4?oc=5"
+        },
+        {
+          "source": "Nintendo",
+          "title": "The Legend of Zelda (Movie) Direct 12.22.2026 - Nintendo",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10UERxcDJENWZGZ1FuZTR1aTU4ZjlVLXBubTBYcFpIbEpQbUpRMzNBcVNvVURCY1h3aXB5ZGlYNGtfa3lIVU5YelUzTXpZNEpIZExhZUo3SGh2ZzlqQ2toSkFHellkSkMwV3c?oc=5"
+        },
+        {
+          "source": "Video Games Chronicle",
+          "title": "A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week - Video Games Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3I4akZvcXp0dUtqSExZR0RORGZqSjZOWVI2c0hCd25NTTRvMzhUZkNUM3NvOXktbUNEY2xldG5mczBmdktZUEpjSlBLN1B4OUw0QWZld1lXaE9qdmdmR0dic0F0ZEZaUXRIS2N3b2VUcHdtS0JfXzB5WnpYeTRlNGJVYUhJblVuS2taTlUyVzVHVDZNUWZoQm14YzVrd0hKYmNmREJSWmZ0OUI3ejM2SmdnaUVQM2tycUotNVBoV2wxdw?oc=5"
+        },
+        {
+          "source": "Inven Global",
+          "title": "Live-Action 'The Legend of Zelda' Movie to Host Special Nintendo Direct on Dec. 22 - Inven Global",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMGxHdHRScm5TU1BkbnlEVXVOLTlDdFRSU1RMUHV4U2RuZGdpWFQ4bllIOEVlcVJXNm1ycEZCUWJhaDZEa01QUHpVUWlKTjBKZGkzREhSR2lONmZQUjh3bEY2MmNpME1iazBVNkN4dzJrelRnNC1nYlBKTklXam5sVW9HRmo3VjV1Z3BlY0lmRUFsdDNYZHR6UGM0ZUZfQktCYWZLV0dWbjlJdW8zcElfYU90NDRhNXowallrUE4zOA?oc=5"
+        },
+        {
+          "source": "Polygon.com",
+          "title": "The Legend of Zelda Movie's Official Reveal Coming in New Nintendo Direct - Polygon.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ3hXdjhhU2VyX3llZFZ2NUtJQkhuT3hqZi1tdTY0SFpwV2wwd05mQ2FlSU0yUWdpdlhuN1JIeXBmU0JIYmRCa0R3ODdvQmcwNXpqQmp4MjVzTGVORXE1MEJVc0lNQndsQ0NUN2M5dG1IbGVGc3djSUlVZFczazZIaXpmMFlacWhVTmh6cmNZcHhULVE?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Valko",
+      "name": "Nintendo Direct",
       "place": "US",
-      "volume": 28594
+      "volume": 17053
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "Newsweek",
+          "title": "#FurSuitFriday Is a Thing, And Twitter Is Loving It - Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56a0w2cnBmZ25EM2FJTmJzZkVwT2RFN2UzQmYxeFpIWUJaWnQ5cVFrRG51aHRBa01HWlgtN0tIYWtRX3VfZm1qaE5JTlltQk1VSlF3Y3NnT0kyQVdCU1BaYk5RendTbURSbmswYUFuTml3U2NDMDVXcnl3?oc=5"
+        },
+        {
+          "source": "Howl.Link",
+          "title": "_Rubberhund (@_Rubberhund) on X - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE01SldUTU1mRWNtcngwZm1GdldoMGxHXzczTHlSUnpLOUhnTlRKS2pSMzcxWXJuXzFPZ3dJ?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Sue Storm",
+      "name": "#FursuitFriday",
       "place": "US",
-      "volume": 23739
+      "volume": 12131
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "Nippon.com",
+          "title": "Miyamoto Shigeru: The Nintendo Maestro Who Transformed the World of Play - Nippon.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OY0wtWWxqMGpaU3pLNndSR3l6a196XzJEMlBXdE9jVkNka2lfLXFCN3RnU2JDamNsRFdEWVBfZWN5Y0g0TlRLaEZKUXE5V3F4SUtrRw?oc=5"
+        },
+        {
+          "source": "Inside Pulse",
+          "title": "Zen & Sword : The Miyamoto Musashi Saga At Toei brings the samurai action in Feburary - Inside Pulse",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVUh5a2xXSXJHYW5TVm9VRmFxbjUtRzU1dDBtcTFnaVNkTkpKX0RxNzBrdElHZjJRdklNd3hiUmpLWUJPU3RCeG5wQ0lfX2xmaU8wWUVYdXRDcnoxd1ZzUVVSYWJJbHljQ0RZTF9yeXB2dWJ0aHdqeWNtaUxpMmJZWXVSQlYzZ3RuVnljeDhrUlhReDU1cmRaTzZZbkJ4T2JFSDFYU0I3algwdzRMYUFNalNXLVdXT1do?oc=5"
+        },
+        {
+          "source": "Artsy",
+          "title": "Ubiquitous 2026SM-6B (2026) by Hiroshi Miyamoto (宮本廣志) - For Sale - Artsy",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2xoSklMNEdpWUJhXzdBbmNyekxhT3lGbmF0TkxmSUhJbGVfNWxJX3pGYlpJeHEtT3RDMGhuaUNGbkxOWk02SlJJdFdoSmFvd1FnT3c1M1NBWHNIX2xCTzRQTUY4WGdpRVVzdE9aNENsc01QbTJfRU5lc2lnUmhVNFJabFBjaXJJUm5rSVZRUQ?oc=5"
+        },
+        {
+          "source": "shattered.io",
+          "title": "Miyamoto Wins Order of Culture, Gaming’s First of 8 [2026] - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGVYTTNnY0puUDNkSmlBaVVEQ0MyaFhfR0ZIUFJGV2pSYnlTZEZLa2k0ZjNIeTkwV05pWHRjUXhhOERIYktCMmp5MlREMnJ1c2tLV3B6R0JVNGZ5dDQ3OHFqcER6V2lTVTFzcDNLNVJZRHVlNk5ra25ZcWQ5YVY1M29yaw?oc=5"
+        },
+        {
+          "source": "Shacknews",
+          "title": "The Legend of Zelda movie Nintendo Direct announced for December 22 - Shacknews",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcnpTNXFzM0FzcVdRZlFQNXlpSUFpT2ZyaGROR3FFMXZsOE1DTENWbHVNbFhINU85aVNYOEZUd21heENqbUNHMTZ0N01vUWw1OTE0ZXB4TzVhZUQ4YkJVTnM1QkFfbUF5MkZuOFpGQ3M4SEFzckFGeU03NXZiaE51LTF4T1R3azdXbm1Sb0JuNUUxdw?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "#AskSRK",
+      "name": "Miyamoto",
       "place": "US",
-      "volume": 22568
+      "volume": 10102
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "Winter is Coming",
+          "title": "3 reasons Azriel and Elain would be ACOTAR 6's worst couple choice - Winter is Coming",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeW5OQ1g5YW1kc0xiSWFWdGxjYk5VYzBoX3ZnUzNfa0xJakM0anFZTHZSZFpmVTc2R01ScDM2bC1RVXJ0LWFQSC1xRm1zWmxPUm54Y09LeS1iRDg1aGE0enI0U2xqWnBOUFQtNHNJZm14X1AwRUgxOGZ0WG1oT2xjQ2ZBdTZKUQ?oc=5"
+        },
+        {
+          "source": "IMDb",
+          "title": "Elain R. Graham - IMDb",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtcXpxam5IMXNxd3lqX1N2czJ5eFFPRHlLeVhmZlJLMHZxMFF0M2RqSkp3MDBPbG4zbnNHUWZZRGdoZTJaNFdHOGZRbHIxdkFoejZ4Q0ZlV25uRC0wU29hQVhnam5nSDl1QTNleF9KY3lvS0kyVmk4?oc=5"
+        },
+        {
+          "source": "TV Insider",
+          "title": "'A Court of Splintered Harmony': Do Elain & Azriel End Up Together? - TV Insider",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWdGeGhxd0lZaVE3STA1N1N2T3JuMjVGai1leW9zVFJ0Z1lPWGxaNmx5b2IwOGVGRVRkbk5nZm1SVVl5bWQzb1hGRzNVa3c4YlFIaU9WQW9rbEphLS1la2RBSW45U3FVcVA1dFBOdlhmMl9Pbzc0T0xab3pUUTRTLXZnTUhLRGlIaDZCc0EtRlcwZ2JxZEtvbHNVMkJUUlNHQl9jTGJVRQ?oc=5"
+        },
+        {
+          "source": "Gloucester Mathews Gazette Journal",
+          "title": "CALLIE ELAIN GARDNER - Gloucester Mathews Gazette Journal",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xOHhTc2dUUC11dmNzOHJQNDdDUHBZcTBoY1ExclRqWm11MGE1d2k1YnE5NTlTc1hCaEV3Z2loLW9UbGs5OUlNejJkVDNFblNJemJXdGtkb2lyZ1VfbHptbjN3?oc=5"
+        },
+        {
+          "source": "Legacy | Obituary",
+          "title": "Shanna Elain Thurman Obituary (2026) - Portales, NM - Broadway Funeral Directors - Legacy | Obituary",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRDRwZzNDbURNZ0daMzFkVHBNd3RydUU5U20tOXNXdWFocEFDb1lVVk5YQUFXVVJ2WS1UQlpZTUtJWkYtbU4wUXFyN09wUFVrXzJsWll4YjZhU2JfQ2FEdlAzVUxCY2FzTmEycTJhbEppd3hhekpHX3FIUU5ENVBDQm1XOA?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Namor",
+      "name": "Elain",
       "place": "US",
-      "volume": 20739
+      "volume": 9730
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "BBC",
+          "title": "007 First Light will return - IO Interactive working on sequel to James Bond game - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PaUliM2pPd3BuNWsxUW91UEowaU9wWTllQjczdXhmUzhHX0J4OEVKUE5zQVV4ZExUYS1DN0ZTT1UyVG5PTXFvT2phWU5Ed1o3WUVHODk4U1hKenc?oc=5"
+        },
+        {
+          "source": "GameSpot",
+          "title": "007 First Light Is Now Included With Prime, And You Don't Need A Console Or High-End PC To Play It - GameSpot",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ2RIc2JSZmdVZXd1WWZhVDZYelkwb0taNzJFbXQ5S1RvaFhlWEhfME84MWt6OVp6THJIUVJqNGRXeHZZMkt6Rzg0WW9uQ3lNZHFNNXdLSGQxclRKSmpYSjg3X1NjVFlvUEx1WnItSnBwQlpEa2tNaWRwTmNRVXZMN2xVSlJjN2lacmVPSU54bThJZjlxRnkxOU5ub1k0anFzOHp3RXpWVlVQaHF3bUJrRngzajZJc0tzVVlHOHJIa0ZMZTJ3ck5SMGZyRQ?oc=5"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson - Rock Paper Shotgun",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM29fVEY0WjZ2VXhrOGpLVFR6SnFmeUU0V0ZoWEp3OHczZklTa3FjU0VjM3pNQUFpNWxveHhibUxMTWhuNG1jUE5EcVBoRWkzVE9kYTF5aTBtQmp2S04zeVlTZXFMVzhpYk1WRTZidFh1aVlWaWRZekR5SG53LUZKa3dfR3laQjBGZVdxSnNlbE4wei1ZaV9TLWNxNXZHX0xQN2syQVNHX3k4M0ZvSGN4MDhMX05pQ05PNWQzd243dVJYdFFJOXdFQVMxWlYwb1Z6MGFDM1FBdVpMNHdPMVRWN2VQaWduUnUteHNSRF91NEdmSlEtbGdVWlJlUEY4NGd3c1E?oc=5"
+        },
+        {
+          "source": "Gematsu",
+          "title": "007 First Light sequel in development - Gematsu",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53cS1rRWhBR2VtcTRhaG1ZMDVfWkpxWC1ISnc2N0V0aVJWVHZja3k2TUdnOFlhRlZKVXJLSFE5MXBtZEpocGd1c2JzTXBiV1RhNUNnNHNXbXVmTXB1V1ZmbnRaNFNvdGgwM0JuX0VDbHdJUGlaT0pyWQ?oc=5"
+        },
+        {
+          "source": "ComicBook.com",
+          "title": "007 First Light Sequel Announced With First Details - ComicBook.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hVzllQnAtZHlRUHhLWGloRUNHX2kzWXpKdWFldW1IRG9Gb0FOX21UcUdFdWUyWUdJaWNCY0pVR1lxcDZIWVdSbWhUZklSWmV6MHItSjRaTjRySXNMMWRMTG0xVzd6VEU3Z3FGZHNmWHRLcjhLNkViOGxmV0Nidw?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Infinity War",
+      "name": "First Light",
       "place": "US",
-      "volume": 20468
+      "volume": 9520
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "Forbes",
+          "title": "‘Ray Gunn’: Brad Bird On His 30-Year Trek To Make His Animated Film Noir Vision A Reality - Forbes",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNHNINE5fOXNmZUh2ZFRHSWI1TjNKckZFU3NrS2hzVVcxdVpXUE0xSjB3RjFNZXlXdmtTaXM2SVBXX2kyYndsLTlGdk1LWXJ1dk1zdU1jeEtpMjZMb25vNTlwSkF6Qk1OendhR3hRc3ZUUHpYbHZOdVNBeGx6RkZOekluTnhWYWk0c3B6alFGODdMc3hpZ3JWckdndDR4RGZPSWZva1pRekkwRG96eXI2b3FXelpwcFdDRE1MdlptQlVURjFwcGUzSEhDWDhWbzk0RDFBVw?oc=5"
+        },
+        {
+          "source": "People.com",
+          "title": "Scarlett Johansson Reveals the Most Challenging Song She Recorded for Ray Gunn : ‘A Pain in the Ass’ (Exclusive) - People.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45bjZSek9LUFd0TWRRQWl1bTFxVjBCZm5tNTRBdzVfTU5SVVFDTmtSSU1hdGtEX0IxWE5yN2Ryek9PaEZfMk5QaGROTk5xNXQ5V3ZYdkFvZXdORU5ZcFBFUEZ5WEdRVUl4SVV4YmhJM3FVRjBRNWc?oc=5"
+        },
+        {
+          "source": "The Boston Globe",
+          "title": "'Ray Gunn,' more new movies and TV streaming this weekend - The Boston Globe",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93d2hpeXJMSnM0OTlXMWt4Zlo0S05MVGliTzYxV1prYnBXSkxLUTJacGc3enFLOFR5emcxSm9jcDdKaGJqWENueFJEam9UeXVhLUtQal80RFFjNXhFLTd0clVVYUM0bHloaWhwQUlqQ3I?oc=5"
+        },
+        {
+          "source": "USA Today",
+          "title": "From 'Ray Gunn' to 'Give Me Some Sugah,' 10 movies to stream right now - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS3pqQl9JalpRTE5YeE1aZE5vZXotNVdvbVRjQXF5dUlxQnIzY1NremVocXo1eVYycldIY0J3S05TelRuaXJ0NDFRbEFVWVBORWZHTUlYd3pka3lvOW0wMERTZWo1V1ZYRXpXbUxhZVJSZmxNeEp2WnZJNklNbW9EVG95MkVLVkdYdEJtd2dhVnZVX212b1hpdXoxVGFOY2ZCVERTeHcxTllWazZLN3Y1SGhRYUUxR2Q3aW9sY0htLTNqWWlMblM1UXBOcE4?oc=5"
+        },
+        {
+          "source": "Decider",
+          "title": "New shows & movies to watch this weekend: Netflix’s ‘Ray Gunn’ and more - Decider",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSUVKVzVrV2pMMXhibjctTzVnaFZqaXdYM0Q3MjdEQVF3WGxnOXYzdzg2aEdyZ3Z6WEI1Y2pMZnBUS3RvcE1RbDBISGlNRERCcV9jc3RVRjdBMHYwUHdlNzNMQTFudmhRRU1EME9hdW9KSEhRMjBrNS1RbVQ2dkJVOUFPLVl3aGlqaTE3ZG5zaEdnN0JLaFlHRDczRVJVZnNCLVMxM3FWNmdPV01t?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Yakuza",
+      "name": "Ray Gunn",
       "place": "US",
-      "volume": 12613
+      "volume": 9475
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "Anime News Network",
+          "title": "Kadokawa, Aeon Beta to Release Shinkai's 'Window between us' Film in Thailand, Vietnam - Anime News Network",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSU9HQURJa0NzXzV0TG1lX1BheU5peW9UQ1kwdVpBMVU1Yk5STDlqRmdvMFVKVkIzXzJzU1MwSndOYUFkVTFBVFQ0d0R3ancwakNJMnliTHhGWk5BcWtyZHFWcU9yeldub2EzVU1FNkVsVnBVMWdqNGxOc0JiNThiWldUTG1EQzI0SVBha0hZTkt6aVRzNHhhdkN2RzItS3d0cHdKTkZOT3UxUHdsdXBuV0xlVVlZQWs0UVlYYVRpcUlSWXRHWm9nVEdTa0FLeWYxeUtr?oc=5"
+        },
+        {
+          "source": "Yahoo Finance UK",
+          "title": "Kadokawa Corporation (KDKWF) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96TDlVbU11c1BoVzZMaE80ZVZuZnpkN0RyNkhyYWN1S2V2MlRncHhLTjU0eVRKYjdNZ0RDUnFGaUN5bnVoTE9qLUdlLW0zVTNNTnBzREk4cVRBVFhWZUVSRmZxTQ?oc=5"
+        },
+        {
+          "source": "Noisy Pixel",
+          "title": "Kadokawa Announces Light Novel Exhibition 2027 Featuring A Certain Magical Index, Konosuba, Sword Art Online, Re:Zero, and More in Tokyo - Noisy Pixel",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZks0RkdKUGJlYXhJb3JqaU91WnFON1FrLTd0VDF2d2lIcW9zVXdYY0xEWEd4cW5wZzdlSUJCZXlvR2dqQUp1bE9pU2RkMVlYak5jQ3NTd3BFMlJVaFBNOFF1VmpWd0xXemFrd0ZaS2JXbEFtd3dhNEdyZzJYa0d3QjNUY2ZPcDY5U3pBd2ZPWGhVdHpSdlFubGk2VXIzMy1y?oc=5"
+        },
+        {
+          "source": "Reuters",
+          "title": "Kadokawa, Japan's 'Elden Ring' powerhouse, faces battle over CEO at shareholder meeting - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcVZpM0hNcFNkY2EzR3hFRl9rTjNkS2V5ZXdZTFk4d1VqN3lORjlRTW1tenNzVXplMEJoSFpKWW5CbmF3VDdRU2dNcTdIRkIxRjljNlFZRzM4TkRoTHVPc0l6RFpydkNucU5yRWQxVE5hNUJ1X1hiaWlSeWE5dGl2YWJrY2t2ZnFBZWpabndKWld1VzM1bmJvQmZkOEJJX1hyX0Z0dVYwR3FhVk92ckdULXpTWHE3VmFaQWRKdHVGR3lFT1hiTUNJYjJBMS1sZUE?oc=5"
+        },
+        {
+          "source": "AUTOMATON",
+          "title": "Kadokawa launches open beta test for an AI-assisted novel editing tool - AUTOMATON",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVp1NW9Lbkk1aTl0ZkhndGpNLVMzUUROVGsxejZZUmZqSnIxOWpNdjRaZGZwLXoycElsbEJqOENSUzBfVG1DUWxjeVNpd2VUMDEzeEFRQ1hCUEJZeGNXdUtOMTFDcHpRWG1EN01JSGVEY0otdkFwMS1McG9iRFAxZTI3WGJzbGsyMGprM212M0tiekhPY0VXbzJiWXFqcG42Vjh0LTA5WWV5WDA?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Myron",
+      "name": "Kadokawa",
       "place": "US",
-      "volume": 9552
+      "volume": 9425
     },
     {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Palworld",
-      "place": "US",
-      "volume": 8411
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Bezos",
-      "place": "US",
-      "volume": 8199
-    },
-    {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "Fox News",
+          "title": "Erika Kirk puts GOP on notice at AmFest with stark warning for 2028 hopefuls - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQclhBSlVxZ284bXlCVXNjSkNCRWRnVl9nOV9Kdkt3OG5TblZsUEFKajR6eV9mTDF1ZEhsRlIzdUxUR3c3S0JGZDVYNlhtc2VpNURtNXVUWGU4WUpDUE9hNWwtRHBxQVdWZmQ5Ums3bnN5NGpjNEJudGtCZG1WYzV1N21QWG5wckNEUTFia1FIczhYMlIzbDNpbE9R0gGfAUFVX3lxTE1nUW1QY1FqczBoZ3NxcUtGV0xWNFZ2VVJPTTJlUmNGZWx3R1NfOXk1MHMzUmJ4VW5kb3BtRm11NjZKRVdYaWN6ZWdEUlVZM080RENKUWJoSm9SOFVPaUw4eFZLV3NXdE1WbFFxSEZmYndUc3phMkNaMWtIZ25nekRUdWxKWGMyc3B6Z3FiRlJZVUtyaDc4RVc4N3RnMzVsWQ?oc=5"
+        },
+        {
+          "source": "The Independent",
+          "title": "79-year-old woman fired over Charlie Kirk posts lands $400,000 settlement - The Independent",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY0JuUm84b2UzSTFIVFhCTlRlSnpQY25rM0ZDa2ZXSmZhUGZwWjVWU2RMWHJIMjczQWpBRVQ1UHFQSG5HaVhYc2dkVEtnNFdGNERuUnNlNDQwWW5LQ0JEVUtVN2xkTzE3dGRIX0I0NVFoTmlaeFNhRy1FQnF6UGV3ci1aUnZWUGxUSWRvX0Q5VVhBWGhkRzRRTXM2WGptSUs1NVVfY1A3NEp1UW9ObjhnVnd0ajE?oc=5"
+        },
+        {
+          "source": "azcentral.com and The Arizona Republic",
+          "title": "Erika Kirk kicks off AmericaFest in Phoenix, on Dec. 17 - azcentral.com and The Arizona Republic",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdmUxemtDaVJiSTZraUxOY1REWUROVHJDRjQ1Z2NGOVpwVlhKaTRLcldSWHM1M3A0Y2xpZlo1M20yamlpdDZjQm9fOWRSQ0poZS1TM3Rsc3hHaUFNUEpNWE84eUpCa0xvZTR0dG5wVGxHMjZMRWRHemVaeGY4XzBQVGxiSnE3bW9JaDRWcUxXSzluNnhyemptbTBBcFZYeTZxRnl5X0R5WGRuRFRMNUhPUzVUVWlzY3lCUVAtTlN6V3RVUWtUUmdCejVB?oc=5"
+        },
+        {
+          "source": "New York Post",
+          "title": "Erika Kirk shares warning with conservative movement: We must be 'more fearless to save this country' - New York Post",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSVVmLS1yUGcxQ0d1dmY3TDFZakd3OVVWX2dRNlI0X1I0dG02VWVQbWROU3JkajhUWGh0X2RTaDIzeWJIaWRzUEFfOU83N25BOUNSVWtiR2YzNlhVaFl0RjZYR3QxSmFuZU9ZaGJIZ1V1WnRhRElDbkV5aG4yZGFaN1Z5ZnAxakkyTGtZdVhtT09kcHZSVUR1Z1BVNFV5TUVDSW1ROFdLTUtTcUlULXVHX1U2bFVVcjBFR0MxaE5aaURHeWt5ZXo2d0RHcHI2R0QyM1U4?oc=5"
+        },
+        {
+          "source": "NewsCord",
+          "title": "Erika Kirk Urges Republicans to Adapt and Take Young Voters Seriously: how 12 outlets framed it - NewsCord",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOG0tTnVhckRLcHJLemlGVG4xMm55eHltUHczeHNHT1VQMUMtc0pmYVRkYzc2SWhHLW5CY3kzUU9KNEZXV0JHcnM5d3N2ejBwU3dsMi1PVy1hWVI4OXZ5X0R6cTVWNHdvVURBTWNuSHZoNmZxUTBfQVA2dWx3a21KcXhycWFocjFjSUlQRGZqdk44NXQ0UXRKai1GX2hlcjVzOHh2VWdYWmpaVFRHdWdLVjZoUmcyZzF4ZC1RTDVIMjBJLVhCWnd0NUFxU1JDVUswVkN4U0QxY3Jsc0E?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
       "name": "Erika Kirk",
       "place": "US",
-      "volume": 6155
+      "volume": 7357
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "AP News",
+          "title": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files - AP News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW9XT2JTM3FqLXJsX09wODJ1R01DWlZTZ1FlSE5KN1JmalNEVGNSdHVFQ05RODVZTEdrazhraGp2SFpjMFdEOVFZV0dzcFNmMkJrMGpwTEhzRHVfMmFBRHcwa1c0dTk5TlFHbDVwQTFOWkcyNmY2Z3RSRnpUZHJLbFY4QVRwMXZHTDNMQUdOSFFtNUdUUWxIem5fZ3BtakU?oc=5"
+        },
+        {
+          "source": "PenBay Pilot",
+          "title": "Game Warden K9 Tulsi, Game Warden Bellanceau locate missing Lincolnville woman - PenBay Pilot",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1pqUGhaTjZ6eG5lOFppMnhDX3RHSjJnWm1XRFBCV2VDcWJqcjJYRm93dVNybWo4YTJGRUhzaUdRYkJUdDF3V0s4d012M0Fyb2FXN0pZUllxOWM0VXdOYWpzTFZNLURfZ2hWd3N0b1ZvaFRmS01YUEkzemo5SlVmVjNoaU5Ib2tTX0s2eWhyWTdKdk5oaWFlYXVFYWFXUHNiVGRuSkpnUUlOcXhVMldXdDBCUXBMWTQ4eTY2Wg?oc=5"
+        },
+        {
+          "source": "Mediaite",
+          "title": "Trump’s Ex-DNI Tulsi Gabbard Breaks with Him Over Epstein Veto, Praises Congressional Override - Mediaite",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRjRfbEJaZEFocy1Rd3p0Zko1MGF1aDlkVWNMRU81Ui01WVBWTC03UnhVTlZ5UElhMGJsenJnVENoeHVUUTY1S2V3ZGJzVmZZZ0h0RnNoZENUZzRxNWpZUjU1S3Y4TFFyRmNldGtGQ2pDMTZqSHEtQWVSNWJxdG1TekFzODB2M3EtWVB5TVp5eGc0cDhEVFlibUdUSTRYTWJvR0J3M0Q1eVVmSEhtdS1hZmNJb3lQRF82TkUwa1pfWXdrSlpsZWdNQQ?oc=5"
+        },
+        {
+          "source": "Whole Foods Market",
+          "title": "ORGANIC INDIA Tulsi Hibiscus Tea Bags, Stress Relieving, 18 Bags, 3 Pack | Holy Basil Herbal Tea, Calming, Immune Support, USDA Organic, Caffeine Free - Whole Foods Market",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmhiTUhGcEF4U0ZrVVhBQ3diRnpSckFKVnViR1VpaEdVTkJMaEZfVko1TFIzRjhVR0pUbk5kblIxVTdFSjZjMXFueU9LMldVZWkxUE11UnhGXzhHTUVOVGZ4Z25QQWdScVFqUTJqdUVOZHc0MTBSWEEwcWdBZGp1MnZRdVY?oc=5"
+        },
+        {
+          "source": "Ottumwa Courier",
+          "title": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files - Ottumwa Courier",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQcHR5V0x0QUx3SDNVS1hwZDBBSjYycDFpTExBSGlmSi04dHRZdndoQWdLdmFuc0pEdk43Z0EydzNkMFplRWtuM3AzcVVCQTVtRXhCa1JOSVV0NU1YTWFKWVJCQkhFYVpfRm42UEdQRHlKRkJXbmVJN1Zfdy1QUlBzREZnZ0pEVGJMWVNtZHJxQXlyMWNRZm9pdFVTbkdqaHpmNExqS3VzMGcxd3RpTXNSeTRWUTFoVUpUY0JrQ19GR1VlQWFyOVA3TXRickFUVjJzcFZvejVWajdNNDF1QjR5eXRjNy0yODJBcU5WSnh2TGJMbHhfZ3V5SUNIS1lIY0piOXZ1Q3ZJVXhoVllsRDhzNm5MQWlBSS10SU9z?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
       "name": "Tulsi",
       "place": "US",
-      "volume": 5353
+      "volume": 6431
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "Johns Hopkins University",
+          "title": "Book recommendations from Johns Hopkins scholars and experts - Johns Hopkins University",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMWNidVhoSkNPN0M0M1ByMzBoQ1VUTWF5Y0xxVWY1ZS1Nd0plM2k4Xzd5cjZodjBDRnFVeHc2M1djc1p2WnVaM3lINGJ1YnJva1k5UnZqUDdON2FQcVZBZnEyWUhOUkZURC1fMEMyVmZYNm9jWUhJVDJTdHQ1WXFuaTZDcVZHMkk?oc=5"
+        },
+        {
+          "source": "thexradio.com",
+          "title": "North Clay School Board Recognizes Four Illinois State Scholars - thexradio.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQTl6QnU5dnhYanJ2TUJmRTY1MlFTdGt5U0M4UERIZ3hHUUN0VURpUHdhdVY4aWgtSk9rM0NFRlFSTmJ1dDdHY2dibDRPb1F5aXhRV0lZMVNMVkNJd05GMXJGbll1MFZCaVY0VGl3YXBvbmZRWnNxeEJhT1cyaVhHRkJubDVKNklLNFJVdVBFX1FGZldHU1VrcHpjNmtYbUN4QnRPbVlWR2ZWa3R4NnQ1STh3?oc=5"
+        },
+        {
+          "source": "Sites@Duke Express",
+          "title": "Open Call: Interdisciplinary Scholars - Sites@Duke Express",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05ZWN0V1NNeEE4NnZQWHdVX0lXWmtPRXpJallJLUc1bm1zWklGSDV4bjBKaVJxb0VIMkdGY3hVN0FTUXpMN1hJOEg0M29TRTlGeURJag?oc=5"
+        },
+        {
+          "source": "Dubois County Free Press, Inc.",
+          "title": "JHS student, Bairon Arroyo Ramos, named 2027 Lilly Endowment Community Scholar - Dubois County Free Press, Inc.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdXNLNG1yTUlCWFpiVUFFVDBVcl9NM0NoeWMwRkI1NkdONWhFTk1yX29IM242RUVzRkF1ZDlDUWxvUUxCSzFPbVlVVWxXTXd0cWxFYWQyRFQ2VERNbmh4QzdTZVlIU3NRcmZuQThWVzBSN3Z0bTN6V0tOdDJqTFhKSFJ2dWoxaEhYX3hvcURMLU9ub1BLMHN0b01yOGNfTmNVTFNLTEhPT0VvYWo1RkZJMQ?oc=5"
+        },
+        {
+          "source": "WFAA",
+          "title": "Flower Mound graduate named North Texas' only 2026 U.S. Presidential Scholar - WFAA",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdEJnVk5XbVJPZ3hLSGgzLWo4aGt6dDdKa092bWYtalZGTV9YczZUQUdNN3laZm9aYjF5dnZNVGJ0czYwaTRNTnNQcTdiaW05LV9qc0NOU0duMVdQaWNjNEZMZWNpUWlsWElkNzdham9WUHQ1RXFoTTA4MnlpU2pfOWRnVDJJaGJFTEljMDdIRFVDVlJEd1lnM3VVcmpzNDMzN2d3QXQ0NGFqYzRkcExZN19EYk9BSVFzYUR0ako3VDJaTnFlc0dwOGNsRXA4b3EtX3JWeExEX0VUajRLeXI4RkR3RHh5WFE5?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Laken Riley Act",
+      "name": "Scholars",
       "place": "US",
-      "volume": 4904
+      "volume": 6132
+    },
+    {
+      "headlines": [
+        {
+          "source": "AP News",
+          "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says - AP News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5"
+        },
+        {
+          "source": "毎日新聞",
+          "title": "Recovered video shows Hokkaido tour boat battling rough seas before fatal sinking - 毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6MFg5MmIzeDJwckExS1ZXWTN5OE83RmMzOEJjYU5wd2o0UU93MHVHUTVRSnFUZ2ZWdERQN1B3VzhJMjBQQUNZYzRjdHVEMDNoVDZrUEQxdWp1UWxTMEZldk5wbi1adVBjc2wtMnMyeXJxdFE?oc=5"
+        },
+        {
+          "source": "Japan Wire by Kyodo News",
+          "title": "BREAKING NEWS: M7.2 quake hits off eastern Hokkaido - Japan Wire by Kyodo News",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CT0dyR2U4M1AxS2VudVFTVTVrTlJLb0Y0bUwtbkdWbG9hc3ZZdzVrTnpSdktGSGdETWZvTlU3LTRDazVialI4V1pOSUxvSkxYRjRLZjNfZF9KUQ?oc=5"
+        },
+        {
+          "source": "The Points Guy",
+          "title": "United launches historic nonstop Hokkaido service, linking US with Japan's top ski destination - The Points Guy",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTRwd0xiS0RMMGNndE9SeU1QeTVfazRWandzbkJWS3lRWG1rNWt2VXI3SXFHZVdlZV9CNmpLZ2oxV1Z5QnJaQXFDazdkWF9acmxFWVRPbmdDRWgtNVFybkpKc0RPMU1SeThzaW5vLWNLQklJV2NEbFZCazNBN1EzR2pJTFlLNTFQenBtaENvSWluUDhP?oc=5"
+        },
+        {
+          "source": "Weverse",
+          "title": "[NOTICE] 『BTS WORLD TOUR 'ARIRANG' IN JA - Weverse",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsRTZ2Z3lmcHJiWTFUZTlFZ3NVdjVZX1Zza0Q0ZlQ1MFVxZV9oZUQ5djUyX0lIQzlPZjd1QmVzLU5pd29uWVV5ZC1jaw?oc=5"
+        }
+      ],
+      "hits": [
+        {
+          "section": "04 What changed",
+          "sub": "new",
+          "terms": [
+            "hokkaido"
+          ]
+        },
+        {
+          "section": "05 World threat board",
+          "sub": "quake",
+          "terms": [
+            "hokkaido"
+          ]
+        }
+      ],
+      "matched": "matches: Hokkaido",
+      "name": "Hokkaido",
+      "place": "US",
+      "volume": 6090
     },
     {
       "headlines": [],
@@ -1635,47 +1648,15 @@
       "matched": "",
       "name": "Keith Richards",
       "place": "US",
-      "volume": 4744
+      "volume": 5596
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Age of Ultron",
+      "name": "Laken Riley Act",
       "place": "US",
-      "volume": 3865
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Quentin Johnston",
-      "place": "US",
-      "volume": 3797
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Jeezy",
-      "place": "US",
-      "volume": 3680
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Channing Tatum",
-      "place": "US",
-      "volume": 3386
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Grok 4.8",
-      "place": "US",
-      "volume": 3316
+      "volume": 5591
     },
     {
       "headlines": [],
@@ -1683,15 +1664,31 @@
       "matched": "",
       "name": "RED Friday",
       "place": "US",
-      "volume": 2809
+      "volume": 5238
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Biboo",
+      "name": "Jeezy",
       "place": "US",
-      "volume": 2673
+      "volume": 4191
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Prager",
+      "place": "US",
+      "volume": 3606
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Steven Spielberg",
+      "place": "US",
+      "volume": 3369
     },
     {
       "headlines": [],
@@ -1707,23 +1704,71 @@
       "matched": "",
       "name": "Finally Friday",
       "place": "US",
-      "volume": 2535
+      "volume": 3224
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Dennis Prager",
+      "name": "Toys for Tots",
       "place": "US",
-      "volume": 2230
+      "volume": 3139
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Efron",
+      "name": "Gypsy Rose",
       "place": "US",
-      "volume": 1187
+      "volume": 3061
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Luigi Mangione",
+      "place": "US",
+      "volume": 2239
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Shabbat Shalom",
+      "place": "US",
+      "volume": 1977
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Triads",
+      "place": "US",
+      "volume": 1792
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "Situation log",
+          "sub": "Danny Jones",
+          "terms": [
+            "thompson"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "Brian Thompson",
+      "place": "US",
+      "volume": 1316
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Donahue",
+      "place": "US",
+      "volume": 1310
     },
     {
       "headlines": [],
@@ -1731,23 +1776,7 @@
       "matched": "",
       "name": "Happy Birthday Mike",
       "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#adsareahere",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#FridayVibes",
-      "place": "US",
-      "volume": null
+      "volume": 1262
     },
     {
       "headlines": [],
@@ -1755,7 +1784,46 @@
       "matched": "",
       "name": "Happy Friyay",
       "place": "US",
-      "volume": null
+      "volume": 1236
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#FridayVibes",
+      "place": "US",
+      "volume": 1200
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "01 Economic watch",
+          "sub": "North America",
+          "terms": [
+            "mexico"
+          ]
+        },
+        {
+          "section": "04 What changed",
+          "sub": "prices",
+          "terms": [
+            "mexico"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "México y Cuba",
+      "place": "US",
+      "volume": 1181
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Richard Allen",
+      "place": "US",
+      "volume": 1150
     },
     {
       "headlines": [],
@@ -1763,13 +1831,13 @@
       "matched": "",
       "name": "Remember Everyone Deployed",
       "place": "US",
-      "volume": null
+      "volume": 1094
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#FridayMotivation",
+      "name": "Roberto Martinez",
       "place": "US",
       "volume": null
     },
@@ -1777,45 +1845,176 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "XRP GUIDE",
+      "name": "#LastFourWatched",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#LetterboxdFriday",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Tierra la Granja",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#FridayFeeling",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Boca Raton Bowl",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Aguascalientes",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Happy 70th",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "05 World threat board",
+          "sub": "strike",
+          "terms": [
+            "florida"
+          ]
+        },
+        {
+          "section": "07 Frontier lab",
+          "sub": "propulsion",
+          "terms": [
+            "florida"
+          ]
+        },
+        {
+          "section": "Weekly look-back",
+          "sub": "fizzled",
+          "terms": [
+            "atlantic"
+          ]
+        },
+        {
+          "section": "Storms",
+          "sub": "tropical",
+          "terms": [
+            "atlantic"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "Florida Atlantic",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Go Hoosiers",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Quinn Ewers",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Robert Horry",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Wil Wheaton",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Gasparilla Bowl",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Seedance 2.6",
       "place": "US",
       "volume": null
     }
   ],
   "x_world": [
     {
-      "headlines": [
-        {
-          "source": "Britannica",
-          "title": "Muhammad Ali | One of the Greatest Boxers of All Time - Britannica",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9la3dac3VfSFM0ZE5NMWJQN0EwYk44a2paZGx2QnVFZHRWTVhqRTQ5U2RIaXBRU3B4RUZLY1VVY1ltN0FzNlByU2VqLXlvSmcyeHB3TzJjRTVybVhjZFZNTXgyai1INUxxOTZWZ1hvdU0taG1ReGMzZVpIcHpxcTA?oc=5"
-        },
-        {
-          "source": "MPR News",
-          "title": "Mohamed Yusuf, Somali American Uber driver attacked in Hopkins, dies - MPR News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjFWTXBCelRLdld6SWRya0lCd19kZ0g3a0dtWW1Kc1RCdlMwOVV4U25LTHpaYWJ6dWxQNzI1aVVSSWRCdVc4TXdIUzVBT09Wd0dTTVNtMW5zQ05OTmNpbVlLYzFGMFRMMVZGRGFBUFBfWDA2RFZRRFRHVWtHekxLZjdieHNOWjVxQldiRVAwTktVSDJTaFEw?oc=5"
-        },
-        {
-          "source": "CAIR",
-          "title": "BREAKING: CAIR-Minnesota Mourns the Death of Uber Driver Mohamed Yusuf Who Was Allegedly Attacked After Being Asked About His Name - CAIR",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTHIxZnh0WGt2NFlpWDhtSmxqaS1nRERIYUJCR0ZlalMzY3VnUGZLbm9sbVNmTFUzQ09vYTEySzV4MkpIMFBRT2JrTlgyOHFtdFRhMklYUnN6V1h5ZWFaZDVJU1NMTVdJX0ZWTng3Vjg0RmhfSEotUHBpdTRtUHBfdDJxcmRuOEczY3liS1hrekpXc3RialppNHJJanphbHJIR0VaS18tQll3b004QmxTMkdyekp1eWdtRWFvZVJqTnNvb1VqOFJsQmF6YkpNTkpmUGJfdFZReGdENlUyWjFaZXhGODZieVN4UlFjQVJQU2lCOXhOdW5QdlZB?oc=5"
-        },
-        {
-          "source": "Sahan Journal",
-          "title": "Suspect’s mental health cited in killing of Somali American Uber driver Mohamed Yusuf - Sahan Journal",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTFXME1OZUNhMmp2YnEtUG5DdmMtem55TzN6d18zY0E2V0VQTHdpay1nWWkwZVlNQVBYZllMajRGdmQ1VF9fTUNIbDdLbTBlYm10QWZ5TkRMMmxadS12X3lmSWhkaUMteE1pUGJaZG5IbWdZQXhTVC01ZFV3dWlvUm9zQ2U2a0QtZXdLVWUtbXVyY0FaeS1ydVE0WUhRVi01UXlPZDJNamVJbGVmdzRtMzN5Wmc0Zw?oc=5"
-        },
-        {
-          "source": "Morocco World News",
-          "title": "Mohamed Ouahbi: Winning AFCON Could Pave Morocco’s Way to World Cup Glory - Morocco World News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN3FLSXMtMUo1LWo5ZzBBWE1uVlRucHYxOVlzYWhDVmtTeDJBS09aNmlubGJKWUFIdVhlaGxkTmtCRk1oMkF2alJibEpWYjdCVVlnTjBRV2VzUTllR3NaZ3VnQmktYi1OOWlQa1NCT09lTTFEN09DVzZieDFaUkJDRnFud1VITGRGVG1wa3VhR2xaZU54d0lpb09uM2NUUk1welEySFdwR3BfSUp1WDRpUGpvQkQ1a0JzbFVNdQ?oc=5"
-        }
-      ],
+      "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "محمد",
+      "name": "USMILE WITH ORM LOLO",
       "place": "worldwide",
-      "volume": 366096
+      "volume": 196888
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#LoversAndGangstersEP8",
+      "place": "worldwide",
+      "volume": 167508
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "FORCEBOOK LAG EP8",
+      "place": "worldwide",
+      "volume": 126783
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "PERTH WITH APEX THIRTYONE",
+      "place": "worldwide",
+      "volume": 97176
     },
     {
       "headlines": [
@@ -1849,296 +2048,7 @@
       "matched": "",
       "name": "ドゥームズデイ",
       "place": "worldwide",
-      "volume": 107660
-    },
-    {
-      "headlines": [
-        {
-          "source": "Deadline",
-          "title": "'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+; 'Dune 3' At $19M+ - Deadline",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5"
-        },
-        {
-          "source": "IndieWire",
-          "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him - IndieWire",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEhJS3F5SHo1Wk9VQVl6T3ZmX01IYmQ1Z0RweVQwYWdUdHNnelVDQXNOUGRYbF9BTzFlQ1dVVklyNXhSWHNEd2IwNlVjSkQwZmVBVmZGSExCTm4tb3QxMWxsYkQzTm53aldyWHdadUd6M0RsdXhpeU5sc3dlUlQ2TklaRVN4UElCZnkxTXlB?oc=5"
-        },
-        {
-          "source": "Variety",
-          "title": "'Avengers: Doomsday' Box Office Opening Could Break Record - Variety",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeDlzc1M1RWVjd2M1NjVGX0pXaEhzM0xidTFBZEtuM3ktcU95RjJoaG1BTU41RjdkNl9vajNILWtJVkRsRE9OVG8xOVVrTVNaS2hjdmVyWDJVUXQ4RUpRazhoU00yanRxLWs4Ym8xNlNkeFJZcFhYdkw2NXZQb0hQVzV1cml3MnNCc19oaEJ0dTMwWHVQZEtKeV9NRWtuZmlmYzR3Mg?oc=5"
-        },
-        {
-          "source": "IGN",
-          "title": "Disney Confirms Avengers: Doomsday Post-Credits Scene Limited Only to Infinity Vision Screenings - IGN",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVNVVk9nVEwyYl9Pd3BRTnlObWNlQjZVa1BFak4zYXNxVEU1dFZlN2ZHeUplNXJUTkRRMWNmUFBJbmlxWXFNY3hUYzdaNXVSRnh0Qzg5ODB3Um9NU1JMWC1qNk5NcmtoTzlHOHJVSWdVMlVieUxWSEVxV1ZVN1U5dXRkWXRRU3Z5UHdDNlc1VC13dEsxWTJ1dVk5bm9pbEstUkFnaTBXdEc1VlhL?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM3JEeU1RYVF2ZFFwVUV2WTJuZHBXc0YxZkdvdDRWY0gxOVUzMW5hYXV0bDdDOHZULUY4T0JTVHA3dEVBemxOU3pzUURaampKZEJ4VlJ1YldVeXhUOTZMWEM2TzN0bGVFTXI4YXV3QmZqanFaRnIwd1JPeC1QWUZ1S0MzUlFXQ1pNT205dWhnSUVXQ0stamtPXy0zUlNoQWJqMzN5b0JnZ1lrWTI4M3lfNHdSakZTUQ?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "アベンジャーズ",
-      "place": "worldwide",
-      "volume": 92283
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "USMILE WITH ORM LOLO",
-      "place": "worldwide",
-      "volume": 85643
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#usmileXOrmLOLO",
-      "place": "worldwide",
-      "volume": 79697
-    },
-    {
-      "headlines": [
-        {
-          "source": "Koreaboo",
-          "title": "IVE’s Wonyoung Shocks With Height After Standing Next To Popular 192CM Idol - Koreaboo",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYm1zRXlkWkVkZ2hPX3NTems3UnV1azBta3MxQkxkMGNabWJOcV9GMWFWWXEydFIxVHVPT0NWOXN0NzNzOFljM0ZRbnZKMnRaSmd6WVAyVzJxNlRLVHNOYl9HVTBkSVBXcEp2UEIzNDdtenVJcUVuZmplRGM3QnpfcjhZSzB4UFUyTzQxbmhPdEI?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "#それスノ",
-      "place": "worldwide",
-      "volume": 63217
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "PERTH WITH APEX THIRTYONE",
-      "place": "worldwide",
-      "volume": 60700
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "SKYNANI WITH BLACKMORES",
-      "place": "worldwide",
-      "volume": 53202
-    },
-    {
-      "headlines": [
-        {
-          "source": "Realtor.com",
-          "title": "San Francisco Tenants Facing Christmas With No Running Water Blame Ex-Con Landlord - Realtor.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1dueXRjbHVMQXc2X2VielNVY2lLYzB5a2QwMmR0RlBOQkZRTExlVTZjeTl3YzZtS0NCRHRIUjJ2am1mN3lEWExvQlhZa3NIMG9FbWNTdThQbU1DNF9RQ3J1a0hKTVk2bVdFMXpSUlZENGFFbloxYXVfcmx6X2xVQlI0WGtfS1ZVNkE?oc=5"
-        },
-        {
-          "source": "Entertainment Weekly",
-          "title": "Ryan Phillippe shares rare throwback photo with ex Reese Witherspoon - Entertainment Weekly",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVDJMQTFIbDlNWXFHYm9EaGdHUzZBX2hjdWJBcThDNFN1RU5JNVNVSU1vX3lNN2k1bDg2YWxuRmJGdHBSZHpIZl9ZZlZabi0zNVhQX3Q0ak93UnJfd2lCS2JKdHNobzJvcWwtTGFsYVBXU2lPVEdFOUdpem9NV1p6b182dDJ6d2R4OEo0Mg?oc=5"
-        },
-        {
-          "source": "WPDE",
-          "title": "Ex Boy Scout says he took photo at center of questions surrounding former solicitor - WPDE",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0xZek5WbDd3MEhJQTZfVlJYOFAwcVRDZFRKUGU1NVhIRWQ1a2VuTjdFMVJnNTFnYnhzQVg4LThTaG1nUmdwWldPWnRsemk0VVZXZFFxX0liM2dPQU5iRkxLWXJnOVJaZF9fYnIzVHNCVERHZGJDVC02OHl1aDhvaHhxRE1mRTNZd2k0TWR6YWNsTElBRkxSdzlkbFRrMlpVc3NCa0NCdFM2bTh2bldqNw?oc=5"
-        },
-        {
-          "source": "People.com",
-          "title": "Gypsy Rose Blanchard Shares Rare Photo of 22-Month-Old Daughter Aurora One Month After Death of Ex Ken Urker - People.com",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmZPT2s3eWp1bzhpc0pOWVhENDdtOXo5ZENfSHdtU3l4QkF5emEwaHhUQlp6THpPdjNlZ0FEMzQ3blF5Nnh5bTJWZGpjbmswLWtOelJVNlZqWnZ2dmo1VUNRZFJBaHROTjlXSjFoUXcxRGJPY0h2UGZQdXUwZVptZG0takV3bzlMcDE1akxGbVVlVUIzZkJCZW1iWTN6dmM?oc=5"
-        },
-        {
-          "source": "The Sun",
-          "title": "Woman confesses to killing ex & sending his brother pics of torso on BBQ - The Sun",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTJ4Ymd3Rm9KSkdla1ljRTRFMGtvUmUtM0Y1dzF4cVR4TG1KdGowU21HS0FuXzFXS25ybFhlUUd1RlpmN1FZT0Z2MFFwMFRpdUFMRFUtNEFTUS1zWl8wNDRVNWF3NF9XVHVzM2dOWnhiWFhleVZRUU9jZzZEaDJKRW9hNA?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "EX PHOTO 1",
-      "place": "worldwide",
-      "volume": 49561
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "FORCEBOOK LAG EP8",
-      "place": "worldwide",
-      "volume": 49318
-    },
-    {
-      "headlines": [
-        {
-          "source": "SteinbachOnline",
-          "title": "Feel Good Friday blesses people from Steinbach to Malaysia - SteinbachOnline",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenQtZnA2eC1rdW9tZnUtMGJ2Rlc1ekFkX2RraGxjY0V2dkExM0Y5WThmSHJHTWJtMGNrWXN1M3hLYzlLZHVrZTk1dWFua3pCOGxjZVhfbkRVRUd6NlB0dzBVV29NUWN4X0MzRHBhZmxjZ2xwUkx6c29IUnBhN0RpTk1SQUlQUVZXdXhxOWRjTDVWbEwwT21adGxOYw?oc=5"
-        },
-        {
-          "source": "Action News Now",
-          "title": "Good News Rescue Mission holding Christmas Banquet, coat giveaway on Friday - Action News Now",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYi1DZldkMzZycVFHR3dWbDZwUVdHQzVVeDhQQ3AxNnRmMFlxNThYQmtsdEk4RUhaQjdXU19TNnR3UldJUWluMnB1bHJOODA4MjVwd05aaC1CZDAwaVNEbXV6T1ZHeGswYVZLRUsySXZjb0YtMV9lelpLenJFT19POXhqNjZTYi0zUW11U0ZjRFQ0UndhTnVNblJPTl9wY2xuR2RxNm1EMWxhdW9MWXpHYWFhWmczTnN1UGktZmJWUzJpemJzUUpMRm9NUUNHTEl6dTltTGFtb1VyaEE1WlhwVWNhQ0dNOTVEX0V5WjFLZmlNQU5POTN1LXhoMllTTDZZUEdj?oc=5"
-        },
-        {
-          "source": "The Guardian",
-          "title": "Friday briefing: How good is Burnham’s 10-year plan, and can he deliver on it? - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUEzQTF4T3pkTUxOMVQ5a3JDV1JtcC1WLTNhbFFPaEY2RkN3TUJoa0V4YS1zOVlpRDBSSEJMTnoxRFVYMEFhZF9sWWtUYUwxTlRxQWJ2MmVqSkdMdTFqVl85UVhsOWJLV1Z6cXpqaUtoWTcxenRpQTVjcjFOUG9YMi00eDFVcFdBeWJzaV9FTGZta05wUnd5WGo2U3ZpSXNWd1JybVhPdF9WSkUzZE5adlBTM190eVA1R0E?oc=5"
-        },
-        {
-          "source": "Tri-County Times",
-          "title": "A good Friday hoops night for the Blue Devils - Tri-County Times",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdHVhUmR5OS1KTi1QUFVxcTU1Q0hOZVlleHR6NXpuY1FkX0JuX19fd2xBVVI3MDQ5bmZ1TUU5VEtiemQ2aC15ekpSQ2xyNlJUNFJKN1B6M3BVMFBPSXZ0d1d1dWZ3MkE4RHRhRUJRZHpJSHVnR1hmZVREU05FMF9QOU1WVmxiajNGSF9VWA?oc=5"
-        },
-        {
-          "source": "www.madridcitytourism.com",
-          "title": "Easter 2027 - www.madridcitytourism.com",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tUEhRNzAxS0VpUVNFNE14OWwxMGhMWS1NUF94b2hRMEFSY2U0ak5hWDBUb05sOWc1YzRYTmVQTWpaVXk5SHI4cV9LcGNjTUFxTXNDQjhXNUpmQTRRS3h0VTd1OXA0NmtmMXpv?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Good Friday",
-      "place": "worldwide",
-      "volume": 46296
-    },
-    {
-      "headlines": [
-        {
-          "source": "YouTube",
-          "title": "SIAM SHADEメドレー ドラム - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sR1Z5bmlFTnJNRFUxbF9XMXpwb1JUbHBlODhUV2hhbnI4amVyelhRMWpKX1JOUndHNE5OZXRQX3B1a0xXb1VtZzZyODkyUEt4QURxNDdQRUlHRTBW?oc=5"
-        },
-        {
-          "source": "YouTube",
-          "title": "may's Original BGM by Yoru - YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE44Q0FwekFDaUt1Z0JPNzA5R0kzWGZ4cUc2QnVHQnhISVZhMWQzTWlqbXFSYTlzSG5qS29OZTdhY2x5dw?oc=5"
-        },
-        {
-          "source": "World Aquatics",
-          "title": "Competition Results - World Aquatics",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQkVHU0pXZTd3bFl6TDVoUFdQaUhybm1FNHJoT0pkdXdXaVFlZUxvZ002OTlJYkg4ZG1jal8tWG11ajF2NjBZOER5ME4tQ1RBMlQ1MFdoeVF3eldoTnFoZzJ1bm53Q0E0MjBYeFRmUmZ4SHpqX2JwOE5zTlpuaHN6VHBxa1B0Vkllc3E0TWpoalpUYndZSzZoUUFYSUpxWlNN?oc=5"
-        },
-        {
-          "source": "247Sports",
-          "title": "Cian Medley, East Carolina Pirates, Point Guard - 247Sports",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55dFZ0dVhVSDU0X3d0OG13QWFMOFdiNWZlRENMUThnSVg4YjZFMzV2RnRTN1BaSGdkV1BtS3pIVGFrRVVmS1hQa1hKNlg1WF9QaHhvX2NjTEpNZHhwZlFJ?oc=5"
-        },
-        {
-          "source": "Reuters",
-          "title": "More teen magic in Asian Games pool as Kajima thrills Japan - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQlZ1RmUtYlB1VWJOaG1SejNiWXlBU000QjBXSmY5Y1pQaWZuaU1NSmZ4bG9jWFV3YXprRlpIZVhvVTVHS1E2cUJOM3V3eTVJSEFJY1MxR0ktY1JpVHd4QnJzbW9OSjNpZ3NVdFBUWkgyVWlnR19KN2Fjd1lyR3YwN0JxWGZXNjhCeThsZGQ5dWNnRWczVmptT1NhTWdlMERzc0dKalpxbw?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "メドレー",
-      "place": "worldwide",
-      "volume": 37297
-    },
-    {
-      "headlines": [
-        {
-          "source": "Netflix",
-          "title": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD - Netflix",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pSFFTemlPdWd4QnJzcE1sTUtGRzBqVXY1dTdNbzJYbXRuS3A3QlRXb2RqZWQ0ZGNsc2xQU1RqZ2M5ZVU4VHZLMU1YSGFtekE?oc=5"
-        },
-        {
-          "source": "About Netflix",
-          "title": "Netflix to Live-Stream STARTO ENTERTAINMENT’s New Year’s Eve Countdown Concert Worldwide for the First Time - About Netflix",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeHZ3ak1LVzR3bmU2MVM4ZVg5S2R4TG11TU5Qb3ZmVGJ3YWptWDBfVnE4elhaUzlFcjYwVUZ6TDBhS0hFLU1xYnpTVVlIVlEtbktQRG90NkNabzktdEw5YnVJTmpsd2JTdHBLWnFwSHJ2VGl5ejlTRmRsaWEzMG1peHlMUGRZLWtQMHZyaWZGMlJqSHpqbW9nc0ZUNHNaSnNnRzZUMEJEcHZ3R0piUTR3VUxScw?oc=5"
-        },
-        {
-          "source": "note",
-          "title": "Why Does Fujii Kaze Stream His Concerts for Free? The \"Way of Living Without Attachment\" He Continues to Convey Through Song and Live Shows｜徳力基彦｜エンタメビジネスウォッチャー - note",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lb29HaGZWUWowZFBjMEN0ZWFPWDFnOEdLTjBrWHplV2c4bGEzUkF6bXZWODBzVFpIQTdaVU9ScU40eDE4bE0yeTBtdERONVd5cUtPbWNMTFhEaUU?oc=5"
-        },
-        {
-          "source": "note",
-          "title": "Behind the Kohaku Uta Gassen, what Snow Man's record-breaking YouTube live stream of over 1.33 million viewers signifies｜徳力基彦｜エンタメビジネスウォッチャー - note",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVGp3ZWszVnRaYXF0c3o1LWlmRVBSM0Z6WHQtNzVtS1FVRzVLb2RDYmZ2RjZRSk8yRFh4bGZoTW1zV3lpb3dfUVBOMHkxRXFMU0ttZFl1eXR6V0E?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "カウコン",
-      "place": "worldwide",
-      "volume": 27906
-    },
-    {
-      "headlines": [
-        {
-          "source": "Howl.Link",
-          "title": "【MARIO KART 8 DELUXE】the strong, silent type!! #calliolive 【 #ホロ年末CUP2026 】 - Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3V1lhZjFzWVlHVTdYUmVuazVwS0wxdElZbEpod2xWa1RSc3cxVklsMmk5VTNsRElTQkYw?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "#ホロ年末CUP2026",
-      "place": "worldwide",
-      "volume": 25489
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#まぜべやクリパ",
-      "place": "worldwide",
-      "volume": 14025
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "原則補償",
-      "place": "worldwide",
-      "volume": 13255
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "ホワイトクリスマス賞",
-      "place": "worldwide",
-      "volume": 11263
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "ジャンフェス",
-      "place": "worldwide",
-      "volume": 10903
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "俳優チーム",
-      "place": "worldwide",
-      "volume": 10315
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "SAVEWRG AT DESTINY CLINIC",
-      "place": "worldwide",
-      "volume": 9841
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "SMAP",
-      "place": "worldwide",
-      "volume": 7718
+      "volume": 93805
     },
     {
       "headlines": [],
@@ -2146,79 +2056,276 @@
       "matched": "",
       "name": "JEOLEE FRIendly DEBATE",
       "place": "worldwide",
-      "volume": 7417
+      "volume": 48225
+    },
+    {
+      "headlines": [
+        {
+          "source": "Howl.Link",
+          "title": "【MARIO KART 8 DELUXE】the strong, silent type!! #calliolive 【 #ホロ年末CUP2026 】 - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3V1lhZjFzWVlHVTdYUmVuazVwS0wxdElZbEpod2xWa1RSc3cxVklsMmk5VTNsRElTQkYw?oc=5"
+        },
+        {
+          "source": "Howl.link",
+          "title": "【Mario Kart 8 Deluxe】Group C ovo #ホロ年末CUP2026 - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5ZExDdWkwd3JTbWZ0Q1FSYVI1TEY4UjJoTndvU3llRGhCaVRqQ0dtTFoyQTdOZ1dISmJR?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "#ホロ年末CUP2026",
+      "place": "worldwide",
+      "volume": 46036
+    },
+    {
+      "headlines": [
+        {
+          "source": "WOWT",
+          "title": "Nebraska lost 10% of general dentists from 2021-2025, UNMC report finds - WOWT",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcjc4d3J0clRtRGVYa2xObEJ1cWJieEl0WUxXajJ0Uk9ra3p3eWtEMlJPOUJDS0tIRDFkSFdXWDhRWF9MeVJtT0FkWl91QWcwQ01jR25lVk9CT0E4UkZkR0toWjdxZXh2NDhZdmRhcEM3ZUpScVEtQWgzTUxEOVUtenN5cVdUSXo0TG11eXpKOVVsT0RFdmlSc1dn0gGuAUFVX3lxTE1xU0NLQlQ3R0NTTnh6WG1pNGU5M3hyMmdUd2piYjg0SnZ5UWQteVVEZ2lCZ3FUdkhsNTVRUW9tNzFDM3Y3WDF1RC1QYkZmZVZkT0dnTmE2VXVocnhrNksxREFENXdzOERnd0lHdDZxd0ZYX3M3SjVVWF9uQ3FSXzJzV2R6ZFZtdUItMDhYSGxvaFE1dlV2a3VlVzJtdzlTc0FKS1BKOUxFT2VFSUV2UQ?oc=5"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "RH (RH) Just Lost 10%. What Made Investors Exit? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeFJLTURRRWZTWlQxTnNMQnhpWklxTjFqTTBHeUw2OEtfUUFjT2xHTGl0NWpEQ09acFZUYmx4clA3YzM5c3NVTENfOWpzdnZIMVROTXNLaTRGYnNfNHBhWGZPNkgzRlNDUGN5cnFiY3JTa3VVUVljV2ZDaDdYVkxRN2JFUUkzZGpPcFgw?oc=5"
+        },
+        {
+          "source": "L'Unione Sarda",
+          "title": "Trade: In 5 years, the island has lost 10% of its shops. - L'Unione Sarda",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVjl1NDdpQ0l5amtzVnRpV2g2Z1YwMDZ2b0ZMTThLWF9Yek95WXhBNUJwS2QxTnRNb0RXTGs0T3dSQjYzcXZlbW1HWUg3YlBYLVFPZHEtMHRpOHBEOWZ1TmFDRWRVb3l1YkswWXRzYjlqOTJFcFVWLWNRaVJJT0dSNlpsYkFpdVNnUkNuV2tZQThldUxRZHfSAZ4BQVVfeXFMTzFUSk9pbDVjUGtEZ0FzTjYxaDVkYkM2c1BwRU9oVFNRQ2RqOWdNR2pYdHNaUW03bU0zWjAtQkZWaGNSZDBVSVNsU05Qek9sMGpKb0VuZEw5RGlVcnIzUXpsd0w3ZWtIMlA0U1Z4bjdTZE5BNzdNajkydVVkTzRKcE54c2lucTUtaW1ZN0tEbVdvZGlKS252eXRjZHN6dkE?oc=5"
+        },
+        {
+          "source": "WATE 6 On Your Side",
+          "title": "Gatlinburg remembers 14 lives lost 10 years after deadly wildfire - WATE 6 On Your Side",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdDNYRGRkN2xaQlJ0RXZBRWptOFJmLVlqWUZmbFJXUTk3aWxFbnA1dnZsazNaRG1iNjdQbnhnZ2h0NFBlYTQyYkowZ1owdGNPMTd2VTRFa3RlZzVnSDlpWGZIc2lVV2dlOWFnUlV6c3Zmem9kblVIMVRVYTFROGZ4WGwyb2g3Si1Jdmt5MWNsNzBORVE1UU9sdmJJTkxkVDFXWVNfc1VNbEo0SW92UU5zdNIBtgFBVV95cUxQRVB4U3dfT2EzSExQNm91U2pWcTBxUS00UVVQUTBDeEhQalo1djhBdWZKVFRLVUprSEJSN3RmWDJQcmhCM1lhTWNWSDNNblAtVkc5Y1VEMFA5WWlRZ1JyazBpLU53ZUlvQTJoTmIyVU1iblNJckRTR1YyZER0ZzRySktrY3BvU3BCMkxPSVFWSDZUYUxpRnl5RHlzODVBNEFYMFJVT2Jyd1FfMzQ2LVo0cDZYN2Vwdw?oc=5"
+        },
+        {
+          "source": "The Motley Fool",
+          "title": "GE Vernova, Vertiv, and Bloom Energy Just Lost 10% to 24% in a Week. Here's What Set Off the AI Power Sell-off. - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamRpbDlXa29hajFBY3RQbHBRSWg2azFqRnJ3SDBfVjRVbm9qS2FmeE9uSzRHaDM2d0s2ck82QU1fRDdhZmpQenN1Q2hrSWZUM0RYNVpZbERfMGZTV0RGbExIR0tLV0xld1l0RWxyRG5PaTB2QmxiQ0dLbkFOR2dmcEk2MXRUTGgtcnNjR1VNOHpZaEYxdVF0OA?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "#LOST10",
+      "place": "worldwide",
+      "volume": 34322
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "バラエティチーム",
+      "name": "北海道東方沖",
       "place": "worldwide",
-      "volume": 7013
+      "volume": 32136
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "TOKIO",
+      "name": "#えいラジ",
       "place": "worldwide",
-      "volume": 6410
+      "volume": 19625
+    },
+    {
+      "headlines": [
+        {
+          "source": "朝日新聞",
+          "title": "Japan eyes corporate tax hike by 2031 to help fund defense - 朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBybnFlVE03UWZjRVoyYkg1OFhlQzl5UUJXM3hZMU42cE5MMk9BTU9ObG0wVlFCbVp4MkxTM2xiSE5jZkRHMjgydk9PZEdOcHBpUDU4WlNR?oc=5"
+        },
+        {
+          "source": "朝日新聞",
+          "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals - 朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LblYwNzRvTkJORjVhQnBkeWU5VTBPdHFxWm9PQlFnS21lNUhqNE5VOEpZVk9VN1JQXzVQekpKd1FJZElxR1FQdDdrbk42QVhTNERVUUx3?oc=5"
+        },
+        {
+          "source": "朝日新聞",
+          "title": "Quake injures 22, damages homes and roads in central Japan - 朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrTVhnTzllZ2JlVmlOa1lVU3dCYjJSSi1DbFFVRlYxNmlZci1rVk1fWldQUTh4Y1pMSXpycm94SVE4X3RvOTljVDh1cHZlUHFKSTh6dkR3?oc=5"
+        },
+        {
+          "source": "朝日新聞",
+          "title": "Tradition and technology seen in Hokkaido’s 1st 5-storied pagoda - 朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRbE9Ud2tULUlnZ3hYV2JOcnFDM2pRU1BxSlpGbVVQUmRvY2ZWd0R5dmI4OXNCWTlSU2YzN3Vxb1lkRU8zYW1pN0lBOXBKeGF5dXZQSExyM3Z5bzJEV2c?oc=5"
+        },
+        {
+          "source": "朝日新聞",
+          "title": "Hong Kong tightens prison rules, allowing visit restrictions on national security grounds - 朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaTlBQTTBnR3MwYW5uM1FYcTh3VnBSOUF3NUxKSlJNN2dKNzZMejZ6bjdtZHZrQlRucExIX3hNQno2ZlBQZkF0RXF0TjRhcjdyWkxVVzh3?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "震度5強",
+      "place": "worldwide",
+      "volume": 18041
+    },
+    {
+      "headlines": [
+        {
+          "source": "NBC News",
+          "title": "How a preparedness culture saves lives in Japan’s earthquakes - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUlKQzZJdjNSaEtuNFFWY2IyUzJITmU4M3BvY0VOdlJQQlQ4eVZqb1p3QTVodUVlU3lrWkN3bWdJaHNzZUxWNDg5NWZMbXpuV1pCU0Q5MWJpNElPQ2pKbjczbHF2U1ZRQnhmaElJTXNHakRZR28wWWxXLVlRZUhzd3BMd01OM3dKZUJYdjhtUVpGa2FiaEdNaTRiSVRrdw?oc=5"
+        },
+        {
+          "source": "Mashable India",
+          "title": "Japan Hit With 7.5 Magnitude Earthquake Triggering Major Tsunami Evacuation Alert: WATCH The Tremors - Mashable India",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS252cmw3WC0yTm9aVkNJTmNiVzVXdDdPQmVJd0t4akF2azFOa3dicjlhX0dZQ3RaRnFxeXg4djlxcnBiSFZNN3FyMlNqSnRoSEh4MGNNdXNDU2czRkpHV2Mybkx3Q0RRSFhCLTRBeFBSNFFyVWJUV1pDXy1GV0dzaDdqYkxFb2xNalltSUpnV29ZMFc4dlVXSktmMlU5R3dSbThWOHlWU1BUR3p4U3hKVXBuazVEN2FiVGpYd19jdzNIeUg5ZHUxN19JTlgwWjFtS2JJ?oc=5"
+        },
+        {
+          "source": "The Japan Times",
+          "title": "Did you feel that? It may be time to refresh your disaster kits — and vocabulary. - The Japan Times",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1FKMHA3V0Y2OVZKVkowVnFUZG9nUThSS0YtNW5fdndTM2MwX3Q5c05Va2c4clVGZE04dGIxclFxX1ZXcF8yZ19telVSWnB0OVpGZ1pYZkd1Z1FfQUdrLVZsR0ZvTVpJT0ItQnYzeE13UHY5dlc4a1p4NUxUdGtNQktYeTFzWXFFZDlrbUtwYw?oc=5"
+        },
+        {
+          "source": "YouTube",
+          "title": "JSnetwork Earthquake monitoring live[KC] - YouTube",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5wTEJZUU02TE55LW9jckpHSEdUeFJmclh2MzJ1SFNfS2xXR1piYk5uMm5pTXRLQ2w5VEJTOWF0U3lxZw?oc=5"
+        },
+        {
+          "source": "Global Voices",
+          "title": "Japan: “Not That Sound Again” - Global Voices",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YWkZfREhEdHRUYXFVQ1ZVN2EydmpoWl9EX3d0MXRkdzExQ19qdlUtUFJLSTVQdHJxeUhhZTJvN1pCaHhqSDdYdlpQWHFiS2JUX19TR2FNODZyaVhWQUxlOUx2SDl3enY0NnpxLUdMVlc?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "緊急地震速報",
+      "place": "worldwide",
+      "volume": 16664
+    },
+    {
+      "headlines": [
+        {
+          "source": "SoraNews24",
+          "title": "Tweet all the things! Japanese vs American reactions to earthquakes - SoraNews24",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORU5sVlh6cVVkbW5fVUY2c2lBTnl2ZEZCMEliX09BaHRSbkFUVFV3djlLZWZjekhNQTBRMHBDdmUzc1RlbjV3M1JCSmdPZ0U3V0Z6RmZwRV9YV0d5RmdHS0N4UWsxQk83djdPYlFGVkY3U2FZZHZQazQ3UW84QW1RNDRrN3dWVnJuSUdkb3lodXM3Vklvci1UX3NqY0IxN2tBUVVv0gGoAUFVX3lxTFBmWGJkRzRhby1pY2U2UWp2U2JTcWZreVdxN09TSHVOcjFybFU5SUZMT0hOVEp4aXQ2NW1OWW00enBSQmpfQ01INTVteXphVG1zNkRCZHdGTGxlZkIwZ1pKZEVlM2syNktYQ0xUNU5BdEtPaVIzYjFaOXZkTWc0M2dhX2lqdjdEY2dDaEtMd2dfX2hMQzlxVEpNaGpGTUhmdUpZOEE4R1luZg?oc=5"
+        },
+        {
+          "source": "SoraNews24",
+          "title": "Osaka earthquake: Scenes show damage from strongest tremor to hit the region in decades - SoraNews24",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbENvZ3ZjMmFqNzQxRGpTVzJTaWJPTkhWdV9BVzRXbHVLMG5XN1J5UFpQVGxkOTh4cllGU0s3Y3lCcXJqWGQ0MjBJM21HclN3RGkxa3M4a2F4TkJPZGNKRm9NT2w4aEZKWWhTNmU0MHVIS3VwTDJqckRWQlo4MW1Uek10SnJFZTlBdHVPV0FSVUMwbnFCWXBKTTluMmFrUnU3OGdNenZZbFFPdEhLd1JrSF9ab1lXaXVCYWF3Z0pB0gHDAUFVX3lxTE93UUEzUXRPajFZdlJvdWdTYVhpN01kVnE3a3lhWjRKX19ycC10dWh3TnJueDk2R2ZGa1Uya19sb3d2TWE2YklvalJfdDdRUWxBOUZoZDhCSVNVUVR3Z2R3NjhLNmtibnotbzU3eXg2WXFzbHJEeHh0SXhTR2hnejBGLWdBY2hjdXdpUkZkREl0bUJKY1FmTGZveUpsTlA4MFR0SEVhUTJLVmR0Nmlrc1lxeFVGQ1Jqakg4Tm5ZM2J0dGtqQQ?oc=5"
+        },
+        {
+          "source": "SoraNews24",
+          "title": "Strong earthquake hits Japan as anniversary of Fukushima disaster approaches【Photos, Videos】 - SoraNews24",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWjRObkplRFUyUG5felE1VzRlOTdqcGxVX0JXMi1xemJ6VFZlWC02SWs3VmV4UFpGaWIxd0czc1M5OUR6RXE3eUw4cHdJQ0dDOGZwMFN4bHJiUnpqX0FUb0lqeHhDdEVTLUVpdDBvTnpKMXdGT2dzeHFBV2h2bVM0Z045SWptZW5tT3FkSEx1YVNvd0ZoS3ZHbUxMOEhaVUtrbEFQZ2h0YTZYcUFxVDlSLVhCbmFsaU9mcFFHN2NRckh4MlkyR2dsY0F0aDVPTFJTcmxhLTNpdjNTUdIB3wFBVV95cUxQdmpHTkJwYUNmYmpPUjcxcElkWGQ1ZllBTjNmSWZURjhqOGVoc1R6eC1hZG5zelFDWVFLbjMxNDBjSGxHNXQzN3M1Z05Ca3k0YjhqN3ZvakJxa3hxMGt6WmVtWGE5YzFEcG95Rjc2ZEpvYUhIVkM0NGQ2U1VERWE5QUoyY043QklrNHVpemZOZEo1VThrVWs0QTFYdERCOVp0U2JGQTAzcW9wS1dxU1VjQzlQQzZaUDFHZzdISkhCaXU4cXA0cmZJLVZPSEI3UTEtcldUemo5Y2NHejRVQ25v?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "地震大丈夫",
+      "place": "worldwide",
+      "volume": 15941
+    },
+    {
+      "headlines": [
+        {
+          "source": "Rapidus株式会社",
+          "title": "Rapidus Signs Comprehensive Collaboration Agreement with Hokkaido University - Rapidus株式会社",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVE3eTY5cFptamtBU0ZRRXVnai0taVpaYkF2Q2NsZm1NVktCYU9XZXV3cFBsd3dqSXcwajlBcnBHRzVVMHdKUjR5bkhXSlFCbUZfNU9rT0Z1clZaUXRyNUp0Tnhobm1QelpiT3BmVkNyaVIwNmpHTUJUSERqaDVvUkV1YVFwcXhlLUdtRmVyR1ppcHMzemc3ekJaZks4ak84a3BJMFc2dzd3enZUNFhxUmZfTF9wa2VtdHgzcnZsOFNadjdaRFFpaHFMZw?oc=5"
+        },
+        {
+          "source": "The PIE News",
+          "title": "Japan ramps up efforts to attract overseas researchers - The PIE News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUnZ6Tk5qTUxDdG94OFJHWnVqYjFCYkRJa1JCMXlGd1Q3TFRSam5wbF9wVndsbkpIUm82U3dDVm8xNGhicXdzY1c4cjU1T3FiZldQelRfZ3VicVVCVzBJXzIyN1RIaHJJQlB5bnNZWV9hSnJLMGFfbDlxZFV2VmxueUNjd3Y?oc=5"
+        },
+        {
+          "source": "Medievalists.net",
+          "title": "Cistercian Spirituality and Emergence of the Coronation of the Virgin in the Late Middle Ages - Medievalists.net",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXlSS1Q0X1lmbTU4Y2FBWjlfTFhYQzNhWHFaOXpObXFtdzgxbVVzaHJWRHk1NXJrYzE1VXJnNHRpRHhEb3RpS3psaEZ5SFRrb05SV1B2bDdyaEYxN1Jad1pPcEV1Q0Q4MHZRX1ZmTDVTSTB6N2FHbmw0VTBSM0xiellQbzFjbTVTX0JQQWNnYWduNGJvVDZlRXN4dHEtSzRlcDFsbHA2YnBSZ2d5QUVFbHAwQzUyV3ZjNDR5Y1pSenNpWjZ1Tm1DTjgzWQ?oc=5"
+        },
+        {
+          "source": "Unseen Japan",
+          "title": "Hokkaido University Apologizes for a Century of Ainu Remains Research - Unseen Japan",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qdzR4bXRwcUNVbGJtWkY0eWlnbnJoZnhvRzY3SXRxd2dSM21oZ2owN2NHZFNodGJNeU1BUHYyZFV3VHJKTllqd1FEUXAwNEZOcFZaX2hXMHc1Q3U3MFJpV1RNS1ZNdkpnV2RzWUR6VVR1UXZs?oc=5"
+        },
+        {
+          "source": "北海道大学",
+          "title": "How Universities Choose Their Leaders / 北海道大学 総長特設サイト - 北海道大学",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44S2lzeFhzRjZ1OTQ3bUxOQVV1MUtMU3FKQVVvN0h4ZlNudHR1dlpkYzFkc0kzUEluOWNtU3RVVEtTVzY5VHBhaTZVM0kyS3R3cUQ5R1NhY3dfbmRjT0ZPLVJPazJWcVpaTXlld0tUelFTS2M3SnZB?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "北海道大丈夫",
+      "place": "worldwide",
+      "volume": 13093
+    },
+    {
+      "headlines": [
+        {
+          "source": "Yahoo!ニュース",
+          "title": "後発地震情報 発表するか精査開始 - Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tZi1ibGVhUGx0eFlwcktDX3RaVGQ3X0RRTHREOTl6alUxSnJ3U0F2UkhzNVlMSnhFNkxqMlBfbVRjZG9FbDhaVGxRMFlEOXVM?oc=5"
+        },
+        {
+          "source": "ウェザーニュース",
+          "title": "北海道・三陸沖後発地震注意情報発表（気象庁） - ウェザーニュース",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wMy1hY3pIUjJEd3JiY3VrdERybUNLWm4xU3JCMF8tX2RMZFpLRVhJYzVrTm90MlhaR0Fvb0wwREx1ZnJpQVhlb2NhQWtWVTVxYWVuXw?oc=5"
+        },
+        {
+          "source": "NHKニュース",
+          "title": "後発地震注意情報 気象庁と防災庁 午前0時45分から会見へ - NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42X3VldENtRTVucHZjRXRPUmJhaGdUOGE0djlPdmoyc2FTRWhDR3FYVHpDd01yY2pfWWs4c3l4Z3piczQwQnlSODVydW85NHhzSDVaTk1UTlpFeXdrRlRN?oc=5"
+        },
+        {
+          "source": "au Webポータル",
+          "title": "北海道東部で震度5強地震 「北海道・三陸沖後発地震注意情報」の基準を満たすか精査中と気象庁 現在、被害情報は確認されず - au Webポータル",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfbVJTdkpJR0pQakdNSlZUTlR5N1hQNkV4TTY3OVZMVWstZ1dKTTdKVHBWTi1vdWhfbzdKS0YyOTQzdVV4cjhQVDdScTVKY054U3MyRXlzUUhCQUloSl9QTjJhcFNtQ2JxZVp2TGpB?oc=5"
+        },
+        {
+          "source": "FNNプライムオンライン",
+          "title": "北海道･三陸沖後発地震注意情報を発表へ 気象庁など すぐに避難できる態勢の準備を呼びかけ - FNNプライムオンライン",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XcVAtN0VDNUFjSW9ROXBwTUNiVXNtNmVLNXVDZGJPOTEzeXVGVTJjcjRlMV9kX2dtcU9EUUdSQ3VCU3lRRTFuaE4zZ25OQQ?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "北海道・三陸沖後発地震注意情報",
+      "place": "worldwide",
+      "volume": 12372
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "マックス",
+      "name": "#キテレツANNX",
       "place": "worldwide",
-      "volume": 6295
+      "volume": 11184
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "シンクロニシティ",
+      "name": "Miyamoto",
       "place": "worldwide",
-      "volume": 5888
+      "volume": 10102
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "如恵留くん",
+      "name": "緒方さん",
       "place": "worldwide",
-      "volume": 5467
+      "volume": 9444
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#ミッキーのクリスマススペシャル",
+      "name": "ホロメン",
       "place": "worldwide",
-      "volume": 5278
+      "volume": 9208
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ふっかさん",
+      "name": "松下洸平",
       "place": "worldwide",
-      "volume": 5231
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "松岡くん",
-      "place": "worldwide",
-      "volume": 4959
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "理々杏ちゃん",
-      "place": "worldwide",
-      "volume": 4706
+      "volume": 8305
     },
     {
       "headlines": [],
@@ -2226,31 +2333,62 @@
       "matched": "",
       "name": "チーター",
       "place": "worldwide",
-      "volume": 4486
+      "volume": 8273
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Cグループ",
+      "name": "NATHLEE FRIYAY",
       "place": "worldwide",
-      "volume": 4359
+      "volume": 8033
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ドナルド",
+      "name": "松岡くん",
       "place": "worldwide",
-      "volume": 4116
+      "volume": 7400
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "六花ちゃん",
+      "name": "深田くん",
       "place": "worldwide",
-      "volume": 3640
+      "volume": 6981
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "キャラ診断",
+      "place": "worldwide",
+      "volume": 6225
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "04 What changed",
+          "sub": "new",
+          "terms": [
+            "hokkaido"
+          ]
+        },
+        {
+          "section": "05 World threat board",
+          "sub": "quake",
+          "terms": [
+            "hokkaido"
+          ]
+        }
+      ],
+      "matched": "matches: Hokkaido",
+      "name": "Hokkaido",
+      "place": "worldwide",
+      "volume": 6090
     },
     {
       "headlines": [],
@@ -2258,103 +2396,127 @@
       "matched": "",
       "name": "グーフィー",
       "place": "worldwide",
-      "volume": 3442
+      "volume": 5285
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "時津風改二",
+      "name": "亜矢先生",
       "place": "worldwide",
-      "volume": 3367
+      "volume": 4939
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ファンミ生配信",
+      "name": "シークレットウォーズ",
       "place": "worldwide",
-      "volume": 3167
+      "volume": 4743
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "さっくん体調不良",
+      "name": "上田くん",
       "place": "worldwide",
-      "volume": 3072
+      "volume": 4738
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "猪狩くん",
+      "name": "マグニチュード",
       "place": "worldwide",
-      "volume": 2862
+      "volume": 4278
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "GEHLEE ACE THE DEBATE",
+      "name": "濵ちゃん",
       "place": "worldwide",
-      "volume": 2861
+      "volume": 3771
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "会社の忘年会",
+      "name": "シンクロ度",
       "place": "worldwide",
-      "volume": 2858
+      "volume": 3572
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "テイフェス",
+      "name": "M7.2",
       "place": "worldwide",
-      "volume": 2211
+      "volume": 3109
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "J-FRIENDS",
+      "name": "わたしの地元",
       "place": "worldwide",
-      "volume": 2147
+      "volume": 2958
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ABHISHEK OUTSMART OTHERS",
+      "name": "最高の相棒",
       "place": "worldwide",
-      "volume": 1439
+      "volume": 2958
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Kok Baru Tau",
+      "name": "津波の心配",
       "place": "worldwide",
-      "volume": 1109
+      "volume": 2958
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "スノーピンク",
+      "name": "冬の地震",
       "place": "worldwide",
-      "volume": null
+      "volume": 2958
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ダメコピ",
+      "name": "北海道の方",
       "place": "worldwide",
-      "volume": null
+      "volume": 2956
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "北海道の地震",
+      "place": "worldwide",
+      "volume": 2946
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "くまだまさき",
+      "place": "worldwide",
+      "volume": 2940
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "あや先生",
+      "place": "worldwide",
+      "volume": 2933
     },
     {
       "headlines": [],
@@ -2362,13 +2524,61 @@
       "matched": "",
       "name": "साधना टीवी",
       "place": "worldwide",
+      "volume": 2313
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Día Internacional del Migrante",
+      "place": "worldwide",
+      "volume": 1629
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "ジムシャニ",
+      "place": "worldwide",
+      "volume": 1569
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "アンジャッシュ",
+      "place": "worldwide",
+      "volume": 1471
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Kok Baru Tau",
+      "place": "worldwide",
+      "volume": 1459
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Los Tigres del Norte",
+      "place": "worldwide",
+      "volume": 1421
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "アンバサ",
+      "place": "worldwide",
       "volume": null
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "バイメイニャン",
+      "name": "영현아 생일",
       "place": "worldwide",
       "volume": null
     }
