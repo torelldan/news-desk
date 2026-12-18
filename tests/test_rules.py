@@ -1211,6 +1211,52 @@ def test_hazard_source_parsers():
     assert len(kept) == 2
 
 
+def test_nhc_season_placeholder_is_not_an_action():
+    import boards
+    import xml.etree.ElementTree as ET
+    from datetime import datetime, timezone
+
+    atlantic = "The Atlantic hurricane season runs from June 1st through November 30th."
+    pacific = "The Eastern North Pacific hurricane season runs from May 15th through November 30th."
+    named = "Hurricane Sam"
+    assert boards._storm_severity(atlantic, "") == "STANDBY"
+    assert boards._storm_severity(pacific, "") == "STANDBY"
+    for month in (1, 6, 12):
+        assert boards._storm_severity(named, f"checked {month}") == "ACTION"
+
+    def item(title):
+        node = ET.Element("item")
+        ET.SubElement(node, "title").text = title
+        ET.SubElement(node, "link").text = "https://www.nhc.noaa.gov/"
+        ET.SubElement(node, "pubDate").text = "Tue, 01 Dec 2026 12:00:00 GMT"
+        ET.SubElement(node, "description").text = title
+        return node
+
+    saved = boards._rss_items
+
+    def fake(url, limit=6):
+        if "index-at" in url:
+            return [item(atlantic)]
+        if "index-ep" in url:
+            return [item(pacific)]
+        return [item(named)]
+
+    boards._rss_items = fake
+    try:
+        rows, _gaps = boards._try_nhc(datetime(2026, 12, 17, tzinfo=timezone.utc))
+    finally:
+        boards._rss_items = saved
+    titles = [row["title"] for row in rows]
+    assert atlantic not in titles
+    assert pacific not in titles
+    sam = next(row for row in rows if row["title"] == named)
+    assert sam["severity"] == "ACTION"
+    december = boards._quiet_tropical(datetime(2026, 12, 17, tzinfo=timezone.utc))
+    assert "is over until June 1" in december["note"]
+    november = boards._quiet_tropical(datetime(2026, 11, 11, tzinfo=timezone.utc))
+    assert "runs through Nov 30" in november["note"]
+
+
 def test_infra_collector_when_feeds_fail():
     """The live refresh hit this with no cached rows and feeds that fail.
 
@@ -1379,6 +1425,7 @@ if __name__ == "__main__":
     test_tema_county_age_and_local_relevance()
     test_nov12_rules()
     test_hazard_source_parsers()
+    test_nhc_season_placeholder_is_not_an_action()
     test_infra_collector_when_feeds_fail()
     test_section_matches_and_quotes()
     test_flybys_and_phenomena()
