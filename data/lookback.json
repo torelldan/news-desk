@@ -1,9 +1,17 @@
 {
   "calls": [],
-  "escalated": [],
+  "escalated": [
+    {
+      "note": "STANDBY → ALERT since 2026-12-12",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Poland calls Krakow shooting rampage 'terrorist' attack - WFMZ.com"
+    }
+  ],
   "fizzled": [
     {
-      "note": "On the board 2026-12-11 at ACTION, absent now.",
+      "note": "On the board 2026-12-12 at ACTION, absent now.",
       "related": 1,
       "relatedSources": [],
       "severity": "ACTION",
@@ -11,37 +19,58 @@
       "title": "The Atlantic hurricane season runs from June 1st through November 30th."
     },
     {
-      "note": "On the board 2026-12-11 at ALERT, absent now.",
+      "note": "On the board 2026-12-12 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Alaska state government payment system taken down amid multi-state cyberattack - Alaska Beacon"
+    },
+    {
+      "note": "On the board 2026-12-12 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit"
     },
     {
-      "note": "On the board 2026-12-11 at ALERT, absent now.",
+      "note": "On the board 2026-12-12 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
+    },
+    {
+      "note": "On the board 2026-12-12 at ALERT, absent now.",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says - Reuters"
     }
   ],
   "newSince": [
     {
-      "note": "New since 2026-12-11 · now ALERT",
+      "note": "New since 2026-12-12 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Water polo-Russia thrown out of women's World Cup event after EU sanctions - Reuters"
     },
     {
-      "note": "New since 2026-12-11 · now ALERT",
+      "note": "New since 2026-12-12 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters"
+      "title": "Trump presses South Korea on trade gap, troop costs at summit - Reuters"
     },
     {
-      "note": "New since 2026-12-11 · now STANDBY",
+      "note": "New since 2026-12-12 · now ALERT",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters"
+    },
+    {
+      "note": "New since 2026-12-12 · now STANDBY",
       "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
@@ -49,6 +78,6 @@
       "title": "Japan vows additional $3.5 bil. in aid to Ukraine at online G7 meeting - Japan Wire by Kyodo News"
     }
   ],
-  "note": "Compared with the stored board on 2026-12-11.",
-  "since": "2026-12-11"
+  "note": "Compared with the stored board on 2026-12-12.",
+  "since": "2026-12-12"
 }

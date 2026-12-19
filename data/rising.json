@@ -1,32 +1,139 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "change": "updated",
+      "date": "2026-12-19",
+      "note": "2.2x usual volume · 5 or more outlets",
+      "section": "Rising situations",
+      "severity": "ALERT",
+      "title": "who is RISING"
+    }
+  ],
   "gaps": [],
   "items": [
     {
       "links": [
         {
           "date": "2026-12-18",
+          "source": "WHO",
+          "title": "Nipah virus infection-India",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "WHO",
+          "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "WHO",
+          "title": "Mpox clade Ia, Germany",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "WHO",
+          "title": "Yellow fever - WHO African Region",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637"
+        }
+      ],
+      "reasons": "2.2x usual volume · 5 or more outlets",
+      "score": 3,
+      "sourceCount": 4,
+      "spark": [
+        {
+          "price": 2
+        },
+        {
+          "price": 2
+        },
+        {
+          "price": 2
+        },
+        {
+          "price": 2
+        },
+        {
+          "price": 2
+        },
+        {
+          "price": 2
+        },
+        {
+          "price": 2
+        },
+        {
+          "price": 2
+        },
+        {
+          "price": 1
+        },
+        {
+          "price": 1
+        },
+        {
+          "price": 1
+        },
+        {
+          "price": 1
+        },
+        {
+          "price": 4
+        },
+        {
+          "price": 5
+        }
+      ],
+      "state": "RISING",
+      "topic": "who"
+    },
+    {
+      "links": [
+        {
+          "date": "2026-12-19",
+          "source": "The New York Times",
+          "title": "Iran War Could Usher in a New Energy World Order - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5"
+        },
+        {
+          "date": "2026-12-16",
+          "source": "Alaska Beacon",
+          "title": "Alaska projects enormous budget surplus due to Iran war’s high petroleum prices - Alaska Beacon",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNE8xNjRqaUhuNUNUaHcxWGpZX3o5UmttZkI4WTRHZGJoTTVLMkVqbGxCMy1FQ1otTkY5Rko2djFsTENua1Z5ZzVWbHh6SU9DQVMwX3p1ZndWTFdsSnI3YzRtYjh5em91V2x1b0Rqb19RTWtFLXFVZ2dLVjJWZ2VvR05VN0hiMnpmZmdPMzU3RjZ2aWZIRlB6Y2c4RWFnQThTVGNpdXdXemo4U1B3bkZWdWxuNGtBUQ?oc=5"
+        }
+      ],
+      "reasons": "4 outlets this window",
+      "score": 4,
+      "sourceCount": 2,
+      "state": "RISING",
+      "topic": "iran war"
+    },
+    {
+      "links": [
+        {
+          "date": "2026-12-19",
+          "source": "Orlando Sentinel",
+          "title": "Letters: Rubio and Russia | Jolly missed his chance | Amendment 3’s pain - Orlando Sentinel",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnZDUGVYbXZqU0N5ZTBYSl9vZVByZzV4UnJyQkpZa0pfYnZISldtMnZFenJSWC1ibGpLSk9ZajRIMWtfa0gza3Y2dVRhVTVQMVhVcVBjQ2N1d0hWUTFwVkcxZEJxOUtudHhkeXc0Z3RidDhMaEpuYTZKVHJKNXBZdkZvY2YxNDVFNHRXZTFzWS1ETjVVcm5LNmNRT2ZBbTlidDdfTUZMcjFseENwTjVz?oc=5"
+        },
+        {
+          "date": "2026-12-19",
           "source": "Campaign Legal Center",
           "title": "What Happens After Election Day? Canvassing, Certification and Seating Members of Congress - Campaign Legal Center",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjNpalAxODQxWC1xYldwdjVTNEtvcVNvOUZYZV85b1JsdVRwdnhHOVpWOGhGb0dacnRMamV1VThfUUQwU3I4NVh1X0xSZzg3YTRFZ3J6OUx0ZmdxTUlPV010dl9yNEtWR3Z4LS1ENkN0d0hJWEVVSE5WblEzeXFLQlZ2MHRuanNTVFJLdWpIaG9mTmNIRWctdEsydFZ6cGtpOHk1akQ5WnRtTW9kQW1tUzhzX3BhZThFR3c?oc=5"
         },
         {
           "date": "2026-12-18",
+          "source": "Letters from an American | Heather Cox Richardson",
+          "title": "Congress Must Deliver | Senator Andy Kim - Letters from an American | Heather Cox Richardson",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVURXRmw3SGVLLXkzT2JuQXZwMzhTNE9OT3ZJTkFZbk9WaXBMZWNNY2MycTFXTnRKdUMxVTBiTkRFX3B4X3ZUeFF2SDg0TkpUUTZ1NlNJOTMxVTg3a0h4bXVJZGdBM19QemNLT1VfNEppc1ZlWmdaMDRpNUNRbGtsemNSTEI?oc=5"
+        },
+        {
+          "date": "2026-12-18",
           "source": "The Jerusalem Post",
           "title": "Marco Rubio considering sitting out 2028 presidential race despite support from donors - report - The Jerusalem Post",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kUjdGeXgxZjlCbHZyWVhmYUlHOFF3bm43NVJiYXJqMXk3R1pYUERURGpHU055QWgtU0x1ZEJ1bXM0NHN3R1M1ZUhRSkkzY296bGh0dzA0REpGWkstRjhCY09qWUU?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "source": "NBC News",
-          "title": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5"
-        },
-        {
-          "date": "2026-12-16",
-          "source": "NPR",
-          "title": "What can a Democrat-controlled Congress do with Trump in the White House? - NPR",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ2NIYnlUSG9oTGxVZEtzSmVfM0F0aFhfX0FjaC12UldvOHB6aDhBeHpod3NnbmxJRDdpRXBTam1KRFdLNHh3OUlCRFV0SVI5ZkhhRnBodjJ1eVhLUkh1a0pPcmxLczBOZ3IwTkhrTEQ1Wi1QYms0YldFcXlsM0tRSjhZLTdielNSUDNmVnRJMmpWNzZGSHF6c3N0b0RaSGwydHo5NFlCeVVzc09fS0ZET2xkRzQ3cVZk?oc=5"
         }
       ],
       "reasons": "4 outlets this window",
@@ -39,49 +146,22 @@
       "links": [
         {
           "date": "2026-12-16",
-          "source": "AFP.com",
-          "title": "Ukraine, Russia exchange hundreds of POWs as US envoys watch - AFP.com",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnlMdGo3MTlVTHdqandFanZ2eXNqTlFkSTVURlZpdS1UUTdOQkZtUTVhZ1U2dTlPSG8ydXg3RkZzamcwY3BQbHExbFlTR3U2OWZNNGhNcDRtR0xZdFJDZ2JNeXN6QXNFSVNzY0doWktoVl83bXpuVDRSS0tEelN2em5n?oc=5"
-        },
-        {
-          "date": "2026-12-16",
           "source": "PBS",
           "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris - PBS",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVWZUUTdITDJuM193V0tQSE1zNGhiTkd1bTFZS0N4NmlBY2lSclJ5ZVQ4VXlfb1JYQ1oyU2JLNEVVTXJTazVVTlMxWGlpOGstQWFwLTc5ZlpwNFY2NTZvai1rNjR1Snl6WjJDejhmYXdqSDVwOGhhX3pwS01kUGJGX1FtTjZTdzdaM0RJc3FKSlZhUDJSUVFveWFxVnR4bzk1QTBSYXNYVnNDRExqYl9YT0hiNkduSXBfdDd6NUJzQ3V1YmQtVElDVA?oc=5"
         },
         {
-          "date": "2026-12-11",
-          "source": "U.S. Embassy in Ukraine (.gov)",
-          "title": "Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026] - U.S. Embassy in Ukraine (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcW1BaW9LbGs1X2dlNVhoTGpsMDZ1c3NiVGNZcWo3NkFhbE5vMjBSaU9EVnpfOGxrbVl1RGxGdGVwMkpfZHlaV19jaWE5ZFFmbGJucG8xYmRoZ21LM1FXZlJpQzdramt3Qlg0WFZ4czhCemhtbHhOYk9yeVNsX2cxMGt4VGhrMDRXTmVsZnpOMEpSTXBaOXl0M3QxZlhoNEoxc3VQQg?oc=5"
+          "date": "2026-12-15",
+          "source": "UN News",
+          "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds - UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tSU9HTngwbGZudjl0S3dveWl2dThzeWJUdjFCOXhmMml3WkJnc0xNZVJKbnpBSHdicG5tNWd0amp6aXJhY0NWelRBTW4tZzVPT0FRQjFscw?oc=5"
         }
       ],
-      "reasons": "4 outlets this window",
-      "score": 4,
-      "sourceCount": 3,
-      "state": "RISING",
-      "topic": "ukraine war"
-    },
-    {
-      "links": [
-        {
-          "date": "2026-12-16",
-          "source": "Alaska Beacon",
-          "title": "Alaska projects enormous budget surplus due to Iran war’s high petroleum prices - Alaska Beacon",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNE8xNjRqaUhuNUNUaHcxWGpZX3o5UmttZkI4WTRHZGJoTTVLMkVqbGxCMy1FQ1otTkY5Rko2djFsTENua1Z5ZzVWbHh6SU9DQVMwX3p1ZndWTFdsSnI3YzRtYjh5em91V2x1b0Rqb19RTWtFLXFVZ2dLVjJWZ2VvR05VN0hiMnpmZmdPMzU3RjZ2aWZIRlB6Y2c4RWFnQThTVGNpdXdXemo4U1B3bkZWdWxuNGtBUQ?oc=5"
-        },
-        {
-          "date": "2026-12-12",
-          "source": "The New York Times",
-          "title": "Iran War Could Usher in a New Energy World Order - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5"
-        }
-      ],
-      "reasons": "4 outlets this window",
-      "score": 4,
+      "reasons": "5 outlets this window",
+      "score": 5,
       "sourceCount": 2,
       "state": "RISING",
-      "topic": "iran war"
+      "topic": "ukraine war"
     }
   ]
 }
