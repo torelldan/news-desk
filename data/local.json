@@ -11,10 +11,10 @@
       "date": "2026-12-18",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 18, 2026 12:11 PM CT",
+      "label": "Dec 18, 2026 8:00 PM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-18T12:11:59-06:00",
+      "published": "2026-12-18T20:00:22-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -25,6 +25,48 @@
       ],
       "title": "No active NWS alert for Thompson's Station (37179)",
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
+    },
+    {
+      "action": "Read the source. No kit change unless you are in the named area.",
+      "confidence": "reported",
+      "date": "2026-12-18",
+      "id": "local-road:09b8eb2b3fef1aee",
+      "kind": "road",
+      "label": "2026-12-18",
+      "lane": "local",
+      "note": "Scheduled Road Work",
+      "published": "2026-12-18T20:00:22-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "TDOT SmartWay",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee",
+        "williamson"
+      ],
+      "title": "Interstate 65 SB in Williamson County - near MILE MARKER 73 Scheduled Road Work reported at 12/18/2026 1:20 PM (CT). SB 2 right lanes (of 4 lanes) blocked, right shoulder blocked.",
+      "url": "https://smartway.tn.gov/"
+    },
+    {
+      "action": "Read the source. No kit change unless you are in the named area.",
+      "confidence": "reported",
+      "date": "2026-12-18",
+      "id": "local-road:69b07f396b0d5441",
+      "kind": "road",
+      "label": "2026-12-18",
+      "lane": "local",
+      "note": "Scheduled Road Work",
+      "published": "2026-12-18T20:00:22-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "TDOT SmartWay",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee",
+        "williamson"
+      ],
+      "title": "Interstate 65 NB in Williamson County - near MILE MARKER 74 Scheduled Road Work reported at 12/18/2026 1:22 PM (CT). NB no lanes blocked.",
+      "url": "https://smartway.tn.gov/"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
