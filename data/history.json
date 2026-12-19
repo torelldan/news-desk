@@ -14026,7 +14026,7 @@
     },
     {
       "date": "2026-12-19",
-      "label": "Dec 19, 2026 8:56 AM CT",
+      "label": "Dec 19, 2026 12:46 PM CT",
       "outlooks": [
         {
           "id": "quake:9e4c949138ebdfac",
@@ -14059,7 +14059,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "nws:e3f1f894b49c0b9a",
+          "id": "gdacs:80900fca334e8e24",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:7eb02d474f56d9b7",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14075,16 +14080,6 @@
         },
         {
           "id": "gdacs:24627414c2ecf840",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:ed1e28b903a5321e",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:8b8bc4132071a0be",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14169,12 +14164,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:80ed06b99b282f39",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:bdfc90fe5a7cc38c",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:bdfc90fe5a7cc38c",
+          "id": "headline:3697597eb36beb83",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14204,11 +14199,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:e011703ae2ef7bb6",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:a2c72220f6b28189",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
@@ -14219,17 +14209,22 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:9038ef6c6dc4ba4c",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:779add7786bfe335",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
+          "id": "headline:b7b9382d91d07cfc",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:904f1f9187a08fd0",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:32fae8aac86477e4",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14255,11 +14250,6 @@
         },
         {
           "id": "headline:5457bb23d7d8e9ca",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:b95ea20b4479b951",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14339,6 +14329,11 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:527dd440b7e80b00",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:63f7e4bc3d3b3d2f",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
@@ -14382,10 +14377,16 @@
           "title": "M5.7 46 km ENE of Ossora, Russia"
         },
         {
-          "id": "nws:e3f1f894b49c0b9a",
-          "kind": "nws",
+          "id": "gdacs:80900fca334e8e24",
+          "kind": "gdacs",
           "severity": "STANDBY",
-          "title": "Freezing Fog Advisory"
+          "title": "Earthquake in Fiji"
+        },
+        {
+          "id": "gdacs:7eb02d474f56d9b7",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Afghanistan"
         },
         {
           "id": "gdacs:541adeccebc272b1",
@@ -14404,18 +14405,6 @@
           "kind": "gdacs",
           "severity": "STANDBY",
           "title": "Earthquake in Guatemala"
-        },
-        {
-          "id": "gdacs:ed1e28b903a5321e",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in Myanmar"
-        },
-        {
-          "id": "gdacs:8b8bc4132071a0be",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Forest fires in Australia"
         },
         {
           "id": "who:d0658bd605b9ab65",
@@ -14514,16 +14503,16 @@
           "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack - CNBC"
         },
         {
-          "id": "headline:80ed06b99b282f39",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave - Forbes"
-        },
-        {
           "id": "headline:bdfc90fe5a7cc38c",
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Nestlé hit with lawsuit as cyberattack fallout escalates - FoodNavigator.com"
+        },
+        {
+          "id": "headline:3697597eb36beb83",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Australia’s largest grocery store faces some empty shelves after cyberattack - NBC News"
         },
         {
           "id": "headline:a3098be71f3c7c3a",
@@ -14556,12 +14545,6 @@
           "title": "What Happens After Election Day? Canvassing, Certification and Seating Members of Congress - Campaign Legal Center"
         },
         {
-          "id": "headline:e011703ae2ef7bb6",
-          "kind": "usgov",
-          "severity": "STANDBY",
-          "title": "Congress Must Deliver | Senator Andy Kim - Letters from an American | Heather Cox Richardson"
-        },
-        {
           "id": "headline:a2c72220f6b28189",
           "kind": "usgov",
           "severity": "STANDBY",
@@ -14574,22 +14557,28 @@
           "title": "From Antalya to Addis: Turning Climate Ambition into Action - Sustainable Energy for All | SEforALL"
         },
         {
-          "id": "headline:9038ef6c6dc4ba4c",
-          "kind": "climate",
-          "severity": "STANDBY",
-          "title": "COP31: Limited progress toward a just and gender-equal climate transition - UN Women"
-        },
-        {
           "id": "headline:779add7786bfe335",
           "kind": "windstorm",
           "severity": "STANDBY",
           "title": "Weather, Atlantic storm Charles arriving in Italy. Betti (Cnr): \"Cloudbursts between Thursday and Friday, here are the regions at risk\" - jiji press"
         },
         {
+          "id": "headline:b7b9382d91d07cfc",
+          "kind": "climate",
+          "severity": "STANDBY",
+          "title": "COP31 Failed. What Next for Climate Adaptation? - New Security Beat"
+        },
+        {
           "id": "headline:904f1f9187a08fd0",
           "kind": "diplomacy",
           "severity": "STANDBY",
           "title": "Japan vows additional $3.5 bil. in aid to Ukraine at online G7 meeting - Japan Wire by Kyodo News"
+        },
+        {
+          "id": "headline:32fae8aac86477e4",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Midterm Elections 2026: Congress Polls, Charts and More - NBC News"
         },
         {
           "id": "headline:5c8c20590d4d30f2",
@@ -14620,12 +14609,6 @@
           "kind": "israel",
           "severity": "STANDBY",
           "title": "Israel’s new government: Caught between the need for change and a survival battle - Chatham House"
-        },
-        {
-          "id": "headline:b95ea20b4479b951",
-          "kind": "windstorm",
-          "severity": "STANDBY",
-          "title": "Storm Bruna is weakening in southern Gran Canaria, but weather warnings will return on Tuesday. - Maspalomas 24h"
         },
         {
           "id": "headline:7243796459d81a92",
@@ -14716,6 +14699,12 @@
           "kind": "global",
           "severity": "STANDBY",
           "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire - AP News"
+        },
+        {
+          "id": "headline:527dd440b7e80b00",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "South Africa laments Kenya and Nigeria’s silence on its exclusion from G20 summit - AP News"
         },
         {
           "id": "headline:63f7e4bc3d3b3d2f",

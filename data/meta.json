@@ -1,9 +1,12 @@
 {
   "baseline": false,
   "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Global: Water polo-Russia thrown out of women's World Cup event after EU sanctions - Reuters. Rising topic: iran war (4 outlets this window).",
-  "checkedAt": "2026-12-19T08:56:11-06:00",
-  "checkedLabel": "Dec 19, 2026 8:56 AM CT",
-  "errors": [],
+  "checkedAt": "2026-12-19T12:46:37-06:00",
+  "checkedLabel": "Dec 19, 2026 12:46 PM CT",
+  "errors": [
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
+    "SubTel Forum: mismatched tag: line 93, column 2"
+  ],
   "retainDays": 120,
   "spikes": {
     "labs": [],
@@ -94,35 +97,6 @@
         "links": [
           {
             "source": "WSJ",
-            "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1RFdHRncFppdTRnRHJXUnFxNXRSTzM5UEZCWUgwRTZTQThJU0FLX0JFcGE2bEdENEhIYjd3ZWVDWUVUTl9kZ1NfMmRYc0VmVDdTZHFnS3VnVGlXbWd1eXJzb3RUaS1BZldWalFZSlBoXzktTVdVallOSmZLSVVGX21ZSmdnQ3kzdzlOazRmdkFXSW1uaGtpSF9RYnphZldiX19icGo3WQ?oc=5"
-          },
-          {
-            "source": "Yahoo! Finance Canada",
-            "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank - Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2ZOMjBhUFFDRk9nbkFmU003MklUR19MWk9qUnNNYk1mUVVqZk9iZnFEWHpKbklBa0pmSmxoS3I0ZXNQd2YtTk9DZURoTDJLcWl4Yms5ZGMxLUttTGE0T3dGcFZwY2FKUW03b1UxRUdnbFhlaWY1bFkteHZNZWh3eU1iSWtZTkJwRHlTOQ?oc=5"
-          },
-          {
-            "source": "The Real Economy Blog",
-            "title": "Bank of Canada raises interest rate to 2.75% to curb spread of inflation - The Real Economy Blog",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEtxQTZzSThwNTFXZW05Mkt4cGhUeTZ6eWpEd2pxRFFPN09ZTnNHQ3FMNnphTjkycURqVVU1M2RFWVd1b0JrNl8yN3o2NFhQSGkzczNZdFc4VEhwbnRUQVBRWGVzWWVweXZpeGQ1NWRxRko0N1FrZjY5M0tXT3pLTnZzUXdWNUJmbXNQWjNjTkl1NFBJZGNRTTlYQXJDWTg3aDA2WA?oc=5"
-          },
-          {
-            "source": "Yahoo! Finance Canada",
-            "title": "Bank of Canada raises interest rate to 2.75%, saying economy can absorb the hike - Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGptY1k1VG5nN09lXzJPZE5kbjNxdTZ1ekxtdHdVTjlrU0Nmc1czN0NRazlWU2EzN0VWQ3BuWDVYZF9QN0lkWHpucjZyZE95OV8wOGQzVXRrWDVnQmFUc3c2dU42RU83STRwMDE4VGlMWmcwZExZX090b1RXTHRJYTJtZ0Z2RWZV?oc=5"
-          }
-        ],
-        "outlets": 6,
-        "region": "North America",
-        "state": "RISING",
-        "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ",
-        "topic": "interest rates"
-      },
-      {
-        "links": [
-          {
-            "source": "WSJ",
             "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says - WSJ",
             "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU216WHpKQkRfVnRiUnBaelk0WXprQ1lhUWVIU19ESTVGV1Vsb3BEVDh1RnluVmhqSklXaGI4VzdiWHpZOXZXWnhmaVR2OXVOWWNSaHNZWmVfZkcwTmoyekNvRjB2RDhndmV6ZjZ1REgxQkdYSjJDWnJza3BRUlNHQ2N1OVNfbE1mN00wOUlyaWtXM0p3MEZvdFhEVGh4YmhmMWhFZGY4d1FSX2doNVZTMzlXR0U4QWRKNm9jS3A1M0FlLVluNkE?oc=5"
           },
@@ -147,6 +121,35 @@
         "state": "RISING",
         "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says - WSJ",
         "topic": "inflation"
+      },
+      {
+        "links": [
+          {
+            "source": "WSJ",
+            "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1RFdHRncFppdTRnRHJXUnFxNXRSTzM5UEZCWUgwRTZTQThJU0FLX0JFcGE2bEdENEhIYjd3ZWVDWUVUTl9kZ1NfMmRYc0VmVDdTZHFnS3VnVGlXbWd1eXJzb3RUaS1BZldWalFZSlBoXzktTVdVallOSmZLSVVGX21ZSmdnQ3kzdzlOazRmdkFXSW1uaGtpSF9RYnphZldiX19icGo3WQ?oc=5"
+          },
+          {
+            "source": "Yahoo! Finance Canada",
+            "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2ZOMjBhUFFDRk9nbkFmU003MklUR19MWk9qUnNNYk1mUVVqZk9iZnFEWHpKbklBa0pmSmxoS3I0ZXNQd2YtTk9DZURoTDJLcWl4Yms5ZGMxLUttTGE0T3dGcFZwY2FKUW03b1UxRUdnbFhlaWY1bFkteHZNZWh3eU1iSWtZTkJwRHlTOQ?oc=5"
+          },
+          {
+            "source": "The Real Economy Blog",
+            "title": "Bank of Canada raises interest rate to 2.75% to curb spread of inflation - The Real Economy Blog",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEtxQTZzSThwNTFXZW05Mkt4cGhUeTZ6eWpEd2pxRFFPN09ZTnNHQ3FMNnphTjkycURqVVU1M2RFWVd1b0JrNl8yN3o2NFhQSGkzczNZdFc4VEhwbnRUQVBRWGVzWWVweXZpeGQ1NWRxRko0N1FrZjY5M0tXT3pLTnZzUXdWNUJmbXNQWjNjTkl1NFBJZGNRTTlYQXJDWTg3aDA2WA?oc=5"
+          },
+          {
+            "source": "Yahoo! Finance Canada",
+            "title": "Bank of Canada raises interest rate to 2.75%, saying economy can absorb the hike - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGptY1k1VG5nN09lXzJPZE5kbjNxdTZ1ekxtdHdVTjlrU0Nmc1czN0NRazlWU2EzN0VWQ3BuWDVYZF9QN0lkWHpucjZyZE95OV8wOGQzVXRrWDVnQmFUc3c2dU42RU83STRwMDE4VGlMWmcwZExZX090b1RXTHRJYTJtZ0Z2RWZV?oc=5"
+          }
+        ],
+        "outlets": 5,
+        "region": "North America",
+        "state": "RISING",
+        "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ",
+        "topic": "interest rates"
       },
       {
         "links": [
@@ -185,8 +188,8 @@
             "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5"
           },
           {
-            "source": "Bloomberg",
-            "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg",
+            "source": "Bloomberg.com",
+            "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg.com",
             "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5"
           },
           {

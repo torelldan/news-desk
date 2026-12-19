@@ -320,9 +320,9 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlFWTW1yTkczd0dnZ2M5N2szR05LUG5sU1dHMENDQkdZZ0hjejVWQm1JOURNeVh1UWlaaU5vUjhUc0wxM0VRWkpFV01DS2xLSXRuM3VBaEUyVzVld211WFB0emJPUHBPZUZlcmlCU3BsVWV2ckdmZXA2QjVmbEppMGs5RjVRMUhYS01EaUVR?oc=5",
-          "published": "2026-12-11T06:06:00-06:00",
+          "published": "2026-12-11T02:00:00-06:00",
           "date": "2026-12-11",
-          "label": "Dec 11, 2026 6:06 AM CT",
+          "label": "Dec 11, 2026 2:00 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -551,9 +551,9 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlRDRW9ZendjdXdObnFuU0EyMWdJRXRFQ1F1el9MYmZNekdCcWFqdGE5LU5Ecm9VVmtPa28xVWl6TlR5SUZyU2N0di04WnRXelNGcDNKOHhpbko3QWtkQi1Ibm52WHhUaG9pbFBvRFJsdElqeHBhSVpTWm9ac096eWxPNTBDMzRoc2xwQkNqSFphMXZvV2dna1A5blpFYU40bV93NXRKN0ZXSjh2ajYw?oc=5",
-          "published": "2026-12-10T01:15:36-06:00",
+          "published": "2026-12-10T02:00:00-06:00",
           "date": "2026-12-10",
-          "label": "Dec 10, 2026 1:15 AM CT",
+          "label": "Dec 10, 2026 2:00 AM CT",
           "weekday": "Thu",
           "timeKnown": true,
           "tags": [
@@ -1341,6 +1341,27 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:a6087d4b029799a5",
+          "kind": "headline",
+          "lane": "news",
+          "source": "mpamag.com",
+          "sourceId": "headline",
+          "title": "Big banks lift prime rate after Bank of Canada hike - mpamag.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaGY5aU1GUWRTOE55c0FPVXN3cGY5SWlxb1RwNFFVbFdTa2xKNFNOM3k3N001allrTjdJMHNqbklWOE01LVFJb2dTUHFlYVZ0aFB6VHZvcVpzRVA5Q0FpMlh2MmZtMnd6Zkl3ZDI1dWxleTVsTklVSUxYb0ZRV3N3V2J1T1dXeUFjTUFNSUVWQVF3bjljcDBwQXBtS2p5cFpqZDg2akowNWNpSGNncTJ2WjZ5X2xNaW8yc3c?oc=5",
+          "published": "2026-12-10T13:34:22-06:00",
+          "date": "2026-12-10",
+          "label": "Dec 10, 2026 1:34 PM CT",
+          "weekday": "Thu",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:d0777923d6e98093",
           "kind": "headline",
           "lane": "news",
@@ -1822,58 +1843,9 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:e00e33cef496afda",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Investing.com",
-          "sourceId": "headline",
-          "title": "Bank of Canada hikes interest rates as economic resilience revives inflation fears - Investing.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlhtZTZvX1EyZDhEN1VWRVg5Y0F6YVdJQkFRRGs2YS11UG03VUJ6cXNjeDBfWWVPS3ItZVhONG1ZWlZ3UHEteW1aMnlhbmZtRm5tU1FvQnIzRzlvT3JhcHlXcjNoMElXaFZrNkU3MDE3OURUbTI0Tzhrc2ZqWEtweU5JSFBJODhHWmJxVDB2YW5ubF9pSGYyd1FtMTJpR2l2UEQ0NkdNYkFIc2NmS1RER01BUV9MTVdFR3h6YU00ZjhISWlEa0R4bE41WXlxQVk?oc=5",
-          "published": "2026-12-09T02:00:00-06:00",
-          "date": "2026-12-09",
-          "label": "Dec 9, 2026 2:00 AM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
-        {
-          "topic": "interest rates",
-          "outlets": 6,
-          "state": "RISING",
-          "links": [
-            {
-              "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1RFdHRncFppdTRnRHJXUnFxNXRSTzM5UEZCWUgwRTZTQThJU0FLX0JFcGE2bEdENEhIYjd3ZWVDWUVUTl9kZ1NfMmRYc0VmVDdTZHFnS3VnVGlXbWd1eXJzb3RUaS1BZldWalFZSlBoXzktTVdVallOSmZLSVVGX21ZSmdnQ3kzdzlOazRmdkFXSW1uaGtpSF9RYnphZldiX19icGo3WQ?oc=5",
-              "source": "WSJ"
-            },
-            {
-              "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank - Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2ZOMjBhUFFDRk9nbkFmU003MklUR19MWk9qUnNNYk1mUVVqZk9iZnFEWHpKbklBa0pmSmxoS3I0ZXNQd2YtTk9DZURoTDJLcWl4Yms5ZGMxLUttTGE0T3dGcFZwY2FKUW03b1UxRUdnbFhlaWY1bFkteHZNZWh3eU1iSWtZTkJwRHlTOQ?oc=5",
-              "source": "Yahoo! Finance Canada"
-            },
-            {
-              "title": "Bank of Canada raises interest rate to 2.75% to curb spread of inflation - The Real Economy Blog",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEtxQTZzSThwNTFXZW05Mkt4cGhUeTZ6eWpEd2pxRFFPN09ZTnNHQ3FMNnphTjkycURqVVU1M2RFWVd1b0JrNl8yN3o2NFhQSGkzczNZdFc4VEhwbnRUQVBRWGVzWWVweXZpeGQ1NWRxRko0N1FrZjY5M0tXT3pLTnZzUXdWNUJmbXNQWjNjTkl1NFBJZGNRTTlYQXJDWTg3aDA2WA?oc=5",
-              "source": "The Real Economy Blog"
-            },
-            {
-              "title": "Bank of Canada raises interest rate to 2.75%, saying economy can absorb the hike - Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGptY1k1VG5nN09lXzJPZE5kbjNxdTZ1ekxtdHdVTjlrU0Nmc1czN0NRazlWU2EzN0VWQ3BuWDVYZF9QN0lkWHpucjZyZE95OV8wOGQzVXRrWDVnQmFUc3c2dU42RU83STRwMDE4VGlMWmcwZExZX090b1RXTHRJYTJtZ0Z2RWZV?oc=5",
-              "source": "Yahoo! Finance Canada"
-            }
-          ],
-          "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ"
-        },
         {
           "topic": "inflation",
           "outlets": 6,
@@ -1901,6 +1873,34 @@
             }
           ],
           "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says - WSJ"
+        },
+        {
+          "topic": "interest rates",
+          "outlets": 5,
+          "state": "RISING",
+          "links": [
+            {
+              "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1RFdHRncFppdTRnRHJXUnFxNXRSTzM5UEZCWUgwRTZTQThJU0FLX0JFcGE2bEdENEhIYjd3ZWVDWUVUTl9kZ1NfMmRYc0VmVDdTZHFnS3VnVGlXbWd1eXJzb3RUaS1BZldWalFZSlBoXzktTVdVallOSmZLSVVGX21ZSmdnQ3kzdzlOazRmdkFXSW1uaGtpSF9RYnphZldiX19icGo3WQ?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank - Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2ZOMjBhUFFDRk9nbkFmU003MklUR19MWk9qUnNNYk1mUVVqZk9iZnFEWHpKbklBa0pmSmxoS3I0ZXNQd2YtTk9DZURoTDJLcWl4Yms5ZGMxLUttTGE0T3dGcFZwY2FKUW03b1UxRUdnbFhlaWY1bFkteHZNZWh3eU1iSWtZTkJwRHlTOQ?oc=5",
+              "source": "Yahoo! Finance Canada"
+            },
+            {
+              "title": "Bank of Canada raises interest rate to 2.75% to curb spread of inflation - The Real Economy Blog",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEtxQTZzSThwNTFXZW05Mkt4cGhUeTZ6eWpEd2pxRFFPN09ZTnNHQ3FMNnphTjkycURqVVU1M2RFWVd1b0JrNl8yN3o2NFhQSGkzczNZdFc4VEhwbnRUQVBRWGVzWWVweXZpeGQ1NWRxRko0N1FrZjY5M0tXT3pLTnZzUXdWNUJmbXNQWjNjTkl1NFBJZGNRTTlYQXJDWTg3aDA2WA?oc=5",
+              "source": "The Real Economy Blog"
+            },
+            {
+              "title": "Bank of Canada raises interest rate to 2.75%, saying economy can absorb the hike - Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGptY1k1VG5nN09lXzJPZE5kbjNxdTZ1ekxtdHdVTjlrU0Nmc1czN0NRazlWU2EzN0VWQ3BuWDVYZF9QN0lkWHpucjZyZE95OV8wOGQzVXRrWDVnQmFUc3c2dU42RU83STRwMDE4VGlMWmcwZExZX090b1RXTHRJYTJtZ0Z2RWZV?oc=5",
+              "source": "Yahoo! Finance Canada"
+            }
+          ],
+          "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ"
         }
       ]
     },
@@ -2014,6 +2014,27 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:3fe61c6099363243",
+          "kind": "headline",
+          "lane": "news",
+          "source": "CME Group",
+          "sourceId": "headline",
+          "title": "BRL/USD - CME Group",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MdkJlbEJiOFNpZ2RhcFprekFxdDZISi0zOTg3QVhRWm1XYzBzdUt2di1zMnpMbWlVU2dFb1FJeE1TYlRvV2treFkwTVRhcjlhaHBkRDBhQ3dNVldzYm1lcFNQWkE1ZVFWX1dZUHRXU2NZZDRO?oc=5",
+          "published": "2026-12-17T02:00:00-06:00",
+          "date": "2026-12-17",
+          "label": "Dec 17, 2026 2:00 AM CT",
+          "weekday": "Thu",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:18a693254a2e9b0d",
           "kind": "headline",
           "lane": "news",
@@ -2089,27 +2110,6 @@
           "published": "2026-12-16T06:30:00-06:00",
           "date": "2026-12-16",
           "label": "Dec 16, 2026 6:30 AM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:3fe61c6099363243",
-          "kind": "headline",
-          "lane": "news",
-          "source": "CME Group",
-          "sourceId": "headline",
-          "title": "BRL/USD - CME Group",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MdkJlbEJiOFNpZ2RhcFprekFxdDZISi0zOTg3QVhRWm1XYzBzdUt2di1zMnpMbWlVU2dFb1FJeE1TYlRvV2treFkwTVRhcjlhaHBkRDBhQ3dNVldzYm1lcFNQWkE1ZVFWX1dZUHRXU2NZZDRO?oc=5",
-          "published": "2026-12-16T06:05:57-06:00",
-          "date": "2026-12-16",
-          "label": "Dec 16, 2026 6:05 AM CT",
           "weekday": "Wed",
           "timeKnown": true,
           "tags": [
@@ -2798,6 +2798,27 @@
       ],
       "headlines": [
         {
+          "id": "headline:53fa154226a2918b",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Investing.com India",
+          "sourceId": "headline",
+          "title": "Russia shares lower at close of trade; MOEX Russia Index down 1.07% - Investing.com India",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc0t1QmtpbEtHZ1U1aWtUQ2tGU3daa3ZqZVh3bGZjX1pGb3pHMXFBNVlqdmdxSVF4bGEwRk5CVGRabzYyTDFHU3FYUEtvSWQtNTZDYmxzeUR0dEYyVTdLbmRuX0h3ZFJ1R2dEeHp2dy1xM3FfRVZPOTc3QXdIeFU3R1lBdzBocUZyN3JhSDdyamQydXdaR2Y2RUFOel9ZdXNKVWFsdU5ZZktyTkNGdG85cDV3VXlOQmprdG40ZA?oc=5",
+          "published": "2026-12-18T22:13:39-06:00",
+          "date": "2026-12-18",
+          "label": "Dec 18, 2026 10:13 PM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:3258c04d3b3f95c5",
           "kind": "headline",
           "lane": "news",
@@ -3218,27 +3239,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:a0cc4cfd8aa602db",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Investing.com",
-          "sourceId": "headline",
-          "title": "Russia stocks lower at close of trade; MOEX Russia Index down 1.15% - Investing.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNczVPdVhHSWwyNFgwRHppdWZCTU9NSTA0cDhfQ2dfbFNROW84T1Nka1phS0pVMlRybXExQXo5RjJmNmxsWXlxRjBvQU1xWmROOXZ0bFZsUVZreXVHZThxa0NEYzg1T1Z3WWhJZnpJWlhVTWVZVXVHM2ZCR3cxTERpcnFPNHEwRmRhLXRzbXEwWm5Oa3Q2eVVXVHc3N2xJTUZZSjdwSENyLU9ReWxKaTQyNnBMQUQ0RU5GRlNJSEdB?oc=5",
-          "published": "2026-12-07T15:48:38-06:00",
-          "date": "2026-12-07",
-          "label": "Dec 7, 2026 3:48 PM CT",
-          "weekday": "Mon",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:f285cf49dc85e6d2",
           "kind": "headline",
           "lane": "news",
@@ -3251,6 +3251,27 @@
           "published": "2026-12-07T15:40:43-06:00",
           "date": "2026-12-07",
           "label": "Dec 7, 2026 3:40 PM CT",
+          "weekday": "Mon",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:a0cc4cfd8aa602db",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Investing.com",
+          "sourceId": "headline",
+          "title": "Russia stocks lower at close of trade; MOEX Russia Index down 1.15% - Investing.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNczVPdVhHSWwyNFgwRHppdWZCTU9NSTA0cDhfQ2dfbFNROW84T1Nka1phS0pVMlRybXExQXo5RjJmNmxsWXlxRjBvQU1xWmROOXZ0bFZsUVZreXVHZThxa0NEYzg1T1Z3WWhJZnpJWlhVTWVZVXVHM2ZCR3cxTERpcnFPNHEwRmRhLXRzbXEwWm5Oa3Q2eVVXVHc3N2xJTUZZSjdwSENyLU9ReWxKaTQyNnBMQUQ0RU5GRlNJSEdB?oc=5",
+          "published": "2026-12-07T02:00:00-06:00",
+          "date": "2026-12-07",
+          "label": "Dec 7, 2026 2:00 AM CT",
           "weekday": "Mon",
           "timeKnown": true,
           "tags": [
@@ -3608,27 +3629,6 @@
           "published": "2026-11-23T15:51:53-06:00",
           "date": "2026-11-23",
           "label": "Nov 23, 2026 3:51 PM CT",
-          "weekday": "Mon",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:10fae9af60e196e3",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Investing.com",
-          "sourceId": "headline",
-          "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.22% - Investing.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEhqcjk2Z3hpVFpOYlo5OVlQbzhZaXJWdHhuSGFkaE5TWGRqSno2LTlBQ2lySS03RDFRYjFmUEtpUXR0eVpNSmhpdzBGYmpnV2NTN3U4dHhib2VITzlhV2xyeWhQNzR4NkR3c2dZdVJqTVFaalNIc09VZzhnemY0ejVFWkRYMFNHUXFxUXpDTWhYQllHTE5yelFDVFJiZVVNcl9GVWJCaGU3ZzBPaE1lZmF3OHRSdFpIV0pSbw?oc=5",
-          "published": "2026-11-23T15:32:11-06:00",
-          "date": "2026-11-23",
-          "label": "Nov 23, 2026 3:32 PM CT",
           "weekday": "Mon",
           "timeKnown": true,
           "tags": [
@@ -4300,27 +4300,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:e6317873e7a79d93",
-          "kind": "headline",
-          "lane": "news",
-          "source": "South China Morning Post",
-          "sourceId": "headline",
-          "title": "Beijing urges officials to ‘move quickly’ to keep economy, markets stable - South China Morning Post",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2hzR1BaMGdWQl8yZzRpWUdJN1dZWFZ1ODhKMWc0ZTl3TUprLXlSMXRjRXBhQUxfQXNpZmtRVkpDMmxRWHFMT1UtbVVGZFZxSmZGYWZBcml1TDllQjZrOHBta3NTWmJ5aDg5dFBSdjFtTFZfNU9oNkd0R1QyQVBEVkZLVk5sTmpfYzFNQjVELVpxd1VhZjJWTDZ6QV91Y2hZSENVaTdoWjdEamQ3MlZnMmZ1WFVuQW52aU82bnVnMjfSAcABQVVfeXFMT2VwSVk0RlFwUERWSks2R3VtVVdUcWg1blh1MVYwSWV1Ykw0YmFfTmV3a25HVWF1c0RBeXlMeWdLWUhaNnlqaDRDM2FKQ29DamhGS3ZLV1habFJyenRhTTBPZFBzdXg5MUtqOUVLaUd0SUlzd1pwcE53RGpRaF94ZG5ycGJwOEtReVRTek5VdmJ4UVhmYVczQURsTDZlRFBrWldrVHBTbUx2OUpPcFFlbzlZRXJtcE1DVmROUW9WUjh6?oc=5",
-          "published": "2026-12-11T07:12:19-06:00",
-          "date": "2026-12-11",
-          "label": "Dec 11, 2026 7:12 AM CT",
-          "weekday": "Fri",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:b38ac13bdf0415c3",
           "kind": "headline",
           "lane": "news",
@@ -4417,6 +4396,27 @@
           "published": "2026-12-11T02:23:27-06:00",
           "date": "2026-12-11",
           "label": "Dec 11, 2026 2:23 AM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:e6317873e7a79d93",
+          "kind": "headline",
+          "lane": "news",
+          "source": "South China Morning Post",
+          "sourceId": "headline",
+          "title": "Beijing urges officials to ‘move quickly’ to keep economy, markets stable - South China Morning Post",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2hzR1BaMGdWQl8yZzRpWUdJN1dZWFZ1ODhKMWc0ZTl3TUprLXlSMXRjRXBhQUxfQXNpZmtRVkpDMmxRWHFMT1UtbVVGZFZxSmZGYWZBcml1TDllQjZrOHBta3NTWmJ5aDg5dFBSdjFtTFZfNU9oNkd0R1QyQVBEVkZLVk5sTmpfYzFNQjVELVpxd1VhZjJWTDZ6QV91Y2hZSENVaTdoWjdEamQ3MlZnMmZ1WFVuQW52aU82bnVnMjfSAcABQVVfeXFMT2VwSVk0RlFwUERWSks2R3VtVVdUcWg1blh1MVYwSWV1Ykw0YmFfTmV3a25HVWF1c0RBeXlMeWdLWUhaNnlqaDRDM2FKQ29DamhGS3ZLV1habFJyenRhTTBPZFBzdXg5MUtqOUVLaUd0SUlzd1pwcE53RGpRaF94ZG5ycGJwOEtReVRTek5VdmJ4UVhmYVczQURsTDZlRFBrWldrVHBTbUx2OUpPcFFlbzlZRXJtcE1DVmROUW9WUjh6?oc=5",
+          "published": "2026-12-11T02:00:00-06:00",
+          "date": "2026-12-11",
+          "label": "Dec 11, 2026 2:00 AM CT",
           "weekday": "Fri",
           "timeKnown": true,
           "tags": [
@@ -4559,12 +4559,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:2c3ddc3bca5276de",
+          "id": "headline:e042aa29fc617469",
           "kind": "headline",
           "lane": "news",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "sourceId": "headline",
-          "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg",
+          "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg.com",
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
@@ -5418,9 +5418,9 @@
               "source": "Morningstar"
             },
             {
-              "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg",
+              "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg.com",
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
-              "source": "Bloomberg"
+              "source": "Bloomberg.com"
             },
             {
               "title": "ECB raises interest rates again under ‘cloud of uncertainty’ - The Economic Times",
@@ -6339,6 +6339,27 @@
       ],
       "headlines": [
         {
+          "id": "headline:06275c681bce956b",
+          "kind": "headline",
+          "lane": "news",
+          "source": "TradingView",
+          "sourceId": "headline",
+          "title": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too - TradingView",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcVZfRHZFRmZ4Um9SM0tIVE1UVXlMMm5SWk9JTWE2dlFyaTFaYlJqVlhvLV9GN1NNMmVFaWRUQzEzbklPNVhJYUxKLUZ6V25MVWxjV0s2OFczUjMyMXlfYkR2LWlLVktZbW12cmlEQjhlc2F3NmROb3RsUGYxaGdhZzVqcUppSUZDbFg4R0hFNGQ2N3RWaUwybUJJVnFEWUR5VmRNYnB4S0xvb2liX3VLSHRhZDlXdWVoUmhNdEdvR0wwVHJvNjRHd2JRQQ?oc=5",
+          "published": "2026-12-18T07:22:03-06:00",
+          "date": "2026-12-18",
+          "label": "Dec 18, 2026 7:22 AM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:9ea192c7a23f6b41",
           "kind": "headline",
           "lane": "news",
@@ -7149,27 +7170,6 @@
           "published": "2026-12-14T06:32:33-06:00",
           "date": "2026-12-14",
           "label": "Dec 14, 2026 6:32 AM CT",
-          "weekday": "Mon",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:37677dddfced7b08",
-          "kind": "headline",
-          "lane": "news",
-          "source": "The Economic Times",
-          "sourceId": "headline",
-          "title": "Japan business sentiment hits 35-year high, strengthens case for BOJ rate hike - The Economic Times",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMERtNzlaZDBVNE1IeTIzTVJEdzBQMkhVUTNDNk9WRFgxX1NLZnVqSFRtZEZhS1N6YlJaQlNZQ25rTWFlTWx1WmxfSVhZdFoxTDhhYXpjNG4yanVlVEV3M05MMlRtejhieE5BNUE2dGUxM0JHWkxFb0hjbEphNFlOYUZ1OFRZRmlMbk12Y1dzMVNVMmxmeGZKMDI1OERsa1RwTHRRNGxDNUdONFJ3Q0Z5Nkw5TmdvUFNDQ1NfOGVORnRtWVpmNHRmQVRHOVFpRjI3dVVIM3FBcUdvQURrcldEamNqWGdESFdhTy1nUG54NG43aWo3VzJuRjZRY9IBgAJBVV95cUxNbm9uRkJhelJNUnhlZ0xXZEQ3eWdXWlNlNXhmbWc2andqSFVmUTZZanYySGxCNnBLLXYxclFBSFJlbDZFYzdzdHlxMG52MVNFM1pHcExNX3RfaExuSHhWVno2VThycEg2TUlWWHdZMUVrcWRqVGZxbGViNDBySURIdU1DdHRrT2lsc2RORFRLLWc2b1lXMm1xRWs5STNfYnJUZlAyREU1TmhtaVlvM3FzVEpXeWRxeS1aM3NpeGVFN0ZGekVZZkNsZF9OTGdjYWltRmpOX0ZJNUNOS3ZfNXJ4SGhESlRSbko0YjJrZ181X0FLSWdsbG5ueUgwTlVxTG54?oc=5",
-          "published": "2026-12-14T05:10:58-06:00",
-          "date": "2026-12-14",
-          "label": "Dec 14, 2026 5:10 AM CT",
           "weekday": "Mon",
           "timeKnown": true,
           "tags": [
