@@ -14121,7 +14121,7 @@
     },
     {
       "date": "2026-12-21",
-      "label": "Dec 21, 2026 10:13 AM CT",
+      "label": "Dec 21, 2026 12:49 PM CT",
       "outlooks": [
         {
           "id": "quake:9e4c949138ebdfac",
@@ -14154,6 +14154,16 @@
           "severity": "STANDBY"
         },
         {
+          "id": "nws:aa146eb72d7f2e6e",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:910cde919d23668d",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "gdacs:2289bf42549c69d9",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14176,11 +14186,6 @@
         {
           "id": "gdacs:04d6dcc7678e5390",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:c1e22199c3ec561e",
-          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14220,13 +14225,13 @@
         },
         {
           "id": "cyber:671aa580d2fefd66",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
         },
         {
           "id": "cyber:1beb2da07ab3a3fe",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
         },
         {
           "id": "headline:7fec0fd6f41af483",
@@ -14289,17 +14294,22 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:89b0d53a33982754",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:2129c9c7a411b20c",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:6a86a4bee116b114",
+          "id": "headline:34f82713b77bc92e",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:34f82713b77bc92e",
+          "id": "headline:c02ed3f086368033",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14334,11 +14344,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:737b8d29ec5b820b",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:2bf4a60c57f3ee2f",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
@@ -14349,12 +14354,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:286507418035ca22",
+          "id": "headline:b7b9382d91d07cfc",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:133be5536a4160c2",
+          "id": "headline:904f1f9187a08fd0",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14364,18 +14369,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:1b378da942ba76f0",
+          "id": "headline:6d49bf3bf3ea855a",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:6d90fb217fe7e25c",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:5457bb23d7d8e9ca",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:be8c2070950ff19d",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:1b378da942ba76f0",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14424,14 +14429,14 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:f7592cb9e12d4959",
-          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:b39854d3b9d415b1",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
+        },
+        {
+          "id": "headline:f7592cb9e12d4959",
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
         },
         {
           "id": "headline:80c102a85925ccc7",
@@ -14507,6 +14512,18 @@
           "title": "M5.7 Rat Islands, Aleutian Islands, Alaska"
         },
         {
+          "id": "nws:aa146eb72d7f2e6e",
+          "kind": "nws",
+          "severity": "STANDBY",
+          "title": "High Wind Watch"
+        },
+        {
+          "id": "gdacs:910cde919d23668d",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Malawi"
+        },
+        {
           "id": "gdacs:2289bf42549c69d9",
           "kind": "gdacs",
           "severity": "STANDBY",
@@ -14535,12 +14552,6 @@
           "kind": "gdacs",
           "severity": "STANDBY",
           "title": "Earthquake in Ecuador"
-        },
-        {
-          "id": "gdacs:c1e22199c3ec561e",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Forest fires in South Sudan"
         },
         {
           "id": "who:6c5ef79b77434e16",
@@ -14587,13 +14598,13 @@
         {
           "id": "cyber:671aa580d2fefd66",
           "kind": "cyber",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "title": "CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability"
         },
         {
           "id": "cyber:1beb2da07ab3a3fe",
           "kind": "cyber",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "title": "CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability"
         },
         {
@@ -14669,22 +14680,28 @@
           "title": "Poland calls Krakow shooting rampage 'terrorist' attack - WFMZ.com"
         },
         {
+          "id": "headline:89b0d53a33982754",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Senate passes healthcare package in Congress’ final hours - Healthcare Dive"
+        },
+        {
           "id": "headline:2129c9c7a411b20c",
           "kind": "israel",
           "severity": "STANDBY",
           "title": "Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump - PBS"
         },
         {
-          "id": "headline:6a86a4bee116b114",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Rubio warns of growing threat of Ukraine war spilling over - AFP.com"
-        },
-        {
           "id": "headline:34f82713b77bc92e",
           "kind": "usgov",
           "severity": "STANDBY",
           "title": "What the Next Congress Can Do About Trump’s Tariffs - Council on Foreign Relations"
+        },
+        {
+          "id": "headline:c02ed3f086368033",
+          "kind": "war-ukraine",
+          "severity": "STANDBY",
+          "title": "Rubio warns of growing threat of Ukraine war spilling over - AFP.com"
         },
         {
           "id": "headline:224a6be178e7ea6a",
@@ -14723,12 +14740,6 @@
           "title": "Iran War Could Usher in a New Energy World Order - The New York Times"
         },
         {
-          "id": "headline:737b8d29ec5b820b",
-          "kind": "usgov",
-          "severity": "STANDBY",
-          "title": "Trump’s Retributive Impulses Remain Intact Post-Midterms - The Nation"
-        },
-        {
           "id": "headline:2bf4a60c57f3ee2f",
           "kind": "climate",
           "severity": "STANDBY",
@@ -14741,16 +14752,16 @@
           "title": "Weather, Atlantic storm Charles arriving in Italy. Betti (Cnr): \"Cloudbursts between Thursday and Friday, here are the regions at risk\" - jiji press"
         },
         {
-          "id": "headline:286507418035ca22",
+          "id": "headline:b7b9382d91d07cfc",
           "kind": "climate",
           "severity": "STANDBY",
-          "title": "COP31 2026: The Implementation COP - BNP Paribas CIB"
+          "title": "COP31 Failed. What Next for Climate Adaptation? - New Security Beat"
         },
         {
-          "id": "headline:133be5536a4160c2",
+          "id": "headline:904f1f9187a08fd0",
           "kind": "diplomacy",
           "severity": "STANDBY",
-          "title": "State Minister for Foreign Affairs HORII’s Attendance at the G7 Trade Ministers’ Meeting (Online) (Results) - Ministry of Foreign Affairs of Japan"
+          "title": "Japan vows additional $3.5 bil. in aid to Ukraine at online G7 meeting - Japan Wire by Kyodo News"
         },
         {
           "id": "headline:5c8c20590d4d30f2",
@@ -14759,22 +14770,22 @@
           "title": "Alaska projects enormous budget surplus due to Iran war’s high petroleum prices - Alaska Beacon"
         },
         {
+          "id": "headline:6d49bf3bf3ea855a",
+          "kind": "war-ukraine",
+          "severity": "STANDBY",
+          "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris - PBS"
+        },
+        {
+          "id": "headline:6d90fb217fe7e25c",
+          "kind": "israel",
+          "severity": "STANDBY",
+          "title": "A Jewish Currents Guide to the New Israeli Government - Jewish Currents"
+        },
+        {
           "id": "headline:1b378da942ba76f0",
           "kind": "war-ukraine",
           "severity": "STANDBY",
           "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds - UN News"
-        },
-        {
-          "id": "headline:5457bb23d7d8e9ca",
-          "kind": "israel",
-          "severity": "STANDBY",
-          "title": "Israel’s new government: Caught between the need for change and a survival battle - Chatham House"
-        },
-        {
-          "id": "headline:be8c2070950ff19d",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Security Alert: Maximum Telework at U.S. Embassy Kyiv, Ukraine [11 December 2026] - U.S. Embassy in Ukraine (.gov)"
         },
         {
           "id": "headline:c4aab24f35dcbe33",
@@ -14831,16 +14842,16 @@
           "title": "Doomsday Clock"
         },
         {
-          "id": "headline:f7592cb9e12d4959",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "What's in the EU's 22nd package of sanctions against Russia? - Reuters"
-        },
-        {
           "id": "headline:b39854d3b9d415b1",
           "kind": "global",
           "severity": "ALERT",
           "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine - AP News"
+        },
+        {
+          "id": "headline:f7592cb9e12d4959",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "What's in the EU's 22nd package of sanctions against Russia? - Reuters"
         },
         {
           "id": "headline:80c102a85925ccc7",
@@ -14887,13 +14898,13 @@
       ],
       "trends": [
         {
-          "category": "ukraine-war",
-          "name": "ukraine war",
+          "category": "us-gov",
+          "name": "us gov",
           "volume": null
         },
         {
-          "category": "us-gov",
-          "name": "us gov",
+          "category": "ukraine-war",
+          "name": "ukraine war",
           "volume": null
         },
         {
