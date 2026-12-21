@@ -13974,7 +13974,7 @@
     },
     {
       "date": "2026-12-20",
-      "label": "Dec 20, 2026 12:47 PM CT",
+      "label": "Dec 20, 2026 7:58 PM CT",
       "outlooks": [
         {
           "id": "quake:9e4c949138ebdfac",
@@ -14007,6 +14007,21 @@
           "severity": "STANDBY"
         },
         {
+          "id": "gdacs:04d6dcc7678e5390",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:5eb45d60596dac9d",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "gdacs:c28cd03dc4c02a23",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "gdacs:d967771644cc8b20",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14028,16 +14043,6 @@
         },
         {
           "id": "gdacs:28640ca775bee9b1",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:d58fc34d3627189b",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:bb97bbee475ae3e3",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14087,13 +14092,13 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:249c5e44672c08a1",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:4a17f9eeac2790d5",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:4a17f9eeac2790d5",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:b112e9102dd87d09",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14147,11 +14152,6 @@
           "severity": "ALERT"
         },
         {
-          "id": "headline:45f9adc850712ae4",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:82cefe604256bb14",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14167,12 +14167,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:73758d4136376a87",
+          "id": "headline:28331885f3b145ae",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:d258ab810fc60e9c",
+          "id": "headline:73758d4136376a87",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14184,6 +14184,11 @@
         {
           "id": "headline:7306674d457abba4",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:a2c72220f6b28189",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14219,6 +14224,11 @@
         {
           "id": "headline:5457bb23d7d8e9ca",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:25ab046cedbbc84d",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14282,12 +14292,12 @@
           "severity": "ALERT"
         },
         {
-          "id": "headline:3b2adb596a6ac420",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:418530a3b36adb05",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
         },
         {
-          "id": "headline:418530a3b36adb05",
+          "id": "headline:44a394f238014f3d",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
         },
@@ -14310,11 +14320,6 @@
           "id": "headline:527dd440b7e80b00",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:63f7e4bc3d3b3d2f",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
         }
       ],
       "threats": [
@@ -14355,6 +14360,24 @@
           "title": "M5.7 Rat Islands, Aleutian Islands, Alaska"
         },
         {
+          "id": "gdacs:04d6dcc7678e5390",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Ecuador"
+        },
+        {
+          "id": "gdacs:5eb45d60596dac9d",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Argentina"
+        },
+        {
+          "id": "gdacs:c28cd03dc4c02a23",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Iran"
+        },
+        {
           "id": "gdacs:d967771644cc8b20",
           "kind": "gdacs",
           "severity": "STANDBY",
@@ -14383,18 +14406,6 @@
           "kind": "gdacs",
           "severity": "STANDBY",
           "title": "Earthquake in Indonesia"
-        },
-        {
-          "id": "gdacs:d58fc34d3627189b",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in Southeast Of Easter Island"
-        },
-        {
-          "id": "gdacs:bb97bbee475ae3e3",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in Nicaragua"
         },
         {
           "id": "who:6c5ef79b77434e16",
@@ -14451,16 +14462,16 @@
           "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June - PBS"
         },
         {
-          "id": "headline:249c5e44672c08a1",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Cyberattack hits Australia’s Home Affairs Department - Al Jazeera"
-        },
-        {
           "id": "headline:4a17f9eeac2790d5",
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "ReEmployCT Cyberattack Recovery - CT.GOV-Connecticut's Official State Website (.gov)"
+        },
+        {
+          "id": "headline:b112e9102dd87d09",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Spain’s rail operator hit by cyberattack, compromising personal data - Al Jazeera"
         },
         {
           "id": "headline:0ff589e193475261",
@@ -14523,12 +14534,6 @@
           "title": "Poland calls Krakow shooting rampage 'terrorist' attack - WFMZ.com"
         },
         {
-          "id": "headline:45f9adc850712ae4",
-          "kind": "usgov",
-          "severity": "STANDBY",
-          "title": "Rubio brands Cuba a failed state, says U.S. will accelerate change - The Washington Post"
-        },
-        {
           "id": "headline:82cefe604256bb14",
           "kind": "usgov",
           "severity": "STANDBY",
@@ -14547,16 +14552,16 @@
           "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office - NPR"
         },
         {
+          "id": "headline:28331885f3b145ae",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Trump, again, fuels conspiracy theories that midterms were stolen from Republicans - Democracy Docket"
+        },
+        {
           "id": "headline:73758d4136376a87",
           "kind": "usgov",
           "severity": "STANDBY",
           "title": "Letters: Rubio and Russia | Jolly missed his chance | Amendment 3’s pain - Orlando Sentinel"
-        },
-        {
-          "id": "headline:d258ab810fc60e9c",
-          "kind": "usgov",
-          "severity": "STANDBY",
-          "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept. - The New York Times"
         },
         {
           "id": "headline:325994bc9572c868",
@@ -14569,6 +14574,12 @@
           "kind": "war-iran",
           "severity": "STANDBY",
           "title": "Iran War Could Usher in a New Energy World Order - The New York Times"
+        },
+        {
+          "id": "headline:a2c72220f6b28189",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Marco Rubio considering sitting out 2028 presidential race despite support from donors - report - The Jerusalem Post"
         },
         {
           "id": "headline:2bf4a60c57f3ee2f",
@@ -14611,6 +14622,12 @@
           "kind": "israel",
           "severity": "STANDBY",
           "title": "Israel’s new government: Caught between the need for change and a survival battle - Chatham House"
+        },
+        {
+          "id": "headline:25ab046cedbbc84d",
+          "kind": "israel",
+          "severity": "STANDBY",
+          "title": "Israel's new government approves official inquiry into security failures around the Oct. 7 attacks - PBS"
         },
         {
           "id": "headline:efb48eb47aa95434",
@@ -14685,16 +14702,16 @@
           "title": "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters"
         },
         {
-          "id": "headline:3b2adb596a6ac420",
-          "kind": "global",
-          "severity": "ALERT",
-          "title": "Trump presses South Korea on trade gap, troop costs at summit - Reuters"
-        },
-        {
           "id": "headline:418530a3b36adb05",
           "kind": "global",
           "severity": "ALERT",
           "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters"
+        },
+        {
+          "id": "headline:44a394f238014f3d",
+          "kind": "global",
+          "severity": "ALERT",
+          "title": "Trump presses South Korea on trade gap, troop costs at summit - Reuters"
         },
         {
           "id": "headline:0c34a37b481d36a1",
@@ -14719,12 +14736,6 @@
           "kind": "global",
           "severity": "STANDBY",
           "title": "South Africa laments Kenya and Nigeria’s silence on its exclusion from G20 summit - AP News"
-        },
-        {
-          "id": "headline:63f7e4bc3d3b3d2f",
-          "kind": "global",
-          "severity": "ALERT",
-          "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters"
         }
       ],
       "trends": [
