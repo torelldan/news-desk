@@ -1,37 +1,14 @@
 {
   "baseline": false,
-  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Global: Trump Seeks Sanctions Against BBC After Judge Rebukes Both Sides - Newsweek. Infrastructure: OMS Group Cuts First Steel for CS ALLIANCE (unconfirmed). Rising topic: us gov (4 outlets this window).",
-  "checkedAt": "2026-12-21T18:20:48-06:00",
-  "checkedLabel": "Dec 21, 2026 6:20 PM CT",
-  "errors": [],
+  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Global: Yacht Broker Says Russia Sanctions ‘Destroyed’ Its Business - Bloomberg Law News. Rising topic: us gov (4 outlets this window).",
+  "checkedAt": "2026-12-22T10:37:32-06:00",
+  "checkedLabel": "Dec 22, 2026 10:37 AM CT",
+  "errors": [
+    "SubTel Forum: mismatched tag: line 93, column 2"
+  ],
   "retainDays": 120,
   "spikes": {
-    "labs": [
-      {
-        "field": "ai",
-        "links": [
-          {
-            "source": "OpenAI",
-            "title": "Introducing OpenAI Voyager",
-            "url": "https://openai.com/index/voyager"
-          },
-          {
-            "source": "Axios",
-            "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI - Axios",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5"
-          },
-          {
-            "source": "OpenAI",
-            "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5"
-          }
-        ],
-        "outlets": 2,
-        "state": "EVENT",
-        "title": "Introducing OpenAI Voyager",
-        "topic": "OpenAI"
-      }
-    ],
+    "labs": [],
     "markets": [
       {
         "links": [
@@ -157,14 +134,14 @@
             "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU216WHpKQkRfVnRiUnBaelk0WXprQ1lhUWVIU19ESTVGV1Vsb3BEVDh1RnluVmhqSklXaGI4VzdiWHpZOXZXWnhmaVR2OXVOWWNSaHNZWmVfZkcwTmoyekNvRjB2RDhndmV6ZjZ1REgxQkdYSjJDWnJza3BRUlNHQ2N1OVNfbE1mN00wOUlyaWtXM0p3MEZvdFhEVGh4YmhmMWhFZGY4d1FSX2doNVZTMzlXR0U4QWRKNm9jS3A1M0FlLVluNkE?oc=5"
           },
           {
-            "source": "CBC",
-            "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say - CBC",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GMUFucFJIaU5BemtlQ3l4QlhRZ0hUNG1tZHFsb1RTaEpmeUtfUG5BVkx5N25yVUdXUDluOS1pbEYxVEQ3ck9MaUJqc2MydnJYUzVlY2pjUWtUTzZpTFpkbWdTSzJvOGZaRXlDLUg0ZHluVDA?oc=5"
-          },
-          {
             "source": "WSJ",
             "title": "Canada Inflation Cools to 2.4% in November - WSJ",
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXBkQ3QyR1lvLVZWdFBwVi11N3RRcEdJdndnRjhVNmVyblV0V1lGSDZfSV93dzRSbVBZMWxZSTJHYW9YNmlmVU1sZS13QWkyU2RvTkhzcnRacF9DLXo2NTNSRmdxVUFPd0xTUEt0cDJXV2lHNWxrZW8wQnhQcVE1cllTdkd4MjlYdThpcnV2YVpVeFBaVF9aSnd3?oc=5"
+          },
+          {
+            "source": "CBC",
+            "title": "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say - CBC",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GMUFucFJIaU5BemtlQ3l4QlhRZ0hUNG1tZHFsb1RTaEpmeUtfUG5BVkx5N25yVUdXUDluOS1pbEYxVEQ3ck9MaUJqc2MydnJYUzVlY2pjUWtUTzZpTFpkbWdTSzJvOGZaRXlDLUg0ZHluVDA?oc=5"
           },
           {
             "source": "RBC",
@@ -206,6 +183,30 @@
         "state": "RISING",
         "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ",
         "topic": "interest rates"
+      },
+      {
+        "links": [
+          {
+            "source": "International Business Times",
+            "title": "Brazilian Stock Market Gains More Than 1% on Oil Rally and Global Market Recovery - International Business Times",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CeWdpc2EtdnpqUGVMUzVKSHBXUXFMOWNoTFpDVVNqd3RrT3RtcGhFclJfRUxEOXFoRldaajlRWUJ1eUJvLWpWMU84Mm9yY1RKTTlTaVVpYnlFSzJvRU4tb2FBX05WWFpJWjJXN19R?oc=5"
+          },
+          {
+            "source": "AD HOC NEWS",
+            "title": "Bovespa Closes 0.87% Higher at 165,026 on Oil Support - AD HOC NEWS",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlQwTTRvQ2dPVWFUYzNFeDhQNkdXanhGRXN3SjBLZnREQW9HY3R0OG9fU0RXWWNNSHZrUUN3dDVXdTZFNGJKMEZXdkFHU3EyaFdhQTdOOVRjZFVTalh0NEIzQ3RpeFZXaFFRNWNyRFBOVHJGVzJKTlVUSy1ndThucGdWNkNBYkNPVUJBMTN0V0JFRmJZRllJNTExU1pZRFpwSE83dGNIMXVlUU5wVGxSdkJ4R0JLYXNCRzE1Ym9Rdw?oc=5"
+          },
+          {
+            "source": "Latin Times",
+            "title": "Ibovespa Logs Fourth Straight Loss on Oil, Wall Street and Copom Minutes—Then Rebounds on Wednesday - Latin Times",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEx0OWE5NU5waFZ0ZVpSdXpxc3lNWjhzVmFMWWVFX2VEV2NHUFBWeE9GdUZkNkstWEg1SDZmTFdScGhHZ2VQbTFVaWxsckk5TU8yNVhYZnA4NDJ3b0FpN2NvcGhKUVZ5QnJmeHRyTjBlU0pZbG1NVTVFRzZvMGhfOXBxQm5sWENoTnkwcQ?oc=5"
+          }
+        ],
+        "outlets": 3,
+        "region": "Latin America",
+        "state": "RISING",
+        "title": "Brazilian Stock Market Gains More Than 1% on Oil Rally and Global Market Recovery - International Business Times",
+        "topic": "oil"
       },
       {
         "links": [
@@ -326,9 +327,14 @@
       {
         "links": [
           {
+            "source": "Financial Express",
+            "title": "Google Trends: Market Crash, $90 oil & 6% repo rate lead India searches - Financial Express",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNweFZKeXFxaFBaV3h4MDhfblNaNXNMT1Y4a0RwQ1g1MXlyNVhZRGNjbUlJV2FSUllQMWsxenQxZXpBR2t5TDVPQTl1RHFzdXpmUTluZmJlZzQ0bXZrRUZFLU5FTDFtN1dGM0dkUnBoVEN0eElmNjR6RXZkMXZOTXRYOEFVMmQxeXcxVW9Bb3NRcnZRbHh3YldyX3E2bENrbDZFY09zVjh6YWIxX0pKdHZYZW92RklIN3c?oc=5"
+          },
+          {
             "source": "bfsi.economictimes.indiatimes.com",
             "title": "Stock markets decline amid elevated crude oil prices, selling in PSU banks - bfsi.economictimes.indiatimes.com",
-            "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSDQ0anJoZlVXMEx3M3BIQmVPNUp3dFZYOTZ5dzBYcm1HeHJRUFloZExoclk0ZjM4ZGJJWEM5WmNqRzhwNWJMcTh5R3BvRDRzQ1lvMVQ0X095dEw2SmRTSF9xa3hBMHlmVkFwRnZPWnNmX3JRbU83US04ZEloTHJ1VGM4MlJ1aGlKVXVvbnlxbVZOM3QwbkhHWjh3Qkk2SmVNS0dyYUVCZnVTbEN4NmFJbkp0ekJ3a0hhbERaWnRRdkNJcWhfbTNZTHJidEplcmxSQUtFdldmeUxlck5FQlRKVGRxN2hVSkZnRG1QZl9vNlNiR3FieWQ0dmJVTFk3dEk3NVVwa0hqLW5UcVZX0gHUAUFVX3lxTE45UThZOWxBR2NXSmxKSEZYRTRObUVEa3ZhWFZxcXBsZmxIN2FpbGFlMWh2M0ZHdTN5aWNRRW9uUkNlNWh3WVJ3RjFpVGp3VG5wRmtYOWExUE1yUENpaVJ6ck1fRmRLWWF3ckpySjBabEViMDU4c1ZKaWRyZEZfcG5kZ3JNZXdIQnVDX3ZGQXQ5MEtfaEJibDlfaF9fZTNCYjVEalN0U0ZLRGlLUy10Nm5jcktHRW16ZktXNnZYdVR2UkpvVDZla2tCRjlOVmlrbVRjNDFl?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUWpWUkVhcm83RTY0TExiNFdILU0zTERlQlExM3dBUDMwRzlsanRMaHcxNkZIQS1Nd0JXQ3RQUmVWVExjcjBLOGNYUUJjMlVhdThQdU1FWklZTmRLdU5WdmIwbTRlLWkyeV9pb0laWkFZSkRlbTZYRXJuOWZGc04wcnZRdk91b1ZDeDdyekRFMGtqUThEb0MxOXpkbkViZElZTElqU1lWeExHWU1MVG5qREVkRzQzelBPcnE2WnI5TjNjeUg5YzM4aHlTSzF1bXNQUjQ2WjdXOWfSAdQBQVVfeXFMTjlROFk5bEFHY1dKbEpIRlhFNE5tRURrdmFYVnFxcGxmbEg3YWlsYWUxaHYzRkd1M3lpY1FFb25SQ2U1aHdZUndGMWlUandUbnBGa1g5YTFQTXJQQ2lpUnpyTV9GZEtZYXdySnJKMFpsRWIwNThzVkppZHJkRl9wbmRnck1ld0hCdUNfdkZBdDkwS19oQmJsOV9oX19lM0JiNURqU3RTRktEaUtTLXQ2bmNyS0dFbXpmS1c2dlh1VHZSSm9UNmVra0JGOU5WaWttVGM0MWU?oc=5"
           },
           {
             "source": "CNBC TV18",
@@ -339,17 +345,12 @@
             "source": "Upstox",
             "title": "SENSEX, NIFTY50 see rollercoaster ride in 2026: From Middle East war to rising crude oil prices; key factors that shaped stock market - Upstox",
             "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVU1yN3lxU0pVLV84d1ZhdEhreWV5ZmExLVJTZzZHQVNidjlNMVJVdy10c3FnZ1dETWJDR1J3a2hiaUtqSE1ReFIwRGM5X1NXcW9lRTE1QmJUR29MOW1iaHZ2c3VpQ0s0ZTg2a042OTlqa2oybXYxc1ljMEpTX2lYV2xrWUFJMVZCOUFnQnpqeFZDRDhkRlJEVVU1WFVtdWRhaXpYRFU5T0NnOGs3MEsyR3dNQVpJenItaGlRVWZNZDBkSi1xNlNJeFZhZ1FYMUpXemw0TXJVYlNxQzNPVmE1OElnMEtlM1lsUEdmdzdXVEtqMGpwOWtYYXBUSUFFV2VGZVdjXzVfUHR3enlsTS13OU03dmNkdzE0Tmc?oc=5"
-          },
-          {
-            "source": "Moneycontrol.com",
-            "title": "GIFT Nifty up over 125 pts, signals positive start for Sensex, Nifty; crude oil falls, Asian markets weak - Moneycontrol.com",
-            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT1I0ckZLdzFJRXZQSU82a3VoWnB2bkRYb2lBeHJtMEp2YkYyQUpXM3lpTWppa0s2Z2xFMWFDcDVvVkR3cjloaTBmNmwzdUNUdTJ6QlNHVG9WeE5IU2hFLWV5YWVHYmFILXExVWtuWUcyMlI5c3A4TDM3WUEtSEo2ZndfaHRTWkFzaXVLUi16b2twYXRELWRvR3E2ak9XWUR2T2YzMWhsRC1QdFVMSXY4M0Z4OFBfSWEtRldOT0lCejZoVndQS3AtaGtmeldvUWdGNjFCZlkzRUN4RERFWC1FYl9oVVJoMmpRNmlhS0lwcXA0ZUVzYjRXM3RB0gH_AUFVX3lxTFB0TTlBVHRmSXRqbUdIN1BkRFhaY0hicWZYWnhrc1Z0c0Jhc3UxbFF5OUlKUUk0Mm5kUm14b18zTUh6YlJOVnBqV1gtR3hncW1TUHNaNXhOZm9ON1VHb2NtODhvaDVPa0hSVFdXVzJKUjJ6Vk41QWJqd2hUb0tOcUZyY29OWmlYU3RmZGtucjh1c0o4Yl95N0hxems0Z1Nfczd5Z2NMcGdhOTAwb3VzVFRUZVptb1hCdlJnTkZxOHFzeFVtUmttSUlTcmhlSkRtMzFYWXZlMHZ2Nm54SWFhTnpYU0xVbW1hS2h6djVuSDdxbEtTYk5xT3d6WHZqVjYxUQ?oc=5"
           }
         ],
-        "outlets": 4,
+        "outlets": 5,
         "region": "India",
         "state": "RISING",
-        "title": "Stock markets decline amid elevated crude oil prices, selling in PSU banks - bfsi.economictimes.indiatimes.com",
+        "title": "Google Trends: Market Crash, $90 oil & 6% repo rate lead India searches - Financial Express",
         "topic": "oil"
       }
     ],
@@ -438,7 +439,7 @@
       }
     ]
   },
-  "today": "2026-12-21",
+  "today": "2026-12-22",
   "trends": {
     "google": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
     "mode": "trends",
