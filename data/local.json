@@ -1,7 +1,7 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "1 ended road projects hidden."
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
@@ -10,10 +10,10 @@
       "date": "2026-12-22",
       "id": "local-nws:3863f87a4a800acd",
       "kind": "nws",
-      "label": "Dec 22, 2026 10:37 AM CT",
+      "label": "Dec 22, 2026 12:02 PM CT",
       "lane": "local",
       "note": "* WHAT...Wind gusts frequently 30 to 40 mph, and over 40 mph at\ntimes.\n\n* WHERE...Across Middle Tennessee.\n\n* WHEN...From 8 PM this evening to midnight CST Wednesday Night.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-      "published": "2026-12-22T10:37:32-06:00",
+      "published": "2026-12-22T12:02:10-06:00",
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "NWS",
@@ -26,24 +26,22 @@
       "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0f0de2785c391caf7f75e5a5c80ad1dec72edff1.001.1"
     },
     {
-      "action": "no action needed",
-      "confidence": "reported",
-      "date": "2026-12-21",
-      "id": "local-tema:60295b1b11d8dac8",
-      "kind": "tema",
-      "label": "Dec 21, 2026",
+      "confidence": "rumor",
+      "date": "",
+      "id": "local-na:ca1472070abfafdd",
+      "kind": "na",
+      "label": "n/a",
       "lane": "local",
-      "note": "TEMA news release, Dec 21, 2026. Tennessee. Not a Williamson County / 37179 notice.",
-      "published": "2026-12-21T12:00:00-06:00",
+      "note": "n/a — SmartWay returned no Williamson County events.",
+      "published": "",
       "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TEMA",
-      "sourceCount": 1,
+      "source": "n/a",
+      "sourceCount": 0,
       "tags": [
         "tennessee"
       ],
-      "title": "TEMA and Partners Encourage Tennesseans to Prepare for Winter Weather",
-      "url": "https://www.tn.gov/tema/news/2026/12/21/tema-and-partners-encourage-tennesseans-to-prepare-for-winter-weather.html"
+      "title": "TDOT Williamson roads",
+      "url": "https://smartway.tn.gov/"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
