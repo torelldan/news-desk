@@ -28,9 +28,9 @@
             "2026-11-26",
             "2026-12-25"
           ],
-          "level": 7340.05,
-          "change": 38.72,
-          "changePct": 0.53,
+          "level": 7349.16,
+          "change": 47.83,
+          "changePct": 0.66,
           "asOf": "2026-12-21",
           "source": "https://finance.yahoo.com/quote/%5EGSPC",
           "note": ""
@@ -134,6 +134,27 @@
           "published": "2026-12-15T15:02:08-06:00",
           "date": "2026-12-15",
           "label": "Dec 15, 2026 3:02 PM CT",
+          "weekday": "Tue",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:53e1cfb68cfa6d7c",
+          "kind": "headline",
+          "lane": "news",
+          "source": "CNBC",
+          "sourceId": "headline",
+          "title": "The economy isn't doing Main Street many favors - CNBC",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObTJFanA3VWFoY204cUxvUjZEUmhNM2t2TE9IbTJrR2VyZ051a2R4U2lRRm9SbHduQ202Y3lQSjd3aE9NcVVoQzZiVVpsak5FZlNpc3FkcGItLVNmSW82bHdReEVGMTFCWml2cUhMbnhFZ0NFTTFMa2pzalVJeExXblZn0gGHAUFVX3lxTE5tMmRJN1ppRnpEU0l5cXRFWE1MMUJvYXhNbzFmdG9JSXlfclRVSk14TlFLeURkdVdwS3pSUEJHTXpYU2pTSWxMMWpWYmoxdDg4ZXBpYXNMMG1jUGVady01d29iME1mX05QVVZpWDhtZmZsTU9ESWtYYW9CNTlmRDhaSjdLNmVuRQ?oc=5",
+          "published": "2026-12-15T08:09:41-06:00",
+          "date": "2026-12-15",
+          "label": "Dec 15, 2026 8:09 AM CT",
           "weekday": "Tue",
           "timeKnown": true,
           "tags": [
@@ -855,33 +876,12 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:4bf306ab12347993",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Al Jazeera",
-          "sourceId": "headline",
-          "title": "US Federal Reserve raises interest rates in final meeting of the year - Al Jazeera",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
-          "published": "2026-12-09T13:08:51-06:00",
-          "date": "2026-12-09",
-          "label": "Dec 9, 2026 1:08 PM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
         {
           "topic": "Federal Reserve",
-          "outlets": 11,
+          "outlets": 10,
           "state": "RISING",
           "links": [
             {
@@ -1009,9 +1009,9 @@
             }
           ],
           "holidays": [],
-          "level": 34889.26,
-          "change": 109.96,
-          "changePct": 0.32,
+          "level": 34956.56,
+          "change": 177.26,
+          "changePct": 0.51,
           "asOf": "2026-12-21",
           "source": "https://finance.yahoo.com/quote/%5EGSPTSE",
           "note": ""
@@ -1028,9 +1028,9 @@
             }
           ],
           "holidays": [],
-          "level": 69188.68,
-          "change": -648.74,
-          "changePct": -0.93,
+          "level": 69650.22,
+          "change": -187.2,
+          "changePct": -0.27,
           "asOf": "2026-12-21",
           "source": "https://finance.yahoo.com/quote/%5EMXX",
           "note": ""
@@ -1953,15 +1953,78 @@
             }
           ],
           "holidays": [],
-          "level": 166333.23,
-          "change": 1272.23,
-          "changePct": 0.77,
+          "level": 167388.41,
+          "change": 2327.41,
+          "changePct": 1.41,
           "asOf": "2026-12-21",
           "source": "https://finance.yahoo.com/quote/%5EBVSP",
           "note": ""
         }
       ],
       "headlines": [
+        {
+          "id": "headline:dfaacd397b5fe0fa",
+          "kind": "headline",
+          "lane": "news",
+          "source": "grafa.com",
+          "sourceId": "headline",
+          "title": "Marex Group (NASDAQ:MRX) to Acquire Brazil's Nova Futura - grafa.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckRaMGdxTjJtUlRYZ2VINDN4bVdFUHZJbGNqTDh2SWpIVmRQb21kZzBsMUc0RnJqTjRqLUJGQk9Vdk1Ta2VQV2FaQlJlUVM2ZHpVTk1zWThwMlNnZ1dCajJmMVU2X1NjZWQ2d2FPQ0RwOTk4T3B4QmNwaXNud2UyWDNuTXhlQ1BNRk1IZGJhaGYwdw?oc=5",
+          "published": "2026-12-21T14:34:00-06:00",
+          "date": "2026-12-21",
+          "label": "Dec 21, 2026 2:34 PM CT",
+          "weekday": "Mon",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:9a76dc131cfe1779",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Finance Magnates",
+          "sourceId": "headline",
+          "title": "Marex Agrees to Buy Nova Futura to Clear Trades Directly on Brazil’s B3 - Finance Magnates",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOE1Ba2VQSWRSV0piVU8tZms0VzRPZ0h1RFY1WVRhTTdrZlBjTGkteHBaaFJEYi1VN2RLZk1ob1FHUDQwRGJMSDRIaU1VWVFQeTdfRDk4bmJ0d3RBQ2RjZm9VbUVmZmJKWTFobVF0MTNJY1NhLWVyRnhBdXRTWHhEMS1DMi1ZTTB4UmRtY0xhVFpBTjVqWHc5T2NEbTFiRnJHS0RVTXpNLW1KQy11YzJJV0doQzZsWHltTGI5cm5nbGg?oc=5",
+          "published": "2026-12-21T13:01:00-06:00",
+          "date": "2026-12-21",
+          "label": "Dec 21, 2026 1:01 PM CT",
+          "weekday": "Mon",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:308d9919e5d7b2c6",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Valor International",
+          "sourceId": "headline",
+          "title": "AI-assisted stock trading can mask risks, experts say - Valor International",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU3BOTkNWdkJCV180NDByNldFMkpnTzJUemZtSEEtV29KZFF1TFZwNF8wQWxvUXJZbmlqME9BN2pMcUQ5bmFScEZOeUhCU3cxV3ZWVXpqZ2Y0T3ZOVFB2elFjUm44OVpudmtOWmdjeHo4X25WZDhtNUctWkcwTmxlU1dQQW43VzVmR1hyMUczRXVwVXpjdW5vSHB3SDN5N0lpQ0pzY3dyenMtZzNpYWwyajA2VFBHREU1UktJ0gHKAUFVX3lxTFA5N3o5M0lFRFktOTBkd09ETFcwa3hyQlFMUDM0M2U4TzVrbGFwZm14ZjZwT0dyUF9fa2R3X0xZakdydEVXT3lpU1pkU09KWHlLYm40Zk1GRzNiUGVQZzBuekZKV1RhSkNuWnNMMEhPOUJ5LVlndnVqYThsSkpHREtJNjdUc1NlVVdPXy1WVko2bjZZeXdncTBPUGdYUUF0WlBweXl3VDJEbVBEZTRsaU1jQ2RrMW1wdllUYkNYZjBhc2lSbXZOYnpodmc?oc=5",
+          "published": "2026-12-21T06:34:48-06:00",
+          "date": "2026-12-21",
+          "label": "Dec 21, 2026 6:34 AM CT",
+          "weekday": "Mon",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:d0bc3ffd02325356",
           "kind": "headline",
@@ -2738,69 +2801,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:b58aba8a55ee47a9",
-          "kind": "headline",
-          "lane": "news",
-          "source": "The Paypers",
-          "sourceId": "headline",
-          "title": "B3 and six firms develop Open BRL real-pegged stablecoin - The Paypers",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGVzbkM5NmwtQVdUWEpwQk5LeHJIelNnVmJPbTN0WlFwbU9meFkwdDlVR1RfTDBaM2JLWllBejNFREdhdzBudFh1UUM0S2RQcEN4TnUxS2lxN2RyY0lweU9QbENob3V4dTVIMDFtRVY4S0dodnI4RW9GTlJCcXRGQ2s1VWp6STIxZm5Qa2ZUelBfYmhkX1BVd2FObTg3c2ZaZ2hzMXFaUGVwdUVQMzF2M1R6NA?oc=5",
-          "published": "2026-11-30T10:40:17-06:00",
-          "date": "2026-11-30",
-          "label": "Nov 30, 2026 10:40 AM CT",
-          "weekday": "Mon",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:b4a4c56d6fec10a5",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Valor International",
-          "sourceId": "headline",
-          "title": "Infrastructure funds turn to buybacks to narrow discounts - Valor International",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDF4Wk9FT3RyVlExczAxUGIwMmktQ1FrWUp1ODJrNXphbmZmMnFiR0lqNjhmTHM1c0dtUjJJUGVYZkJ3R04tNTdnLVVTVnNLamhiWGhmS1ZObWtqQ2pXbDZPejFPeThnSXJrSFBHSFVJTkNQYWNvaWVKRHRncHYtNDc3Qngta3ZZLXZScVktdVpBNHZpUENTWWdlNjk4QlF3VkV4dnhnTUo3a1VzdXJ1bU9jU2VWSXpBOG1zVjFQdDRBd9IB0AFBVV95cUxQcUMtaDRwSXo1MVhna2NtYUpsLVJvRTRlYWJMTVA3V2IwT3NuMjdGV0l2RE55UlZnV0ZGaGJPQVIyZ2FqeGM5bDF6SnMxNWdONW5TR1BiSGxQT2phTk5FMGxnWWtVN3JPVklqcXBDQVJLSkVoMTA2ZnlTYk5BMERrY3ViWmEwaEkzSmlzQTk1T290TDh5Yi1GWmt3X3E2NWhHX2tyUzhRWUUtTnZSVm1WSFh3TGRVQVFzRDM0cTBhYzBMcmIzZ2lLMHBaalhBMVR0?oc=5",
-          "published": "2026-11-30T06:34:55-06:00",
-          "date": "2026-11-30",
-          "label": "Nov 30, 2026 6:34 AM CT",
-          "weekday": "Mon",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:63b19779e80f2096",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Howl.Link",
-          "sourceId": "headline",
-          "title": "Tokenised funds could cut Brazil borrowing costs - Howl.Link",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtc3dWSnFGQ0N1Zi04b1kyOXB0NUNqbm9QNld5b0NCRDFaMUxTckZrYUJhRXB1ekM3cFlj?oc=5",
-          "published": "2026-11-29T22:00:00-06:00",
-          "date": "2026-11-29",
-          "label": "Nov 29, 2026 10:00 PM CT",
-          "weekday": "Sun",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": []
@@ -2830,6 +2830,27 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline:f1ef6927cdcc89f6",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Investing.com",
+          "sourceId": "headline",
+          "title": "Russia stocks lower at close of trade; MOEX Russia Index down 2.02% - Investing.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMnRDX3FBVUxVRUFpN3h0V3dyVW5kbG9WUWlLV05ROThCeHB0OFBRbG1QRUMwNF9oMFRFZUpMSm40WDRHM2VKaXc4RUFyMnMwS2JWRnJGT2QxanhSankyN1RiSlg4N3Bkdk1tWGFsU05SWTdCeFV1SGdjRS1NMkJZdFpmYmFIUTdTZC1xN0tHRDBsUmo3SjQwTUlKLXM5OTJJZjRkUGJ2UGF1ZUZYX2M0UmpMY29abDFMaVh0VlRR?oc=5",
+          "published": "2026-12-21T15:27:22-06:00",
+          "date": "2026-12-21",
+          "label": "Dec 21, 2026 3:27 PM CT",
+          "weekday": "Mon",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:583e92da95793756",
           "kind": "headline",
@@ -3648,27 +3669,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:b74faab941700295",
-          "kind": "headline",
-          "lane": "news",
-          "source": "ad-hoc-news.de",
-          "sourceId": "headline",
-          "title": "MOEX Russia Rebounds 1.21% as Oversold Stocks Lift Monday Close - ad-hoc-news.de",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWRTVkJXdllzM0JxUEk5djFNVElBYzBCOWk1THNGeDJjLXVuaDNuV1ZXQWFCSWJTLXFZSmNiWm1FRGV3RWFiYnc0dnZaSHpkN1BuQjNPalJNa1l6ZG55NXJlT0pZb3YyTkd4TXFlU0dvekxuS3Q3QTd5SmRQUnlpRDlnay1XSDBFVTdCQ0FIQXpobUN3NUgzSV9TVndFMkp1QkNTdjJ1b2pYSmJmbko4TWJzNVowejlMZkNtWHFTY29Ddw?oc=5",
-          "published": "2026-11-23T15:51:53-06:00",
-          "date": "2026-11-23",
-          "label": "Nov 23, 2026 3:51 PM CT",
-          "weekday": "Mon",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": []
@@ -4468,9 +4468,9 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxSXZHNmlScWFSRWJTeVFaZExZaTV2aV81eFEyQWRxclBrLXFOTzZmYjE5S2ctMzhPMDktcGtsN3V4akdtelFXam10ZVBBZzEtYUxKMWE4RDJPUko2TUZLX3BXSWNVZkpWdFp4WjYwdVFjR1cxLWl4SQ?oc=5",
-          "published": "2026-12-12T03:53:24-06:00",
+          "published": "2026-12-12T02:00:00-06:00",
           "date": "2026-12-12",
-          "label": "Dec 12, 2026 3:53 AM CT",
+          "label": "Dec 12, 2026 2:00 AM CT",
           "weekday": "Sat",
           "timeKnown": true,
           "tags": [
@@ -4480,7 +4480,7 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:396cfd1b70fb4fdf",
+          "id": "headline:aa34e6b321976395",
           "kind": "headline",
           "lane": "news",
           "source": "CGTN",
@@ -4488,11 +4488,11 @@
           "title": "How national coordination strengthens China's economy - CGTN",
           "guest": "",
           "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQzBnT0hyQ0hGdERwYnZ5Wk5MQlRZRm1NMDRSay12LXBLYWZnOHRfVXhQY19tQVZBOFJERzRxVllVWjRqR0VsT2ZkTkVONXh1MFY3c1BkSkdpYW9YaXluSGVGbnBWOGFXZ3dSN0EyNmFvckx0QVhiX1VJVjk0NzBvU1JvSy02Z0xNUWg0YlJJdmMyV0dKemhrWGMxcWk1ajFSM085TGRSWTkwYmFlcWxtdVJlLUo3Y0pVLWc?oc=5",
-          "published": "2026-12-11T22:48:39-06:00",
-          "date": "2026-12-11",
-          "label": "Dec 11, 2026 10:48 PM CT",
-          "weekday": "Fri",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd19xSE9oMVFSUzU5T0ZHUElMSEw4QktJendyNy15SVNWbGZ2TlhsQzY4MjBCeVY3MmxHdGtweXpCTm1HeHdDdnpUMTRHTlQzR0xDX0dCU0tjbnc2anVuM3hiZ0VjQWpseHVyd3FGQlpSWXFCRF9iRUs5WUVwbUxNQzE0aWR3dV9oMVdNdlF3d1RBeDUwNFlsNWtNN2diZ3F1a1NnLVVRNEFpQXI2bUxR?oc=5",
+          "published": "2026-12-12T02:00:00-06:00",
+          "date": "2026-12-12",
+          "label": "Dec 12, 2026 2:00 AM CT",
+          "weekday": "Sat",
           "timeKnown": true,
           "tags": [
             "headline",
@@ -4570,6 +4570,27 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline:615018b7300b20e1",
+          "kind": "headline",
+          "lane": "news",
+          "source": "CEO Economy",
+          "sourceId": "headline",
+          "title": "ECB urges public to stockpile cash after wave of hacks hits European banks and tax agencies - CEO Economy",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVjNlVGhCd2picUVZS3JvWDliaXZXMkxJRkljY3dFR01IX29falRBNElwRE5wa1hlOXJNaVlaMXpOTEpkTzB6SU5PRU5vamZmcU9RajlzWTltcEFzLWRVa3ZVWmo2LUlsNldVNHoxTGh3VTNKNFkwUzZLYll1QVZPN3ZXMEgzdlFnT29QY1NtWWE4MC1RNDdTb2MtQlRZUnJacnVN?oc=5",
+          "published": "2026-12-21T16:15:00-06:00",
+          "date": "2026-12-21",
+          "label": "Dec 21, 2026 4:15 PM CT",
+          "weekday": "Mon",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:32a324c697441bb7",
           "kind": "headline",
@@ -4823,6 +4844,27 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:70da7a4a587f9782",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Bloomberg.com",
+          "sourceId": "headline",
+          "title": "The 12 Global Economic Indicators to Watch - Bloomberg.com",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10cDBzc3NOQ1JwMXoxYzlxbHFEdlFFNUw2c3d6cEpTM005SWdZTXpNcnhDTHJGVkwtTUpsa2MyVF9wbDlBMjRiZmZxX2NHanJsSmY4TDJQSWRRZWl4dmJGR3FWYTE3bDQ1MnBtbngtUUVranh3ZXNvNmNqQQ?oc=5",
+          "published": "2026-12-17T17:30:00-06:00",
+          "date": "2026-12-17",
+          "label": "Dec 17, 2026 5:30 PM CT",
+          "weekday": "Thu",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:1777f3a9efaafea3",
           "kind": "headline",
           "lane": "news",
@@ -4982,6 +5024,27 @@
           "published": "2026-12-17T08:52:00-06:00",
           "date": "2026-12-17",
           "label": "Dec 17, 2026 8:52 AM CT",
+          "weekday": "Thu",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:b3380a47c86cad33",
+          "kind": "headline",
+          "lane": "news",
+          "source": "European Central Bank",
+          "sourceId": "headline",
+          "title": "Eurosystem staff macroeconomic projections for the euro area, December 2026 - European Central Bank",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLWo3MXJSaWxSOTdyYXg1LUxwSGxQdWZvTHh3MFJObnFxWlNZR0xBMmxnQkl6RHNGeWJIQUZRQkFPS2ZmTVdNRUFXQkxZNVZLc3dHN1ZJNlZiX1l2dHJsN1d3Umg1c0tMUGVnTmV2V2Y3V2lMRlktZU81YV9WY3BiZ2NsMjJxRGw5emR4QnpXODN1aFBmWS1VTzBPYy1saXlNVjRmdDJNVE4?oc=5",
+          "published": "2026-12-17T08:48:02-06:00",
+          "date": "2026-12-17",
+          "label": "Dec 17, 2026 8:48 AM CT",
           "weekday": "Thu",
           "timeKnown": true,
           "tags": [
@@ -5346,69 +5409,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:32eddc232973da7d",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Gulf News",
-          "sourceId": "headline",
-          "title": "ECB set for third interest rate hike in 2026 - Gulf News",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdm9lc3ZmUi0yRjFSVURrQWVpdW9PY2xEaE1YVTdUWXJONGFTeE1VSU1fMlFYdkxPYU50ZG95OE1mU2ZlUjQzR19yS3VCWXpWNWJ6OU1Cd0VnZjBVVFFqSHhDQnJXbUZnMHNLUG8tLTJTenBjMWpPS016R1ZVYzRmaGg3WXV4eEd2S09saXpoZG1zejVjVWdLcGZ30gGsAUFVX3lxTE5ISkxhZGViVUN3RnpCb21obzVCbTNFMmpQT1E3REYzRXc5VUo5eUNLOGtUTEdidFVkRHRidVNvS29jLWxMbnJoQU9QNTY4Tlo5WlBpbFdlTURxU3FTUWVKSmVjN0lYTGY1T1B6ZHRXdFVVdXMxTVFSNXEwdXNaMUM1cEFXY21qMEJTVm0xcTRKZTNuSzh0clZidFN4eGl6Yk5LWW5sUGFVenVQUVM?oc=5",
-          "published": "2026-12-16T20:10:55-06:00",
-          "date": "2026-12-16",
-          "label": "Dec 16, 2026 8:10 PM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:d6acf3eddb25be2c",
-          "kind": "headline",
-          "lane": "news",
-          "source": "CNBC",
-          "sourceId": "headline",
-          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes - CNBC",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5",
-          "published": "2026-12-16T18:01:00-06:00",
-          "date": "2026-12-16",
-          "label": "Dec 16, 2026 6:01 PM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:fd85b6a8b23daa58",
-          "kind": "headline",
-          "lane": "news",
-          "source": "El Constitucional",
-          "sourceId": "headline",
-          "title": "The Ibex 35 drops 1.24% and signs its fifth consecutive stumble while the market awaits the ECB - El Constitucional",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT2lpNER0X1k3Rzd6a2JoWE1TQ2JNMTNsZVlqWUI0SXBGV05PdkpWemdGdGFrNG8yLXBPaGZJb3dLM1V6MXFPMXd4OFpWdUtIeXFISzdVMmwtTENiRmVPUUVubFdlUXhCbGtiX0FxeEU4eS1vVkd2QndSbS0xYWl1WWpOUTJtbmtnX3oyTWk4bVVxa05jZWJuVkM3dlc1aG1ZREtBWk1IZHpuYjA0anBQOVNZNWRCZU5uVThTNklkaWVxZmhWbzVyWlZLY29mamxCUnNPaDd5bnJaM1JJcDB6MVFGaHdlcGp1Nmp3?oc=5",
-          "published": "2026-12-16T11:46:35-06:00",
-          "date": "2026-12-16",
-          "label": "Dec 16, 2026 11:46 AM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
@@ -5442,7 +5442,7 @@
         },
         {
           "topic": "interest rates",
-          "outlets": 7,
+          "outlets": 6,
           "state": "RISING",
           "links": [
             {
@@ -5554,6 +5554,27 @@
           "published": "2026-12-21T05:08:04-06:00",
           "date": "2026-12-21",
           "label": "Dec 21, 2026 5:08 AM CT",
+          "weekday": "Mon",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:d82504ef5d81d02c",
+          "kind": "headline",
+          "lane": "news",
+          "source": "The Economic Times",
+          "sourceId": "headline",
+          "title": "China, Hong Kong stocks rise as investors assess steady lending rates - The Economic Times",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnRUS25OOHY4blZaUGpSSWw3Q2lsTTRVblh2S1lLUmJ1WkRQMV9sZlFaOHdIVVBEZ3lvVkFRRmowTVhfZ2NLMmRBN3FLZ1luN3VsNW9NWERBdW5DVDJhYXRGYlZtODFZMFJpWFU5Y04wSnQtc0M5VUZZYWg5NXRPRWtuS1ZLZzdfUzV0YS10ZXdmaXp4ZEhKYW9sNEYyRTlhSU1MNng5WGVYR0JidFdLTFlwVkhlUzZ3bi1QdUVvWUxxQ1VnaGkwTzBOeTNvalZEUDRrR19GUWRvd9IB3wFBVV95cUxNMUQ5aEtIV1J0TEl4Yk0yYzdlNHphWjdoaDFTVzRhU2prNWJoeDJOVENfb08xa2RKMy1FUHVCQ2I1X1RVNS1xZkQySzk1RWxUdkdtQzl3VTV2REJ2YklseHZhRFhETkUxczFFREhFemV3eGJFelVjeUxMdHI3MzZoM2pTYUFraDFWWDBacFhpUzE1eml5Q3B2d3lwa25qbHk3RDZ2ZlVpTWcyMlQ0X3FoMVdFWXBPWm1BeFpVdWZnSjQ0RVpaX1BIUkRWaDB3OThPX0RXS2lvOWxPVlIyQnBr?oc=5",
+          "published": "2026-12-21T01:11:38-06:00",
+          "date": "2026-12-21",
+          "label": "Dec 21, 2026 1:11 AM CT",
           "weekday": "Mon",
           "timeKnown": true,
           "tags": [
@@ -6317,27 +6338,6 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:b659ff3dd3baaa42",
-          "kind": "headline",
-          "lane": "news",
-          "source": "香港電台",
-          "sourceId": "headline",
-          "title": "HK, mainland slip amid soft domestic demand, AI fears - 香港電台",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzZ0c3lUM2pZbWxHdXBSbFpZbzFJWjNJdGF0VkZNQUlNTU9UTzRCc0RfangxZl9CWEZIVUEzeFFUZWZYaFNlclpKNWN1V0VKTExHNVhNVER6SW43a0NHTExIbkJ5YktYbTA2UVpEemZGWlgxQWQ0bWt3aE5HeFR4TjFrMzF5dHpQekdEc3hYOE9kTWdwQU0xN1ZpQk55Y3Y2cFFn?oc=5",
-          "published": "2026-12-15T03:07:00-06:00",
-          "date": "2026-12-15",
-          "label": "Dec 15, 2026 3:07 AM CT",
-          "weekday": "Tue",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": []
@@ -6362,10 +6362,10 @@
             }
           ],
           "holidays": [],
-          "level": 61438.76,
-          "change": 956.41,
-          "changePct": 1.58,
-          "asOf": "2026-12-21",
+          "level": 61423.15,
+          "change": 940.8,
+          "changePct": 1.56,
+          "asOf": "2026-12-22",
           "source": "https://finance.yahoo.com/quote/%5EN225",
           "note": ""
         }
@@ -7990,10 +7990,10 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPX0dZRmF4LUFzWWYwWmpGaVlwbUZNTV9FWkIya2RZdkJKbmFPRmlzaEFweEd5SWMwTzM1Q2tnbldnRDZFNWpVUnN3eDhmcEFTelR2OWwxelFyLXp6X0RtR3BsTllIRVVJUC1KLXFWOEF6cFFvaklEaTg0MDZkZlVBdUxlRldjSVhNTTNDclBlRWJZRURDejJkd0lSYkJYa3FucU93cTBSYzV0Z2oyYUsxYW1pbE5JRTZYV2Z3S1FZbDVfM3lSQmZJdFlhZC1tWDRUQlJ2OG04QVlSQVoxMUkwTmJuUlZlSGJaM3ktT2FMVzNiRE9Scm4ybGFmT3NZc1ZXb0xFTUNFVENHZF9NMnh4ODFncnZTUFHSAZwCQVVfeXFMTU1KRjVuZ29MRGJYSEo5bXFNOG1Tb2VxMDVpbmlvNWxnZUhfQ21kNVYwM0RPYV9XbkN1QVNQQ3l4NzNjMVZSa3BXRktncnI0R2VZMkVzSEZiSnBBT3lRUHFfTHI0TjZxUXEyQmVnM2VTSEROS0dfQmtHZTRkcjVFa1FkOThFLS16Uk5QOTJiQ19ETk91bEJ0TjJRMHd4OXFnNE5xem9tNWt3RHZZaFJHNjVxZkpTTFJ0dU1rbk8tSFJCTnE5Q1lxTW9MM1ROWFRMY2xfR1hQWU9YZXVNSms0QVVScHZQYm9uamxISHY0amNGRHd6UXVYNDlNc2FMek4wLXdDcjRoVHVwUnlSN0xJZFY0XzRvakdxel9tdXc?oc=5",
-          "published": "2026-12-12T23:10:19-06:00",
-          "date": "2026-12-12",
-          "label": "Dec 12, 2026 11:10 PM CT",
-          "weekday": "Sat",
+          "published": "2026-12-13T02:00:00-06:00",
+          "date": "2026-12-13",
+          "label": "Dec 13, 2026 2:00 AM CT",
+          "weekday": "Sun",
           "timeKnown": true,
           "tags": [
             "headline",
