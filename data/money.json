@@ -1,14 +1,14 @@
 {
   "calendarNote": "CPI lists only the Dec 10, 2026 8:30 AM ET release. The BLS schedule page did not answer, so later CPI dates are left off. FOMC dates are the decision day (the second day) from federalreserve.gov/monetarypolicy/fomccalendars.htm. The 2:00 PM ET hour is the usual statement time; the Fed page lists the dates.",
-  "checkedAt": "2026-12-22T12:02:10-06:00",
+  "checkedAt": "2026-12-22T21:16:51-06:00",
   "curve": {
-    "asOf": "2026-12-21",
-    "curve": 0.16,
+    "asOf": "2026-12-22",
+    "curve": 0.17,
     "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/",
     "y10": 5.02,
     "y10YtdBp": 83.0,
-    "y2": 4.86,
-    "y2YtdBp": 139.0
+    "y2": 4.85,
+    "y2YtdBp": 138.0
   },
   "eia": {
     "note": "Add EIA key for weekly gasoline and crude stocks."
@@ -16,51 +16,51 @@
   "energy": [
     {
       "asOf": "2026-12-22",
-      "day": 2.82,
-      "level": 84.25,
-      "month": 0.32,
+      "day": -0.21,
+      "level": 84.16,
+      "month": 4.98,
       "name": "WTI",
       "source": "https://finance.yahoo.com/quote/CL%3DF",
       "symbol": "CL=F",
-      "week": 10.74,
-      "year": 48.69,
-      "ytd": 46.73
+      "week": 7.43,
+      "year": 45.08,
+      "ytd": 46.57
     },
     {
       "asOf": "2026-12-22",
-      "day": 0.51,
-      "level": 91.07,
-      "month": -1.62,
+      "day": -3.22,
+      "level": 90.88,
+      "month": 1.69,
       "name": "Brent",
       "source": "https://finance.yahoo.com/quote/BZ%3DF",
       "symbol": "BZ=F",
-      "week": 9.5,
-      "year": 50.6,
-      "ytd": 49.66
+      "week": 5.45,
+      "year": 46.42,
+      "ytd": 49.35
     },
     {
       "asOf": "2026-12-22",
-      "day": 2.57,
-      "level": 3.59,
-      "month": 5.16,
+      "day": -1.4,
+      "level": 3.53,
+      "month": 10.9,
       "name": "Henry Hub",
       "source": "https://finance.yahoo.com/quote/NG%3DF",
       "symbol": "NG=F",
-      "week": -6.88,
-      "year": -9.96,
-      "ytd": -2.69
+      "week": -9.39,
+      "year": -10.95,
+      "ytd": -4.21
     },
     {
       "asOf": "2026-12-22",
-      "day": 1.21,
-      "level": 2.5,
-      "month": -0.17,
+      "day": -0.4,
+      "level": 2.49,
+      "month": 3.68,
       "name": "RBOB gasoline",
       "source": "https://finance.yahoo.com/quote/RB%3DF",
       "symbol": "RB=F",
-      "week": 8.12,
-      "year": 46.26,
-      "ytd": 46.5
+      "week": 3.61,
+      "year": 43.14,
+      "ytd": 46.23
     }
   ],
   "fed": {
@@ -74,57 +74,57 @@
   "indexes": [
     {
       "asOf": "2026-12-22",
-      "day": -1.51,
-      "level": 24640.55,
-      "month": 8.94,
+      "day": -1.08,
+      "level": 24745.98,
+      "month": 9.41,
       "name": "Nasdaq",
       "source": "https://finance.yahoo.com/quote/%5EIXIC",
       "symbol": "^IXIC",
-      "week": 6.64,
-      "year": 5.72,
-      "ytd": 6.02
+      "week": 7.1,
+      "year": 6.17,
+      "ytd": 6.47
     },
     {
       "asOf": "2026-12-22",
-      "day": -0.26,
-      "level": 49669.29,
-      "month": 3.16,
+      "day": -0.04,
+      "level": 49781.23,
+      "month": 3.39,
       "name": "Dow",
       "source": "https://finance.yahoo.com/quote/%5EDJI",
       "symbol": "^DJI",
-      "week": 4.1,
-      "year": 3.19,
-      "ytd": 3.34
+      "week": 4.33,
+      "year": 3.42,
+      "ytd": 3.57
     },
     {
       "asOf": "2026-12-22",
-      "day": -0.73,
-      "level": 7295.55,
-      "month": 5.57,
+      "day": -0.42,
+      "level": 7318.07,
+      "month": 5.9,
       "name": "S&P 500",
       "source": "https://finance.yahoo.com/quote/%5EGSPC",
       "symbol": "^GSPC",
-      "week": 5.83,
-      "year": 6.75,
-      "ytd": 6.57
+      "week": 6.16,
+      "year": 7.08,
+      "ytd": 6.9
     },
     {
       "asOf": "2026-12-22",
-      "day": -1.04,
-      "level": 358.13,
-      "month": 5.33,
+      "day": -0.77,
+      "level": 359.13,
+      "month": 2.7,
       "name": "VTI",
       "source": "https://finance.yahoo.com/quote/VTI",
       "symbol": "VTI",
-      "week": 5.25,
-      "year": 6.52,
-      "ytd": 6.82
+      "week": 5.04,
+      "year": 8.6,
+      "ytd": 7.95
     }
   ],
   "inflation": {
     "breakeven": {
-      "asOf": "2026-12-21",
-      "value": 2.13
+      "asOf": "2026-12-22",
+      "value": 2.16
     },
     "coreCpi": {
       "asOf": "2026-11-01",
@@ -155,50 +155,50 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zQXNST2lzenF6bXJOd09JR3BacDZVYVI1ZU9RWE5Ra3RQbXdta3NwN2t5ZzE4cjVtdG1ubm1DWDRSOXFoX0VZVmItRllhbFd1YUp4WTBCcDdSYXRZN3JNcE1YNjNFVm5hQkliRVd0RmVDcHQxUUE?oc=5"
       },
       {
-        "title": "As billionaire-bashing rises, ultra-wealthy turn to Trump Accounts - Politico",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZmY2ZUc3Z0IxR21zeVVGNERZNWQ0MjdaSDlydmhGTkt2d043aE50c0xVNXVzLS04aXpLZklfU0RfelJMaUx2U0ZzbS1VS1JEX0pkMW9JaUlXVG1LTmJsTGJ6MWF0c2hRWEdwSGZWaWYyemstQVhSOUs2MnhNaXI4blc3b01IMWxnZndSUXRQT0M4OENBbEVreUpqRFFvVWVSVU9vVy14dFZIYXR3X0I0S1l4eU85UQ?oc=5"
+        "title": "Trump Announces New Trump Account Donations From Uber, Fannie Mae And Freddie Mac - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1pycUpWSlVlZlRFOFoxd29VUWtSN01Gd2VPSU9pb01MQ1BLMVRjbUE0OVJaY3JBQ3FsNjA4Z0JoR3BLcEtOdXBPbHhqTzZRbUZCbkZyTk5SYzJ2dDBKRFY0djYtSXRUa0x1bkhPY3d5cTRnZ19RZDhGZnFhdUJYTW5CRlVIWmhSbUd3dnh5aEE4TnJYakdDcFhqbEFvR0thYlpzSTdpdWFFOW1sRXktUlRiSkw4dFIwT2tmVEp5OEttWlVlU2hraDVPdw?oc=5"
       },
       {
-        "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGdlZXJhUmQzTFRjX0xFUVBaNWJkQXBQTTVwSUF4c1BPQnZsMDJmOWdUaXViWkNXa2ZlcXdBZ1Z2aU9Cd244anpNSWtGNUtNUmpuRXY4ZmNlRV8yR3VyUXEzZU1FTDYzcG1Za09HcFZrQ2xkbTF6YVRpdUFRbzVSN2pFRU9GM2dYTy1NY0ViSU8xUEQzaEdGWG5uTdIBoAFBVV95cUxPSnF2Z1liRzFzRnVJVy11WHZQNzlMTGp1UVRhZlVNdDFqeHlJYWRPVUJESVNBd2Q3RGJqZ3AxZ2U4TVZ3WEJGS3dGZ3ZMNzc2YWVKOXNHYjc5Qko5ZFdBdHU2RXBiWGlXVUVRcmxkMWtrY2ZGbVgyWVlzRkhoRGFKSE9adEdPMVZJUDZWTmVyX0JFejlIVEtsc0k5X1VfY2cx?oc=5"
+        "title": "Trump Accounts, SpaceX: Parents of American children get stock shares from Elon Musk company in activated accounts - ABC11 News",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTVNrYTFicm9EN2Nhd1hPZDF0aDB1WHctNVR0MDBjckZsRmRGdGx5c3VBYVVmRTJTdC1rZGxodnJ1R3FPTmhCTmg1cV94enpOUkVmYUV2SGxpYmJiOEF4SEtoTEZsLUgtZmhxZHlaeThHdk5VZEozQnF1UzdiVVBWNEhOSGRTVEdCTnk0Z3FQX1hvVnZfY3pOTHlBcVl4Z2dsbU4ySFhqMlBCLTZCU09PUFZCTjFMODNRVE5tRmVvT2xwU2_SAcgBQVVfeXFMT1JZYXBJRkVpMG5DN2d2WXZzLWxaYldERFNCcGZ4YzdGSlRsTXVaaUgxTHZwRDUtalZUUU8wYy1na1JGV0diekN6ZG5qUDdaaThDSDVwVHB4WHRISGF6ZFVaTEIyNDR4MTlmbjl3UExLVHJCSXdkN2pIeGZHd3Vxd25ESkVXUEhJdmxQNy1WZWRWSk5oNVdIeEI5TEpPNTE4bEtDNkFGQWw1YVJQa3dTa085dEg1SjVXb2E5LTh1QWl1NTJDZVZfVkU?oc=5"
       },
       {
-        "title": "Trump Accounts architect spotlights surge in sign-ups - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PdEkyYkRSU0hyOTYzYndwcFFuamFQUWRoVllHdW13YXBzbnZXcGt5V1hOQUNUbXptZ1ZMS2l4ZHFEYlpFUEVhOUlEMTV0OERabG1qcXZR?oc=5"
+        "title": "Trump Accounts get SpaceX shares. What Texas parents should know - USA Today",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbW1ULUJCczk2elhrSFBYQ19TTmxfdXdoRnlDelc5Y0Uwc205VWxScUFpa1I2QW1GLXVYdXBpeGl3ZUg2aXZWOGRpUkRKZ1dCVE4wWm1LWHRMakJzRkhTd2dqV3dFSHZGdk9wSTc0cmJzSC1sQkJCQlZkYVQtRV83cFdoMm1SWjd5TWp3VEE3MnRPXzZxVXU4M0MzWWNfYnR1c096WnVCNE53d2lnY1FHVkpTX1FvTzdQVko5Q1puYWlkejQ?oc=5"
       },
       {
-        "title": "Can I open a Trump Account if my child was born before 2025? - USA Today",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzJWSW9IOXlyeTg2a05BOVZYazRHOHA0SVE2U2FfUGZWVkdKZGNmdnVmQy13Q3U0UURYRU9uTHlieDV0Q20wZ2F3eHJtaWxOWGNWQW1QREk5eVg4WTVlYUl2aXJCM095aUprVFJiQXhFTFR5ZGNTN05iUXUtWXM3MGUzN0ZQbUpCYTEtZGFQRWs5SWxRTFA5ME5fNWhuNlZNVHNOVXJFQnBseWVuZGhZR1ROdUt4QUY0RGd0bF9R?oc=5"
+        "title": "Musk Denies SpaceX, Broadcom Chip Report; Pledges Shares To Trump Accounts - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUE5wNW82MDI4bkpBSG9CT19Ed2thMm5iTlc0Sm1fcG1ueWdhVk9DbEFIMUZyTnZDN21Gb1lPeE9sX3dENENKUHFsdEY5akVrN1RUdWFjbUNpcVdpeXFMc25xQVM1d01ULU1PeG0tQVUzcl9MLU5oeHlFYk80UklRSGVzYU5FTXl6N2dLdk13UVhaVWdaaUhrTW1R?oc=5"
       },
       {
-        "title": "Free SpaceX shares, cash available. How to claim with Trump Accounts - The Detroit News",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUzE1VVI5RllSN3lMS0F0b1l2WHNSVTROd0V6aFBZcU5fMEF2SGtaY1hpNlkzdEpITkU1TXhOOXVOUVZhVEhNUmFOVkswSGJMMG1FSFYtTXZRM29nUDhsTVhNcmsxWElrR1dYSlZVVGtLbkVzNlBPVmluQS1TTzJHRjNacjE3aVZaUWJPV2liNzRhemd4c3RFZDRHc1RGSXRtRnhwRFc4Q21kV2swUVRrYUIxSHFVeklaYmpUeWc1ek10Mm4zNk1CS21qNmJnaURRUER3UEpHREttdw?oc=5"
+        "title": "Who is eligible for Trump Accounts? What parents need to know after SpaceX deposit - FOX 29 Philadelphia",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVZLaFRZVXMyaVN6a1BnV2hlUWNJcjBXQWtPclRodExGX1MyVkx4WkJDTUoybzR0SDFONEkyM1BIWUpPUDNKNjNmMWtFMEE2Nl9HZU9yLUFrdlN4WFh4TTh0dXM5eUo5SGRFNTZHcUJ5OUtwOGFmb1JKRjRZYkRZek9jWVlNZmJCM1NabV9LNWg4S2xUeW8wU0lET3k4Ty1FZ0tz0gGoAUFVX3lxTE1MdG4tdlphcVlKZ0E2SHc2UjlHR1JsNE9DUHRBREtlNVRNaDlzNE1uMEZGU1dDQnR5UjNQejczY1B2UXNlNWZaaGl5WnFlcEpvbjhZaG1XOC10X280WldDTXY0bmtXeHB1cDE0bEszdlNSbm02ajFjZEk4Z1dCN2xUMnJ6SnBaLVpqeWQ1eFM1RlRLTk8wR2RRR1hmUlRONkFpZmM4UE42ZQ?oc=5"
       }
     ],
     "markets": [
       {
         "asOf": "2026-12-22",
-        "day": -0.73,
-        "level": 7295.55,
-        "month": 5.57,
+        "day": -0.42,
+        "level": 7318.07,
+        "month": 5.9,
         "name": "S&P 500",
         "source": "https://finance.yahoo.com/quote/%5EGSPC",
         "symbol": "^GSPC",
-        "week": 5.83,
-        "year": 6.75,
-        "ytd": 6.57
+        "week": 6.16,
+        "year": 7.08,
+        "ytd": 6.9
       },
       {
         "asOf": "2026-12-22",
-        "day": -1.04,
-        "level": 358.13,
-        "month": 5.33,
+        "day": -0.77,
+        "level": 359.13,
+        "month": 2.7,
         "name": "VTI",
         "source": "https://finance.yahoo.com/quote/VTI",
         "symbol": "VTI",
-        "week": 5.25,
-        "year": 6.52,
-        "ytd": 6.82
+        "week": 5.04,
+        "year": 8.6,
+        "ytd": 7.95
       }
     ],
     "names": "Clara and Giovanna",
@@ -218,12 +218,12 @@
     "tz": "America/New_York"
   },
   "reads": {
-    "inflation": "Oil is up 10.7% this week, core inflation stays near 2.9%.",
-    "oil": "Oil is up 10.7% this week.",
-    "rates": "The 10-year yield is only 0.16 points above the 2-year.",
-    "stocks": "Stocks are up this week: Nasdaq +6.6%, Dow +4.1%."
+    "inflation": "Oil is up 7.4% this week, core inflation stays near 2.9%.",
+    "oil": "Oil is up 7.4% this week.",
+    "rates": "The 10-year yield is only 0.17 points above the 2-year.",
+    "stocks": "Stocks are up this week: Nasdaq +7.1%, Dow +4.3%."
   },
-  "recap": "Since 2026-12-09: WTI +2.5%, Nasdaq +2.4%.",
+  "recap": "Since 2026-12-09: WTI +2.4%, Nasdaq +2.8%.",
   "tape": [
     {
       "date": "2026-12-09",
@@ -292,8 +292,8 @@
     },
     {
       "date": "2026-12-22",
-      "nasdaq": 24640.55,
-      "wti": 84.25
+      "nasdaq": 24745.98,
+      "wti": 84.16
     }
   ]
 }
