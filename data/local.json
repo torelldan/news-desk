@@ -1,20 +1,19 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "1 ended road projects hidden.",
-    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
+    "1 ended road projects hidden."
   ],
   "items": [
     {
       "action": "Read the source. No kit change unless you are in the named area.",
       "confidence": "reported",
-      "date": "2026-12-22",
-      "id": "local-nws:3863f87a4a800acd",
+      "date": "2026-12-23",
+      "id": "local-nws:4c5b3946f3ab9a3f",
       "kind": "nws",
-      "label": "Dec 22, 2026 9:16 PM CT",
+      "label": "Dec 23, 2026 10:28 AM CT",
       "lane": "local",
-      "note": "* WHAT...Wind gusts frequently 30 to 40 mph, and over 40 mph at\ntimes.\n\n* WHERE...Across Middle Tennessee.\n\n* WHEN...From 8 PM this evening to midnight CST Wednesday Night.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-      "published": "2026-12-22T21:16:51-06:00",
+      "note": "* WHAT...Wind gusts frequently 30 to 40 mph, and over 40 mph at\ntimes.\n\n* WHERE...Across Middle Tennessee.\n\n* WHEN...Until midnight CST tonight.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
+      "published": "2026-12-23T10:28:03-06:00",
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "NWS",
@@ -23,8 +22,28 @@
         "tennessee",
         "williamson"
       ],
-      "title": "Wind Advisory issued December 22 at 9:53AM CST until December 24 at 12:00AM CST by NWS Nashville TN",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0f0de2785c391caf7f75e5a5c80ad1dec72edff1.001.1"
+      "title": "Wind Advisory issued December 23 at 5:36AM CST until December 24 at 12:00AM CST by NWS Nashville TN",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ce1e909a5dc0e0671e8369abec2d7ae50d35f2c2.001.1"
+    },
+    {
+      "action": "no action needed",
+      "confidence": "reported",
+      "date": "2026-12-21",
+      "id": "local-tema:60295b1b11d8dac8",
+      "kind": "tema",
+      "label": "Dec 21, 2026",
+      "lane": "local",
+      "note": "TEMA news release, Dec 21, 2026. Tennessee. Not a Williamson County / 37179 notice.",
+      "published": "2026-12-21T12:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "TEMA",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee"
+      ],
+      "title": "TEMA and Partners Encourage Tennesseans to Prepare for Winter Weather",
+      "url": "https://www.tn.gov/tema/news/2026/12/21/tema-and-partners-encourage-tennesseans-to-prepare-for-winter-weather.html"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
