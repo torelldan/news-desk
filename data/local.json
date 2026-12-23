@@ -1,19 +1,41 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "1 ended road projects hidden."
+    "1 ended road projects hidden.",
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
       "action": "Read the source. No kit change unless you are in the named area.",
       "confidence": "reported",
       "date": "2026-12-23",
+      "id": "local-nws:4e15e76b7ca17e00",
+      "kind": "nws",
+      "label": "Dec 23, 2026 1:16 PM CT",
+      "lane": "local",
+      "note": "THE NATIONAL WEATHER SERVICE HAS ISSUED TORNADO WATCH 742 IN\nEFFECT UNTIL 8 PM CST THIS EVENING FOR THE FOLLOWING AREAS\n\nIN TENNESSEE THIS WATCH INCLUDES 35 COUNTIES\n\nIN MIDDLE TENNESSEE\n\nBEDFORD               CANNON                CHEATHAM\nCLAY                  COFFEE                DAVIDSON\nDE KALB               DICKSON               GILES\nGRUNDY                HICKMAN               HOUSTON\nHUMP",
+      "published": "2026-12-23T13:16:13-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "NWS",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee",
+        "williamson"
+      ],
+      "title": "Tornado Watch issued December 23 at 12:21PM CST until December 23 at 8:00PM CST by NWS Nashville TN",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6fe2e9fcea0f792a592ece99f436aefa295f3bc8.001.1"
+    },
+    {
+      "action": "Read the source. No kit change unless you are in the named area.",
+      "confidence": "reported",
+      "date": "2026-12-23",
       "id": "local-nws:4c5b3946f3ab9a3f",
       "kind": "nws",
-      "label": "Dec 23, 2026 10:28 AM CT",
+      "label": "Dec 23, 2026 1:16 PM CT",
       "lane": "local",
       "note": "* WHAT...Wind gusts frequently 30 to 40 mph, and over 40 mph at\ntimes.\n\n* WHERE...Across Middle Tennessee.\n\n* WHEN...Until midnight CST tonight.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-      "published": "2026-12-23T10:28:03-06:00",
+      "published": "2026-12-23T13:16:13-06:00",
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "NWS",
@@ -24,26 +46,6 @@
       ],
       "title": "Wind Advisory issued December 23 at 5:36AM CST until December 24 at 12:00AM CST by NWS Nashville TN",
       "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ce1e909a5dc0e0671e8369abec2d7ae50d35f2c2.001.1"
-    },
-    {
-      "action": "no action needed",
-      "confidence": "reported",
-      "date": "2026-12-21",
-      "id": "local-tema:60295b1b11d8dac8",
-      "kind": "tema",
-      "label": "Dec 21, 2026",
-      "lane": "local",
-      "note": "TEMA news release, Dec 21, 2026. Tennessee. Not a Williamson County / 37179 notice.",
-      "published": "2026-12-21T12:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TEMA",
-      "sourceCount": 1,
-      "tags": [
-        "tennessee"
-      ],
-      "title": "TEMA and Partners Encourage Tennesseans to Prepare for Winter Weather",
-      "url": "https://www.tn.gov/tema/news/2026/12/21/tema-and-partners-encourage-tennesseans-to-prepare-for-winter-weather.html"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
