@@ -1,12 +1,35 @@
 {
   "baseline": false,
-  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Current war coverage is on the board: Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS. Global: Pre-ceasefire attacks: Russia's 'words mean nothing' Ukrainians say - DW.com. Infrastructure: OMS Group Cuts First Steel for CS ALLIANCE (unconfirmed). Rising topic: iran war (4 outlets this window).",
-  "checkedAt": "2026-12-23T13:16:13-06:00",
-  "checkedLabel": "Dec 23, 2026 1:16 PM CT",
-  "errors": [],
+  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Current war coverage is on the board: Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS. Global: Two-day Christmas ceasefire between Ukraine and Russia begins - BBC. Rising topic: iran war (4 outlets this window).",
+  "checkedAt": "2026-12-23T21:11:55-06:00",
+  "checkedLabel": "Dec 23, 2026 9:11 PM CT",
+  "errors": [
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
+    "SubTel Forum: mismatched tag: line 93, column 2"
+  ],
   "retainDays": 120,
   "spikes": {
-    "labs": [],
+    "labs": [
+      {
+        "field": "ai",
+        "links": [
+          {
+            "source": "METR",
+            "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METR",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocEhOVWlLOTB6WUcyUzB6ckxnRTZEeEsyRDQ4RUlOQklXSGJWY2U3cjk5eEthWGx5dk5MSUpQeERoT3hIWHhxc3ZwNWZEa28tbmI0OUVrMjg0cXFyRUdyNDR3Tll4WVRoSU1jbTBqcw?oc=5"
+          },
+          {
+            "source": "Anthropic",
+            "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5"
+          }
+        ],
+        "outlets": 2,
+        "state": "EVENT",
+        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METR",
+        "topic": "Anthropic"
+      }
+    ],
     "markets": [
       {
         "links": [
@@ -69,34 +92,39 @@
       {
         "links": [
           {
+            "source": "Reuters",
+            "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5"
+          },
+          {
             "source": "The Tribune-Democrat",
             "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - The Tribune-Democrat",
             "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOU3dOOGRwWTFvd09PU3diQnFuakN6MFI5YThqanVVdDF6NHlKdnJYb1RiYXJRMUp5OWtNb0tWZEdtWW1pZElOSE9FemtNMUsxU1N1bzZJRDF0ZGxOR0VhMHlsRlJfSkNKeGc3Wld6WTZXbDR4NGttYWlEV3ZaM3Y5bDBtRXd4SUxpd0lMakZLQnNHS2ZncDRnNHNoUWZKRnJONWlJVW9PVWJYTEpMSm0yeTlSMWlCeG9TNk1GdUxwdTVSRTliZTRkbWlmanJfYmhpeHFmS1hsWDVHdjExemdCMEdvSjJQV01lS1NUNzNzdmMzYXhCdE9KQVB3VHhTbWJ4LWxNZWhyalRYMU9xbEE?oc=5"
           },
           {
+            "source": "조선일보",
+            "title": "Bank of Korea Expects U.S. Inflation to Stay Above Target Next Year - 조선일보",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWctTFI2RXNzMzhPXzFVc0VHQjd6YTBCaW5VU2lManJVVEd4alo5NHdwTWNzS3g4QUtkRmNyc2dEUmtXc0lCT2dKZ2NOOTVNaTludndsdldVR1F6QV93QUo5emdVQk5CVWNST01TSkg2NkZGS2xYbHNqZk0yNUFnSVpOMFFQZk1HNEt5NDRB?oc=5"
+          },
+          {
             "source": "Reuters",
             "title": "Fed policymakers express concerns about inflation path - Reuters",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5"
-          },
-          {
-            "source": "NDTV Profit",
-            "title": "Another US Recession Scare? Bill Ackman Says Fed's Inflation Goal Is Unrealistic - NDTV Profit",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZldVTHNfNU5sdjVSem9Vb0lvVUUydWhjcS04cWhwY1VHRk8xUnRmamZ0MTJBcG1WY2tqOWtsOHJodkJkNm1UMG1KWDBiRjQxQzlUVUZuTS0yMWpZb1hvMTROR3ZvUUpfMHR3MEloYXQ0WnNxMkd3MzdRTzR3TXRyZzR0RllKOWVFZHhWY01oajF0bURfR0taVWFYWGY5eHlwYUxSM3VyTkpmRVQ1Zk1MRUdraEZSRlN0Q3pSckhSd9IBxwFBVV95cUxQSGxCVjVXdkxIU00xQWY0cmRraVJkbGIyWXI1MGd0LVJXaUFDejZ4U3VlVFZmaFNNRFE5bnR6bnY2dE45SlEtU3lXUTJOanFvM3ZrM1FTMUNUa2ZqTUJCNUNXVWtYcTMydElWel9EX2R5dmpZZzktYVgwbzhFNnRIQjFwQTNjeVJIMWZiUnh6NElyZWFkTHVZWkFNYS1HNENfUjJzQk4wLXp4bG5IZUF6TzZ1VmFXU1l1aVg2ZjJlcVpsS0RsaGdN?oc=5"
-          },
-          {
-            "source": "Reuters",
-            "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
           }
         ],
         "outlets": 4,
         "region": "USA",
         "state": "RISING",
-        "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - The Tribune-Democrat",
+        "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "topic": "inflation"
       },
       {
         "links": [
+          {
+            "source": "China Labour Bulletin",
+            "title": "Bank of Canada minutes show clear consensus on rate hike to curb inflation - China Labour Bulletin",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjNVbm9JOTlLd1lqTU5DQ3R4MGhnVWQzUDBSWVd1aU1nS2pDLTg3X2xSRmRPeVlTNkFpWjRzdHAtSWJ2eG9uY1ZjdnFTUzBSekZlRzdyM25kT1FLYVlIaHBSQ0lZNS1KS0dtNHhpZUFja0ZjQXQ4clltX2V5VlR1RzJvU0lPZUNaUnRGZWNrcDZMaDlGUG04dEFEeFhqQQ?oc=5"
+          },
           {
             "source": "investingLive",
             "title": "Bank of Canada deliberations: Less economic slack and inflation risks prompted rate hike to 2.75% - investingLive",
@@ -111,24 +139,19 @@
             "source": "Financial Post",
             "title": "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians - Financial Post",
             "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1BtRG4wR3NrdnBxbHppa1plQlBpRkVpbUtPTTk5dVE1THpMRjlHY1BvTDRzSVZVLTk0eUVxRjlfM19mMDhTVE9RM0diVWU1VlhyMUVoampGVk5yd3J1OTE2Rm1ZV2prMUtBRTRJY1I3ek5nMm5nMEZjNU9jTzlkdFVId2dvMTM3SFI5SA?oc=5"
-          },
-          {
-            "source": "BNN Bloomberg",
-            "title": "Falling gas prices ease inflation risks, but pressures remain: Macklem - BNN Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeVE4LTQ3S09ONnp1dktHMmdUckZMRVFTTl9HMzN0SVZkeXJlRVRfSW9iN09lZDdIR1VkSkp5S2dUX2duR3NsZ1IzeU9HYnpDWWVVdWtQMWxpUEtLTUdQQm52b053OUZwS2EyWk15cmFBb3VmeVNSdnBDRjZrYzBxcHpVb2tqamZSbGo4ZExwVU5WTHpVcVkwMzJGaWJ6dHBnUFJUTmpoVHVZcVpuRnJmdHhkQlF4bXFGbExva21kUjVGTjZTbkE?oc=5"
           }
         ],
         "outlets": 7,
         "region": "North America",
         "state": "RISING",
-        "title": "Bank of Canada deliberations: Less economic slack and inflation risks prompted rate hike to 2.75% - investingLive",
+        "title": "Bank of Canada minutes show clear consensus on rate hike to curb inflation - China Labour Bulletin",
         "topic": "inflation"
       },
       {
         "links": [
           {
             "source": "WTVB",
-            "title": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show - WTVB",
+            "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show - WTVB",
             "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ3hVUm5lSGdnNUtRMENuTnFBN3RnS0ZpWjlrYzBBMnNVVFB3VjF4NGQ1WEtGWHRlQkVuUTZPZjY4MmdsSFNaWnRSbWxBMExnN1Bhc3U2R0ljanpTT3llU2s1V2EtaFVSUkdSNDgwd1plNllpSlc3UllteE5ycTlwVTNxcGFsRTFyYjVOYy1nOVlwQVZ2NE4zVlVCaG5fVGxpYkloN2lrdHV0OWJweUtFdlhFMC1YcjNJV2RYS1pFVFVHZ1lBeW80X0hTdWNsNFNNRlE?oc=5"
           },
           {
@@ -140,17 +163,12 @@
             "source": "Bloomberg.com",
             "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut - Bloomberg.com",
             "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclh6Y2lOQ3lSdGVKUEQyMVU5Rzgxb1JaT0lpSnB6WUtXM3d0LVZqaHNsWnQ0aGNpRjQ3SDVaTW8weHk1MnlMY09DQUhrMVV4bXBaUWJxejQwVkUtLXJORkxTcVF6NTktVnltS1RqMF9ES0g2a183eTE3TjYyb085Ml9ISnN4eVRmRWVUNHQ2ZWtGb0F5VXRnVExtRkhUT012LWtNcEl1aTQyZlhab0E?oc=5"
-          },
-          {
-            "source": "Yahoo! Finance Canada",
-            "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank - Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS2ZOMjBhUFFDRk9nbkFmU003MklUR19MWk9qUnNNYk1mUVVqZk9iZnFEWHpKbklBa0pmSmxoS3I0ZXNQd2YtTk9DZURoTDJLcWl4Yms5ZGMxLUttTGE0T3dGcFZwY2FKUW03b1UxRUdnbFhlaWY1bFkteHZNZWh3eU1iSWtZTkJwRHlTOQ?oc=5"
           }
         ],
-        "outlets": 4,
+        "outlets": 3,
         "region": "North America",
         "state": "RISING",
-        "title": "Bank of Canada reached a clear consensus to cut interest rate to reduce inflation risk, deliberations show - WTVB",
+        "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show - WTVB",
         "topic": "interest rates"
       },
       {
@@ -267,35 +285,6 @@
       {
         "links": [
           {
-            "source": "bfsi.economictimes.indiatimes.com",
-            "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb29CSEdxT2gwTHhDUmJ2UDFoelJFajZpSWZtUXMyeFlkR0RjLXVhcW43dHNuZUU5bDZoQ0tpNm5QRkFIRS1vTl90SmFqUnJ5WVAzRng5TzR3ZUkyU2hWTy1oMU95UUlBS2R5ajdLaUNYWExhN25LYjlQSENocmczWVU4TzdpT2tpbTVCTkVKT0RLU0pnUlozeTdXTUtwQXZPUl9HZF83bzRBVlNIWHZRQTBOX0h3d2ZYN2JDVXZvOE9kQVdUZmFJZ0ctQThMb0pHSzRQWlMweUNWWU4w0gHiAUFVX3lxTE5rVVVibnJ5WWFrd184VFN2Mk1WVjNfOEdUbnF0LVlNTTF0Q2l1QW1TR19Tb0ZUV0p4aEVkVWQ1OUE1clcyRm1RNE1WalppMjdobDZZdWhMR0VCczJLLU5nMGxTdVM2V0xrWGxtWFF3UWRRRlhmYzJ4cjVDTnpLdldaM0FVSzBLZVBmaUJyYlRaeEs4aDBjOUtTLXJwUi0tOGlRbThqakdZWTRsMnRlblYyMENVckM3Wk4zZ09qWGZJM3gtVzdUR2FMby1QdU0ybWg0eXlvYmQwaEVVVGh3Ykw3dGc?oc=5"
-          },
-          {
-            "source": "bfsi.economictimes.indiatimes.com",
-            "title": "India's FY28 growth seen at 7.2%; inflation, global rate risks may prompt another 50 bps hike: Axis Bank - bfsi.economictimes.indiatimes.com",
-            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUXpJVGl5MlFBR0ZOYTc3NTdiRGdoS2g3TzBGTFMtbDc5dk9FRS1HRkJzYW9ES2I5enZpNllKQlFKTVlJZkNSeFUzQlpmOFZvbzUtYzFTTERMbjI4RHVxcXBjamYtQ0pmR2ZHX1AtYmFkcGhaZ2QyWnh6OTlpTGFnTG1CeFQ0RVFNNjRpMDh6bEtZXzVrLVF1TnM5a2RyRjZvU25SR092dmxuMndJTW9NRkJ2czBmQm1WbkZ0Umo1bGpORkpEWG9mdnBjRDU0LXQzbkR4bEJXcEd5Rk4wYnVDbE5hYWFSOTB3VjBrTFZDSXdxZ9IB9wFBVV95cUxQX3E2eVlXNXQ4SWd0SE5ZX2RXU2VoUGptdDE5MC1kM3BqTk5JSWY3V3lBQW1lRTBUSUV4ank3X05JMXBZZnFUUDI1UnNZTHBZVU45UzNUYWdLbHRHUVNtZ2hKdHc1MHlqdjVHSUVWbmJkdDhlc3hSOExoQ0pBMlVhRmJiNnJ1bFlIM2pfLWRIVFlBZ2RpUzBSUmd0ZjV1X3VFbXJPUlpJQ0dhc1hQU3UzVlVuRHRLTG1WQ3ZYQ3hTaW02OEp1THFQUWJZVm1yN2FodGV2dW9TWHdZYVpPWThlWVQ1YzJ4ZVdnN2FhUWxiTzBTd1N0YnJZ?oc=5"
-          },
-          {
-            "source": "BusinessLine",
-            "title": "RBI may hike rates again as food inflation keeps retail prices above 6% - BusinessLine",
-            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWtzZmFaTExCdWhKanVBMGotMEh2WXpyR2g4eUpNOEJRamZ1VnJSbGMwb0tQQlB6M1IyZEFtMWxVajFoUXh6Ymx2VVNkbjYtQTgxTjFEN1Z4SE5IdzF1eHVZbGh5eDFIaU9tOTMtUjlfaF9GdW9GMzdQUWN1OTFuemJ6T1E1aUJCcUYxbV9GWFZWUy1MRkhGel9jRW1rRVFWWTN0bFN0WTJ3NWNJVDgwdHhTMEk5WFFpa2d3ZGlIM29ES0F0TklKNS00NlN2aThSUVVKeDZ1dU1iOXl2b2NEZUFUdjZBd9IB7AFBVV95cUxPS3BfdUotdzc1QWxIOEkxWG4zemdEUE44RU10NFFaVzg5a1NHcXh3Rmp0Zjd1VUhpY2JQOTEyTGdBY3poU3ByTHBuZ3B1SlRKNGFlODdndHFyNUZ1LUtIZmxINVFGSEh0WkJrUDh6UjFjRFJBc0hRZE95enRaTTY3WGlFa2JwY1dLV0xHZkdQcTVHeG5ReS10N01Hel9fV1BuOGZTM2QyaDE0TUlCd1N3NFZ3aFFiQ2V5RGR2bE13WU9WZTg2aEFrb0tCWjdoOUxicU1qUks5OFREUDhZOVc5VTVkZkp0bW1ZSG5uWg?oc=5"
-          },
-          {
-            "source": "ThePrint",
-            "title": "Markets end lower as elevated inflation, weak global cues dampen India-US trade deal optimism - ThePrint",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWtwVVhLS1VjNDhMME40SWgwM3VkaC1TaEVUN0RQaFoybTRkcWN2bjB1ZVJDYmh1a0VRRUFMOURUN0FOY2xDNVRGaEh5RGxmMllkeC1zeUo0ckFUTE5iWFJaR1cybEcxNXFIeTZiQllmcElqT3h1SE8tRGtjWnR6QmU3WG1CTl9YQ0VPM0s0RzNLUWN6Tzc0eTZTWlR3akVOV3puMnlWbl9kY2tqOHZqUUxKQjR4ZlZsMHdhUG56a0JIYk9QV3ZWUNIBzgFBVV95cUxQdUhtS1lyRzgxaWVlZXJ1Uldpc1JWc3QtdWVMdHVYbzMzcEJrVzZWeDFxSzR0dVZ4bC1qQXBTOFVwZDBKT3Fkb05uekdURTRpVGk4cTU1ZTF1QW4xd1FvY2JNTHhIaXVJRXZGLVJLZlJSWEJ2dVAyMmFHMlZqWXRGVGtFNWxVRWZqTXJjN2RnZ3B2aWFZdV84enh6YWE0aXNZeEpBdF9sRGhrd2dUS0tYRGtoazNXb1Znc1RhdEdRc2lNMzFseWhWXzNzM0VJUQ?oc=5"
-          }
-        ],
-        "outlets": 6,
-        "region": "India",
-        "state": "RISING",
-        "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com",
-        "topic": "inflation"
-      },
-      {
-        "links": [
-          {
             "source": "Financial Express",
             "title": "Google Trends: Market Crash, $90 oil & 6% repo rate lead India searches - Financial Express",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNweFZKeXFxaFBaV3h4MDhfblNaNXNMT1Y4a0RwQ1g1MXlyNVhZRGNjbUlJV2FSUllQMWsxenQxZXpBR2t5TDVPQTl1RHFzdXpmUTluZmJlZzQ0bXZrRUZFLU5FTDFtN1dGM0dkUnBoVEN0eElmNjR6RXZkMXZOTXRYOEFVMmQxeXcxVW9Bb3NRcnZRbHh3YldyX3E2bENrbDZFY09zVjh6YWIxX0pKdHZYZW92RklIN3c?oc=5"
@@ -321,6 +310,35 @@
         "state": "RISING",
         "title": "Google Trends: Market Crash, $90 oil & 6% repo rate lead India searches - Financial Express",
         "topic": "oil"
+      },
+      {
+        "links": [
+          {
+            "source": "bfsi.economictimes.indiatimes.com",
+            "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb29CSEdxT2gwTHhDUmJ2UDFoelJFajZpSWZtUXMyeFlkR0RjLXVhcW43dHNuZUU5bDZoQ0tpNm5QRkFIRS1vTl90SmFqUnJ5WVAzRng5TzR3ZUkyU2hWTy1oMU95UUlBS2R5ajdLaUNYWExhN25LYjlQSENocmczWVU4TzdpT2tpbTVCTkVKT0RLU0pnUlozeTdXTUtwQXZPUl9HZF83bzRBVlNIWHZRQTBOX0h3d2ZYN2JDVXZvOE9kQVdUZmFJZ0ctQThMb0pHSzRQWlMweUNWWU4w0gHiAUFVX3lxTE5rVVVibnJ5WWFrd184VFN2Mk1WVjNfOEdUbnF0LVlNTTF0Q2l1QW1TR19Tb0ZUV0p4aEVkVWQ1OUE1clcyRm1RNE1WalppMjdobDZZdWhMR0VCczJLLU5nMGxTdVM2V0xrWGxtWFF3UWRRRlhmYzJ4cjVDTnpLdldaM0FVSzBLZVBmaUJyYlRaeEs4aDBjOUtTLXJwUi0tOGlRbThqakdZWTRsMnRlblYyMENVckM3Wk4zZ09qWGZJM3gtVzdUR2FMby1QdU0ybWg0eXlvYmQwaEVVVGh3Ykw3dGc?oc=5"
+          },
+          {
+            "source": "bfsi.economictimes.indiatimes.com",
+            "title": "India's FY28 growth seen at 7.2%; inflation, global rate risks may prompt another 50 bps hike: Axis Bank - bfsi.economictimes.indiatimes.com",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUXpJVGl5MlFBR0ZOYTc3NTdiRGdoS2g3TzBGTFMtbDc5dk9FRS1HRkJzYW9ES2I5enZpNllKQlFKTVlJZkNSeFUzQlpmOFZvbzUtYzFTTERMbjI4RHVxcXBjamYtQ0pmR2ZHX1AtYmFkcGhaZ2QyWnh6OTlpTGFnTG1CeFQ0RVFNNjRpMDh6bEtZXzVrLVF1TnM5a2RyRjZvU25SR092dmxuMndJTW9NRkJ2czBmQm1WbkZ0Umo1bGpORkpEWG9mdnBjRDU0LXQzbkR4bEJXcEd5Rk4wYnVDbE5hYWFSOTB3VjBrTFZDSXdxZ9IB9wFBVV95cUxQX3E2eVlXNXQ4SWd0SE5ZX2RXU2VoUGptdDE5MC1kM3BqTk5JSWY3V3lBQW1lRTBUSUV4ank3X05JMXBZZnFUUDI1UnNZTHBZVU45UzNUYWdLbHRHUVNtZ2hKdHc1MHlqdjVHSUVWbmJkdDhlc3hSOExoQ0pBMlVhRmJiNnJ1bFlIM2pfLWRIVFlBZ2RpUzBSUmd0ZjV1X3VFbXJPUlpJQ0dhc1hQU3UzVlVuRHRLTG1WQ3ZYQ3hTaW02OEp1THFQUWJZVm1yN2FodGV2dW9TWHdZYVpPWThlWVQ1YzJ4ZVdnN2FhUWxiTzBTd1N0YnJZ?oc=5"
+          },
+          {
+            "source": "BusinessLine",
+            "title": "RBI may hike rates again as food inflation keeps retail prices above 6% - BusinessLine",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWtzZmFaTExCdWhKanVBMGotMEh2WXpyR2g4eUpNOEJRamZ1VnJSbGMwb0tQQlB6M1IyZEFtMWxVajFoUXh6Ymx2VVNkbjYtQTgxTjFEN1Z4SE5IdzF1eHVZbGh5eDFIaU9tOTMtUjlfaF9GdW9GMzdQUWN1OTFuemJ6T1E1aUJCcUYxbV9GWFZWUy1MRkhGel9jRW1rRVFWWTN0bFN0WTJ3NWNJVDgwdHhTMEk5WFFpa2d3ZGlIM29ES0F0TklKNS00NlN2aThSUVVKeDZ1dU1iOXl2b2NEZUFUdjZBd9IB7AFBVV95cUxPS3BfdUotdzc1QWxIOEkxWG4zemdEUE44RU10NFFaVzg5a1NHcXh3Rmp0Zjd1VUhpY2JQOTEyTGdBY3poU3ByTHBuZ3B1SlRKNGFlODdndHFyNUZ1LUtIZmxINVFGSEh0WkJrUDh6UjFjRFJBc0hRZE95enRaTTY3WGlFa2JwY1dLV0xHZkdQcTVHeG5ReS10N01Hel9fV1BuOGZTM2QyaDE0TUlCd1N3NFZ3aFFiQ2V5RGR2bE13WU9WZTg2aEFrb0tCWjdoOUxicU1qUks5OFREUDhZOVc5VTVkZkp0bW1ZSG5uWg?oc=5"
+          },
+          {
+            "source": "ThePrint",
+            "title": "Markets end lower as elevated inflation, weak global cues dampen India-US trade deal optimism - ThePrint",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWtwVVhLS1VjNDhMME40SWgwM3VkaC1TaEVUN0RQaFoybTRkcWN2bjB1ZVJDYmh1a0VRRUFMOURUN0FOY2xDNVRGaEh5RGxmMllkeC1zeUo0ckFUTE5iWFJaR1cybEcxNXFIeTZiQllmcElqT3h1SE8tRGtjWnR6QmU3WG1CTl9YQ0VPM0s0RzNLUWN6Tzc0eTZTWlR3akVOV3puMnlWbl9kY2tqOHZqUUxKQjR4ZlZsMHdhUG56a0JIYk9QV3ZWUNIBzgFBVV95cUxQdUhtS1lyRzgxaWVlZXJ1Uldpc1JWc3QtdWVMdHVYbzMzcEJrVzZWeDFxSzR0dVZ4bC1qQXBTOFVwZDBKT3Fkb05uekdURTRpVGk4cTU1ZTF1QW4xd1FvY2JNTHhIaXVJRXZGLVJLZlJSWEJ2dVAyMmFHMlZqWXRGVGtFNWxVRWZqTXJjN2RnZ3B2aWFZdV84enh6YWE0aXNZeEpBdF9sRGhrd2dUS0tYRGtoazNXb1Znc1RhdEdRc2lNMzFseWhWXzNzM0VJUQ?oc=5"
+          }
+        ],
+        "outlets": 4,
+        "region": "India",
+        "state": "RISING",
+        "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com",
+        "topic": "inflation"
       }
     ],
     "podcasts": [
