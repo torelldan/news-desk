@@ -1,49 +1,30 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "1 ended road projects hidden."
+    "1 ended road projects hidden.",
+    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
   ],
   "items": [
     {
-      "action": "Read the source. No kit change unless you are in the named area.",
+      "action": "no action needed",
       "confidence": "reported",
-      "date": "2026-12-23",
-      "id": "local-nws:415d36862b9a93e5",
+      "date": "2026-12-24",
+      "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 23, 2026 9:11 PM CT",
+      "label": "Dec 24, 2026 10:19 AM CT",
       "lane": "local",
-      "note": "* WHAT...West winds 10 to 20 mph with gusts up to 40 mph.\n\n* WHERE...A portion of Middle Tennessee.\n\n* WHEN...Until midnight CST tonight.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.",
-      "published": "2026-12-23T21:11:55-06:00",
-      "severity": "ALERT",
-      "soWhat": "no action needed",
+      "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
+      "published": "2026-12-24T10:19:45-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
       "source": "NWS",
       "sourceCount": 1,
       "tags": [
         "tennessee",
         "williamson"
       ],
-      "title": "Wind Advisory issued December 23 at 5:31PM CST until December 24 at 12:00AM CST by NWS Nashville TN",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f0da7d852f17b2192dedb9b403945c2493b272c1.001.1"
-    },
-    {
-      "action": "no action needed",
-      "confidence": "reported",
-      "date": "2026-12-21",
-      "id": "local-tema:60295b1b11d8dac8",
-      "kind": "tema",
-      "label": "Dec 21, 2026",
-      "lane": "local",
-      "note": "TEMA news release, Dec 21, 2026. Tennessee. Not a Williamson County / 37179 notice.",
-      "published": "2026-12-21T12:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "TEMA",
-      "sourceCount": 1,
-      "tags": [
-        "tennessee"
-      ],
-      "title": "TEMA and Partners Encourage Tennesseans to Prepare for Winter Weather",
-      "url": "https://www.tn.gov/tema/news/2026/12/21/tema-and-partners-encourage-tennesseans-to-prepare-for-winter-weather.html"
+      "title": "No active NWS alert for Thompson's Station (37179)",
+      "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"

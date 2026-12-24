@@ -1,6 +1,8 @@
 {
-  "checkedAt": "2026-12-17",
-  "gaps": [],
+  "checkedAt": "2026-12-24",
+  "gaps": [
+    "BIS policy rates: curl: (22) The requested URL returned error: 503\n"
+  ],
   "note": "Slow figures refresh when older than 7 days. Last good value is kept when a source fails.",
   "regions": {
     "china": {
@@ -33,7 +35,7 @@
       "policy": "14.0% as of 2026-11"
     },
     "usa": {
-      "policy": "4.00–4.25% as of 2026-12-23"
+      "policy": "4.00–4.25% as of 2026-12-24"
     }
   }
 }
