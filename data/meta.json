@@ -1,11 +1,12 @@
 {
   "baseline": false,
-  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Current war coverage is on the board: Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS. Global: Russia and Ukraine swap accusations over Christmas ceasefire - Reuters. Infrastructure: Finland Prevents Fresh Baltic Sea Cable Damage - MY.UA (unconfirmed). Rising topic: plymouth nh flooding (US daily list 5000+).",
-  "checkedAt": "2026-12-25T10:26:30-06:00",
-  "checkedLabel": "Dec 25, 2026 10:26 AM CT",
+  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Current war coverage is on the board: Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS. Global: PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters. Infrastructure: Finland Prevents Fresh Baltic Sea Cable Damage - MY.UA (unconfirmed). Rising topic: plymouth nh flooding today (US daily list 10000+).",
+  "checkedAt": "2026-12-25T12:57:59-06:00",
+  "checkedLabel": "Dec 25, 2026 12:57 PM CT",
   "errors": [
-    "SecurityWeek: curl: (22) The requested URL returned error: 504\n",
-    "European storm: 0 headlines for this check."
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
+    "European storm: 0 headlines for this check.",
+    "SubTel Forum: mismatched tag: line 93, column 2"
   ],
   "retainDays": 120,
   "spikes": {
@@ -88,6 +89,30 @@
         "state": "RISING",
         "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "topic": "inflation"
+      },
+      {
+        "links": [
+          {
+            "source": "Axios",
+            "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5"
+          },
+          {
+            "source": "Livemint",
+            "title": "US bond market is flashing a weaker recession warning: Should the global economy be concerned? | Explained - Livemint",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM1dlc2xSa2pFc0FPcDdwemloN2dkTUlpQ3pPeXVab282b2lHTXk2cFplOEZlYTBHVlEyRVk3czBuNDdSQ1lDNnN2dUM3MXhLYlFSQnVBajhJRGo2SEVMcGFfU2JnTEVvLW1XeHo2MGx4d2s3VTFWejVlSWJGTVFHSE5kdnhkbUVNNlg5VThsNVBEVHhkZkpSSXh0MDF2dlNOV0tkb0dneVRGZmFlVXNDSFNjdHAzeXhaSkUxaUFvYlMtNnJHWmZLYlZfbkY0R2p6SnY1dzhBZ1MzYjhxSGdLLVkyYmVUMEhxd2NZ0gHwAUFVX3lxTE5Edkp6Slp0TGdDdVROWVUwQWlrNFduaFZYc3lFR0Zpb3FzQlY0WmdKaElOMjRTT18xdHlNUlBVRXBlS0tkNUROMW5ueEt2anNVOHFZQ3pjcXM0cTRQYnBJNGwwcnJjWWEtUGNBTnJDT0NxdW83a002V1o4ZGp2YXlWd21vUGNZVWQ1Z1A2TTNpaU9UVXg5RFpneFpsM21FNGEzOVRhTXVkZ1BjZEt0OEhwNFVnWTRueVBOTWFuWW95ZUdKOUhpWUg5ZkFwV3Z4Ty1BLUpvYjNnOEZzaEcya0FsQWJ3UmRqbHctYXpsZnM2cw?oc=5"
+          },
+          {
+            "source": "Yahoo Finance",
+            "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0dJMjZia0VLSzk2V0J3NjZsQUtkVmZvd2I3eWExVW5ib2xGQ0FUdjVSaTZrdlZfZnhpYmo1ZmN0NjlTVEszYlpXcTdtQ3F5YVp5T3NZLXBKSGYwQ1AydjJXdXdBa2tFQ0xGY2V4SUlFbkkyYlFQMUQ5NlBvSkNaUGhpMjJvTXh5ZjJrSkpGT01LZHhwS0szRUZVUUNzVUkx?oc=5"
+          }
+        ],
+        "outlets": 3,
+        "region": "USA",
+        "state": "RISING",
+        "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
+        "topic": "recession"
       },
       {
         "links": [
@@ -232,6 +257,11 @@
       {
         "links": [
           {
+            "source": "Al Jazeera",
+            "title": "Japan hikes interest rates to highest level since 1995 - Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmlOY0lRTWRtSkhyenlFQ25JcVgzTm80Y1N4bVhmNzhUOFF4OEdJYnAzcDY3ZUNibzFJRFA5RWFCUlppWnNWOERrQzk0blFvTmdXMVNub2s2anAtYWpPdUh6aVplV2htanlubW04bVJ0Q0tQZVk4cUNZcEdMRzF5c002OENQSlVUTkg3R19paC1JM0FzRDc5TF8zeW8yRnVI0gGmAUFVX3lxTE5RSFFYWXNTZFEzQUlHX0RleDg2VkdnUkc3QTN3MksyT25uTWVxZGtjZEJJU0xiVV9wUHFfN3FkaTIwX0JMWlhkeEFnc3RqRFkxbHlxQW1SazFEaEJ0U0NXSlFGdWpyRklrXzBndjFsQ2lhZDh2OFN6S2dxTE50Y1NsR2kzWks2bUpiWExTcno1dTV1OHRkWWVnZ0N3Sjl1Y2lEMjlkR2c?oc=5"
+          },
+          {
             "source": "Kotak Neo",
             "title": "Japan Stock Market Today – Nikkei 225 Gains 1.2% as Bank of Japan Raises Interest Rates to 31-Year High - Kotak Neo",
             "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdmx2WEVQSmZONU1zUmFScHFzQ29lZzZTZ192bGFhcXFaLUJNM1Nkb2w0RzZ6TmtaWk9nVTJrMmxMU2QtVTZxLUs3ZXZEUDBEWEZJNUdEUUQxUDFvYkNRcmVWRW4tV0c1aW9yUlVOQ3RuSk5hWUZpVm5GR2pmVXJoNTliVlNULTdLS0lLcUdJYVVHaTI2azNJeW5zNTdRS1FxM2tldEpwVEIycG5JM3d4UW9HVnoxNE9aUVZZUE9ucl9PbUI2RDk5TGVZOWJnM1BrNDdLYldyaEJ0SkFQNHpWb3hiNS14V3EzQ1E?oc=5"
@@ -245,17 +275,12 @@
             "source": "News On Japan",
             "title": "Nikkei Regains 60,000 on Friday as BOJ Raises Interest Rates - News On Japan",
             "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1Rlh3aTJ5RlJ3LVJGOEpfcGdXZnZIR2xzNlozS2I5MkNIcVZtTllNVUxNbWlwOEhOWGE0LUVYaWUwczlfWXRUeDc2Y1ZjdzFSYmNnbg?oc=5"
-          },
-          {
-            "source": "The Economic Times",
-            "title": "Yen pares gains after BOJ raises interest rates to 31-year high, Nikkei futures advance - The Economic Times",
-            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN3JXdzAwS1JpSDJ2MFoweWNkblFNWVFocHV6RDVhVUJKVXhXZUVRWGJLWWNXMkZzdGNVWm9pcjMtT0lOMHVYSk9TbXBvLWRRdERUUzlHMzYyZjNRQ2dMV3RWdF8wS0QydzZ4ai12M3JMdFVsT21jRXlXcUtPN25VLTlJZlR6RDJYbkFnMmFRLVhncGNGdWJvRDFtcUdnWmNYdlJURjgyWDZac2tpb3VGVkJydHNRZm81RTBRZ04xcENOTldHSVFGZm8wWVFYalNaemlERlY0Zi1oNFNDQlR2S2F5NnlvYklaM1h6SWFHMHlXUFN4U0HSAfsBQVVfeXFMUG9YMDRYN21uMUtlTDNlbUttbDc4Nmg5WVhNcVl0OWRaQy1aUVV6MTBXVUlFdHhEb3ZvQXA2NWRJMUh5Ql9lR2lGNGdyZlhjSmczOFRteXZxdDlNTzluMExmRjhORkRSeEFjYVNMTW9keGdqSTUwQUVJZzJ5ZVA3OERTVzdTTXFQZEFNUUw1bXNZVk41MjY2OC03d0M0cjduTmtfbFh4ZzJPS0llcXR3MW1CUi1nRGxXN1plU2N5NElTb21WME9RcmF5MTNYaXk3dVhaNXhkSmpVd0NCSHlLRzNjaEdROXBwbVdhT2RrZ2Jhd1g5TkIzUklZLWc?oc=5"
           }
         ],
-        "outlets": 5,
+        "outlets": 6,
         "region": "Japan",
         "state": "RISING",
-        "title": "Japan Stock Market Today – Nikkei 225 Gains 1.2% as Bank of Japan Raises Interest Rates to 31-Year High - Kotak Neo",
+        "title": "Japan hikes interest rates to highest level since 1995 - Al Jazeera",
         "topic": "interest rates"
       },
       {

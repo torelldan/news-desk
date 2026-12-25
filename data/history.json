@@ -14386,7 +14386,7 @@
     },
     {
       "date": "2026-12-25",
-      "label": "Dec 25, 2026 10:26 AM CT",
+      "label": "Dec 25, 2026 12:57 PM CT",
       "outlooks": [
         {
           "id": "quake:89b42c08313d744f",
@@ -14499,14 +14499,19 @@
           "severity": "ALERT"
         },
         {
-          "id": "cyber:b7c96d8fb88376f8",
+          "id": "cyber:7b05668b70b893c2",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
         },
         {
+          "id": "cyber:b7c96d8fb88376f8",
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "cyber:dd0c24f4eeb4e233",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
         },
         {
           "id": "headline:193bdf5ecf503fe8",
@@ -14515,6 +14520,16 @@
         },
         {
           "id": "headline:0a633a72b0e0f8cc",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "cyber:7dd6ad0bba97dcc5",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "cyber:32c6d2b6ed835566",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14539,27 +14554,17 @@
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:6e99dccb3f96ec78",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:f65ac8af0f6bc84e",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:674b759a40f704d1",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:3869b826d8ef20c0",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
         },
         {
           "id": "headline:c24e95a24d5ea352",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:a4dcc7d4af712c46",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14589,12 +14594,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:60083e00b1905493",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:40bc9912418cafea",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:186d56df27626219",
+          "id": "headline:63e72d3fe1d8f59d",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14609,13 +14614,8 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:a12a53f238721421",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:1195d07111acb347",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:dd6fa99879ff114a",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14675,18 +14675,23 @@
         },
         {
           "id": "headline:e407699a467c57be",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "outlook": "Higher than yesterday. Treat the next 72 hours as rising.",
+          "severity": "ALERT"
+        },
+        {
+          "id": "headline:5a87016a871407f5",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:9c92185647451e2b",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
           "id": "headline:b737441ba674210f",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "ALERT"
-        },
-        {
-          "id": "headline:6cdc2cd27b4cdf73",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
         },
         {
           "id": "headline:ce9e982e0656fcad",
@@ -14704,19 +14709,9 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:c3412bd290c6ef0a",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "infra:28ef0ed60b39e82a",
           "outlook": null,
           "severity": "ALERT"
-        },
-        {
-          "id": "infra:acc4147cbe17a09c",
-          "outlook": null,
-          "severity": "STANDBY"
         }
       ],
       "threats": [
@@ -14853,15 +14848,21 @@
           "title": "CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability"
         },
         {
-          "id": "cyber:b7c96d8fb88376f8",
+          "id": "cyber:7b05668b70b893c2",
           "kind": "cyber",
           "severity": "ALERT",
+          "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day"
+        },
+        {
+          "id": "cyber:b7c96d8fb88376f8",
+          "kind": "cyber",
+          "severity": "STANDBY",
           "title": "CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability"
         },
         {
           "id": "cyber:dd0c24f4eeb4e233",
           "kind": "cyber",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "title": "CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability"
         },
         {
@@ -14875,6 +14876,18 @@
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Cyberattack targets Libya’s government websites, disrupts services - Al Jazeera"
+        },
+        {
+          "id": "cyber:7dd6ad0bba97dcc5",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
+        },
+        {
+          "id": "cyber:32c6d2b6ed835566",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
         },
         {
           "id": "cyber:2ebbc4fb7374d1c6",
@@ -14901,24 +14914,6 @@
           "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off - TechCrunch"
         },
         {
-          "id": "cyber:6e99dccb3f96ec78",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Fidelity becomes latest UK investment platform to report data breach"
-        },
-        {
-          "id": "headline:f65ac8af0f6bc84e",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Omaha and Douglas County confirm data stolen and ransom demanded in criminal cyberattack - Nebraska Examiner"
-        },
-        {
-          "id": "headline:674b759a40f704d1",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Cyberattack on Omaha, Douglas County was ransomware attack, officials say - WOWT"
-        },
-        {
           "id": "headline:3869b826d8ef20c0",
           "kind": "war-iran",
           "severity": "ALERT",
@@ -14929,6 +14924,12 @@
           "kind": "usgov",
           "severity": "STANDBY",
           "title": "Rubio reaffirms U.S. commitment to South Korea amid trade tensions - سانا"
+        },
+        {
+          "id": "headline:a4dcc7d4af712c46",
+          "kind": "war-ukraine",
+          "severity": "STANDBY",
+          "title": "Ukraine and Russia report violations as Christmas truce nears end - AFP.com"
         },
         {
           "id": "headline:f73f0401d5a94ab1",
@@ -14961,16 +14962,16 @@
           "title": "How the War in Ukraine Changed in 2026, in Seven Charts - Council on Foreign Relations"
         },
         {
-          "id": "headline:60083e00b1905493",
-          "kind": "israel",
+          "id": "headline:40bc9912418cafea",
+          "kind": "usgov",
           "severity": "STANDBY",
-          "title": "Trump, After Meeting With Israeli Prime Minister, Says No Immediate Plan to Strike Iran - The New York Times"
+          "title": "Secretary Rubio’s Call with Brazilian Foreign Minister Vieira - U.S. Department of State (.gov)"
         },
         {
-          "id": "headline:186d56df27626219",
-          "kind": "war-iran",
+          "id": "headline:63e72d3fe1d8f59d",
+          "kind": "israel",
           "severity": "STANDBY",
-          "title": "A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review - Breaking Defense"
+          "title": "Israel's Eisenkot lands in Florida for first meeting with Trump - CNBC"
         },
         {
           "id": "headline:1948089be320c9b8",
@@ -14985,16 +14986,10 @@
           "title": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica"
         },
         {
-          "id": "headline:a12a53f238721421",
-          "kind": "israel",
+          "id": "headline:dd6fa99879ff114a",
+          "kind": "war-iran",
           "severity": "STANDBY",
-          "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect - Al Jazeera"
-        },
-        {
-          "id": "headline:1195d07111acb347",
-          "kind": "usgov",
-          "severity": "STANDBY",
-          "title": "Intelligence report Trump touted found midterms were secure, top senator says - Democracy Docket"
+          "title": "Massie suggests 2028 GOP nominee must condemn Iran war to win - The Hill"
         },
         {
           "id": "headline:c02ed3f086368033",
@@ -15060,25 +15055,31 @@
           "id": "headline:e4867ed42d4fa352",
           "kind": "global",
           "severity": "ALERT",
-          "title": "Russia and Ukraine swap accusations over Christmas ceasefire - Reuters"
+          "title": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters"
         },
         {
           "id": "headline:e407699a467c57be",
           "kind": "global",
+          "severity": "ALERT",
+          "title": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters"
+        },
+        {
+          "id": "headline:5a87016a871407f5",
+          "kind": "global",
           "severity": "STANDBY",
-          "title": "Israel restricted Gaza aid for months in breach of Trump ceasefire deal, military data shows - Middle East Eye"
+          "title": "Meeting with members of the Security Council - Президент России"
+        },
+        {
+          "id": "headline:9c92185647451e2b",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts - AP News"
         },
         {
           "id": "headline:b737441ba674210f",
           "kind": "global",
           "severity": "ALERT",
           "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins"
-        },
-        {
-          "id": "headline:6cdc2cd27b4cdf73",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts - AP News"
         },
         {
           "id": "headline:ce9e982e0656fcad",
@@ -15099,29 +15100,17 @@
           "title": "Guinea-Bissau’s transitional president pardons officers convicted of 2022 coup attempt - AP News"
         },
         {
-          "id": "headline:c3412bd290c6ef0a",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Photos show the aftermath of deadly Russian strikes on Ukraine ahead of Christmas ceasefire - AP News"
-        },
-        {
           "id": "infra:28ef0ed60b39e82a",
           "kind": "infra",
           "severity": "ALERT",
           "title": "Finland Prevents Fresh Baltic Sea Cable Damage - MY.UA"
-        },
-        {
-          "id": "infra:acc4147cbe17a09c",
-          "kind": "infra",
-          "severity": "STANDBY",
-          "title": "Japan Proposes 34.3 Billion Yen for Subsea Cable Protection"
         }
       ],
       "trends": [
         {
           "category": "flood",
-          "name": "plymouth nh flooding",
-          "volume": "5000+"
+          "name": "plymouth nh flooding today",
+          "volume": "10000+"
         },
         {
           "category": "iran-war",
