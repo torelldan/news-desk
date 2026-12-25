@@ -1,9 +1,12 @@
 {
   "baseline": false,
-  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Current war coverage is on the board: Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS. Global: Ukraine and Russia accuse each other of violating Christmas ceasefire - Al Jazeera. Infrastructure: Finland prevented cable cut attempt in Baltic Sea, magazine reports - Yle (unconfirmed). Rising topic: iran war (4 outlets this window).",
-  "checkedAt": "2026-12-24T13:12:50-06:00",
-  "checkedLabel": "Dec 24, 2026 1:12 PM CT",
-  "errors": [],
+  "brief": "No rare risk is on the board. A routine flyby or an empty storm outlook is not an emergency. Current war coverage is on the board: Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS. Global: 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins. Infrastructure: Finland prevented cable cut attempt in Baltic Sea, magazine reports - Yle (unconfirmed). Rising topic: iran war (4 outlets this window).",
+  "checkedAt": "2026-12-24T21:01:23-06:00",
+  "checkedLabel": "Dec 24, 2026 9:01 PM CT",
+  "errors": [
+    "Attack: curl: (22) The requested URL returned error: 429\n",
+    "European storm: 0 headlines for this check."
+  ],
   "retainDays": 120,
   "spikes": {
     "labs": [
@@ -31,6 +34,35 @@
       {
         "links": [
           {
+            "source": "kalkine.ca",
+            "title": "US Inflation Cools, but the Federal Reserve’s Next Move Remains Uncertain - kalkine.ca",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGY0WHR3em1xQXpLSnhBVDY4ZTc0YkVpUk5RQ0FiSkRLS0FpSnNJamNjbDhUNTJicDhmMUhnUkZGamctbHNMRmI2enJZcEZmdDNpXzhIaE1aN0NLOTlqaU81YUtYOWtFWHdjYnRKZ0MxdzFLQ01XdlU4OHRMTVBqdlhBcVZobVVpblF3YW11czZvSlNfTVFOT3N0Zk9OSndJR3lMcjRLcnRwR3l4M3c?oc=5"
+          },
+          {
+            "source": "Moomoo",
+            "title": "The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance through 2027. - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUjJ6R0g2cGdKRTM0R3otcWJsSE53OGR3UURyOFBUMnFHSV82ZGZPMERaQzF1MHBxZF9VNElWa3FFNmtwR0wwbnpmVVE1RnNnTVhUbW5pZ3NrVldzOUUxQTlYLWdEMUFVM2xxQ2tfRnJaT3p3SVB6dWFoR3IwV3BJZkJVM2JZeUc0YnJWOFJuUDZOUWlfZzVzaUJhVlhTcGdYVjNqRw?oc=5"
+          },
+          {
+            "source": "ontariopost.ca",
+            "title": "Federal Reserve Raises Rates Again as Inflation Refuses to Cool - ontariopost.ca",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWhVUmFwcElFT3dLQnhDMXJjTjcwb2oxRVd6QlVkUWE2b1VUenJObFBiVy1RZW1yR1cxX3ozOUZ5aE5ENU5zSkxVdWliLWNZcjRQOEhvTlJKNFR6RG1mSU5hblRURi1sMElVVm5OdWNtaG4xc3Nwb0RpRnFVdUhOSUJTb091cDg2TVJQMUN5NmJ0VF9xbXFXR05n?oc=5"
+          },
+          {
+            "source": "Moomoo",
+            "title": "Trump has renewed pressure on Warsh, urging the Federal Reserve to cut interest rates by 300 basis points and boldly claiming that the U.S. could reap $20 trillion in economic benefits over ten years. - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWVoTXRXZnJyMGhkei1RM3dobFZ5Zng1b05TWnJ5cnlaWFNGWk1haTFPTkc2cXNSN0IwMHdMcE9iTHFuZ3k1MnNLQzUxNWhWWlNVY3p3QVE5cHVpYWt2cktrNXluYUJULUhhQ1RwWnk5VW5URm5HRHBQdEt6emdLVDNUSUtGT2hUNkQyRU5JVS16bmxPZXFRWTFvRmhqLWxLNVZXSTA2VUNTdw?oc=5"
+          }
+        ],
+        "outlets": 7,
+        "region": "USA",
+        "state": "RISING",
+        "title": "US Inflation Cools, but the Federal Reserve’s Next Move Remains Uncertain - kalkine.ca",
+        "topic": "Federal Reserve"
+      },
+      {
+        "links": [
+          {
             "source": "Reuters",
             "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5"
@@ -51,64 +83,11 @@
             "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWctTFI2RXNzMzhPXzFVc0VHQjd6YTBCaW5VU2lManJVVEd4alo5NHdwTWNzS3g4QUtkRmNyc2dEUmtXc0lCT2dKZ2NOOTVNaTludndsdldVR1F6QV93QUo5emdVQk5CVWNST01TSkg2NkZGS2xYbHNqZk0yNUFnSVpOMFFQZk1HNEt5NDRB?oc=5"
           }
         ],
-        "outlets": 5,
+        "outlets": 4,
         "region": "USA",
         "state": "RISING",
         "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
         "topic": "inflation"
-      },
-      {
-        "links": [
-          {
-            "source": "Moomoo",
-            "title": "The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance through 2027. - Moomoo",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUjJ6R0g2cGdKRTM0R3otcWJsSE53OGR3UURyOFBUMnFHSV82ZGZPMERaQzF1MHBxZF9VNElWa3FFNmtwR0wwbnpmVVE1RnNnTVhUbW5pZ3NrVldzOUUxQTlYLWdEMUFVM2xxQ2tfRnJaT3p3SVB6dWFoR3IwV3BJZkJVM2JZeUc0YnJWOFJuUDZOUWlfZzVzaUJhVlhTcGdYVjNqRw?oc=5"
-          },
-          {
-            "source": "Moomoo",
-            "title": "Trump has renewed pressure on Warsh, urging the Federal Reserve to cut interest rates by 300 basis points and boldly claiming that the U.S. could reap $20 trillion in economic benefits over ten years. - Moomoo",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWVoTXRXZnJyMGhkei1RM3dobFZ5Zng1b05TWnJ5cnlaWFNGWk1haTFPTkc2cXNSN0IwMHdMcE9iTHFuZ3k1MnNLQzUxNWhWWlNVY3p3QVE5cHVpYWt2cktrNXluYUJULUhhQ1RwWnk5VW5URm5HRHBQdEt6emdLVDNUSUtGT2hUNkQyRU5JVS16bmxPZXFRWTFvRmhqLWxLNVZXSTA2VUNTdw?oc=5"
-          },
-          {
-            "source": "富途牛牛",
-            "title": "CICC: Will the Federal Reserve Repeat the Mistakes of 2018? - 富途牛牛",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOWVQMkRROGt2NlE3T0psakNqOXZYWV90WTllMGVLS3BqX0xaQUdZVk82NUY1Z2Q5emhvZ0hMWFVUMXdsWDUteFpUdVdvRWFqVGVTRC02eE9VQ3lMTTV4NkxtdmRjcVFTT3J1NXl2dTRHU1lBMHNBQWxnREJLcUdzQVdpejlJX2VobzJmN082dHRzUkN2RTIxbVNtTGprdFBxY1E?oc=5"
-          },
-          {
-            "source": "George W. Bush Presidential Center",
-            "title": "The Federal Reserve Act of 1913: A milestone in building the world’s best financial system - George W. Bush Presidential Center",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3FhREg5amNlTmx6SkdVcmU5MTRhNTVYdlVtVklZbEdPcnlUMy1xd1A0TGc5Y21CdTlId01ra2xnUmxTc1NHZ3dCeWR1WjJkZlB4Q0hWRUNhanBPZXBVOEl0RHY3MWVwWUVFUnduUUJ3WDlIdkJGZVIyVlNRQWlWSEVIcFA1VlM4a2NhM3FZRG9IR2dVVGpuZTYzZURiLXlLaExsTEVVc3UyRmpUbU5GR1pnNWVEdUczcU80SGZ5d2JYUkdoWTg4?oc=5"
-          }
-        ],
-        "outlets": 5,
-        "region": "USA",
-        "state": "RISING",
-        "title": "The Federal Reserve's hawkish stance and the resilience of the U.S. economy serve as key supports; the U.S. dollar may continue its strong performance through 2027. - Moomoo",
-        "topic": "Federal Reserve"
-      },
-      {
-        "links": [
-          {
-            "source": "Axios",
-            "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43aHNzVnFKX2VNODFkYm4yN3pPaGZRODlLcDl0N0R4NmpwcE96RklQVVZyczhucnM4RnBTY2k3SmxJNXdENTFuc3ZOaGJlWTlEREdCS2hPZERxQklnYlRoekI5QkRKdWtOYW5RRmo2SUMtR0E?oc=5"
-          },
-          {
-            "source": "Yahoo Finance",
-            "title": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge - Yahoo Finance",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0dJMjZia0VLSzk2V0J3NjZsQUtkVmZvd2I3eWExVW5ib2xGQ0FUdjVSaTZrdlZfZnhpYmo1ZmN0NjlTVEszYlpXcTdtQ3F5YVp5T3NZLXBKSGYwQ1AydjJXdXdBa2tFQ0xGY2V4SUlFbkkyYlFQMUQ5NlBvSkNaUGhpMjJvTXh5ZjJrSkpGT01LZHhwS0szRUZVUUNzVUkx?oc=5"
-          },
-          {
-            "source": "WSJ",
-            "title": "Recession Risk Is Rising. Here’s When to Worry. - WSJ",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaVlOaWpoZi1UT0RvNWZaWFAyaWhQNnJKTkZkcHRaRW5lb2VqcWQ4V2R4TExUMU5DOTNqWW9acU9hWFBib2xqb0Q2ZTNCMklDWk1hSi0wVlRJNG51czZwd2RVY3hsUzFXSFpFSzBzczRZQUFYd1ZOVmk3enJ4MExFbFNhUlR0a1dtVzNSNERSTXFYeFh6YjZwdlJxRGhSdw?oc=5"
-          }
-        ],
-        "outlets": 3,
-        "region": "USA",
-        "state": "RISING",
-        "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
-        "topic": "recession"
       },
       {
         "links": [
