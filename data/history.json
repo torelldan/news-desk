@@ -14413,7 +14413,7 @@
     },
     {
       "date": "2026-12-26",
-      "label": "Dec 26, 2026 9:37 AM CT",
+      "label": "Dec 26, 2026 12:12 PM CT",
       "outlooks": [
         {
           "id": "quake:89b42c08313d744f",
@@ -14433,6 +14433,11 @@
         {
           "id": "quake:e4d57b9401f5e513",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "nws:06a6ae84457b498d",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14497,18 +14502,18 @@
         },
         {
           "id": "cyber:e88afe11cbe3c087",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
         },
         {
           "id": "cyber:7a9971a208ee5b1d",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
         },
         {
           "id": "cyber:8ab3da739991a3a7",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
+          "outlook": "Lower than yesterday. The 72-hour path is easing if it holds.",
+          "severity": "STANDBY"
         },
         {
           "id": "cyber:7b05668b70b893c2",
@@ -14566,8 +14571,18 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:98f119045e75bef9",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
+        },
+        {
           "id": "headline:3869b826d8ef20c0",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:c8449f15bd53170e",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14606,13 +14621,13 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:e7a599538c145f7d",
+          "id": "headline:148b2b5b5b20da99",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:63e72d3fe1d8f59d",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:e7a599538c145f7d",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14621,13 +14636,13 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:c02ed3f086368033",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:9666dcdc2ba5c9e3",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:224a6be178e7ea6a",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:c02ed3f086368033",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
@@ -14681,17 +14696,17 @@
           "severity": "ALERT"
         },
         {
-          "id": "headline:fca79293acaf196e",
+          "id": "headline:72109fde1bd2ab96",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:ce9e982e0656fcad",
+          "id": "headline:e0a897f290ef5eb9",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:e0a897f290ef5eb9",
+          "id": "headline:0700905c2a270563",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14701,19 +14716,24 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:ce75dc9fb983e841",
+          "id": "headline:e1d45508135b89c1",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:0729669331a7318d",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:ce75dc9fb983e841",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
           "id": "infra:28ef0ed60b39e82a",
           "outlook": null,
           "severity": "ALERT"
+        },
+        {
+          "id": "infra:acc4147cbe17a09c",
+          "outlook": null,
+          "severity": "STANDBY"
         }
       ],
       "threats": [
@@ -14740,6 +14760,12 @@
           "kind": "quake",
           "severity": "STANDBY",
           "title": "M5.5 54 km W of Atka, Alaska"
+        },
+        {
+          "id": "nws:06a6ae84457b498d",
+          "kind": "nws",
+          "severity": "STANDBY",
+          "title": "Winter Weather Advisory"
         },
         {
           "id": "gdacs:ba322b13f24fc86b",
@@ -14816,19 +14842,19 @@
         {
           "id": "cyber:e88afe11cbe3c087",
           "kind": "cyber",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "title": "CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
         },
         {
           "id": "cyber:7a9971a208ee5b1d",
           "kind": "cyber",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "title": "CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability"
         },
         {
           "id": "cyber:8ab3da739991a3a7",
           "kind": "cyber",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "title": "CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability"
         },
         {
@@ -14898,10 +14924,22 @@
           "title": "Ransomware group takes credit for cyberattack on Omaha city, county systems - Nebraska Public Media"
         },
         {
+          "id": "headline:98f119045e75bef9",
+          "kind": "war-ukraine",
+          "severity": "ALERT",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations - AP News"
+        },
+        {
           "id": "headline:3869b826d8ef20c0",
           "kind": "war-iran",
           "severity": "STANDBY",
           "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS"
+        },
+        {
+          "id": "headline:c8449f15bd53170e",
+          "kind": "diplomacy",
+          "severity": "STANDBY",
+          "title": "G7 representatives in Ukraine discuss reforms to prosecution service required by EU – photos - Українська правда"
         },
         {
           "id": "headline:c24e95a24d5ea352",
@@ -14946,16 +14984,16 @@
           "title": "How the War in Ukraine Changed in 2026, in Seven Charts - Council on Foreign Relations"
         },
         {
+          "id": "headline:148b2b5b5b20da99",
+          "kind": "israel",
+          "severity": "STANDBY",
+          "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters"
+        },
+        {
           "id": "headline:e7a599538c145f7d",
           "kind": "usgov",
           "severity": "STANDBY",
           "title": "Trump upended education in America. What can a new Congress do about it? - NPR"
-        },
-        {
-          "id": "headline:63e72d3fe1d8f59d",
-          "kind": "israel",
-          "severity": "STANDBY",
-          "title": "Israel's Eisenkot lands in Florida for first meeting with Trump - CNBC"
         },
         {
           "id": "headline:a697c242ed7125e8",
@@ -14964,16 +15002,16 @@
           "title": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict - Britannica"
         },
         {
+          "id": "headline:9666dcdc2ba5c9e3",
+          "kind": "israel",
+          "severity": "STANDBY",
+          "title": "Israel’s prime minister condemns anti-government protest that turned violent - AP News"
+        },
+        {
           "id": "headline:c02ed3f086368033",
           "kind": "war-ukraine",
           "severity": "STANDBY",
           "title": "Rubio warns of growing threat of Ukraine war spilling over - AFP.com"
-        },
-        {
-          "id": "headline:224a6be178e7ea6a",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Pope welcomes Russia-Ukraine Christmas truce and urges lasting peace - Vatican News"
         },
         {
           "id": "headline:2af10b08a2ab185a",
@@ -15033,19 +15071,13 @@
           "id": "headline:35f0f1e0548a8f64",
           "kind": "global",
           "severity": "ALERT",
-          "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - AP News"
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says - The Guardian"
         },
         {
-          "id": "headline:fca79293acaf196e",
+          "id": "headline:72109fde1bd2ab96",
           "kind": "global",
           "severity": "STANDBY",
-          "title": "Rights groups hail ruling against Trump’s ICC sanctions - The New Arab"
-        },
-        {
-          "id": "headline:ce9e982e0656fcad",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade - AP News"
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
         },
         {
           "id": "headline:e0a897f290ef5eb9",
@@ -15054,10 +15086,22 @@
           "title": "Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas - AP News"
         },
         {
+          "id": "headline:0700905c2a270563",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - AP News"
+        },
+        {
           "id": "headline:3f8b94cf77dd5b40",
           "kind": "global",
           "severity": "STANDBY",
           "title": "Guinea-Bissau’s transitional president pardons officers convicted of 2022 coup attempt - AP News"
+        },
+        {
+          "id": "headline:e1d45508135b89c1",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts - AP News"
         },
         {
           "id": "headline:ce75dc9fb983e841",
@@ -15066,19 +15110,24 @@
           "title": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters"
         },
         {
-          "id": "headline:0729669331a7318d",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters"
-        },
-        {
           "id": "infra:28ef0ed60b39e82a",
           "kind": "infra",
           "severity": "ALERT",
           "title": "Finland Prevents Fresh Baltic Sea Cable Damage - MY.UA"
+        },
+        {
+          "id": "infra:acc4147cbe17a09c",
+          "kind": "infra",
+          "severity": "STANDBY",
+          "title": "Japan Proposes 34.3 Billion Yen for Subsea Cable Protection"
         }
       ],
       "trends": [
+        {
+          "category": "ukraine-war",
+          "name": "ukraine war",
+          "volume": null
+        },
         {
           "category": "iran-war",
           "name": "iran war",
@@ -15087,11 +15136,6 @@
         {
           "category": "us-gov",
           "name": "us gov",
-          "volume": null
-        },
-        {
-          "category": "ukraine-war",
-          "name": "ukraine war",
           "volume": null
         },
         {

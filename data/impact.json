@@ -31,6 +31,20 @@
     {
       "asset": "DXY",
       "assetId": "dxy",
+      "category": "disaster",
+      "days": 30,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored DXY days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "DXY",
+      "assetId": "dxy",
       "category": "earthquake",
       "days": 30,
       "eventDays": 1,
@@ -75,7 +89,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -143,6 +157,20 @@
     {
       "asset": "DXY",
       "assetId": "dxy",
+      "category": "disaster",
+      "days": 90,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored DXY days beside disaster events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "DXY",
+      "assetId": "dxy",
       "category": "earthquake",
       "days": 90,
       "eventDays": 1,
@@ -187,7 +215,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -255,6 +283,20 @@
     {
       "asset": "Gold",
       "assetId": "gold",
+      "category": "disaster",
+      "days": 30,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Gold days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "Gold",
+      "assetId": "gold",
       "category": "earthquake",
       "days": 30,
       "eventDays": 1,
@@ -299,7 +341,7 @@
       "assetId": "gold",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -367,6 +409,20 @@
     {
       "asset": "Gold",
       "assetId": "gold",
+      "category": "disaster",
+      "days": 90,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Gold days beside disaster events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "Gold",
+      "assetId": "gold",
       "category": "earthquake",
       "days": 90,
       "eventDays": 1,
@@ -411,7 +467,7 @@
       "assetId": "gold",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -479,6 +535,20 @@
     {
       "asset": "Silver",
       "assetId": "silver",
+      "category": "disaster",
+      "days": 30,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Silver days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "Silver",
+      "assetId": "silver",
       "category": "earthquake",
       "days": 30,
       "eventDays": 1,
@@ -523,7 +593,7 @@
       "assetId": "silver",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -591,6 +661,20 @@
     {
       "asset": "Silver",
       "assetId": "silver",
+      "category": "disaster",
+      "days": 90,
+      "eventDays": 0,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored Silver days beside disaster events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "Silver",
+      "assetId": "silver",
       "category": "earthquake",
       "days": 90,
       "eventDays": 1,
@@ -635,7 +719,7 @@
       "assetId": "silver",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 0,
       "r": null,
       "read": {
         "call": "n/a",
@@ -703,6 +787,20 @@
     {
       "asset": "BTC",
       "assetId": "btc",
+      "category": "disaster",
+      "days": 30,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored BTC days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "BTC",
+      "assetId": "btc",
       "category": "earthquake",
       "days": 30,
       "eventDays": 2,
@@ -747,7 +845,7 @@
       "assetId": "btc",
       "category": "israel",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -815,6 +913,20 @@
     {
       "asset": "BTC",
       "assetId": "btc",
+      "category": "disaster",
+      "days": 90,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored BTC days beside disaster events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "BTC",
+      "assetId": "btc",
       "category": "earthquake",
       "days": 90,
       "eventDays": 2,
@@ -859,7 +971,7 @@
       "assetId": "btc",
       "category": "israel",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -927,6 +1039,20 @@
     {
       "asset": "ETH",
       "assetId": "eth",
+      "category": "disaster",
+      "days": 30,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored ETH days beside disaster events in this 30-day window to separate a link from coincidence."
+      },
+      "window": 30
+    },
+    {
+      "asset": "ETH",
+      "assetId": "eth",
       "category": "earthquake",
       "days": 30,
       "eventDays": 2,
@@ -971,7 +1097,7 @@
       "assetId": "eth",
       "category": "israel",
       "days": 30,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1039,6 +1165,20 @@
     {
       "asset": "ETH",
       "assetId": "eth",
+      "category": "disaster",
+      "days": 90,
+      "eventDays": 1,
+      "r": null,
+      "read": {
+        "call": "n/a",
+        "confidence": "n/a",
+        "text": "Not enough stored ETH days beside disaster events in this 90-day window to separate a link from coincidence."
+      },
+      "window": 90
+    },
+    {
+      "asset": "ETH",
+      "assetId": "eth",
       "category": "earthquake",
       "days": 90,
       "eventDays": 2,
@@ -1083,7 +1223,7 @@
       "assetId": "eth",
       "category": "israel",
       "days": 90,
-      "eventDays": 2,
+      "eventDays": 1,
       "r": null,
       "read": {
         "call": "n/a",
@@ -2410,11 +2550,50 @@
       "title": "Finland Prevents Fresh Baltic Sea Cable Damage - MY.UA",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFphSl9tbVZDUVlJRnpKVWM5bTFOcG11M012VmstRE1mdWdHNlFqOWNnNURPQkZtN1hHSkV5U3V3ejRCX3BKUUlHOHhHNWJib3d3UEVLN0tkUS1uRm16OG1adkdCSHlhclR0RDlab0xzaG9ILWxVcXJfaVAxRGx5NnIzZEI1ajFpRlFqaFcxcXXSAZIBQVVfeXFMUDMwYWZWRDBodnFHamE2NXc1emJjVkZBZkdtYzdiNk5nbURpZmdObUtEaWQ4emxzb2UtcWJCNmNXTFZKRVJkZTFhY2Z0ZjlhZU9QSkZyTEJxT0VIQlh5cU5yTGM5RnRldXBMbTEzNlpjc2N4QlRPbWR6R3czWExrQmZXaDQ2dldpbUZyVktvOGxfMmc?oc=5",
       "weekday": "Thu"
+    },
+    {
+      "asset": "cable",
+      "cause": "unconfirmed",
+      "date": "2026-12-25",
+      "guest": "",
+      "id": "infra:acc4147cbe17a09c",
+      "kind": "infra",
+      "label": "Dec 25, 2026 8:00 AM CT",
+      "lane": "threat",
+      "links": [
+        {
+          "source": "SubTel Forum",
+          "title": "Japan Proposes 34.3 Billion Yen for Subsea Cable Protection",
+          "url": "https://subtelforum.com/japan-submarine-cable-budget-proposal/"
+        },
+        {
+          "source": "SubTel Forum",
+          "title": "South Korea Sets Terms for SK Broadband Cable Split",
+          "url": "https://subtelforum.com/south-korea-sk-broadband-cable-split/"
+        }
+      ],
+      "market": "Brent 1.27% over 5 days · TTF -8.53% over 5 days",
+      "note": "Brent 1.27% over 5 days · TTF -8.53% over 5 days",
+      "open": true,
+      "published": "2026-12-25T08:00:00-06:00",
+      "region": "",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "source": "SubTel Forum",
+      "sourceCount": 1,
+      "sourceId": "infra",
+      "tags": [
+        "infra",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Japan Proposes 34.3 Billion Yen for Subsea Cable Protection",
+      "url": "https://subtelforum.com/japan-submarine-cable-budget-proposal/",
+      "weekday": "Fri"
     }
   ],
-  "infraGaps": [
-    "SubTel Forum: mismatched tag: line 93, column 2"
-  ],
+  "infraGaps": [],
   "note": "-1d is the move into the day before the event. +1d and +3d are moves from that same close to the stored close on or after those days. Correlation is Pearson between a category event-day (1/0) and that asset's daily percent change. Fewer than 5 paired days, or fewer than 3 event days, is n/a.",
   "vixZone": "below 15"
 }
