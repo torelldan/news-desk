@@ -89,7 +89,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -117,7 +117,7 @@
       "assetId": "dxy",
       "category": "war",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -215,7 +215,7 @@
       "assetId": "dxy",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -243,7 +243,7 @@
       "assetId": "dxy",
       "category": "war",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -341,7 +341,7 @@
       "assetId": "gold",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -369,7 +369,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -467,7 +467,7 @@
       "assetId": "gold",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -495,7 +495,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -593,7 +593,7 @@
       "assetId": "silver",
       "category": "israel",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -621,7 +621,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 30,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -719,7 +719,7 @@
       "assetId": "silver",
       "category": "israel",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -747,7 +747,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 90,
-      "eventDays": 4,
+      "eventDays": 3,
       "r": null,
       "read": {
         "call": "n/a",
@@ -803,7 +803,7 @@
       "assetId": "btc",
       "category": "earthquake",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -929,7 +929,7 @@
       "assetId": "btc",
       "category": "earthquake",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1055,7 +1055,7 @@
       "assetId": "eth",
       "category": "earthquake",
       "days": 30,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1181,7 +1181,7 @@
       "assetId": "eth",
       "category": "earthquake",
       "days": 90,
-      "eventDays": 1,
+      "eventDays": 2,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1263,7 +1263,7 @@
   ],
   "drivers": {
     "copperGold": {
-      "ratio": 0.001496,
+      "ratio": 0.00151,
       "yield10": 5.028
     },
     "correlations": [
@@ -1304,8 +1304,8 @@
         "metal": "Gold"
       },
       {
-        "d30": -0.09,
-        "d90": -0.24,
+        "d30": -0.1,
+        "d90": -0.25,
         "driver": "DXY",
         "metal": "Silver"
       },
@@ -1334,7 +1334,7 @@
         "metal": "Silver"
       },
       {
-        "d30": 0.86,
+        "d30": 0.87,
         "d90": 0.73,
         "driver": "Copper",
         "metal": "Silver"
@@ -1545,19 +1545,19 @@
     },
     "gaps": [],
     "oil": {
-      "brent": 90.8,
+      "brent": 87.94,
       "energyStrikes": 0,
-      "wti": 80.93
+      "wti": 80.63
     },
     "rows": [
       {
         "changes": {
-          "1M": 2.38,
-          "1W": -2.35,
-          "1Y": -19.06,
-          "3M": -15.61
+          "1M": 2.52,
+          "1W": -2.23,
+          "1Y": -18.96,
+          "3M": -15.5
         },
-        "level": 3646.7,
+        "level": 3651.5,
         "name": "Gold",
         "spark": [
           {
@@ -1648,19 +1648,19 @@
             "price": 3618.6001
           },
           {
-            "price": 3646.7
+            "price": 3651.5
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": 4.08,
-          "1W": -2.07,
-          "1Y": -39.81,
-          "3M": -33.97
+          "1M": 5.03,
+          "1W": -1.18,
+          "1Y": -39.26,
+          "3M": -33.36
         },
-        "level": 42.424,
+        "level": 42.81,
         "name": "Silver",
         "spark": [
           {
@@ -1751,7 +1751,7 @@
             "price": 41.461
           },
           {
-            "price": 42.424
+            "price": 42.81
           }
         ],
         "unit": "%"
@@ -2273,12 +2273,12 @@
       },
       {
         "changes": {
-          "1M": 1.72,
-          "1W": 0.8,
-          "1Y": -0.38,
-          "3M": -18.53
+          "1M": 2.8,
+          "1W": 1.87,
+          "1Y": 0.67,
+          "3M": -17.67
         },
-        "level": 5.455,
+        "level": 5.5125,
         "name": "Copper",
         "spark": [
           {
@@ -2369,19 +2369,19 @@
             "price": 5.411
           },
           {
-            "price": 5.455
+            "price": 5.5125
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": -1.63,
-          "1W": -0.29,
-          "1Y": 34.47,
-          "3M": 27.8
+          "1M": -2.39,
+          "1W": -1.06,
+          "1Y": 33.43,
+          "3M": 26.81
         },
-        "level": 85.9584,
+        "level": 85.2955,
         "name": "Gold/silver",
         "spark": [
           {
@@ -2472,7 +2472,7 @@
             "price": 87.2772
           },
           {
-            "price": 85.9584
+            "price": 85.2955
           }
         ],
         "unit": "%"
@@ -2499,7 +2499,7 @@
   "events": [],
   "explainer": [
     "VIX -47.61 pts and S&P 3.19%. Association, not proof: fear premium fading.",
-    "Gold/silver ratio 86.0. 1-month change -1.63%."
+    "Gold/silver ratio 85.3. 1-month change -2.39%."
   ],
   "infra": [
     {
@@ -2528,8 +2528,8 @@
           "url": "https://subtelforum.com/south-korea-sk-broadband-cable-split/"
         }
       ],
-      "market": "Brent 1.27% over 5 days · TTF -8.53% over 5 days",
-      "note": "Brent 1.27% over 5 days · TTF -8.53% over 5 days",
+      "market": "Brent -1.92% over 5 days · TTF -8.53% over 5 days",
+      "note": "Brent -1.92% over 5 days · TTF -8.53% over 5 days",
       "open": true,
       "published": "2026-12-26T09:43:42-06:00",
       "region": "",
@@ -2555,16 +2555,11 @@
       "cause": "unconfirmed",
       "date": "2026-12-24",
       "guest": "",
-      "id": "infra:28ef0ed60b39e82a",
+      "id": "infra:d678797fc5e18ff5",
       "kind": "infra",
-      "label": "Dec 24, 2026 1:12 PM CT",
+      "label": "Dec 24, 2026 2:07 AM CT",
       "lane": "threat",
       "links": [
-        {
-          "source": "MY.UA",
-          "title": "Finland Prevents Fresh Baltic Sea Cable Damage - MY.UA",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFphSl9tbVZDUVlJRnpKVWM5bTFOcG11M012VmstRE1mdWdHNlFqOWNnNURPQkZtN1hHSkV5U3V3ejRCX3BKUUlHOHhHNWJib3d3UEVLN0tkUS1uRm16OG1adkdCSHlhclR0RDlab0xzaG9ILWxVcXJfaVAxRGx5NnIzZEI1ajFpRlFqaFcxcXXSAZIBQVVfeXFMUDMwYWZWRDBodnFHamE2NXc1emJjVkZBZkdtYzdiNk5nbURpZmdObUtEaWQ4emxzb2UtcWJCNmNXTFZKRVJkZTFhY2Z0ZjlhZU9QSkZyTEJxT0VIQlh5cU5yTGM5RnRldXBMbTEzNlpjc2N4QlRPbWR6R3czWExrQmZXaDQ2dldpbUZyVktvOGxfMmc?oc=5"
-        },
         {
           "source": "Yle",
           "title": "Finland prevented cable cut attempt in Baltic Sea, magazine reports - Yle",
@@ -2576,27 +2571,26 @@
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1kxVE1MR2g0VkIwUzNFbWJiRG5qRnUxQW9LQ0NzNjFIUFRfd1kyQWFnX1MycDl5dlhHbkFMd085X2txN0QxekJoMkwyMU9MQlJ5Q1FWSWgtM0JMcXlGa0hmdkphWC1ZX1FsRGlrdlJrMjluNGxvaVRHLTdiUWM2aW5HNndkcGNJYlQtY2l4NzlGaXlIMWQ4QzVSajlsNmE3R01TSm9pbGhEdXpPcTF6WDdXaURicmtwLTNTZUtR?oc=5"
         }
       ],
-      "market": "Brent 1.27% over 5 days · TTF -8.53% over 5 days",
-      "note": "Brent 1.27% over 5 days · TTF -8.53% over 5 days",
+      "market": "Brent -1.92% over 5 days · TTF -8.53% over 5 days",
+      "note": "Brent -1.92% over 5 days · TTF -8.53% over 5 days",
       "open": true,
-      "published": "2026-12-24T13:12:29-06:00",
+      "published": "2026-12-24T02:07:33-06:00",
       "region": "Baltic Sea",
-      "related": 2,
+      "related": 1,
       "relatedSources": [
-        "Yle",
         "Shipping Telegraph"
       ],
       "severity": "ALERT",
-      "source": "MY.UA",
-      "sourceCount": 3,
+      "source": "Yle",
+      "sourceCount": 2,
       "sourceId": "infra",
       "tags": [
         "infra",
         "alert"
       ],
       "timeKnown": true,
-      "title": "Finland Prevents Fresh Baltic Sea Cable Damage - MY.UA",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFphSl9tbVZDUVlJRnpKVWM5bTFOcG11M012VmstRE1mdWdHNlFqOWNnNURPQkZtN1hHSkV5U3V3ejRCX3BKUUlHOHhHNWJib3d3UEVLN0tkUS1uRm16OG1adkdCSHlhclR0RDlab0xzaG9ILWxVcXJfaVAxRGx5NnIzZEI1ajFpRlFqaFcxcXXSAZIBQVVfeXFMUDMwYWZWRDBodnFHamE2NXc1emJjVkZBZkdtYzdiNk5nbURpZmdObUtEaWQ4emxzb2UtcWJCNmNXTFZKRVJkZTFhY2Z0ZjlhZU9QSkZyTEJxT0VIQlh5cU5yTGM5RnRldXBMbTEzNlpjc2N4QlRPbWR6R3czWExrQmZXaDQ2dldpbUZyVktvOGxfMmc?oc=5",
+      "title": "Finland prevented cable cut attempt in Baltic Sea, magazine reports - Yle",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLdE0zbUNxRXBnY2V4YTZMZThXcG9FSklWc0gycGxOUEtDa0JEcEt3UTJaaGNBU2VibUtqMUZDSWM4UQ?oc=5",
       "weekday": "Thu"
     }
   ],
