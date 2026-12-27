@@ -1,5 +1,6 @@
 {
   "gaps": [
+    "ReliefWeb: the disasters page returned no cards from this network. The RSS feed is an AWS WAF challenge, and API v2 rejects appname=torelldan-news-desk until ReliefWeb approves it.",
     "European storm: 0 headlines for this check."
   ],
   "items": [
@@ -106,23 +107,21 @@
       "confidence": "reported",
       "date": "2026-12-27",
       "guest": "",
-      "id": "nws:c6e1fe8f5b66e1da",
+      "id": "nws:23093a67f3eb2b51",
       "kind": "nws",
-      "label": "Dec 27, 2026 6:03 AM CT",
+      "label": "Dec 27, 2026 10:06 AM CT",
       "lane": "threat",
-      "note": "Pickett; Putnam; Overton; Fentress; White; Cumberland; Warren; Grundy; Van Buren. Elsewhere in Tennessee, not Williamson County or an adjacent county.",
+      "note": "Johnson; Cocke Smoky Mountains; Southeast Greene; Unicoi; Southeast Carter; Blount Smoky Mountains; Sevier Smoky Mountains. Elsewhere in Tennessee, not Williamson County or an adjacent county.",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-27T06:03:00-06:00",
+      "published": "2026-12-27T10:06:00-06:00",
       "same": [
-        "047137",
-        "047141",
-        "047133",
-        "047049",
-        "047185",
-        "047035",
-        "047177",
-        "047061",
-        "047175"
+        "047091",
+        "047029",
+        "047059",
+        "047171",
+        "047019",
+        "047009",
+        "047155"
       ],
       "severity": "STANDBY",
       "soWhat": "",
@@ -137,17 +136,15 @@
       "timeKnown": true,
       "title": "Winter Weather Advisory",
       "ugc": [
-        "TNZ011",
-        "TNZ032",
-        "TNZ033",
-        "TNZ034",
-        "TNZ065",
-        "TNZ066",
-        "TNZ078",
-        "TNZ079",
-        "TNZ080"
+        "TNZ018",
+        "TNZ041",
+        "TNZ043",
+        "TNZ045",
+        "TNZ047",
+        "TNZ072",
+        "TNZ074"
       ],
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.505a4a26bcb6d9d711d3a68e2e0f2badf38e18c5.001.1",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e392227b1695fc9e0f55b02bfbe6320407c0527.003.1",
       "weekday": "Sun"
     },
     {
@@ -736,6 +733,35 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
+      "date": "2026-12-27",
+      "guest": "",
+      "id": "headline:883f6164f8461824",
+      "kind": "cyber",
+      "label": "Dec 27, 2026 10:15 AM CT",
+      "lane": "threat",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-27T10:15:21-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "Reuters",
+      "sourceCount": 1,
+      "sourceId": "cyber-news",
+      "tags": [
+        "headline",
+        "cyber",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Vodafone says it was hit by cyberattack before Christmas - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+      "weekday": "Sun"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
       "date": "2026-12-26",
       "guest": "",
       "id": "cyber:abc661ae125ccafa",
@@ -930,34 +956,6 @@
       "weekday": "Wed"
     },
     {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-23",
-      "guest": "",
-      "id": "cyber:6e99dccb3f96ec78",
-      "kind": "cyber",
-      "label": "Dec 23, 2026 10:30 AM CT",
-      "lane": "threat",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-23T10:30:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "The Record",
-      "sourceCount": 1,
-      "sourceId": "cyber-news",
-      "tags": [
-        "cyber",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "weekday": "Wed"
-    },
-    {
       "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
       "arrowDay": "→",
       "arrowWeek": "→",
@@ -990,35 +988,37 @@
       "weekday": "Tue"
     },
     {
-      "action": "no action needed",
+      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "guest": "",
-      "id": "headline:5918664715b9effb",
-      "kind": "usgov",
-      "label": "Dec 26, 2026 2:18 PM CT",
+      "id": "headline:82c353ebc7102222",
+      "kind": "war-ukraine",
+      "label": "Dec 27, 2026 4:01 AM CT",
       "lane": "news",
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-26T14:18:06-06:00",
-      "related": 0,
-      "relatedSources": [],
+      "published": "2026-12-27T04:01:00-06:00",
+      "related": 1,
+      "relatedSources": [
+        "NBC News"
+      ],
       "severity": "STANDBY",
-      "soWhat": "",
+      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
       "source": "The New York Times",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "sourceId": "headline",
       "tags": [
         "headline",
-        "usgov",
+        "war-ukraine",
         "standby"
       ],
       "timeKnown": true,
-      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnY2MzJLVTI0UlI2amhiRUVQTmlyYURjYmJvaGtYOWYtRXhiSlJ1SElKaV9lU256VkhmcFhwR2xlbTlvajhrZjduc0p2WXpUMFcyZkltVkEwVndUd1NtNDFqMVNvME5oNjRzVWhjVUZtMWZqQXV6STVYbjRSSUs1ck9zWG0?oc=5",
-      "weekday": "Sat"
+      "title": "How Ukraine Is Fighting Russia Around the World - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjY5YWl2UXNUWmc5Tzhkb19LM3k2QmF3TEc4ZmpYTWFBeVl3SWF4REZNRjk0OEJTTkp5T3hvdHV3MXNhVUlTUDNWbXA0enhwN1U1bFpYY3VMV1BjNFAyX2gwYU5uNFhRMGxkVDNJc2hqSWNHQzVsVGV0cTFSajBJVm5pcw?oc=5",
+      "weekday": "Sun"
     },
     {
       "action": "no action needed",
@@ -1049,6 +1049,68 @@
       "timeKnown": true,
       "title": "G7 representatives in Ukraine discuss reforms to prosecution service required by EU – photos - Українська правда",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WQ0JyajhHMmwzRHlteExYYjBTOUhqMFlaZU5jX0RUSElvRjZzeF9kLVlVX1N0WkFXNnMtWU5oMk1xVmF1NUp2UTZpM1dwQnBWMnVwblpaTzVSZmxOMXJkV1k1bVrSAXBBVV95cUxON3hXbWUtTnF6MFdvRWFucWVvMWFtbThBdHd2YUdsMVBGN3FBbmsxY0QtaUVOeVZYbHBVUS0zUkpQdWJkdXJSeVJzR3Awa2l1b0p4cDVJQWppNno0NVBGWF93SXFHMk1yNm5Wdjd2cG8x?oc=5",
+      "weekday": "Sat"
+    },
+    {
+      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-26",
+      "guest": "",
+      "id": "headline:3242619fbd7ac64a",
+      "kind": "war-ukraine",
+      "label": "Dec 26, 2026 10:03 AM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-26T10:03:30-06:00",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
+      "source": "AFP.com",
+      "sourceCount": 1,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "war-ukraine",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Zelensky warns of Russia strikes before New Year as thousands without heating in Kyiv - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1BMF9DVDVsZktKMDM4akdha0x5ZHNHbVk1VktHUVhkcUFIUXl6aEFwbWVjZjMzQ2FjeV80NWtVMmVha2gyUjZydjM5cDljVlFnNnNXNUt6blc0TWRCbEVlSzgwNmJPVW95cGhSc2xMWm50ZGF2R1hjYm1ZcWg4MFFEREF4Nm9uOG1mTFB1TGE5S1NnT0pr?oc=5",
+      "weekday": "Sat"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-26",
+      "guest": "",
+      "id": "headline:5918664715b9effb",
+      "kind": "usgov",
+      "label": "Dec 26, 2026 4:00 AM CT",
+      "lane": "news",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-26T04:00:30-06:00",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "The New York Times",
+      "sourceCount": 1,
+      "sourceId": "headline",
+      "tags": [
+        "headline",
+        "usgov",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnY2MzJLVTI0UlI2amhiRUVQTmlyYURjYmJvaGtYOWYtRXhiSlJ1SElKaV9lU256VkhmcFhwR2xlbTlvajhrZjduc0p2WXpUMFcyZkltVkEwVndUd1NtNDFqMVNvME5oNjRzVWhjVUZtMWZqQXV6STVYbjRSSUs1ck9zWG0?oc=5",
       "weekday": "Sat"
     },
     {
@@ -1442,70 +1504,6 @@
       "weekday": "Mon"
     },
     {
-      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-20",
-      "guest": "",
-      "id": "headline:c02ed3f086368033",
-      "kind": "war-ukraine",
-      "label": "Dec 20, 2026 12:27 PM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-20T12:27:53-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "AFP.com",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "war-ukraine",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Rubio warns of growing threat of Ukraine war spilling over - AFP.com",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zWlFNN2IyYkx3aUttNU53UFJxcktZWTZ3WjltTzdUQmNPSkJWZThPTWhMeWF6UmlfbE1yTHJ5WTc0Q0dlOEt0Mi1XMA?oc=5",
-      "weekday": "Sun"
-    },
-    {
-      "action": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-20",
-      "guest": "",
-      "id": "headline:224a6be178e7ea6a",
-      "kind": "war-ukraine",
-      "label": "Dec 20, 2026 5:57 AM CT",
-      "lane": "news",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-20T05:57:02-06:00",
-      "related": 1,
-      "relatedSources": [
-        "BBC"
-      ],
-      "severity": "STANDBY",
-      "soWhat": "What to do: no action at home. Skip travel into the named fighting if a trip was planned.",
-      "source": "Vatican News",
-      "sourceCount": 2,
-      "sourceId": "headline",
-      "tags": [
-        "headline",
-        "war-ukraine",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Pope welcomes Russia-Ukraine Christmas truce and urges lasting peace - Vatican News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeEF2OTV6X2FmdVJfdklXdnVMcGJXWkhsQUNKVC1NLVJNMmttSWk3VHVFQ1cydF9wLW9KSDdFOFpIVkxpcWVISS1rUWtXNE1lZ1dNanluWlhSRjVqdVNxeVUxUENtX3pKb3lmYlAyNUxJOXZxZEQxXzNKZ09ld1VkdmE2U1owSWxKSjF5WWlBSkJSX2drZUk3WndaYnQ3NE16YVA2czNxYjlRU1ozdE1ya010bFRBZ0Z1?oc=5",
-      "weekday": "Sun"
-    },
-    {
       "action": "no action needed",
       "arrowDay": "→",
       "arrowWeek": "→",
@@ -1545,12 +1543,12 @@
       "guest": "",
       "id": "neo:714caa6756eb975b",
       "kind": "neo",
-      "label": "Dec 27, 2026 9:59 AM CT",
+      "label": "Dec 27, 2026 12:13 PM CT",
       "lane": "threat",
       "lunar": 1.08,
       "note": "Miss distance about 257,553 miles (1.1 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-27T09:59:41-06:00",
+      "published": "2026-12-27T12:13:19-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1574,12 +1572,12 @@
       "guest": "",
       "id": "neo:ef7ca2a2f2f1fe26",
       "kind": "neo",
-      "label": "Dec 27, 2026 9:59 AM CT",
+      "label": "Dec 27, 2026 12:13 PM CT",
       "lane": "threat",
       "lunar": 1.41,
       "note": "Miss distance about 337,375 miles (1.4 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-27T09:59:41-06:00",
+      "published": "2026-12-27T12:13:19-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1603,12 +1601,12 @@
       "guest": "",
       "id": "neo:2e05f383a6fc4bef",
       "kind": "neo",
-      "label": "Dec 27, 2026 9:59 AM CT",
+      "label": "Dec 27, 2026 12:13 PM CT",
       "lane": "threat",
       "lunar": 2.19,
       "note": "Miss distance about 523,827 miles (2.2 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-27T09:59:41-06:00",
+      "published": "2026-12-27T12:13:19-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1632,12 +1630,12 @@
       "guest": "",
       "id": "neo:658e78f8510e2646",
       "kind": "neo",
-      "label": "Dec 27, 2026 9:59 AM CT",
+      "label": "Dec 27, 2026 12:13 PM CT",
       "lane": "threat",
       "lunar": 3.69,
       "note": "Miss distance about 880,628 miles (3.7 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-27T09:59:41-06:00",
+      "published": "2026-12-27T12:13:19-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1661,12 +1659,12 @@
       "guest": "",
       "id": "neo:7b85606f3b77e4fb",
       "kind": "neo",
-      "label": "Dec 27, 2026 9:59 AM CT",
+      "label": "Dec 27, 2026 12:13 PM CT",
       "lane": "threat",
       "lunar": 3.71,
       "note": "Miss distance about 885,670 miles (3.7 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-27T09:59:41-06:00",
+      "published": "2026-12-27T12:13:19-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1690,11 +1688,11 @@
       "guest": "",
       "id": "clock:bulletin",
       "kind": "clock",
-      "label": "Dec 27, 2026 9:59 AM CT",
+      "label": "Dec 27, 2026 12:13 PM CT",
       "lane": "threat",
       "note": "The official setting is published by the Bulletin. This row is only the link.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-27T09:59:41-06:00",
+      "published": "2026-12-27T12:13:19-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "Bulletin of the Atomic Scientists",
@@ -1716,7 +1714,7 @@
       "confidence": "reported",
       "date": "2026-12-27",
       "guest": "",
-      "id": "headline:84965fdcf61d8df3",
+      "id": "headline:f0638e059a4d5e9d",
       "kind": "global",
       "label": "Dec 27, 2026 1:59 AM CT",
       "lane": "news",
@@ -1727,14 +1725,14 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5"
         },
         {
-          "source": "NBC News",
-          "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5"
-        },
-        {
           "source": "PBS",
           "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire - PBS",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdDRUcWNLemYzQUVlWi1hdGE0aUpEd3o4Njh4VnBtMnVsQUlnRUFuVnZRbklveHdZSndxMVQ3RUdCRFMwalV2V1lTUWhub3FudGhkUGY2cldUOFQ3LTJiMEViUFdJU2FTV1c3U2NOaUFzS0RzRXVCLVVGbk5yLWZMWlppcXZZY1dGZkVHclY4NVpYWkc2OFFneWFNR3lVQXloSXMxSUl0MjIxNF90bVpv?oc=5"
+        },
+        {
+          "source": "NBC News",
+          "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5"
         },
         {
           "source": "EA WorldView",
@@ -1752,37 +1750,39 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3Q2U4TVpPcmZ6LUxOcHZSVWpuLXV2d21MNkdxdDlFVkkyeXNvb3BSZEdncmpYNXZhS0lhekUxdVZoeWNLUGEwbEVYUVJ4SGlrRl9xUTR1eXE3TTJtVWRkaHExT01FSE9YSnpkSmtqOXNwQ2JrOGwyQ9IBfkFVX3lxTE0zRVJ0N3RnTS10SEEwNUpWUHJrbm5VdURBVVV0azIyeXRpWC1RUTM1QmdORE9KalBkWHJCVzhrRlVZeFhnUE1ydnlIRjBnR3hjZmVna05tX3lGdndjQmQwNl9xTnRrLW91TnVsTXFNVUJ1eklVR3VSTHlPa0thZw?oc=5"
         },
         {
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmJRR1FicFRaZU5KNUR1eV92UGRHNnNZX1A4Qjgtc2FrLTIzRXRaanV2Q29NMEYtOFoxaWRYVmlTcmdoR0pUdHRUNTExUGV5T3p1YkRNNUF1clBFQkhaSjhBZjExcWJBeHhnN2NzdUFsbnEyNHBZTFRfMEFUd1ZmamtFdmhVVThSbGVZVXg1Y2MyWEEtblFZNm42dmZJT0YxaDRPc3d3N3pfYkE4M01kXzY0RWNyZTlYYlHSAb8BQVVfeXFMTi1Rd2l6SEJnOFFwR2VpVkdpR1ZQc01JbVBGOVNjNk9Ca2IwRkZ1QU03eGhfdTcyTV9EbF9fRWxEbTBTNWJ1ZUkyOXo0SUg4cEpkdWlDOXFhVmFMeDV2ak5aemxLeDE0M19Dd1dYZkUxaVJSY1V2RmFJVnBOb0RVVW5OeHpHYWE5eWQ1QWtwSDFSb2FQVU04NDlhVC1DX2RXcEdzMFdFOGE0cU8yd0VlVEpYd2FER0VheHc5YjBhNFk?oc=5"
+          "source": "The Spectator",
+          "title": "Why Russia wouldn’t extend the Christmas ceasefire - The Spectator",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMDh3T2Vrb0ZwbHhhd1VkOFhuZjNiYXhCaDQwcHlMMm43LTctNzNRelVPU2VReXNhTUJpa0VFTjBETmdyUGViZWdUVW9IM05hV1hLdF9qT01kQTZYendMMWgyaTJ2ODZ3ZVQyajJsWk95eE0yNEo3eGZ2WXNuNnNkU1JaNmhZZHM?oc=5"
         },
         {
-          "source": "PBS",
-          "title": "Russia bombards Ukraine ahead of Christmas ceasefire - PBS",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkltdm9YY3M0bmNEX2xydlpKZWdseUFGS0NTNGdiTXRiYlh2S2ZfNDJPanFLUkJFUjltbGJhSmI2YzdVNTdUalktSUZCSkNBZXQ5TTlFNXI3X0RUZEpxRHNqZEM4a3dCWTJGV2Faa2hjelQxNVRBZDh2dDhzTmVfUE5mbllrZmxVb01mYzdGbw?oc=5"
+          "source": "UNITED24 Media",
+          "title": "Russia Renews Nationwide Attacks After Christmas Ceasefire, Killing Civilians, Including Pregnant Woman - UNITED24 Media",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWE5xZV93VVNhZV9CWF92WVNMRHQyMEFkTGtPa1dUU1dVS2o3R2tfNXdIbmNWemR0OFNuRXZaa3FHTVdUQXNuOE5FZXMtNXZpRVpFc3UzazBlQlhnSlJseXJ3dTJ6UXJ0c1BjWnhGSTlaUkRWZDFxUFY0d1hHbTZDYmVZZHdUTi1hRTJNNnpiQzBKTVQxaTlhS3FRRVBtN09qS2g3dllvUHlPekZsYXRWS0tZY3FRY2pTSFJSMjlOZ2ZidjVfNU5tV3VEMUVackYxN2xqdkt4ZVFqMzFpa1VncUxB?oc=5"
         }
       ],
       "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+      "outlook": "First reading. Watch the next 72 hours.",
       "published": "2026-12-27T01:59:00-06:00",
-      "related": 11,
+      "related": 13,
       "relatedSources": [
-        "NBC News",
         "PBS",
+        "NBC News",
         "EA WorldView",
         "Al Jazeera",
         "CNBC",
-        "ABC News - Breaking News, Latest News and Videos",
-        "AFP.com",
+        "The Spectator",
+        "UNITED24 Media",
+        "BBC",
         "CBS News",
         "Reuters",
         "AP",
-        "NPR"
+        "NPR",
+        "ABC News - Breaking News, Latest News and Videos"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "The Guardian",
-      "sourceCount": 12,
+      "sourceCount": 14,
       "sourceId": "headline",
       "tags": [
         "global",
@@ -1791,25 +1791,20 @@
       "timeKnown": true,
       "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
-      "weekday": "Sat"
+      "weekday": "Thu"
     },
     {
       "action": "no action needed",
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-22",
+      "date": "2026-12-26",
       "guest": "",
       "id": "headline:4ec53dad86ac24f0",
       "kind": "global",
-      "label": "Dec 22, 2026 3:47 AM CT",
+      "label": "Dec 26, 2026 6:55 PM CT",
       "lane": "news",
       "links": [
-        {
-          "source": "AP",
-          "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts - AP News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjh4RUxGcDR3ZWJjSXpmTGo0RXpCZV9wa0tETDlwMnVJWEdxUm1yUUdOR3NYSm10RnBEQlJKTVdQNGQ5M2g4WHdSUVdCd2xJaF9Hc01BbzEyeGZxSS04OVFIUk5Cck4waVRhTGg4UjRIZXdGdDg5Vm5pb2otTkw0NUdiRkhuVk9mbWlHdkVLZmtySlpMdktKMXhB?oc=5"
-        },
         {
           "source": "KCRA",
           "title": "Trump says resort charged 'peanuts a day' for G20 summit. A top Democrat wants the receipts - KCRA",
@@ -1818,23 +1813,19 @@
       ],
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-22T03:47:00-06:00",
-      "related": 1,
-      "relatedSources": [
-        "KCRA"
-      ],
+      "published": "2026-12-26T18:55:00-06:00",
       "severity": "STANDBY",
       "soWhat": "",
-      "source": "AP",
-      "sourceCount": 2,
+      "source": "KCRA",
+      "sourceCount": 1,
       "sourceId": "global",
       "tags": [
         "global",
         "standby"
       ],
       "timeKnown": true,
-      "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjh4RUxGcDR3ZWJjSXpmTGo0RXpCZV9wa0tETDlwMnVJWEdxUm1yUUdOR3NYSm10RnBEQlJKTVdQNGQ5M2g4WHdSUVdCd2xJaF9Hc01BbzEyeGZxSS04OVFIUk5Cck4waVRhTGg4UjRIZXdGdDg5Vm5pb2otTkw0NUdiRkhuVk9mbWlHdkVLZmtySlpMdktKMXhB?oc=5",
+      "title": "Trump says resort charged 'peanuts a day' for G20 summit. A top Democrat wants the receipts - KCRA",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JNU10RWNYVzFRb0Q4emVDaVVpWUt1X0w2MEtuZF9QZFpkOFV0akZrc0NJX1AxQURObUl2eHpaSkJzcWEzVHE4OVE4LVVMZks5YWlxWUw0dF9iREpDRWVTbTc5SDhhVi1DSmtYdHhRdlZDVlB4YjI5Wk9jQ0RQZ00?oc=5",
       "weekday": "Sat"
     },
     {
@@ -1874,26 +1865,20 @@
           "source": "Reuters",
           "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5"
-        },
-        {
-          "source": "PBS",
-          "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands - PBS",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5"
         }
       ],
       "note": "",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
       "published": "2026-12-23T15:51:00-06:00",
-      "related": 3,
+      "related": 2,
       "relatedSources": [
-        "PBS",
-        "CBS News",
-        "Reuters"
+        "Reuters",
+        "CBS News"
       ],
       "severity": "STANDBY",
       "soWhat": "",
       "source": "AP",
-      "sourceCount": 4,
+      "sourceCount": 3,
       "sourceId": "global",
       "tags": [
         "global",
@@ -1979,6 +1964,41 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
+      "date": "2026-12-24",
+      "guest": "",
+      "id": "headline:3f8b94cf77dd5b40",
+      "kind": "global",
+      "label": "Dec 24, 2026 2:25 PM CT",
+      "lane": "news",
+      "links": [
+        {
+          "source": "AP",
+          "title": "Guinea-Bissau’s transitional president pardons officers convicted of 2022 coup attempt - AP News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnJZcE9MbDhGUGR2M0ZNRVdyakktSGRkekx1aGhyNUVPZnJuaWJJdDZHV2tyZU9IMm15Y0FTTi1CUHBRZ3lsM19UNDhHcE9aUjBMeTNTVFJrQ2hoWS16ZVFfbV9rMFpFSDRxRGlxbVJ6cE4tWEFaaU9PV214VUp3R2NLRm1Jc3Y4X0VrZkVteU5tSGxRVFE?oc=5"
+        }
+      ],
+      "note": "",
+      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+      "published": "2026-12-24T14:25:55-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "AP",
+      "sourceCount": 1,
+      "sourceId": "global",
+      "tags": [
+        "global",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Guinea-Bissau’s transitional president pardons officers convicted of 2022 coup attempt - AP News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnJZcE9MbDhGUGR2M0ZNRVdyakktSGRkekx1aGhyNUVPZnJuaWJJdDZHV2tyZU9IMm15Y0FTTi1CUHBRZ3lsM19UNDhHcE9aUjBMeTNTVFJrQ2hoWS16ZVFfbV9rMFpFSDRxRGlxbVJ6cE4tWEFaaU9PV214VUp3R2NLRm1Jc3Y4X0VrZkVteU5tSGxRVFE?oc=5",
+      "weekday": "Thu"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
       "date": "2026-12-25",
       "guest": "",
       "id": "headline:ce75dc9fb983e841",
@@ -2058,16 +2078,6 @@
           "source": "shattered.io",
           "title": "FCC Submarine Cable Outage Reports Due in 72 Hours - shattered.io",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0g3WDVCU2VTenJVVk5pRDBpOTNya3htNks5ekxIUFg0RHNWOWJxWkFfa3NmaHJ1UDB3MVhVQklhcFBwUHBJdjRhSWUxby12NVVWcTNzSFpJa0N5b2lEVkVmMnFCWEpUY2hfbElrLXlac0RKWW5Xa3NtNXY5Z3Z6SzRfUDJ6dFJVZVhQTmF2Mm5sTmszV3hrUnZxTUpjelQ2SXdHc1kwN3lBZw?oc=5"
-        },
-        {
-          "source": "SubTel Forum",
-          "title": "Japan Proposes 34.3 Billion Yen for Subsea Cable Protection",
-          "url": "https://subtelforum.com/japan-submarine-cable-budget-proposal/"
-        },
-        {
-          "source": "SubTel Forum",
-          "title": "South Korea Sets Terms for SK Broadband Cable Split",
-          "url": "https://subtelforum.com/south-korea-sk-broadband-cable-split/"
         }
       ],
       "market": "Brent -1.92% over 5 days · TTF -8.53% over 5 days",
@@ -2075,13 +2085,9 @@
       "open": true,
       "published": "2026-12-26T09:43:42-06:00",
       "region": "",
-      "related": 1,
-      "relatedSources": [
-        "SubTel Forum"
-      ],
       "severity": "ALERT",
       "source": "shattered.io",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "sourceId": "infra",
       "tags": [
         "infra",
@@ -2136,16 +2142,16 @@
       "weekday": "Thu"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-27",
       "guest": "",
-      "id": "attack:60083e00b1905493",
+      "id": "attack:39922f3f6700a3a9",
       "kind": "attack",
-      "label": "Dec 22, 2026 8:03 PM CT",
+      "label": "Dec 27, 2026 6:01 AM CT",
       "lane": "news",
-      "note": "Iran",
-      "published": "2026-12-22T20:03:56-06:00",
+      "note": "Saudi Arabia",
+      "published": "2026-12-27T06:01:12-06:00",
       "severity": "ALERT",
-      "source": "The New York Times",
+      "source": "BBC",
       "sourceCount": 1,
       "sourceId": "headline",
       "tags": [
@@ -2153,9 +2159,9 @@
         "alert"
       ],
       "timeKnown": true,
-      "title": "Trump, After Meeting With Israeli Prime Minister, Says No Immediate Plan to Strike Iran - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTdWNGhJYjFkZnRHUm9LUldfY2Q3QlZMajlkUmZoRnNudHJJWGI1eEt1QUZXOTdOMzFsVHZ3ZTcyVmlub3BHS05UcGxvczZwNVlGc09LQi1jT0JaaTI5ejZfS2RfUWd2NzJYVEQtRktBckhuZEI2SW5yUVFSLTdBbmttamRNUnhC?oc=5",
-      "weekday": "Tue"
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxYnowTUxYcE4zVk9PVGZIb2FWeWZya0JWenQxenYyZFJFX2xqRVJtMUgtTnBteXR1ajdyOVRyOTRCOUJIVGxCMUYyUzBRMnRXQUJucUFZbWpkclk?oc=5",
+      "weekday": "Sun"
     }
   ]
 }

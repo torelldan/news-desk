@@ -14396,7 +14396,7 @@
     },
     {
       "date": "2026-12-27",
-      "label": "Dec 27, 2026 9:59 AM CT",
+      "label": "Dec 27, 2026 12:13 PM CT",
       "outlooks": [
         {
           "id": "quake:a3e36b956343f147",
@@ -14414,7 +14414,7 @@
           "severity": "STANDBY"
         },
         {
-          "id": "nws:c6e1fe8f5b66e1da",
+          "id": "nws:23093a67f3eb2b51",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14509,6 +14509,11 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:883f6164f8461824",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "cyber:abc661ae125ccafa",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
@@ -14544,23 +14549,28 @@
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:6e99dccb3f96ec78",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:3869b826d8ef20c0",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:5918664715b9effb",
+          "id": "headline:82c353ebc7102222",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
           "id": "headline:c8449f15bd53170e",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:3242619fbd7ac64a",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:5918664715b9effb",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14624,16 +14634,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:c02ed3f086368033",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:224a6be178e7ea6a",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:2bf4a60c57f3ee2f",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
@@ -14669,8 +14669,8 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:84965fdcf61d8df3",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:f0638e059a4d5e9d",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
         },
         {
@@ -14690,6 +14690,11 @@
         },
         {
           "id": "headline:e0a897f290ef5eb9",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:3f8b94cf77dd5b40",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14734,7 +14739,7 @@
           "title": "M5.5 54 km W of Atka, Alaska"
         },
         {
-          "id": "nws:c6e1fe8f5b66e1da",
+          "id": "nws:23093a67f3eb2b51",
           "kind": "nws",
           "severity": "STANDBY",
           "title": "Winter Weather Advisory"
@@ -14848,6 +14853,12 @@
           "title": "CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability"
         },
         {
+          "id": "headline:883f6164f8461824",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Vodafone says it was hit by cyberattack before Christmas - Reuters"
+        },
+        {
           "id": "cyber:abc661ae125ccafa",
           "kind": "cyber",
           "severity": "STANDBY",
@@ -14890,28 +14901,34 @@
           "title": "Ransomware group takes credit for cyberattack on Omaha city, county systems - Nebraska Public Media"
         },
         {
-          "id": "cyber:6e99dccb3f96ec78",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Fidelity becomes latest UK investment platform to report data breach"
-        },
-        {
           "id": "headline:3869b826d8ef20c0",
           "kind": "war-iran",
           "severity": "STANDBY",
           "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS"
         },
         {
-          "id": "headline:5918664715b9effb",
-          "kind": "usgov",
+          "id": "headline:82c353ebc7102222",
+          "kind": "war-ukraine",
           "severity": "STANDBY",
-          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism - The New York Times"
+          "title": "How Ukraine Is Fighting Russia Around the World - The New York Times"
         },
         {
           "id": "headline:c8449f15bd53170e",
           "kind": "diplomacy",
           "severity": "STANDBY",
           "title": "G7 representatives in Ukraine discuss reforms to prosecution service required by EU – photos - Українська правда"
+        },
+        {
+          "id": "headline:3242619fbd7ac64a",
+          "kind": "war-ukraine",
+          "severity": "STANDBY",
+          "title": "Zelensky warns of Russia strikes before New Year as thousands without heating in Kyiv - AFP.com"
+        },
+        {
+          "id": "headline:5918664715b9effb",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism - The New York Times"
         },
         {
           "id": "headline:c24e95a24d5ea352",
@@ -14986,18 +15003,6 @@
           "title": "Israel’s new government is facing massive protests and violence - NPR"
         },
         {
-          "id": "headline:c02ed3f086368033",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Rubio warns of growing threat of Ukraine war spilling over - AFP.com"
-        },
-        {
-          "id": "headline:224a6be178e7ea6a",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Pope welcomes Russia-Ukraine Christmas truce and urges lasting peace - Vatican News"
-        },
-        {
           "id": "headline:2bf4a60c57f3ee2f",
           "kind": "climate",
           "severity": "STANDBY",
@@ -15040,7 +15045,7 @@
           "title": "Doomsday Clock"
         },
         {
-          "id": "headline:84965fdcf61d8df3",
+          "id": "headline:f0638e059a4d5e9d",
           "kind": "global",
           "severity": "ALERT",
           "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire - The Guardian"
@@ -15049,7 +15054,7 @@
           "id": "headline:4ec53dad86ac24f0",
           "kind": "global",
           "severity": "STANDBY",
-          "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts - AP News"
+          "title": "Trump says resort charged 'peanuts a day' for G20 summit. A top Democrat wants the receipts - KCRA"
         },
         {
           "id": "headline:35f0f1e0548a8f64",
@@ -15068,6 +15073,12 @@
           "kind": "global",
           "severity": "STANDBY",
           "title": "Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas - AP News"
+        },
+        {
+          "id": "headline:3f8b94cf77dd5b40",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Guinea-Bissau’s transitional president pardons officers convicted of 2022 coup attempt - AP News"
         },
         {
           "id": "headline:ce75dc9fb983e841",
@@ -15101,13 +15112,13 @@
           "volume": null
         },
         {
-          "category": "us-gov",
-          "name": "us gov",
+          "category": "ukraine-war",
+          "name": "ukraine war",
           "volume": null
         },
         {
-          "category": "ukraine-war",
-          "name": "ukraine war",
+          "category": "us-gov",
+          "name": "us gov",
           "volume": null
         },
         {
