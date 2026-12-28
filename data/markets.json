@@ -38,6 +38,27 @@
       ],
       "headlines": [
         {
+          "id": "headline:8fc186217c1a1b8e",
+          "kind": "headline",
+          "lane": "news",
+          "source": "Al Jazeera",
+          "sourceId": "headline",
+          "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5",
+          "published": "2026-12-27T21:55:44-06:00",
+          "date": "2026-12-27",
+          "label": "Dec 27, 2026 9:55 PM CT",
+          "weekday": "Sun",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:279710029b35cf50",
           "kind": "headline",
           "lane": "news",
@@ -855,35 +876,19 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:ad7da88f4b8d6949",
-          "kind": "headline",
-          "lane": "news",
-          "source": "TradingView",
-          "sourceId": "headline",
-          "title": "Trump Wants The Fed To Cut Rates By 3 Percentage Points – And Says It Could Save America $20T - TradingView",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbGJvS1Q3Z005SDN3VUFrY3lPaEZWMmVTb1J2R05YbVJ0dDJfdnVRdEVWeGVQVDlEWElMTFpna3YwNUZlRU5UMVhCbHlzcXZMRktjc0xWV1d4d3g1Mjg4Vlo5QnN1TGt1eWxDRDdDeUR4anM1YzBGbDFzMzJSYS1zV2JFTTBIMFFyRnBJNTF3d2dsclN2NGhGR3o4V3JGejJwYzVISVlwa1VSU0llS0cwRzZmaGtXQXk4dzdieTY3QlhRQlF0T01LcTVvbGFJQ3FoZTV0VjlVZUliRmFmRHhFNFBXdjNBUQ?oc=5",
-          "published": "2026-12-20T20:00:00-06:00",
-          "date": "2026-12-20",
-          "label": "Dec 20, 2026 8:00 PM CT",
-          "weekday": "Sun",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
         {
           "topic": "Federal Reserve",
-          "outlets": 9,
+          "outlets": 10,
           "state": "RISING",
           "links": [
+            {
+              "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5",
+              "source": "Al Jazeera"
+            },
             {
               "title": "Trump calls Federal Reserve the US’ ‘biggest and most dangerous enemy’ - US Muslims",
               "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS19WWTZwVzVKNWFUMkdnLUNDNGRvSTNtQ3NVWXBkb2Q5OVA0bVpFRHpsYm96UGxqQlAyc0JZckRXbS1ZSk1FSVd4d0piQW40UmR2NkNXMENpQkFpb3pXQ3R1NTVFeTZ1a1RGanQxY1ZJMWMwVHYtSUlxeVBHYlRxYnA4Rk9WUWgzTVRRS3RrcUVuamt5NnZmc0FLdlZPSzJLUlZKSVNhVWPSAbgBQVVfeXFMTnpFMkM4UGpBNXh3RW9kNnVaR19JM0FEbXJzUm9BVWc4b2RzT05WUEIta214dUVZSUk1WFhTbnZNeVVZczJ0bkZ5ODgxUF9vWjVVTF93M3FSaERTUGJPWWlxS1NHaXpCSUZaUnZFXzZJQUNhZ0VEM25EQ1VSYVRmb19qWWh5OGU4c0xyZ3NPRGlOUldaX3NzdGd0a0F6VjdjWm5FQjhFMDNyTkdWbERCYjIxaDJOendYNQ?oc=5",
@@ -898,14 +903,9 @@
               "title": "What would happen to the U.S. economy if AI were to \"stall\"? Deutsche Bank's simulation: GDP plunges, and the Federal Reserve may be forced to cut rates by 100–150 basis points! - 富途牛牛",
               "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMC1lS0dOTmQ1bWRHS0t6dFBZbmw0a1UweG9yVXpmOFZxUlU0TElESmhJVHZiS3lkRkNNR2ZMenlYRVNRLTU0Zkw3ajNjNVVpelc0NlZIelVJYVBJektRMGpmcV9YbXBZSmhId2NEX3JoVUpDUWp0WnhoY1ZISVV2MkFQYWtienltNnM4ZnJmUG56UHc?oc=5",
               "source": "富途牛牛"
-            },
-            {
-              "title": "US Inflation Cools, but the Federal Reserve’s Next Move Remains Uncertain - kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGY0WHR3em1xQXpLSnhBVDY4ZTc0YkVpUk5RQ0FiSkRLS0FpSnNJamNjbDhUNTJicDhmMUhnUkZGamctbHNMRmI2enJZcEZmdDNpXzhIaE1aN0NLOTlqaU81YUtYOWtFWHdjYnRKZ0MxdzFLQ01XdlU4OHRMTVBqdlhBcVZobVVpblF3YW11czZvSlNfTVFOT3N0Zk9OSndJR3lMcjRLcnRwR3l4M3c?oc=5",
-              "source": "kalkine.ca"
             }
           ],
-          "title": "Trump calls Federal Reserve the US’ ‘biggest and most dangerous enemy’ - US Muslims"
+          "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera"
         },
         {
           "topic": "inflation",
@@ -1015,6 +1015,27 @@
           "published": "2026-12-26T08:00:00-06:00",
           "date": "2026-12-26",
           "label": "Dec 26, 2026 8:00 AM CT",
+          "weekday": "Sat",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:dcb12ba04c9a69a7",
+          "kind": "headline",
+          "lane": "news",
+          "source": "The Globe and Mail",
+          "sourceId": "headline",
+          "title": "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world - The Globe and Mail",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWxSazJVVG9KV0MyUGlLN1BVYUVybzU2UlE1LWFOem1na0t6SXgwSDZmRjhKUFk5SmEzajUyOGZGVlJGNk8tSjhrZjVaMU5FT1Q3WGs5VnUyOHlfQUNjbjdhNmFlMlQxMVdST2huWjR2RUFIZy11ZGRQZlQ2ajJrVENRMWZMMnFfazZaM1JoV3BxZEJRaTF3VDI1T01zSkpSdzNqRl8tME1QZV9xS3FUOTZSdw?oc=5",
+          "published": "2026-12-26T06:00:00-06:00",
+          "date": "2026-12-26",
+          "label": "Dec 26, 2026 6:00 AM CT",
           "weekday": "Sat",
           "timeKnown": true,
           "tags": [
@@ -1621,9 +1642,9 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTzFZclhCLXdmRTM2WWpHY1ZuZ3AyMDY3dkRKSl9NR3puVFR0RkxDdDgyMndIRENjRzM5VmZmSmE0cThwdllMLXE4YkQzcGVhbjBLZDl2NnJpN0Zjb000WW4xQlRIbGwwLVRTRjlEclZMcDVNX2pxcGR6YW5Vc0pVcUM2V2RLQlVQenpBOTZwMVZpT0pwdXdFaE14UHp5bl9idC1aZ08wbEd4eEozcVQxa3NIUnVIV04tZlU4LTdnVDQxLW5MZm5TWm5BRVk0TWItRFNRSTVQdXc1LVh0OUxmUkZZOW5TNm1vVXY3Yw?oc=5",
-          "published": "2026-12-19T12:20:00-06:00",
+          "published": "2026-12-19T02:00:00-06:00",
           "date": "2026-12-19",
-          "label": "Dec 19, 2026 12:20 PM CT",
+          "label": "Dec 19, 2026 2:00 AM CT",
           "weekday": "Sat",
           "timeKnown": true,
           "tags": [
@@ -1799,33 +1820,12 @@
             "standby"
           ],
           "severity": "STANDBY"
-        },
-        {
-          "id": "headline:349bc1e2a5b3c2a8",
-          "kind": "headline",
-          "lane": "news",
-          "source": "www.razonysaber.com",
-          "sourceId": "headline",
-          "title": "Banxico holds at 6.25% in split vote and raises near-term inflation forecasts - www.razonysaber.com",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRWFzbzlrLXF1cnNIREFsaS1HZ0E4WjhybzhPYzMwNXgwWFZNZUJTODh6QXFUTnd4S0hQd1p6UWd1aFRTeVZwWW5DYUNRR0s5ZU5tY2l2RTBQdjl3OHpGVmZjNzY5LV9BdkhsbmZ6bDVsTDZyWHpNcmJIc1F0WjYwTFdwX0w5aDlpXzV2cndNR3dwWUh3QS1iOVFuZF9ZYm8zMVQ5ejJmSzlLRnNqbUE?oc=5",
-          "published": "2026-12-17T15:23:07-06:00",
-          "date": "2026-12-17",
-          "label": "Dec 17, 2026 3:23 PM CT",
-          "weekday": "Thu",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
         }
       ],
       "spikes": [
         {
           "topic": "inflation",
-          "outlets": 6,
+          "outlets": 5,
           "state": "RISING",
           "links": [
             {
@@ -1928,6 +1928,27 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:3fe61c6099363243",
+          "kind": "headline",
+          "lane": "news",
+          "source": "CME Group",
+          "sourceId": "headline",
+          "title": "BRL/USD - CME Group",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MdkJlbEJiOFNpZ2RhcFprekFxdDZISi0zOTg3QVhRWm1XYzBzdUt2di1zMnpMbWlVU2dFb1FJeE1TYlRvV2treFkwTVRhcjlhaHBkRDBhQ3dNVldzYm1lcFNQWkE1ZVFWX1dZUHRXU2NZZDRO?oc=5",
+          "published": "2026-12-24T07:05:51-06:00",
+          "date": "2026-12-24",
+          "label": "Dec 24, 2026 7:05 AM CT",
+          "weekday": "Thu",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:d0bc3ffd02325356",
           "kind": "headline",
           "lane": "news",
@@ -1940,27 +1961,6 @@
           "published": "2026-12-23T15:05:45-06:00",
           "date": "2026-12-23",
           "label": "Dec 23, 2026 3:05 PM CT",
-          "weekday": "Wed",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:3fe61c6099363243",
-          "kind": "headline",
-          "lane": "news",
-          "source": "CME Group",
-          "sourceId": "headline",
-          "title": "BRL/USD - CME Group",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MdkJlbEJiOFNpZ2RhcFprekFxdDZISi0zOTg3QVhRWm1XYzBzdUt2di1zMnpMbWlVU2dFb1FJeE1TYlRvV2treFkwTVRhcjlhaHBkRDBhQ3dNVldzYm1lcFNQWkE1ZVFWX1dZUHRXU2NZZDRO?oc=5",
-          "published": "2026-12-23T02:00:00-06:00",
-          "date": "2026-12-23",
-          "label": "Dec 23, 2026 2:00 AM CT",
           "weekday": "Wed",
           "timeKnown": true,
           "tags": [
@@ -2808,9 +2808,9 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUFIVWcya3ZZUnh3MEpaellETnZaVVNBOERxOUN2T2VrUXRHNDFnLWtycWdRdHBVaUxNWEhsSW9wZXpjMUVGSXVhMDMza2FjTjU5emk5U29PSmtUTkZ5WmF5c2d6cVBzRGFzWXI3a0lPcW41eDlpSF9pbVRfZWJZS1k5Y29kZmlFWkFwMnZhUTJKNUZhQndzZnliU2RmQ0hIVVBfUDQxN19EMzYyZUxjMjdUbHI3OGlDNjRJd0t5NA?oc=5",
-          "published": "2026-12-27T15:28:17-06:00",
+          "published": "2026-12-27T16:27:22-06:00",
           "date": "2026-12-27",
-          "label": "Dec 27, 2026 3:28 PM CT",
+          "label": "Dec 27, 2026 4:27 PM CT",
           "weekday": "Sun",
           "timeKnown": true,
           "tags": [
@@ -3661,9 +3661,9 @@
             }
           ],
           "holidays": [],
-          "level": 3559.77,
-          "change": 2.03,
-          "changePct": 0.06,
+          "level": 3554.36,
+          "change": -3.37,
+          "changePct": -0.09,
           "asOf": "2026-12-28",
           "source": "https://finance.yahoo.com/quote/000001.SS",
           "note": ""
@@ -3827,6 +3827,27 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HSjh2UF9RRUowa2JFZnlNRnJuYzk0blZjY0N3eXMzV05jS1ZvVEd3XzJGNG5sZEdmWkhiald4Y1F5WkQ1b0FySnFZRjFMcmhkdTZuelZldWNmM3pyaXc?oc=5",
+          "published": "2026-12-25T02:00:00-06:00",
+          "date": "2026-12-25",
+          "label": "Dec 25, 2026 2:00 AM CT",
+          "weekday": "Fri",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:f05d61b65f019721",
+          "kind": "headline",
+          "lane": "news",
+          "source": "MacroMicro",
+          "sourceId": "headline",
+          "title": "China - M1 & M2 vs. CSI 300 | China Stock Market | Collection - MacroMicro",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVhJZFJkZVREUmgyZmxLb1FuRTNta2hfVWE4STg0RWg0a0dGMDB1SHhEaGlZNzNRRGZCSmM2U254ekxhUXhiTGhESF9oY240V0FVNG52SWlQUWw4eWQ4WUh1Wmo0alJOSlVab3dQZWplT2F5VElxekVOazNTdE8wV1l2TjJyTGRoSFBaeGZCNjJ3YzA5MDRZLTJ3?oc=5",
           "published": "2026-12-25T02:00:00-06:00",
           "date": "2026-12-25",
           "label": "Dec 25, 2026 2:00 AM CT",
@@ -4478,27 +4499,6 @@
           "guest": "",
           "note": "",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaWdCNW1kcU1zQ3BvTW5iQ2JFcUdhMl9nbWtERnh0c3kxRDBINkFKMnhDTjE5cnAwMVJvQk5HUm9yc3hQWTR3NmpUVm1DUG52VXJQUlFmcjM3Nzd4ZDZQeUJaOUZSYmI2NnpxS0U1cEpSOUhmcDRBNVMzeUR2cC13UmVwUGZXOWRCeEs5Yzgta2ZwMEZ2ZWlIN05zbUdGZw?oc=5",
-          "published": "2026-12-17T02:00:00-06:00",
-          "date": "2026-12-17",
-          "label": "Dec 17, 2026 2:00 AM CT",
-          "weekday": "Thu",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:a248b8aa7e77419b",
-          "kind": "headline",
-          "lane": "news",
-          "source": "Financial Times",
-          "sourceId": "headline",
-          "title": "Chinese IPO applications plummet 94% in second half - Financial Times",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWZhSjRKbXV1bEE1TllWMUhoTjdxZTR3ZTNWdkh2OTFvN0dsbnZOQzE5dEFmY1dqakR5VWwwSE4wbkRmNHlLS2dTMHRHeGwzYW5DUHNkanlnN0NpczdsRTFEQ01ET0lrVU5ENW1OZnZMQlg0d1ZwT0hKY05kallHdEpIUjE?oc=5",
           "published": "2026-12-17T02:00:00-06:00",
           "date": "2026-12-17",
           "label": "Dec 17, 2026 2:00 AM CT",
@@ -5458,9 +5458,9 @@
             }
           ],
           "holidays": [],
-          "level": 22500.57,
-          "change": -196.84,
-          "changePct": -0.87,
+          "level": 22452.19,
+          "change": -245.22,
+          "changePct": -1.08,
           "asOf": "2026-12-28",
           "source": "https://finance.yahoo.com/quote/%5EHSI",
           "note": ""
@@ -6330,9 +6330,9 @@
             }
           ],
           "holidays": [],
-          "level": 60009.59,
-          "change": -235.45,
-          "changePct": -0.39,
+          "level": 60121.08,
+          "change": -123.96,
+          "changePct": -0.21,
           "asOf": "2026-12-28",
           "source": "https://finance.yahoo.com/quote/%5EN225",
           "note": ""
@@ -7227,10 +7227,10 @@
             }
           ],
           "holidays": [],
-          "level": 82179.2,
-          "change": -786.12,
-          "changePct": -0.95,
-          "asOf": "2026-12-24",
+          "level": 81908.86,
+          "change": -270.34,
+          "changePct": -0.33,
+          "asOf": "2026-12-28",
           "source": "https://finance.yahoo.com/quote/%5EBSESN",
           "note": ""
         },
@@ -7246,15 +7246,36 @@
             }
           ],
           "holidays": [],
-          "level": 25280.4,
-          "change": -245.6,
-          "changePct": -0.96,
-          "asOf": "2026-12-24",
+          "level": 25205.6,
+          "change": -74.8,
+          "changePct": -0.3,
+          "asOf": "2026-12-28",
           "source": "https://finance.yahoo.com/quote/%5ENSEI",
           "note": ""
         }
       ],
       "headlines": [
+        {
+          "id": "headline:2085b865fd9f705f",
+          "kind": "headline",
+          "lane": "news",
+          "source": "The Economic Times",
+          "sourceId": "headline",
+          "title": "Yes Bank shares in focus as board considers fundraising amid Japan’s SMFG controlling stake plans - The Economic Times",
+          "guest": "",
+          "note": "",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSzNhajFzQklNNjkyRFl5dlhWcUY4X1VXQy1FV2dRNTFkSXYzQy1yQUF4YnBONDFOMnZzTk5HVkZjODhHYlNZaExZS3hxLWJYd0xFcm1DTlMxZjNyTkw4SmlpMVdlTEZrWE9pZWFtdWRUSC1vX01UVTEzZTNwTHhPUk1NeFpTTE5lUTFLWjg4TjJpT182d05zYWdJSk9UNGk5YUp5bWVlNnF2Y2dTUTBhdWRrLVZUc09vLUZucUNoYVRvMUJUN2txVzd5WXpLQ0JrYjNoZEY3dy1oMld3ejJKUWNVeVo3aktnRmRaYUU4UUhfYkE5TWNGdEs1ak85dWvSAYQCQVVfeXFMUEl2aVd5UXZoT0E5SWJzcV9oeXdRaDVhZnBlNDFlNXRkaGxNTGVzcklPZWpMZ0RVT193YU5PWjNyVnJOVkFvRzZaMUJsSVgyOWl4TUNtV2ZQNEFWNEoyRlAzYk1tb2tRV3gxSEVKMERXUG96VzFsNG52QW05T1VvU3RmMHJnVkFJWFYyMzlRc09OblR2YVpzRkVicVFXN2dubnFLM0gzMXg1ZHdmcHlhVTN5dWRTYkQwd1ZtQnhqa0N4TWVzSzk3cHdqdkJhY3pMUmYzOGJjSFN4Z2ltaVRDeW9EOHVWQ0VrcW1fQU02bk10bGtCQklCSC1Wb0VGYmJVSGpfU0o?oc=5",
+          "published": "2026-12-27T20:44:26-06:00",
+          "date": "2026-12-27",
+          "label": "Dec 27, 2026 8:44 PM CT",
+          "weekday": "Sun",
+          "timeKnown": true,
+          "tags": [
+            "headline",
+            "standby"
+          ],
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:96afb712c0d1257e",
           "kind": "headline",
@@ -8067,27 +8088,6 @@
           "date": "2026-12-19",
           "label": "Dec 19, 2026 12:37 AM CT",
           "weekday": "Sat",
-          "timeKnown": true,
-          "tags": [
-            "headline",
-            "standby"
-          ],
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:f0325ac0d75c7d9c",
-          "kind": "headline",
-          "lane": "news",
-          "source": "The Economic Times",
-          "sourceId": "headline",
-          "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank - The Economic Times",
-          "guest": "",
-          "note": "",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOenU3Ynd1TUFENzJQTE5lb0hLREJhdEVsOXV0Z3lBcUc1MEF3RnFnejlaaGR2eDlpNlQ2SnNfNHMxVDctQzhCZkxvX3h5aGFmSjROVFpUbVRKc1pxamE1ME5hemNUdVBPaVNXazVKOVZiTDRlM1lvejV2N3RtZGgyZ2hwUTZxeF9oMm1jTUM2ZVVWYnB6YmVUTi1nYVZzV1N4elZ4UDdEX19ZRUQ0RUplcThVQXhoYWd4SFZTejBBUHhaT1JiTzdmY0ZhX2lPSjc5WDRGNmtBdXJUeU9BbkhOekpEWjdIZ9IB6wFBVV95cUxQbUtTRXhUdHZVM1doaWV0RmR0Unk5MG9XNzdoQ0ZHNk5JQjFJc0hFcHNmMHJyUUZvZk1xT3FkR3dQWkRKaWdycGlPUnppa0ZYcnJ3S0c5ckFHd2Rza3B2MTUyY0d2azkxR25jb2lpY0ZoX2JoYnozcW9zM3dUTXB0cmJxVXlFdTNyUldsZmkwd1hhV0JZQXlqYjZtRmhGSEF2S2VIQ1h1dlBpX2tFdzQtVF9XeW45ODZOOGN3WnNHbDd0bGhBRGJESEZzckw5ZlNFZm1yWi1xbUxUQkszU0wybzJvM0hBYUhTeWdR?oc=5",
-          "published": "2026-12-18T09:24:32-06:00",
-          "date": "2026-12-18",
-          "label": "Dec 18, 2026 9:24 AM CT",
-          "weekday": "Fri",
           "timeKnown": true,
           "tags": [
             "headline",

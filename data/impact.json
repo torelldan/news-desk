@@ -117,7 +117,7 @@
       "assetId": "dxy",
       "category": "war",
       "days": 30,
-      "eventDays": 6,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -243,7 +243,7 @@
       "assetId": "dxy",
       "category": "war",
       "days": 90,
-      "eventDays": 6,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -369,7 +369,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 30,
-      "eventDays": 6,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -495,7 +495,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 90,
-      "eventDays": 6,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -621,7 +621,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 30,
-      "eventDays": 6,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -747,7 +747,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 90,
-      "eventDays": 6,
+      "eventDays": 4,
       "r": null,
       "read": {
         "call": "n/a",
@@ -873,7 +873,7 @@
       "assetId": "btc",
       "category": "war",
       "days": 30,
-      "eventDays": 8,
+      "eventDays": 6,
       "r": null,
       "read": {
         "call": "n/a",
@@ -999,7 +999,7 @@
       "assetId": "btc",
       "category": "war",
       "days": 90,
-      "eventDays": 8,
+      "eventDays": 6,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1125,7 +1125,7 @@
       "assetId": "eth",
       "category": "war",
       "days": 30,
-      "eventDays": 8,
+      "eventDays": 6,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1251,7 +1251,7 @@
       "assetId": "eth",
       "category": "war",
       "days": 90,
-      "eventDays": 8,
+      "eventDays": 6,
       "r": null,
       "read": {
         "call": "n/a",
@@ -1263,7 +1263,7 @@
   ],
   "drivers": {
     "copperGold": {
-      "ratio": 0.001517,
+      "ratio": 0.001521,
       "yield10": 5.028
     },
     "correlations": [
@@ -1298,13 +1298,13 @@
         "metal": "Gold"
       },
       {
-        "d30": 0.76,
-        "d90": 0.6,
+        "d30": 0.75,
+        "d90": 0.59,
         "driver": "Copper",
         "metal": "Gold"
       },
       {
-        "d30": -0.07,
+        "d30": -0.08,
         "d90": -0.22,
         "driver": "DXY",
         "metal": "Silver"
@@ -1545,19 +1545,19 @@
     },
     "gaps": [],
     "oil": {
-      "brent": 88.39,
+      "brent": 88.28,
       "energyStrikes": 0,
-      "wti": 81.11
+      "wti": 81.03
     },
     "rows": [
       {
         "changes": {
-          "1M": 2.31,
-          "1W": -1.64,
-          "1Y": -19.66,
-          "3M": -13.22
+          "1M": 1.85,
+          "1W": -2.08,
+          "1Y": -20.02,
+          "3M": -13.6
         },
-        "level": 3617.5,
+        "level": 3601.3,
         "name": "Gold",
         "spark": [
           {
@@ -1648,19 +1648,19 @@
             "price": 3646.7
           },
           {
-            "price": 3617.5
+            "price": 3601.3
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": 5.51,
-          "1W": -1.14,
-          "1Y": -40.5,
-          "3M": -30.97
+          "1M": 4.66,
+          "1W": -1.93,
+          "1Y": -40.98,
+          "3M": -31.53
         },
-        "level": 42.26,
+        "level": 41.92,
         "name": "Silver",
         "spark": [
           {
@@ -1751,19 +1751,19 @@
             "price": 42.424
           },
           {
-            "price": 42.26
+            "price": 41.92
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": 2.51,
-          "1W": -0.02,
-          "1Y": 8.46,
-          "3M": 5.01
+          "1M": 2.55,
+          "1W": 0.02,
+          "1Y": 8.5,
+          "3M": 5.05
         },
-        "level": 106.271,
+        "level": 106.312,
         "name": "DXY",
         "spark": [
           {
@@ -1854,7 +1854,7 @@
             "price": 106.06
           },
           {
-            "price": 106.271
+            "price": 106.312
           }
         ],
         "unit": "%"
@@ -2273,12 +2273,12 @@
       },
       {
         "changes": {
-          "1M": 2.93,
-          "1W": 1.96,
-          "1Y": -0.18,
-          "3M": -16.41
+          "1M": 2.7,
+          "1W": 1.74,
+          "1Y": -0.4,
+          "3M": -16.59
         },
-        "level": 5.4885,
+        "level": 5.4765,
         "name": "Copper",
         "spark": [
           {
@@ -2369,19 +2369,19 @@
             "price": 5.455
           },
           {
-            "price": 5.4885
+            "price": 5.4765
           }
         ],
         "unit": "%"
       },
       {
         "changes": {
-          "1M": -3.03,
-          "1W": -0.51,
-          "1Y": 35.03,
-          "3M": 25.72
+          "1M": -2.69,
+          "1W": -0.15,
+          "1Y": 35.52,
+          "3M": 26.17
         },
-        "level": 85.601,
+        "level": 85.9089,
         "name": "Gold/silver",
         "spark": [
           {
@@ -2472,7 +2472,7 @@
             "price": 85.9584
           },
           {
-            "price": 85.601
+            "price": 85.9089
           }
         ],
         "unit": "%"
@@ -2491,15 +2491,15 @@
       },
       {
         "name": "GOLDBEES",
-        "price": 102.81,
-        "volume": 20404372
+        "price": 101.42,
+        "volume": 4586048
       }
     ]
   },
   "events": [],
   "explainer": [
     "VIX -47.61 pts and S&P 3.19%. Association, not proof: fear premium fading.",
-    "Gold/silver ratio 85.6. 1-month change -3.03%."
+    "Gold/silver ratio 85.9. 1-month change -2.69%."
   ],
   "infra": [
     {
@@ -2516,16 +2516,25 @@
           "source": "Yle",
           "title": "Finland prevented cable cut attempt in Baltic Sea, magazine reports - Yle",
           "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLdE0zbUNxRXBnY2V4YTZMZThXcG9FSklWc0gycGxOUEtDa0JEcEt3UTJaaGNBU2VibUtqMUZDSWM4UQ?oc=5"
+        },
+        {
+          "source": "Shipping Telegraph",
+          "title": "Finland jails captain and crew member over Baltic cable damage - Shipping Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1kxVE1MR2g0VkIwUzNFbWJiRG5qRnUxQW9LQ0NzNjFIUFRfd1kyQWFnX1MycDl5dlhHbkFMd085X2txN0QxekJoMkwyMU9MQlJ5Q1FWSWgtM0JMcXlGa0hmdkphWC1ZX1FsRGlrdlJrMjluNGxvaVRHLTdiUWM2aW5HNndkcGNJYlQtY2l4NzlGaXlIMWQ4QzVSajlsNmE3R01TSm9pbGhEdXpPcTF6WDdXaURicmtwLTNTZUtR?oc=5"
         }
       ],
-      "market": "Brent -1.81% over 5 days · TTF -8.53% over 5 days",
-      "note": "Brent -1.81% over 5 days · TTF -8.53% over 5 days",
+      "market": "Brent -1.93% over 5 days · TTF -8.53% over 5 days",
+      "note": "Brent -1.93% over 5 days · TTF -8.53% over 5 days",
       "open": true,
       "published": "2026-12-24T02:07:33-06:00",
       "region": "Baltic Sea",
+      "related": 1,
+      "relatedSources": [
+        "Shipping Telegraph"
+      ],
       "severity": "ALERT",
       "source": "Yle",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "sourceId": "infra",
       "tags": [
         "infra",
@@ -2557,8 +2566,8 @@
           "url": "https://subtelforum.com/south-korea-sk-broadband-cable-split/"
         }
       ],
-      "market": "Brent -1.81% over 5 days · TTF -8.53% over 5 days",
-      "note": "Brent -1.81% over 5 days · TTF -8.53% over 5 days",
+      "market": "Brent -1.93% over 5 days · TTF -8.53% over 5 days",
+      "note": "Brent -1.93% over 5 days · TTF -8.53% over 5 days",
       "open": true,
       "published": "2026-12-25T08:00:00-06:00",
       "region": "",
