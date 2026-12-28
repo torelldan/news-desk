@@ -1,14 +1,15 @@
 {
   "calls": [],
-  "escalated": [],
-  "fizzled": [
+  "escalated": [
     {
-      "note": "On the board 2026-12-21 at ALERT, absent now.",
+      "note": "STANDBY → ALERT since 2026-12-21",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "Cyberattack targets Libya’s government websites, disrupts services - Al Jazeera"
-    },
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News"
+    }
+  ],
+  "fizzled": [
     {
       "note": "On the board 2026-12-21 at ALERT, absent now.",
       "related": 0,
@@ -42,6 +43,13 @@
       "related": 0,
       "relatedSources": [],
       "severity": "STANDBY",
+      "title": "Cyberattack targets Libya’s government websites, disrupts services - Al Jazeera"
+    },
+    {
+      "note": "ALERT → STANDBY since 2026-12-21",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "STANDBY",
       "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine - AP News"
     }
   ],
@@ -59,6 +67,13 @@
       "relatedSources": [],
       "severity": "ALERT",
       "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS - Reuters"
+    },
+    {
+      "note": "New since 2026-12-21 · now ALERT",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "The best part of Trump’s summit — It’s finally over | South Florida Sun Sentinel - Tulsa World"
     },
     {
       "note": "New since 2026-12-21 · now ALERT",
