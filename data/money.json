@@ -1,6 +1,6 @@
 {
   "calendarNote": "CPI lists only the Dec 10, 2026 8:30 AM ET release. The BLS schedule page did not answer, so later CPI dates are left off. FOMC dates are the decision day (the second day) from federalreserve.gov/monetarypolicy/fomccalendars.htm. The 2:00 PM ET hour is the usual statement time; the Fed page lists the dates.",
-  "checkedAt": "2026-12-27T12:13:19-06:00",
+  "checkedAt": "2026-12-27T20:47:22-06:00",
   "curve": {
     "asOf": "2026-12-24",
     "curve": 0.19,
@@ -15,52 +15,52 @@
   },
   "energy": [
     {
-      "asOf": "2026-12-24",
-      "day": -0.81,
-      "level": 80.63,
-      "month": -1.73,
+      "asOf": "2026-12-27",
+      "day": 0.22,
+      "level": 81.11,
+      "month": -3.07,
       "name": "WTI",
       "source": "https://finance.yahoo.com/quote/CL%3DF",
       "symbol": "CL=F",
-      "week": -1.08,
-      "year": 38.11,
-      "ytd": 40.42
+      "week": -0.17,
+      "year": 39.01,
+      "ytd": 41.26
     },
     {
-      "asOf": "2026-12-24",
-      "day": -2.99,
-      "level": 87.94,
-      "month": -3.79,
+      "asOf": "2026-12-27",
+      "day": -2.65,
+      "level": 88.39,
+      "month": -6.57,
       "name": "Brent",
       "source": "https://finance.yahoo.com/quote/BZ%3DF",
       "symbol": "BZ=F",
-      "week": -1.92,
-      "year": 40.97,
-      "ytd": 44.52
+      "week": -1.81,
+      "year": 42.01,
+      "ytd": 45.26
     },
     {
-      "asOf": "2026-12-24",
-      "day": -11.85,
-      "level": 3.13,
-      "month": -5.93,
+      "asOf": "2026-12-27",
+      "day": -13.65,
+      "level": 2.97,
+      "month": -9.15,
       "name": "Henry Hub",
       "source": "https://finance.yahoo.com/quote/NG%3DF",
       "symbol": "NG=F",
-      "week": -13.34,
-      "year": -29.08,
-      "ytd": -15.19
+      "week": -16.83,
+      "year": -29.99,
+      "ytd": -19.42
     },
     {
-      "asOf": "2026-12-24",
-      "day": -2.02,
+      "asOf": "2026-12-27",
+      "day": 0.83,
       "level": 2.43,
-      "month": -1.16,
+      "month": -0.37,
       "name": "RBOB gasoline",
       "source": "https://finance.yahoo.com/quote/RB%3DF",
       "symbol": "RB=F",
-      "week": -1.47,
-      "year": 39.16,
-      "ytd": 42.25
+      "week": -0.79,
+      "year": 39.27,
+      "ytd": 42.68
     }
   ],
   "fed": {
@@ -151,6 +151,10 @@
   "kids": {
     "headlines": [
       {
+        "title": "Trump Accounts architect makes rare Warren Buffett admission - TheStreet",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUFRWajNYeENVVGttQWprMk1wX0NBUEdjTnRVSDU4aThhV2xBTmNYZHh5QVctNG82Q2ZTOTgxNzhhYTNqTDBleFRYZ19mU2FHLUtzMm16VDRaeFF5c1Jxc0JTUHpSRHlBbWdlN0hDQm0yYkRBcU4tWG1xdVI0eTlTbFZwSzA0Wk1Mbm15dGNRRUdUZWhhS0RsTnRXMFoyZ2lJ?oc=5"
+      },
+      {
         "title": "Entrepreneur pledges $1M match for first Trump Account deposits on Christmas Day - Fox Business",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGJjcW5pdW9KbVNLYkNBVk1WQUhwcWszMkVRVjJ3T3ByVDNkbkJtYXJnZGQ5RldabnRpQXpJdjRneGVnM0J4aDRqT3BKMGYzYXc2U05rQzBIZUhxUkFxYTEwd3JGQ0tDZFlRRkhjZXFQRGY5TUg4eld6eGc2NWdGaXA3OExicDhNS0NFZHg1cnBHOEFVUjBIdU1pdnJSSjJWeFVfakFWR0RpQ3VKM0Ew0gG0AUFVX3lxTFBmaV9YTTg5RFRsUXdMVmhGaE5UV0xST1BnelUwaEVNbWNQdlJmcTZtZHdTanJ1SEN4ald5RzBmVW9ZRUZoTEt4a2ZKYWd3OWRtaVRqTnZHQlRZb1pzNExXQjFBN2J6MFRZUlVzUU5TQ21rS3BISXV0X21xVTcyUE9pYkF5S2xVeHQwcERhdVh5LWdCOVF1WEh3ampBVFF6RWdQV0hRZWdwYnk3dFRpcEFYakhkUQ?oc=5"
       },
@@ -159,20 +163,16 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3dFN25kRV9EUmZSSUl2WkI3cXFOZDEyUElHV0pYcVF3X0c5X0Vva1VXcnN4RDM2TGJXbmhXVlB1V1FwVVN0V1NkS2s0NFdTdDdrdm1tbm43cV9RZmY4OTEwN1JxT19ILWNFd2dlQnpaSUhoVXQyVkJkNkk0M3NfMzR4SzMzcUFiOEdzZElGZFhhRTc1Z0djcUxB?oc=5"
       },
       {
-        "title": "Detroit Metro Airport sues federal government over Trump Accounts ads - MLive.com",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS0lHNm91OWFDXzE4QmxmTENNUDZrT0RiV2VxeF9IOW9vbFhJQkNvRUN2LVB2MXhkTWRlVWhTM2MxV3F0OHBpYUc4Rjd5bWJLSmt0amtYOUdhNWZ3QVhNZVZiVFdUYXRCckZkMHdRd1JmVS00b2M1QUV4S3ZZWm4yX2dkanlkd2VCME1yeTJ1bDNGb2p4dkRuY3N2TWw2aVNmdmI4dkNWLVRzSDgxWG9FbFdRMlVnZ2Q5?oc=5"
+        "title": "Families Across America Thank President Trump For Trump Accounts - The White House (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmVaZXRxRnhERHowZFdFU3RveVJjcDV5X1c0WjZ5QXZiR1ZYQ2NHMk4zYktncFRpTk03Q05fVi1sZ1ctUGxEZVJRRXo5Vm9PWVJxWVVRWC03T0hXeG52UGdhQXNTNVNITERGZ3RYOW5zcjFUcFBGaEphcjZyak9PTVNiNERocldGQVBvb1N2aHNidWVsbFlUYlM5WFB5S2s3?oc=5"
       },
       {
-        "title": "What data are Trump Accounts collecting and will it be shared? - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMzJfbDBiUTlSTU9ZaHpkLUVHVldXbllRZDdXdG55Zm5IMkFtZTlkTkxvOG5nSkp0cWEzNEtaenJPUEdRUXJIY1ZfZ3RiN1c2UG9xYjRPMEVmb0ZJQ2R5VUpZMEVyMUd3YWRMS3l0NWFKMUVnVm5HYkZZWEtEYW1nMnlBOGtIcVBycnNTVGdfMXlSa3lXaGphRE5yZkctcDRwOGVXOWJZTWx4TXZtYlZZSQ?oc=5"
+        "title": "1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX's $2.8 billion gift, Treasury says - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUW1LMEhEdUJuOVVmMGIxajBjS1N3QXBTZnY4VWRLeTVWdERVbVQxWVBGS29za1V5U2NUZGdPUVUtNHhuVk9OSWw1RkhRb1FCZUxMb3lLeDBuYjVRSWFtUHJJNld4ZE5GUFYzNmlGXzYyNFQ4Y2J3MWI4algwZ2dxSUw3ZHJ6eHMyY2lfR2xSSDdKX2dJQTN0VW00ZjdPT0M1WHlYSDEzSQ?oc=5"
       },
       {
-        "title": "So Your Kid Owns SpaceX Stock in a Trump Account. Now What? - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGpzN0t0STJqNloxNU9JTU1IV1VlQXFiT1BlcjZFdDliQjdoeXo5SDk5WmNlU2I3YVdLbUY1aUN4Z1ZsdHBESDBmazJ2OFBRUS1hTWo0Q3Q0a0FadFNVR19QRDJ3X1Etc3RPdzJhN2Z2bkpPUWV0SnFtOVF6Q0xxcWljUXNNLUlwZUV5MnBYT2RlNEZLMWJR?oc=5"
-      },
-      {
-        "title": "2 SpaceX shares arrive in millions of Trump Accounts for children - NPR",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zQXNST2lzenF6bXJOd09JR3BacDZVYVI1ZU9RWE5Ra3RQbXdta3NwN2t5ZzE4cjVtdG1ubm1DWDRSOXFoX0VZVmItRllhbFd1YUp4WTBCcDdSYXRZN3JNcE1YNjNFVm5hQkliRVd0RmVDcHQxUUE?oc=5"
+        "title": "Elon Musk says SpaceX will donate more shares to Trump Accounts 'as soon as possible' - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWtDSXlBR29sRVYxVUJGUS1WOTQ5RUh3aFd2eFc1dGxBc1hQT1k0b2pKSGNiUkN6VWc4aHNGUjhKanlYdEJRQXBlVGpoWEdNQnVKRkZUbTh2MTBkYVdMc21OUEd0ZVREYlZKMllKRGZDQmpLcUFVTEZUUE1iajZxMk9KREU?oc=5"
       }
     ],
     "markets": [
@@ -218,12 +218,12 @@
     "tz": "America/New_York"
   },
   "reads": {
-    "inflation": "Oil is little changed this week (-1.1%), core inflation stays near 2.9%: energy is easing the headline, and core is not there yet.",
-    "oil": "Oil is little changed this week (-1.1%).",
+    "inflation": "Oil is little changed this week (-0.2%), core inflation stays near 2.9%: energy is easing the headline, and core is not there yet.",
+    "oil": "Oil is little changed this week (-0.2%).",
     "rates": "The 10-year yield is only 0.19 points above the 2-year.",
     "stocks": "Stocks are up this week: Nasdaq +3.1%, Dow +3.2%."
   },
-  "recap": "Since 2026-12-09: WTI -1.9%, Nasdaq +4.7%.",
+  "recap": "Since 2026-12-09: WTI -1.3%, Nasdaq +4.7%.",
   "tape": [
     {
       "date": "2026-12-09",
@@ -318,7 +318,7 @@
     {
       "date": "2026-12-27",
       "nasdaq": 25187.15,
-      "wti": 80.63
+      "wti": 81.11
     }
   ]
 }
