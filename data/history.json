@@ -14440,7 +14440,7 @@
     },
     {
       "date": "2026-12-29",
-      "label": "Dec 29, 2026 11:06 AM CT",
+      "label": "Dec 29, 2026 11:08 AM CT",
       "outlooks": [
         {
           "id": "quake:47fba144cbf371c0",
@@ -14718,11 +14718,6 @@
           "severity": "ALERT"
         },
         {
-          "id": "headline:baa48bd59e21e3d2",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:37b65fd68fda84a8",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
@@ -14741,6 +14736,11 @@
           "id": "infra:d678797fc5e18ff5",
           "outlook": null,
           "severity": "ALERT"
+        },
+        {
+          "id": "infra:acc4147cbe17a09c",
+          "outlook": null,
+          "severity": "STANDBY"
         }
       ],
       "threats": [
@@ -15075,12 +15075,6 @@
           "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack - NPR"
         },
         {
-          "id": "headline:baa48bd59e21e3d2",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Security Council, 10314th Meeting (AM) 29 December 2026 - UN Meetings Coverage and Press Releases"
-        },
-        {
           "id": "headline:37b65fd68fda84a8",
           "kind": "global",
           "severity": "ALERT",
@@ -15103,6 +15097,12 @@
           "kind": "infra",
           "severity": "ALERT",
           "title": "Finland prevented cable cut attempt in Baltic Sea, magazine reports - Yle"
+        },
+        {
+          "id": "infra:acc4147cbe17a09c",
+          "kind": "infra",
+          "severity": "STANDBY",
+          "title": "Japan Proposes 34.3 Billion Yen for Subsea Cable Protection"
         }
       ],
       "trends": [
