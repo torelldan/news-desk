@@ -8,13 +8,13 @@
     {
       "action": "no action needed",
       "confidence": "reported",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 28, 2026 6:19 PM CT",
+      "label": "Dec 29, 2026 11:06 AM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-28T18:19:08-06:00",
+      "published": "2026-12-29T11:06:23-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",
@@ -25,6 +25,27 @@
       ],
       "title": "No active NWS alert for Thompson's Station (37179)",
       "url": "https://api.weather.gov/alerts/active?point=35.802,-86.907"
+    },
+    {
+      "action": "Read the source. No kit change unless you are in the named area.",
+      "confidence": "reported",
+      "date": "2026-12-29",
+      "id": "local-road:eadc49e033ffa66d",
+      "kind": "road",
+      "label": "2026-12-29",
+      "lane": "local",
+      "note": "Multi-Vehicle Crash",
+      "published": "2026-12-29T11:06:23-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "TDOT SmartWay",
+      "sourceCount": 1,
+      "tags": [
+        "tennessee",
+        "williamson"
+      ],
+      "title": "Interstate 65 SB in Williamson County - near MILE MARKER 67 Multi-Vehicle Crash reported at 12/29/2026 10:58 AM (CT). SB exit ramp left lane blocked.",
+      "url": "https://smartway.tn.gov/"
     }
   ],
   "place": "Thompson's Station / Williamson County / Middle Tennessee (37179)"
