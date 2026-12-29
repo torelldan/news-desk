@@ -1,14 +1,6 @@
 {
   "calls": [],
-  "escalated": [
-    {
-      "note": "STANDBY → ALERT since 2026-12-22",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News"
-    }
-  ],
+  "escalated": [],
   "fizzled": [
     {
       "note": "On the board 2026-12-22 at ALERT, absent now.",
@@ -62,6 +54,13 @@
     }
   ],
   "newSince": [
+    {
+      "note": "New since 2026-12-22 · now ALERT",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "CVE-2020-15175 GLPI Project / Teclib Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
+    },
     {
       "note": "New since 2026-12-22 · now ALERT",
       "related": 0,

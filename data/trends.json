@@ -1,58 +1,16 @@
 {
   "bySection": {
-    "01 Economic watch": {
-      "North America": [
-        {
-          "matched": "",
-          "name": "México y Venezuela",
-          "place": "US",
-          "source": "X US",
-          "terms": [
-            "mexico"
-          ],
-          "volume": null
-        }
-      ]
-    },
-    "03 Watchlist": {
-      "INDIA": [
-        {
-          "matched": "",
-          "name": "south africa vs india",
-          "place": "US",
-          "source": "Google US",
-          "terms": [
-            "india"
-          ],
-          "volume": "1000+"
-        }
-      ]
-    },
-    "04 What changed": {
-      "prices": [
-        {
-          "matched": "",
-          "name": "México y Venezuela",
-          "place": "US",
-          "source": "X US",
-          "terms": [
-            "mexico"
-          ],
-          "volume": null
-        }
-      ]
-    },
     "05 World threat board": {
       "cyber": [
         {
           "matched": "",
-          "name": "Gemini 4 Hydrogen and Carbon",
+          "name": "Gemini 4",
           "place": "US",
           "source": "X US",
           "terms": [
             "gemini"
           ],
-          "volume": null
+          "volume": 6403
         },
         {
           "matched": "",
@@ -62,7 +20,31 @@
           "terms": [
             "gemini"
           ],
-          "volume": 1712
+          "volume": 2237
+        }
+      ],
+      "global": [
+        {
+          "matched": "",
+          "name": "UN Security Council",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "council"
+          ],
+          "volume": 14360
+        }
+      ],
+      "war-ukraine": [
+        {
+          "matched": "",
+          "name": "UN Security Council",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "council"
+          ],
+          "volume": 14360
         }
       ]
     },
@@ -70,13 +52,13 @@
       "ai": [
         {
           "matched": "",
-          "name": "Gemini 4 Hydrogen and Carbon",
+          "name": "Gemini 4",
           "place": "US",
           "source": "X US",
           "terms": [
             "gemini"
           ],
-          "volume": null
+          "volume": 6403
         },
         {
           "matched": "",
@@ -86,21 +68,19 @@
           "terms": [
             "gemini"
           ],
-          "volume": 1712
+          "volume": 2237
         }
-      ]
-    },
-    "08 World desk": {
-      "economy": [
+      ],
+      "technology": [
         {
           "matched": "",
-          "name": "south africa vs india",
+          "name": "Earth and the Moon",
           "place": "US",
-          "source": "Google US",
+          "source": "X US",
           "terms": [
-            "india"
+            "moon"
           ],
-          "volume": "1000+"
+          "volume": null
         }
       ]
     },
@@ -141,6 +121,18 @@
           "volume": null
         }
       ],
+      "Lex Fridman": [
+        {
+          "matched": "",
+          "name": "Mr Money",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "money"
+          ],
+          "volume": 4271
+        }
+      ],
       "Shawn Ryan Show": [
         {
           "matched": "",
@@ -154,17 +146,31 @@
         }
       ]
     },
-    "Weekly look-back": {
-      "fizzled": [
+    "Standing orders": {
+      "global": [
         {
           "matched": "",
-          "name": "canelo unfinished business rematch",
+          "name": "UN Security Council",
           "place": "US",
-          "source": "Google US",
+          "source": "X US",
           "terms": [
-            "business"
+            "council"
           ],
-          "volume": "2000+"
+          "volume": 14360
+        }
+      ]
+    },
+    "Weekly look-back": {
+      "newSince": [
+        {
+          "matched": "",
+          "name": "UN Security Council",
+          "place": "US",
+          "source": "X US",
+          "terms": [
+            "council"
+          ],
+          "volume": 14360
         }
       ]
     }
@@ -176,121 +182,74 @@
     {
       "headlines": [
         {
-          "source": "New York Post",
-          "title": "Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’",
-          "url": "https://nypost.com/2026/12/28/us-news/fidel-castros-exiled-daughter-sends-powerful-message-to-family-still-in-cuba-realize-you-have-lost/"
+          "source": "University of Virginia Athletics",
+          "title": "No. 7 Virginia Opens ACC Play at Clemson",
+          "url": "https://virginiasports.com/news/2026/12/28/no-7-virginia-opens-acc-play-at-clemson"
         },
         {
-          "source": "Fox News",
-          "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
-          "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power"
+          "source": "TigerNet",
+          "title": "Clemson vs. Virginia: TV info, Vegas odds, ESPN game projection",
+          "url": "https://www.tigernet.com/clemson-basketball/news/clemson-vs.-virginia-tv-info-vegas-odds-espn-game-projection-50426"
         },
         {
-          "source": "Israel Hayom",
-          "title": "'Realize you have lost': Fidel Castro's exiled daughter sends message to family in Cuba",
-          "url": "https://www.israelhayom.com/2026/12/29/castro-exiled-daughter-message-cuban-family/"
+          "source": "Sports Illustrated",
+          "title": "Full ACC Basketball Preview: Virginia a Clear Contender",
+          "url": "https://www.si.com/college/virginia/full-acc-basketball-preview-virginia-a-clear-contender-01mapyew4s5k"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "fidel castro daughter",
+      "name": "virginia vs clemson",
+      "place": "US",
+      "volume": "5000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "ESPN",
+          "title": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
+          "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists"
+        },
+        {
+          "source": "Pro Football Hall of Fame",
+          "title": "13 players advance to final stage for Pro Football Hall of Fame Class of 2027",
+          "url": "https://www.profootballhof.com/news/13-players-advance-to-final-stage-for-pro-football-hall-of-fame-class-of-2027"
+        },
+        {
+          "source": "NBC Sports",
+          "title": "Hall of Fame announces final 13 player candidates for Class of 2027",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hall-of-fame-announces-final-13-player-candidates-for-class-of-2027"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "ken anderson",
       "place": "US",
       "volume": "2000+"
     },
     {
       "headlines": [
         {
-          "source": "Boxing News Online",
-          "title": "Canelo called out for rematch 'the fans have been waiting for': \"We have unfinished business\"",
-          "url": "https://boxingnewsonline.net/news/canelo-alvarez-called-out-for-rematch/"
+          "source": "BBC",
+          "title": "Wrexham vs Blackburn Rovers: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c9e88dkd1kdgt"
         },
         {
-          "source": "Boxing News 24/7",
-          "title": "Erislandy Lara Wants A Canelo Alvarez Rematch Twelve Years Too Late",
-          "url": "https://www.boxing247.com/boxing-news/erislandy-lara-wants-a-canelo-alvarez-rematch-twelve-years-too-late/312438"
+          "source": "Wrexham AFC",
+          "title": "Wrexham Association Football Club",
+          "url": "https://www.wrexhamafc.co.uk/news/2026/december/28/Preview--Wrexham-AFC-vs-Blackburn-Rovers/"
         },
         {
-          "source": "cwibc.co.id",
-          "title": "Lara Challenges Canelo to Rematch 12 Years After Disputed Fight",
-          "url": "https://cwibc.co.id/en/lara-canelo-rematch-challenge"
-        }
-      ],
-      "hits": [
-        {
-          "section": "Weekly look-back",
-          "sub": "fizzled",
-          "terms": [
-            "business"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "canelo unfinished business rematch",
-      "place": "US",
-      "volume": "2000+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "NewsBreak: Local News & Alerts",
-          "title": "Ricky Morton Shares Health Update From Hospital: “It’s My Turn To Listen To That Advice”",
-          "url": "https://www.newsbreak.com/sescoops-388636570/5096029059343-ricky-morton-shares-health-update-from-hospital-it-s-my-turn-to-listen-to-that-advice"
-        },
-        {
-          "source": "Sportskeeda",
-          "title": "Prayers up for WWE legend Ricky Morton",
-          "url": "https://www.sportskeeda.com/wwe/news-prayers-wwe-legend-ricky-morton"
-        },
-        {
-          "source": "Augusta Free Press",
-          "title": "WWE Hall of Famer, and local wrestling favorite, Ricky Morton in the hospital",
-          "url": "https://augustafreepress.com/news/wwe-hall-of-famer-and-local-wrestling-favorite-ricky-morton-in-the-hospital/"
+          "source": "Sports Mole",
+          "title": "Preview: Wrexham vs Blackburn Rovers - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/wrexham/preview/wrexham-vs-blackburn-prediction-team-news-lineups_611885.html"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "ricky morton",
+      "name": "wrexham vs blackburn rovers",
       "place": "US",
-      "volume": "1000+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "NDTV Profit",
-          "title": "India Women Vs South Africa Women 2nd T20I Live Streaming: When And Where To Watch IND-W Vs SA-W Match?",
-          "url": "https://www.ndtvprofit.com/sports/india-women-vs-south-africa-women-2nd-t20i-live-streaming-when-and-where-to-watch-ind-w-vs-sa-w-match-12516481"
-        },
-        {
-          "source": "BCCI",
-          "title": "Everyone in our squad is a match-winner: Shafali Verma",
-          "url": "https://www.bcci.tv/videos/s-everyone-in-our-squad-is-a-match-winner-shafali-verma-aa34bs"
-        },
-        {
-          "source": "懂球帝",
-          "title": "Wolvaardt says India were 'very good' as South Africa lose ODI series 3-0 by 80, 130 and 154 runs",
-          "url": "https://m.dongqiudi.com/en/news/530878"
-        }
-      ],
-      "hits": [
-        {
-          "section": "03 Watchlist",
-          "sub": "INDIA",
-          "terms": [
-            "india"
-          ]
-        },
-        {
-          "section": "08 World desk",
-          "sub": "economy",
-          "terms": [
-            "india"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "south africa vs india",
-      "place": "US",
-      "volume": "1000+"
+      "volume": "2000+"
     },
     {
       "headlines": [
@@ -314,110 +273,62 @@
       "matched": "",
       "name": "bowl game schedule",
       "place": "US",
-      "volume": "500+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "University of Virginia Athletics",
-          "title": "No. 7 Virginia Opens ACC Play at Clemson",
-          "url": "https://virginiasports.com/news/2026/12/28/no-7-virginia-opens-acc-play-at-clemson"
-        },
-        {
-          "source": "Action Network",
-          "title": "Virginia vs Clemson Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 29",
-          "url": "https://www.actionnetwork.com/ncaab/virginia-cavaliers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-29"
-        },
-        {
-          "source": "Sports Illustrated",
-          "title": "Full ACC Basketball Preview: Virginia a Clear Contender",
-          "url": "https://www.si.com/college/virginia/full-acc-basketball-preview-virginia-a-clear-contender-01mapyew4s5k"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "virginia vs clemson prediction",
-      "place": "US",
-      "volume": "500+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "DailyVoice.com",
-          "title": "Rachael Ray Gets Emotional Answering Question Fans Keep Asking: ‘It Makes Me A Little Teary",
-          "url": "https://dailyvoice.com/article/rachael-ray-gets-emotional-answering-question-fans-keep-asking-it-makes-me-a-little-teary/"
-        },
-        {
-          "source": "EntertainmentNow",
-          "title": "Rachael Ray Shares Heartfelt Message About What Inspires Her in Christmas Video",
-          "url": "https://entertainmentnow.com/food-tv/rachael-ray-inspiration-message-life-family-christmas-video-fans/"
-        },
-        {
-          "source": "TV Insider",
-          "title": "Rachael Ray Gets a ‘Little Teary’ in Emotional Holiday Video",
-          "url": "https://www.tvinsider.com/1346301/rachael-ray-christmas-video-crying/"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "rachael ray",
-      "place": "US",
-      "volume": "500+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "GAMINGbible",
-          "title": "Harry Potter TV viewers mourn actor's confirmed recasting despite 'super impressive' performance",
-          "url": "https://www.gamingbible.com/news/tv-and-film/harry-potter/harry-potter-tv-viewers-mourn-recasting-impressive-performance-319610-20261229"
-        },
-        {
-          "source": "Tbreak UAE",
-          "title": "Why Ginny Weasley Is Being Recast in HBO's Harry Potter Season 2",
-          "url": "https://tbreak.com/harry-potter-ginny-weasley-recast-season-2/"
-        },
-        {
-          "source": "Fashion Times UK",
-          "title": "'Was This Because of All the Bullying?': Harry Potter Fans Lament Gracie Cochrane's Departure as Ginny",
-          "url": "https://www.fashiontimes.co.uk/was-this-because-all-bullying-harry-potter-fans-lament-gracie-cochranes-departure-ginny-1770566"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "harry potter series actor recast",
-      "place": "US",
-      "volume": "500+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "Reuters",
-          "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
-          "url": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/"
-        },
-        {
-          "source": "Bloomberg.com",
-          "title": "Trump’s Cuba Strike Prompts Questions About What’s Coming Next",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-bets-on-cuba-strike-as-questions-swirl-about-next-steps"
-        },
-        {
-          "source": "NPR",
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "mike waltz",
-      "place": "US",
-      "volume": "500+"
+      "volume": "1000+"
     },
     {
       "headlines": [
         {
           "source": "Fox News",
-          "title": "Calls for Raul Castro to face justice grow after US strikes on Cuba",
-          "url": "https://www.foxnews.com/video/6410280399112"
+          "title": "49ers star's wife critical of officiating in team's loss to Chiefs",
+          "url": "https://www.foxnews.com/outkick-sports/49ers-star-wife-critical-officiating-team-loss-chiefs"
+        },
+        {
+          "source": "The Mercury News",
+          "title": "Kurtenbach: Kyle Shanahan coached scared against Kansas City — the 49ers might pay for it in the playoffs",
+          "url": "https://www.mercurynews.com/2026/12/27/49ers-chiefs-kyle-shanahan-brock-purdy-steve-spagnuolo-patrick-mahomes-nfl-playoffs-kurtenbach-1227/"
+        },
+        {
+          "source": "NBC Sports",
+          "title": "Kyle Shanahan defends decision not to try to score before halftime",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-defends-decision-not-to-try-to-score-before-halftime"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "george kittle on kyle shanahan",
+      "place": "US",
+      "volume": "500+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Utility Dive",
+          "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+          "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/"
+        },
+        {
+          "source": "The Hill",
+          "title": "Energy Department proposes rule on Trump’s foreign-made grid equipment restrictions",
+          "url": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/"
+        },
+        {
+          "source": "Simply Wall St",
+          "title": "GE Vernova (GEV) Could Gain From Proposed US Grid Security Rule",
+          "url": "https://simplywall.st/stocks/us/capital-goods/nyse-gev/ge-vernova/news/ge-vernova-gev-could-gain-from-proposed-us-grid-security-rul"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "trump administration electricity grid orders",
+      "place": "US",
+      "volume": "500+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "The Jerusalem Post",
+          "title": "Raul Castro, 95, charged with murder in US, prepared aides for possible invasion",
+          "url": "https://www.jpost.com/international/article-919704"
         },
         {
           "source": "Yahoo",
@@ -425,14 +336,86 @@
           "url": "https://www.yahoo.com/news/world/articles/raul-castro-reportedly-instructed-family-133845738.html"
         },
         {
-          "source": "FOX One",
-          "title": "Watch 1996 plane downing families would love to see Raúl Castro brought to justice, Rep Claudia Tenney says - FNC",
-          "url": "https://www.fox.com/watch/clip/6410203929112/1996-plane-downing-families-would-love-to-see-ra%C3%BAl-castro-brought-to-justice-rep-claudia-tenney-says"
+          "source": "Fox News",
+          "title": "Calls for Raul Castro to face justice grow after US strikes on Cuba",
+          "url": "https://www.foxnews.com/video/6410280399112"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "raúl castro",
+      "place": "US",
+      "volume": "500+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "USA Today",
+          "title": "Will Drew Mestemaker play in Pop-Tarts Bowl? What potential top NFL draft pick decided",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/29/drew-mestemaker-oklahoma-state-pop-tarts-bowl-status-nfl-draft/93401726007/"
+        },
+        {
+          "source": "Yahoo Sports",
+          "title": "Drew Mestemaker embracing coaching role for Oklahoma State football in Pop-Tarts Bowl",
+          "url": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-embracing-coaching-role-112021474.html"
+        },
+        {
+          "source": "Yardbarker",
+          "title": "Draft Nation 2027 Prospect Profile: Oklahoma State Quarterback Drew Mestemaker",
+          "url": "https://www.yardbarker.com/college_football/articles/draft_nation_2027_prospect_profile_oklahoma_state_quarterback_drew_mestemaker/s1_17779_44764573"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "is drew mestemaker playing today",
+      "place": "US",
+      "volume": "200+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "ESPN",
+          "title": "Bryson DeChambeau reaches bankruptcy settlement with LIV Golf",
+          "url": "https://www.espn.com/golf/story/_/id/50910924/bryson-dechambeau-reaches-bankruptcy-settlement-liv-golf"
+        },
+        {
+          "source": "GOLF.com",
+          "title": "Bryson DeChambeau expected to give up LIV bankruptcy claim to help vendors",
+          "url": "https://golf.com/news/bryson-dechambeau-expected-give-up-liv-bankruptcy-claim-help-vendors/"
+        },
+        {
+          "source": "Golf Digest",
+          "title": "Bryson DeChambeau cancels $15 million claim against LIV Golf, opening payouts for small vendors",
+          "url": "https://www.golfdigest.com/story/bryson-dechambeau-15-million-pool-liv-golf-2026"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "bryson dechambeau",
+      "place": "US",
+      "volume": "200+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Bleacher Report",
+          "title": "A New Kyrie Irving Blockbuster NBA Trade Idea",
+          "url": "https://bleacherreport.com/articles/25549686-new-kyrie-irving-blockbuster-nba-trade-idea"
+        },
+        {
+          "source": "Yahoo Sports",
+          "title": "Bill Simmons Floats Kyrie Irving To Miami Heat Trade Idea",
+          "url": "https://sports.yahoo.com/nba/articles/bill-simmons-floats-kyrie-irving-174500868.html"
+        },
+        {
+          "source": "The Smoking Cuban",
+          "title": "Cooper Flagg’s emergence should change the Mavericks’ Kyrie Irving trade plans",
+          "url": "https://thesmokingcuban.com/cooper-flagg-emergence-should-change-mavericks-kyrie-irving-trade-plans"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "nba trade ideas kyrie irving",
       "place": "US",
       "volume": "200+"
     }
@@ -449,7 +432,7 @@
       "matched": "matches: Ukraine",
       "name": "ukraine war",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-29T11:08:24-06:00",
+      "published": "2026-12-29T12:09:03-06:00",
       "rise": "3 outlets this window",
       "samples": [
         {
@@ -491,7 +474,7 @@
       "look": "news",
       "name": "iran war",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-29T11:08:24-06:00",
+      "published": "2026-12-29T12:09:03-06:00",
       "rise": "4 outlets this window",
       "samples": [
         {
@@ -533,7 +516,7 @@
       "look": "news",
       "name": "us gov",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-29T11:08:24-06:00",
+      "published": "2026-12-29T12:09:03-06:00",
       "rise": "4 outlets this window",
       "samples": [
         {
@@ -575,8 +558,8 @@
       "look": "news",
       "name": "global",
       "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-29T11:08:24-06:00",
-      "rise": "6 outlets this window",
+      "published": "2026-12-29T12:09:03-06:00",
+      "rise": "4 outlets this window",
       "samples": [
         {
           "date": "2026-12-24",
@@ -593,17 +576,17 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5"
         },
         {
-          "date": "2026-12-24",
-          "published": "2026-12-24T05:40:07-06:00",
-          "source": "Global Sanctions and Export Controls Blog",
-          "text": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5"
+          "date": "2026-12-29",
+          "published": "2026-12-29T05:20:54-06:00",
+          "source": "NPR",
+          "text": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack - NPR",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1lVQW94M1BKaF94Uk9qdjg2el9PSW0zcWNGdW02bmR0NEJuM3QzbUFDZElicE9QUmNXc05nU0lxZXZXLXp3RnFJc09CZmNoRnRGaGctcVNpN3d6cmlGUHI2RHpFWXc1bmpuZVRldWJyN3dybXh5enVLOHJRODE3V2F4QmFIdmJVTHBzUjVQemtWdEdMdWI5YlpXTmkwWWcwSkE?oc=5"
         }
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "News velocity",
-      "sourceCount": 6,
+      "sourceCount": 4,
       "title": "global",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JvQ3NfelBfT1pfSDJsdVRTNnZYM05ZRTNpUk9FMnlKRkxuZGRfX3NneXF3Z1JXVThnNWRyUEhVQ2VlSmtRdGY4ZC11eWlCM252ZVRhSjd5WDZJSnJBSUMxQ2hTeHZTMmo1QTcycXNOeDczeWwwUGRkVmlucDZrRjNMOWR5bEwxNTdwd05zUW5SLU5TbzZOT0pETGZzTldUNnhaRXhSOVktLTBvb1d1RHhmX3d0dw?oc=5"
     }
@@ -613,33 +596,98 @@
   "raw": [
     {
       "place": "US",
-      "trend_name": "Jameis Winston",
-      "tweet_count": 2099
+      "trend_name": "Jameis",
+      "tweet_count": 6612
     },
     {
       "place": "US",
-      "trend_name": "#HappyBirthdayTaehyung",
-      "tweet_count": 82540
+      "trend_name": "Ken Anderson",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Taco Tuesday",
-      "tweet_count": 10351
-    },
-    {
-      "place": "US",
-      "trend_name": "Good Tuesday",
-      "tweet_count": 3857
+      "trend_name": "Eli Manning",
+      "tweet_count": null
     },
     {
       "place": "US",
       "trend_name": "Clemson",
-      "tweet_count": 4345
+      "tweet_count": 4881
+    },
+    {
+      "place": "US",
+      "trend_name": "#HappyBirthdayTaehyung",
+      "tweet_count": 98589
     },
     {
       "place": "US",
       "trend_name": "Mike Waltz",
-      "tweet_count": 14085
+      "tweet_count": 24200
+    },
+    {
+      "place": "US",
+      "trend_name": "Lunarlink",
+      "tweet_count": 6549
+    },
+    {
+      "place": "US",
+      "trend_name": "Minchey",
+      "tweet_count": 1032
+    },
+    {
+      "place": "US",
+      "trend_name": "Torry Holt",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Joe Jacoby",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Reggie Wayne",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Taco Tuesday",
+      "tweet_count": 11154
+    },
+    {
+      "place": "US",
+      "trend_name": "Gronk",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "USA Today",
+      "tweet_count": 8785
+    },
+    {
+      "place": "US",
+      "trend_name": "Ben Roethlisberger",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "UN Security Council",
+      "tweet_count": 14360
+    },
+    {
+      "place": "US",
+      "trend_name": "Willie Anderson",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "#TaehyungBornToVLoved",
+      "tweet_count": 36706
+    },
+    {
+      "place": "US",
+      "trend_name": "Big Ben",
+      "tweet_count": 4533
     },
     {
       "place": "US",
@@ -648,53 +696,28 @@
     },
     {
       "place": "US",
-      "trend_name": "USA Today",
-      "tweet_count": 7895
+      "trend_name": "Pro Football Hall of Fame",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Frank Gore",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "South Carolina",
+      "tweet_count": 7650
+    },
+    {
+      "place": "US",
+      "trend_name": "Good Tuesday",
+      "tweet_count": 4052
     },
     {
       "place": "US",
       "trend_name": "Publix",
-      "tweet_count": 2839
-    },
-    {
-      "place": "US",
-      "trend_name": "Minchey",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Tuesday of 2026",
-      "tweet_count": 4140
-    },
-    {
-      "place": "US",
-      "trend_name": "DeSean Bishop",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Fidel Castro",
-      "tweet_count": 151316
-    },
-    {
-      "place": "US",
-      "trend_name": "Xavier Gilliam",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "#1230WinterMiraclesByV",
-      "tweet_count": 19025
-    },
-    {
-      "place": "US",
-      "trend_name": "Gemini 4 Hydrogen and Carbon",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Ninja Storm",
-      "tweet_count": null
+      "tweet_count": 2938
     },
     {
       "place": "US",
@@ -703,23 +726,53 @@
     },
     {
       "place": "US",
-      "trend_name": "Bosh",
-      "tweet_count": 3313
+      "trend_name": "Leslie Marshall",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Time Force",
+      "trend_name": "Bosh",
+      "tweet_count": 3494
+    },
+    {
+      "place": "US",
+      "trend_name": "Gemini 4",
+      "tweet_count": 6403
+    },
+    {
+      "place": "US",
+      "trend_name": "DeSean Bishop",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Richard Sherman",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Darren Woodson",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "#Fliffmas",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Earth and the Moon",
       "tweet_count": null
     },
     {
       "place": "US",
       "trend_name": "#SFxJASPERFlarey",
-      "tweet_count": 326028
+      "tweet_count": 358399
     },
     {
       "place": "US",
-      "trend_name": "#PapergamesBetraysGlobal",
-      "tweet_count": null
+      "trend_name": "Dart",
+      "tweet_count": 11169
     },
     {
       "place": "US",
@@ -728,8 +781,38 @@
     },
     {
       "place": "US",
-      "trend_name": "JASPER FLAREY AVENGERS",
-      "tweet_count": 347426
+      "trend_name": "Dino Thunder",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Fidel Castro",
+      "tweet_count": 150653
+    },
+    {
+      "place": "US",
+      "trend_name": "Xavier Gilliam",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Jeffrey Sachs",
+      "tweet_count": 2162
+    },
+    {
+      "place": "US",
+      "trend_name": "Stein",
+      "tweet_count": 7647
+    },
+    {
+      "place": "US",
+      "trend_name": "Time Force",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Oklahoma State",
+      "tweet_count": 1382
     },
     {
       "place": "US",
@@ -738,43 +821,13 @@
     },
     {
       "place": "US",
-      "trend_name": "Harbaugh",
-      "tweet_count": 10057
-    },
-    {
-      "place": "US",
-      "trend_name": "Happy Taco",
-      "tweet_count": 7009
-    },
-    {
-      "place": "US",
-      "trend_name": "Jeffrey Sachs",
-      "tweet_count": 1921
-    },
-    {
-      "place": "US",
-      "trend_name": "Palmer Luckey",
-      "tweet_count": 7111
-    },
-    {
-      "place": "US",
-      "trend_name": "Dart",
-      "tweet_count": 10869
-    },
-    {
-      "place": "US",
-      "trend_name": "Houthis of the Caribbean",
+      "trend_name": "Karen Carpenter",
       "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Vince Coleman",
+      "trend_name": "Birmingham Bowl",
       "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Settled",
-      "tweet_count": 15742
     },
     {
       "place": "US",
@@ -783,168 +836,148 @@
     },
     {
       "place": "US",
-      "trend_name": "Skat",
-      "tweet_count": 1829
-    },
-    {
-      "place": "US",
-      "trend_name": "Out of Africa",
-      "tweet_count": 8477
-    },
-    {
-      "place": "US",
-      "trend_name": "Alina Fernández",
-      "tweet_count": 27279
-    },
-    {
-      "place": "US",
       "trend_name": "Che Guevara",
-      "tweet_count": 52977
+      "tweet_count": 51255
     },
     {
       "place": "US",
-      "trend_name": "Langlands",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Greta",
-      "tweet_count": 16209
-    },
-    {
-      "place": "US",
-      "trend_name": "NFC East",
-      "tweet_count": 2554
-    },
-    {
-      "place": "US",
-      "trend_name": "México y Venezuela",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Will Stein",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "S&P MidCap 400",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Harlem",
-      "tweet_count": 9752
-    },
-    {
-      "place": "US",
-      "trend_name": "taetae",
-      "tweet_count": 19896
-    },
-    {
-      "place": "US",
-      "trend_name": "LA Times",
-      "tweet_count": 9917
-    },
-    {
-      "place": "US",
-      "trend_name": "Border Czar",
-      "tweet_count": 1649
-    },
-    {
-      "place": "US",
-      "trend_name": "Kazakhstan",
-      "tweet_count": 2900
-    },
-    {
-      "place": "US",
-      "trend_name": "Shump",
-      "tweet_count": 14058
+      "trend_name": "JASPER FLAREY AVENGERS",
+      "tweet_count": 381536
     },
     {
       "place": "worldwide",
       "trend_name": "#HappyBirthdayTaehyung",
-      "tweet_count": 82540
+      "tweet_count": 98589
     },
     {
       "place": "worldwide",
       "trend_name": "#HAPPYVDAY",
-      "tweet_count": 163316
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "#シクスト",
-      "tweet_count": 143323
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "#SFxJASPERFlarey",
-      "tweet_count": 320652
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "#TaehyungBornToVLoved",
-      "tweet_count": 31395
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "JASPER FLAREY AVENGERS",
-      "tweet_count": 347426
+      "tweet_count": 188303
     },
     {
       "place": "worldwide",
       "trend_name": "Plant",
-      "tweet_count": 37623
+      "tweet_count": 38925
     },
     {
       "place": "worldwide",
-      "trend_name": "HELLO ITS JOSHUA DAY",
-      "tweet_count": 9850
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Kim Taehyung",
-      "tweet_count": 68620
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "エンドゲーム",
-      "tweet_count": 53281
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "taetae",
-      "tweet_count": 19896
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "HAPPY TAEHYUNG DAY",
-      "tweet_count": 39683
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "放送決定",
-      "tweet_count": 32484
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "シックスストーンズ",
-      "tweet_count": 2936
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Blue & Grey",
+      "trend_name": "Burhanettin Duran",
       "tweet_count": null
     },
     {
       "place": "worldwide",
-      "trend_name": "Lunarlink",
-      "tweet_count": 5046
+      "trend_name": "#シクスト",
+      "tweet_count": 144043
     },
     {
       "place": "worldwide",
-      "trend_name": "KNOW TEASER IMAGE 1",
-      "tweet_count": 3188
+      "trend_name": "#TaehyungBornToVLoved",
+      "tweet_count": 36706
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "#SFxJASPERFlarey",
+      "tweet_count": 358399
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "JASPER FLAREY AVENGERS",
+      "tweet_count": 381536
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Tuzlu Kahve",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "HELLO ITS JOSHUA DAY",
+      "tweet_count": 10246
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "الدوري الايطالي",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "EfeShine",
+      "tweet_count": 6896
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Kim Taehyung",
+      "tweet_count": 72389
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Mike Waltz",
+      "tweet_count": 24200
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "SemraKuytula DerhalTahliye",
+      "tweet_count": 2889
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "AkpDönemi ZulümDönemi",
+      "tweet_count": 3918
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "TalimatBitsin AdaletGelsin",
+      "tweet_count": 1845
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "HAPPY TAEHYUNG DAY",
+      "tweet_count": 45518
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "taetae",
+      "tweet_count": 21603
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Jameis",
+      "tweet_count": 6612
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Lunarlink",
+      "tweet_count": 6549
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Ken Anderson",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Eli Manning",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Clemson",
+      "tweet_count": 4881
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "エンドゲーム",
+      "tweet_count": 53761
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Clipur V2",
+      "tweet_count": 1198
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "楽屋ニュース",
+      "tweet_count": 2477
     },
     {
       "place": "worldwide",
@@ -953,48 +986,73 @@
     },
     {
       "place": "worldwide",
-      "trend_name": "チキンライス",
-      "tweet_count": 2598
+      "trend_name": "KNOW TEASER IMAGE 1",
+      "tweet_count": 3602
     },
     {
       "place": "worldwide",
-      "trend_name": "浜ちゃん",
-      "tweet_count": 5949
+      "trend_name": "放送決定",
+      "tweet_count": 32832
     },
     {
       "place": "worldwide",
-      "trend_name": "カフェシナモン",
-      "tweet_count": 7517
+      "trend_name": "Mr Money",
+      "tweet_count": 4271
     },
     {
       "place": "worldwide",
-      "trend_name": "イカスミ君",
+      "trend_name": "Siyonist Zulmünü Durdur",
+      "tweet_count": 1273
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Blue & Grey",
       "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Gemini 4 Hydrogen",
+      "tweet_count": 2237
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "MiniCPM-o 5.5",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "FİLİSTİN KANIYOR",
+      "tweet_count": 1699
     },
     {
       "place": "worldwide",
       "trend_name": "BUTTERBEAR COUNTDOWN ICONSIAM",
-      "tweet_count": 11952
+      "tweet_count": 13435
     },
     {
       "place": "worldwide",
-      "trend_name": "Clipur V2",
-      "tweet_count": null
+      "trend_name": "カフェシナモン",
+      "tweet_count": 7762
     },
     {
       "place": "worldwide",
-      "trend_name": "Jameis Winston",
-      "tweet_count": 2099
+      "trend_name": "Minchey",
+      "tweet_count": 1032
     },
     {
       "place": "worldwide",
-      "trend_name": "TTP YEAR END TKN LIVE",
-      "tweet_count": 71321
+      "trend_name": "Maraga",
+      "tweet_count": 4526
     },
     {
       "place": "worldwide",
-      "trend_name": "ジェシー",
-      "tweet_count": 17779
+      "trend_name": "シックスストーンズ",
+      "tweet_count": 2959
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Everton",
+      "tweet_count": 23931
     },
     {
       "place": "worldwide",
@@ -1003,113 +1061,38 @@
     },
     {
       "place": "worldwide",
-      "trend_name": "Ayumuくん",
-      "tweet_count": 1740
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "ワルファリン",
-      "tweet_count": 18665
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "아디오스",
-      "tweet_count": 1162
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "私の相性1位",
-      "tweet_count": 7429
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Cypher 4",
-      "tweet_count": 49754
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "浜田さん",
-      "tweet_count": 13859
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "ジェッタシー",
+      "trend_name": "Torry Holt",
       "tweet_count": null
     },
     {
       "place": "worldwide",
-      "trend_name": "Gemini 4 Hydrogen",
-      "tweet_count": 1712
+      "trend_name": "チキンライス",
+      "tweet_count": 2625
     },
     {
       "place": "worldwide",
-      "trend_name": "スタジアム",
-      "tweet_count": 52164
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "トシムリン",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "HAPPY BIRTHDAY MY LOVE",
-      "tweet_count": 6998
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "魚豊さん",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "楽屋ニュース",
-      "tweet_count": 2115
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "SemraKuytula DerhalTahliye",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Mike Waltz",
-      "tweet_count": 14085
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "I’MMA",
-      "tweet_count": 65234
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "NANI AT THE MALL HAPPINESS HQ",
-      "tweet_count": 90387
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "AkpDönemi ZulümDönemi",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "BLUE AND GREY",
-      "tweet_count": 19803
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "TalimatBitsin AdaletGelsin",
-      "tweet_count": null
+      "trend_name": "USA Today",
+      "tweet_count": 8785
     },
     {
       "place": "worldwide",
       "trend_name": "バナンザ",
-      "tweet_count": null
+      "tweet_count": 1078
     },
     {
       "place": "worldwide",
-      "trend_name": "HOOK ME WITH A KISS",
-      "tweet_count": 9034
+      "trend_name": "Cypher",
+      "tweet_count": 200792
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "私の相性1位",
+      "tweet_count": 7482
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "浜ちゃん",
+      "tweet_count": 6025
     }
   ],
   "sources": {
@@ -1124,7 +1107,7 @@
       "matched": "",
       "name": "JASPER FLAREY AVENGERS",
       "place": "US",
-      "volume": 347426
+      "volume": 381536
     },
     {
       "headlines": [],
@@ -1132,19 +1115,19 @@
       "matched": "",
       "name": "#SFxJASPERFlarey",
       "place": "US",
-      "volume": 326028
+      "volume": 358399
     },
     {
       "headlines": [
         {
-          "source": "CNN",
-          "title": "Strikes give us ‘hope’: Fidel Castro’s exiled daughter says - CNN",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcEk1U05LYVZtdkJEY1ZXUGpKeFNpVEtidF83dWdSZ2xFQWJNRkhJSmUwTVVsaEsyNUpONFdoUF9OMkNwZldOQlViRTVRN0VpeHAzZkpXVDR3dS1wTGVxUE9sckdkaDc5ZkN1dFpzWFYwS2xLanR5Z0xzQ0kzbktraVl1ck1Uc2QxSVVjUmNLREVaUTVhbFpMMXpPUlVlNkJvd3FuQjFiY0RqTFpkcy1hbHRnNEtBTVQ1bEloTjJvYVU?oc=5"
+          "source": "Fox News",
+          "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZlp6bWlxQ0E5TzVkSnc0VVJDT0Zob3NGcUZjdG9lYXRzS1RJdlNySFhITUw3MC1OWlZselFMUElXQnFuVllFckpXM29VbHg5WDhidHZvUU9qUTRvMHh1bU5IY01DVUF6a2JkVzBQRDI2akxVYjJMLWZWcnNCNmpvMWJFcm1WSHdUTk9CM0t1bk83VmhOc2l0RlRVY1BUVmtXbUxnTjhRd0VWUzNvT0I3dlhuZ9IBuAFBVV95cUxQQklEaGx0dWVHbHdPcE05eFpkRzVMQW5xR1dPdlhnRG0zZkZxNzlUMzNPTWsxSXYtUkt0VkNOMElTQy1kRHNaZ1lFWWdTZ3F1dDB5NGVYdGpJMi1OUWpXV29aeTdQczZuUmxTWE1SNDhMMnF6dHd5NGpNSjVUanlTMGI1Rm14U1FnOHVyUWQtdXVxSFVudU5sQ1ZJUF9JdElkTzBmRVF5V1VTNzB5WGtJRnhKb0lYNnAw?oc=5"
         },
         {
-          "source": "AP News",
-          "title": "A history of US-Cuba tensions from revolution to Trump’s energy blockade - AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y?oc=5"
+          "source": "BBC",
+          "title": "How the rivalry between the US and Cuba began - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XWTY2ZUtzazVKT3NNTFU0VE93WFNnbXZCbVBZSDU1QnNtNjYwVW9GRFhwNy01dWZ1REJOaFNodjNLTm9rTGRWRlplWklRNV94VlRoSHJ5NXpQVGM?oc=5"
         },
         {
           "source": "The Telegraph",
@@ -1152,21 +1135,21 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmtWYWZhT0RGVFlBZ3FkcEZTLV9TYVcxa3d6Zzl5eGxTTXU5SDZ2Q29LdDI2VV9wbjVuR09jNFNuZVRxUTNZMXNNd2tmRW9QbW5ZNTBNZXVfcXRUZzRzN1IySnlDdVJGVUh4QlNVMjBFb1dya1RBc1FBa1Nfa1BqUWdRZFR5dENyZGc?oc=5"
         },
         {
+          "source": "AP News",
+          "title": "A history of US-Cuba tensions from revolution to Trump’s energy blockade - AP News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y?oc=5"
+        },
+        {
           "source": "France 24",
           "title": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history - France 24",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEpsZHltTnRLNE0wYV9rNXBxeTc1bjkyczJzTjY4M3ZSNnB3eVJGX195b01mcFh6YjhHdTBMb3F2LTJCUm55Zm5hMVhlVjU5REFxVS01eWxKcFBTZHhLS3VvZlh2QUhtN2VVM3JNdWx6TkNuLTlZRkNSYjBYMTFrQVVfcWE3M3psMUtadmZ2OGZLMnFpaFctV1FCUnFsb2E1OUV4aU9raDc0cnJfVDRr?oc=5"
-        },
-        {
-          "source": "NDTV",
-          "title": "Fidel Castro's Lover Brought Poison Pills To Kill Him. He Handed Her His Gun - NDTV",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNV9nRDBMZkhNMDFhWDR6eHphWFd1ck8tVW5sWHhGNmlYbWJLVlY5NzhzaHhpUWRYV1llOF9lZUhpWWRvYVUzUlVkeExMQ3NFT0k1R0FWVGcxWWVQWDgzbmRJcnJqa1dLbTBQR241TWV4cmkxNGhlOElNdUl4TnFKbFVUWHNrZ3NCSTlsWF9GOXZiNk9KNGdTY2RzaGRJOTNjcjdocDRfRFpkWkxSVjJTdTNzQTBmRGfSAb8BQVVfeXFMTkRIXzhQc3hVN3NPaVptRTJUREphV1l2YjJ2cEtqc2NEMi1OY3QxQ21zOEI1X05tNG1pNUhsNWtXamxHdk1Fa1ZoMGFXdHF5am40cW9tWkRLN2xQN2xrNG03ZjNmaktCSXNtWHR4OTF6U3BQQUkxNmo0a2tlVFg2SDdDZWI4LXc0cF9vRW42RDQ3VXRxdFBobGJYN1FFZDNzZXctUWhVZ0dsNmFwR2xwSmhBMFd3WVF2N1daUUZGWDg?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Fidel Castro",
       "place": "US",
-      "volume": 151316
+      "volume": 150653
     },
     {
       "headlines": [
@@ -1200,7 +1183,7 @@
       "matched": "",
       "name": "#HappyBirthdayTaehyung",
       "place": "US",
-      "volume": 82540
+      "volume": 98589
     },
     {
       "headlines": [
@@ -1220,240 +1203,133 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWRuQmdjTlBGUk9IMHRwOWdObDJDTFBOejhOeUtmM0VRaUs4WGhnajVFeVJ4X2M5US01SXZ1S3gwZmpXR2g4Zkt2OWExcUpsLXNNWFlNLVV5Q1J4cWhnRHRwNXF3TkxnN0JXbjE4RW9YelBxS2RuandiN3JVelZ5ekkza0ZDRmJINEFxQ09DTGgyTFY4MW9WbG9WcnBzREZwVEg2SkpnVllZNjJNeFhXMg?oc=5"
         },
         {
-          "source": "Ullekh NP",
-          "title": "Why Americans cannot resist the temptation of Cuba - Ullekh NP",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZDdxZXUzZWJFRXVlb2tnSmxLOXdiSENWSTllSEJSeWllWndnQzNOZ3RqbU93WjZpTEJHZ0l1UFFOb1BRVFRnWWlBUG4zMjdadDVfMzAyejNpVWpxcmdrZTVEVk9FSzRTY0l1S3JRSnh4bnJsRzBJSUs0RzVCMnhhbHREYVd6ZWtWcnpz?oc=5"
-        },
-        {
           "source": "Substack",
           "title": "Kathy Marques (@parislychee) - Substack",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aQjFYY2F3NzR6aGVZQ09SdXJWOGhOU2FOeTBZaXpuVVdCaTZaWnJZaC1McS1LZ2xnSFdMY3hmcUM3WUNkT1o5bnFhclRoZ2pJNnJzd3d1VDlGTFQ5NEZ3?oc=5"
+        },
+        {
+          "source": "Ullekh NP",
+          "title": "Why Americans cannot resist the temptation of Cuba - Ullekh NP",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZDdxZXUzZWJFRXVlb2tnSmxLOXdiSENWSTllSEJSeWllWndnQzNOZ3RqbU93WjZpTEJHZ0l1UFFOb1BRVFRnWWlBUG4zMjdadDVfMzAyejNpVWpxcmdrZTVEVk9FSzRTY0l1S3JRSnh4bnJsRzBJSUs0RzVCMnhhbHREYVd6ZWtWcnpz?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Che Guevara",
       "place": "US",
-      "volume": 52977
-    },
-    {
-      "headlines": [
-        {
-          "source": "New York Post",
-          "title": "Exclusive | Fidel Castro’s exiled daughter sends powerful message to family still in Cuba: ‘Realize you have lost’ - New York Post",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ0dELXU2aWxpTC1pRDJuOXFaRlBPci1mbnZQZ3FkSF9rRzRDcmRmOUNyU1RPdXFUbUNkVnJURGgzZlN1WEZidGpMbXRqYlZvTURpMnFKbGkzbnpVZElsRWRPa0ZwdGNuckE0dEdON05vVEE2cEZwcWlRMFpCX3lrVHhKYy1DWVhuVHRSbUtUeWdNY3MtVmJrSW53dmlJRWo3V2dRSmZlZGV1aF9HbjVnNm16NHktU0g4dVVoeFhDT3cydEhoN21ydDRuRXdUWWRXOXZR?oc=5"
-        },
-        {
-          "source": "Daily Mail",
-          "title": "Fidel Castro's exiled daughter backs Trump's bombing of Cuba and warns communist leaders: 'You have lost' - Daily Mail",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX3dxMlBTN19qMVNzVFNmMVZhbnhSQ3lDQ0lpV1BSb0dhSlZpNXNzZDlTM0lSa2hnSWswTmViNWxNV3lHR090UDdfeEVNZGtVVWljYnJpMkZnR2JiTHhBWUV0Z19CM2ZIVzU1RVltdTZyU2lJX0VnSjkwME9CTWdiUDR3Wk9tdWpOUU5fY0trUXJySjkzaG04TGhQSkRsNHhFS1NVSmtQTXJ1S0FzWVNnQm9CVUkzUlVrTWZld1hDZE5LMkFCM1k3U1FZQ3M?oc=5"
-        },
-        {
-          "source": "Nacionale",
-          "title": "Who is Fidel Castro's daughter? Alina Fernández, the exile who told her family 'you have lost' - Nacionale",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb2ljODNtM1NzUzBDNElCWDhrOTU1ekNTZFJOTlQyTUhieHBOMWtRaU5TbWFKV0FGOHFURV84RHdVVHp1OEloeU43SEZZNzZfWGtBWU1nVEc0TEZ2MU5qZ1QtRk1mVFAtRWhYQkRGS2U4M3E2bGtLUXYyeUJPdng2UFlpazY2cU0wNVZkZXZQVW5tM3FlM2xGTUN1QXBhckM1dWUwMHVIb2VycDR5YnNwZ19JM2VvUmM?oc=5"
-        },
-        {
-          "source": "Newsweek",
-          "title": "Fidel Castro’s Daughter Has ‘Very Mixed’ Feelings on US Strikes in Cuba - Newsweek",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQVAwSEstTTdzeHF0VzFOa0phb1RnejRhUkMwVmhXTmw5LU9HQkdWTUVqeHJvaGpLMjhGNEluYzR5YUhsazltaW5SR1kxMFlrcDJWMjBrQ3NqTWx2MEJkNjh2MVVTcDRPclY0eEdiM01JZmhUa3F0ZV8za0gzaERMX1hERUh2SzVPaXYyNm1Ocl9GR2lfS0FuSk1VSkhIRml4REw4SA?oc=5"
-        },
-        {
-          "source": "Українські Національні Новини (УНН)",
-          "title": "\"There is hope for overthrowing tyranny\" – how Fidel Castro's daughter reacted to US strikes on Cuba - Українські Національні Новини (УНН)",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWlhQdHhXbmJteVJpYWlhOXZ5bjIwOFFaS3JCanV6dFFJVS1ZMUpOb0JUQ1ZhdmVnTklXb0NKSHdIR3o5WkVCeUZuWi1BRzdfMldOYW9JVjZuMlBhY2k4NllNMF9UaU5BWGxoTWc1WGt2S0JoWTc2X0ZUR1E2Yi1pNFJHeFBWTEdDVDMyV0tuUzNHazJHS292YkJNTVBkX3VrYWxweTUwd080aHZjTzhhSXFKSG0xRUVkN2fSAbgBQVVfeXFMUG4tTHVjaEh2cWxkMTM4Tl9URkUtOE1sWjJhbVZwSzNnSjRzX2RPUmI5SWRFNnVzcjBqVUVxRWlsb1VvR1Zrb01na2JKVTd0bjliRFU1LV9TczBlSXgwMnctV3lMX3g2cFJzY3hxZHFuTnh5MTZWVG9nZ3Jmd1Z2b0czOFlIc29WbnFzRkJ5ZjQzSVZwOG9OTmVac3pSbGZlVG4wdXJXc093YjRRRXRGUUw2emtTb3VkZQ?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Alina Fernández",
-      "place": "US",
-      "volume": 27279
-    },
-    {
-      "headlines": [
-        {
-          "source": "Weverse",
-          "title": "BTS Community Post - taetae when pakista - Weverse",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45dHBzQmx6aTFadHlQb096N1d6TG1VTVdEMFpqZ0ZrQ1J5OFBjU19jb1ppQ2E0VkpRRnVFdUFsd2xXOWdKZDhibkt5eE9nNkl0QV9BZw?oc=5"
-        },
-        {
-          "source": "스타뉴스",
-          "title": "BTS V \"Greeting Taetae\" [★Photo] - 스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUOERTNDAtZktQSVdfTGtZSlVMSk5RSW8tVFR4ZndTTzl5R2xhZlRsWm1wbkhzWUhtX2k4OGxabzdFaThMNjNJeVNyeURGYVZLX3pBb0Vsd2V1VngydUNic1RsOUtTMlp0X3l2WmcxLWpmZWJ5MUFMNQ?oc=5"
-        },
-        {
-          "source": "Illustrate Magazine",
-          "title": "Kokaine Feat. Eh La & Tae Tae by Star2: Review - Illustrate Magazine",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XczVlOGNfX2pYa0xYdFhURFhqZTdicEQ1UmUyY3ZmeEFneGdkLVM1UHNBQTR3LXlVUWFpSHhyNlBZRGdwX1MtZ0Rwa01ueVpHZE4xc3hxdlZYZ25qNzBiQS10WFNYODBjYTZyLUxlZy1IOGtuUVhjWVNqbmxwQjQ?oc=5"
-        },
-        {
-          "source": "스타뉴스",
-          "title": "BTS V 'Twinkle Taetae!' [★Photo] - 스타뉴스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51RTh0dnlVaEdTLVZqYllaYzhGaC1QaTZ3YVlvUHJVVmtlT3U4ZzVxV0VYQjI4NnExOC12UVZrUnBHTmlxM1RJb3lmSW9LUUpEM1d3MktYcWo2dEFTTG1JNUcyT1NRY3VvZUR1WFpJdTcwTE1QaEI0cw?oc=5"
-        },
-        {
-          "source": "The Courier-Journal",
-          "title": "Butler High School's Tae Tae Crumes is impressing already with Kentucky football - The Courier-Journal",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQTlmeHJJX21wZGVnekxhTG9xV1kyalBudXpTLUxNeHVjWTItLVZkNWY1ajZMUEhsa2sxYkVIUVZuUndRMjVlRnhYaWlhYmVtZ2pST0pQWWQzdXI2WVB1TlRFblY5N2xEMDZBYlFPNFBPd2MyMjE3SWh1bmE1OGYtSWpseUp6cmNxUlAzZ2N0NFRYMGhTTnZEWEVjd1AyNC1FcUR1dXoxR2dadU1tZ0pkVnlCTy1JQ2dkS3ZBcm1pcDBvYWNuenl1cWV2dG1hcnptV3hLbVdvOVQ4WFR0?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "taetae",
-      "place": "US",
-      "volume": 19896
+      "volume": 51255
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#1230WinterMiraclesByV",
+      "name": "#TaehyungBornToVLoved",
       "place": "US",
-      "volume": 19025
-    },
-    {
-      "headlines": [
-        {
-          "source": "Legacy | Obituary",
-          "title": "GRETA JAMES Obituary (2026) - Warwick, Bermuda - The Royal Gazette - Legacy | Obituary",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVmZXTFlPLWJKS2lndEFCSF9xM0toaGlicWltT252M3ZtWXpGblNPTVRpV19yZjdzamJWeHE3bTNzekNPZmVWYmFDQzduWm5yZ3ZVRzVuZGk1VFBFRmF3UGtPWEIxLTlyNC11ODFNZ0F2VHgtLTZ1cGRJWDRsb2xCRjduek5CSlRqSkNldE1PYjNDbzRV?oc=5"
-        },
-        {
-          "source": "PBS Wisconsin",
-          "title": "Speaker-elect Greta Neubauer on a 2027 agenda for Wisconsin - PBS Wisconsin",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZE5BWkZVUUNoRDR0ZE1KalNGUjlHcVZmWFJBenJKaldBSGVHZUhmTmNBYlRScHZJSHhEaGJnUDJZc21BWWN2TU8xY2s4cHNoZE1BeVF3ejNqSDlIU2Y0WENaMmlmUEo1UlZqR2UyNGRkZUxxcThHWHBScUZhekVoaUpHdHNyS3U3ZW5LanRuMV9SWTJ4RXNsYUZCbw?oc=5"
-        },
-        {
-          "source": "Variety",
-          "title": "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’ - Variety",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlU5dm0zZUQ0Vm44RVMzNlhpdzcySFJjVGg4UDl6MUN2TDRwZHROaExpSjVBZklybGctOVNPdzdXOGdKRm1tVUxJMDZ6RDVDd09fTDZXMWxGenBWNHlWTnBxMVRYei1nSzhKd29hV3N4cnNuNWdBa1FBNVFDdFJXclBqNkR5T2U4Yl96RWtLX1BwWnJRajZ6SF9WeWVfTmVGUGpj?oc=5"
-        },
-        {
-          "source": "Fox News",
-          "title": "Greta Gerwig's past remarks calling 'God the Father' alienating resurface amid 'Narnia' casting backlash - Fox News",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUN5LVdrMGlnQk5IZTV6eFBpbmk5ZDNZRHJDb3JiUjRtYlBCcGd5QnZhQ0diQnlrdUFaWkx3aS1ORHBMaGU1NkRMN0FmU3plY3FyMWp3SEpPVURGTWg5UGFBejNtREFkcmVkb21fWUgzTWNyNDFCVGU1UWNUOGFuS3lzNlc5MWw0M1ROb18zZU1wanhkTlBRTi1rdDlBVmNsaW1MV0JCcXEySFFaY0tpWDZEZ2pEWkVFX1ItOElnekE0OUEzcGVn0gHMAUFVX3lxTE4tRUNTVlhXdjFud29PS2p6eDlqUjVKTFdtRnJSQWJxMHpVNnFPa3BRdDFrVk16cFRJWjd4OHUyeWJXcXU3dVRuUkh4OUM4cVhmalpzU1VucEhXQzhpR0hUZW40MmIwTUZYd3YxTXp1TThzNTJILTBpUTZtQmhQN2c2a2UxOVNiQUw2M01HNmVLUENnZXhtQXEwaU56STNFRnluYVNvOFFwSDZjTjFRV19veUVNVzU2bjJYT05qdW04TWVDblFRLUFmMVNjQg?oc=5"
-        },
-        {
-          "source": "BBC",
-          "title": "Vietnam methanol poisoning: Investigating Greta Otteson and Arno Els’s deaths - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kNFJkUXYzc0ZlcWM3S1lwYkRyc1g4YXlyMG5vZlNHay0zSnZQUUNxdWE2Ry1CUmp3ZkVEbE5YODVTeVBVbEFzc0dQbWtuaWpuTXNXeW9TSUFUZEk?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Greta",
-      "place": "US",
-      "volume": 16209
+      "volume": 36706
     },
     {
       "headlines": [
         {
           "source": "The Hill",
-          "title": "Democratic senators press Lutnick over TikTok settlement funds - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTBIQ2NqUnd0b3lvVEdaa1o3V0JiMzlsSEQ3ZkNzV002aFExQkxLMTlHeS1xNFB6Wm9NX21ZVDJXcXVWN1JCY0g0SXZsanhOaUpUQnVOT25WcnM1SnJ5NTJVcFkyVnp1UmE1SVdwX2R6Q1JNQ0NaaGp0NFJfbFFvUTgzTERfUjlqLTVoVGNmWF9XY3Y3Z0o40gGcAUFVX3lxTE5GdmhRRUJPWFFJV1FIcmFMZC1sWGE4SjkzcXRZYXJCVzBqWlZWUjRBdjcxSVNQY2FBVVhzRXhneVo3NEdHWjBzYXpLQ2c3NTRLSVpPMjJQU25uaTJ0Uzhwd1VOcXRwX1FxUFVvSVlidjNMdWpvdHZyNm56ZXF2NlJWWlItdkJKZFRpT1pha1NrOWJNYW9iT2ZpSGtzMg?oc=5"
+          "title": "Waltz: Cuba’s regime is ‘losing its footing, it’s shaky’ - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW54b0taSk41Y1FYREluRkNzQ3EwWWJPYzlaZzdhZ0ZsS0JyNWw0LVgwLXhvZ00tRTdTYW54WHBmei1ONWpCN1RwNHg4YmYzS1BzeW9FTE9SSUoxamJUMzNQNm9lNU93QVc5LTdYdXE5eFpUcnlzQ1FrQXNjaGYybEN1cUZVUnNV0gGOAUFVX3lxTE5MUEFPWDBkTVdZSElwbmNxMEhjYnNoV0JEWFR2SlNwRmNZWlZVRWVFUjN1cWFJNTVWaWhVVWxpTmlGNU53ZFktdno2QzJicG83dEIwcDdsdDRZQmt1UWpJMjVGWUkyN1ZvaDJ3N3UxVTkwdi16MWhDQlNEM2JPenZxdkdmVUNaV1V6cGZnbGc?oc=5"
         },
         {
-          "source": "WMBF",
-          "title": "Lawsuit over substitute teacher's assault on Florence One students settled - WMBF",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0pxV3YyS0lPZHJIMWJsOWlXNWtXc1FGUjJzTDVyS0ZrVWk2Y1VVZlFlYTR4azlzZElCdkRVQ0dra1hVbFh2ZFYwOWFVR21VSmVNVlRpUUFNTWFCY2htZWtqLVdlSXU1VXhXYkg1dnlVODZKZEE5VXFocDNqblFIOU1ocTJseGFJRDdnWl9BQlptc2hqV3BIc09qYlgzNWQzd1FQcHRvVGZvZFHSAb8BQVVfeXFMTWNoWF9zMFJoSjdBZ2dJdVFybHNPMF9wVkhCQnR3dnRwd2tHR3lCUmEwcXFCZTk2WVdfY1J2OHMwYXRETHpSRWh3NU5teDNfU3JoQlhDZjUxbG1VeTZwN3h1TGs1YUJlX3NFOXc1eXRERHlMdmdhY3BrMVRLNzZhRnI3M0FHZDlpLUZfU2FhckttV2dCTTdpYzhPbWd1d0o4NzVVNnk0VXg5bmQyczZ1YVdGR0k0S1lNMjRWaXRIdDQ?oc=5"
+          "source": "Breaking News, Latest News and Videos",
+          "title": "Cuba live updates: US Ambassador Mike Waltz defends military action at UN Security Council meeting - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFhyZlVzdlJ4S0xISDZyZmFjTnBCZEkyNmtUcWxYRm5SRDQzUFkzeTRQdElKXzN6YXY5TDViM2t3VDVScUJ3Ym53MGFVOHRpTXB0RlpCR21fMmtYcnQ1VWE2TW5jN05jMHF5WkNQcU5USGpPTkE5dXh0ZGp3Qi13STVRWTZTR0J6SU5HT0tMVWVqSWRBQmdsbFNGdG1sMDJBOGpkTlVXRFFXUGg5VHfSAbMBQVVfeXFMT2RFYzNPTE9VcHFjMkpUUnNfY1lqNXRkaUt3UFd1YzZybkhaMlFHMTJobGtWRGktdW45QkxNNWVVRmp0Z2NWOWpmNnFCUm9kVXR0blZQb3daeVg2dEE5cVFmNlRwVW45S29aNm9VSHFsWjJ5anJIU2ZmTF9YTzJlNklrT0M4QkIwN3pzdTJrWlp3NzVFUTNYY1hkNndDc3dlSlA5VmhicmRjMzRZT3VUUjNVTXc?oc=5"
         },
         {
-          "source": "Reuters",
-          "title": "Tata trusts face legal action unless governance dispute settled, regulator email shows - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUjQ0RmhlbVczYmJ5SkJ1TFlIQnE3d3dXWGJ0MHZrZmJyWFh4akJWOHhlbGItVm5sYzRQWlc5T1JwQXd6bm5NM29iOTdZU0dJcmtrN1d4Q1UwR09FMkZUTHlBbzhOTlR2Zmp2Uzg0RUFOYnRlTXZtN05FOHZhbkdnRklHMHpZRldJM05ZSjljMWl1anFZN2lsNG1JMDFMQjdmOHFDWERwQWFjZ3VoUTVIcHZvdGlNN3RSZHduVFZSc2hTQmg0cFE?oc=5"
+          "source": "NBC News",
+          "title": "U.N. Ambassador Mike Waltz addresses Cuba strike in remarks to United Nations - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGllVTRHUTY5dWlUR050VHYxTzJCakVWNVloYUh6TXpmMkN2UjcxRWtMVWZNVF9md3VVVEw5cmt3anBBaGxDUVpiUVg3YjR1LUdBTFptNWY3a3VadmFsQktoSS1oOTQya3Z3ZFNoNnh5NnkyQnk5cDJWZjlSY1BWcEZIQVZObTdpVU1sSGlaaFV5NzF2MUhkVE4wWEJSdkVhOGh1VXdPZ0IxZ2o2UkFrM09SdzRwZzhYZ0Ew?oc=5"
         },
         {
-          "source": "The Seattle Times",
-          "title": "Retaliation claims by fired Seattle police leaders settled for $750,000 - The Seattle Times",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGpQRV9fWVkyYWd2NHJBeFNQX2I0ZXM5SGE2N3pwM0s0NFZHRUFGUnpxVHdERzQyeTM3aFRVR2VuVFZyajQwTlZ0YjI4eFFFVGQ3MkRCNmlBM1pFRmljVThDYVlTOHJYT1U2ZG4tanBSajhYOFcyUnI0b0lTQ2NPSXFMVUV2Q2twOVgxRXBFUGJsVjdFbktuY2d0V0tPMkN2eGtScXhSVjJKR0gzQVBuc2lYaw?oc=5"
+          "source": "NewsNation",
+          "title": "Watch: Waltz tells UN Security Council Trump ‘did his duty’ in striking Cuba - NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rYWFHOUJ2dGxRTmUteG0xVmlNSzRzVVlPb200eExNMm9jcWRfZDRLT1M4bnBBQTNyR2x5c1RaSHpQdGp4RlFkQTcxQlhrVkJURjRJbi1YZ1RNOGVQTUJlNmlIdGlGWWkySzRRbEo4cGd0ekROVFkzUNIBfkFVX3lxTE41d1NjNWs5MXRoM2RQMmsxS1pEY2o5R3VWTktWanF1VWtkVkhqQTNBYUw2OC13cHA2N0VUNUd3VzR6OXNfTV9tQUpLdWFHcEJnaUpxTDhzRzVVU1g4amROT0NpZGU5VndmSWdWVmhDeHpxRV81aVFHWlNzN3RZZw?oc=5"
         },
         {
-          "source": "Sports Illustrated",
-          "title": "Dust Settled, Eyes Forward: Tennessee Has Plenty to Like About 2027 - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHhxZm1LYVJBcUNuLUR4QUlxSm5adm9XQ1lRUHg2ZS1OY1c4ZE1Kb2dQMkVVdkxOX1hGLTFGWG1MYzVfQWJuWmlvd2xuQ2kyZ001OXA5bk9fNTlFTlFkOW1aZGw5MjlUSDNxR1VHeDhLQ3BrV3ZtZGViN0NneGRFQ0o0dnNIRmdHOFFDU2hHejBTdTZiU3VqcmI4MjN5dzh5SUdKQzVKZHNRRlcwZVFYQmNaVUdDZjY2ODJaUGx0R2RSZw?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Settled",
-      "place": "US",
-      "volume": 15742
-    },
-    {
-      "headlines": [
-        {
-          "source": "MS NOW",
-          "title": "U.S. sends warning shot to Cuba, raising fears of military action - MS NOW",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZanZDdm9QWU5mUlItRVlvM01Ob29BeENMVHFSWkNuME5ELU5qQ25QZUxFV1RwQjctS3hEcF9CbVFWa2tMdFhHd3JYSmgtdXlEVFQ5YmhXTnlRRzFQWHVBM3FWWTR4ejNUXzA2S0pTOGhqQQ?oc=5"
-        },
-        {
-          "source": "WLOS",
-          "title": "Waltz: US strikes stopped Cuba from becoming 'Houthis of the Caribbean' - WLOS",
-          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQaGxOZWp5QkdRV0pOQkRJQVJIWTJLWXhqVkppeDhiMnlOVE9Pd0lCTi1nazN2Uy0zQnRyTmVucWFyMDBqTWwxS2dvMEQtem5NVTlUSWNnTkJfTHFzbDZmMXNPSzVBSGh6Z0RkT0JHaW9DWGd6Y00zcFEyaWpxNE1XblBxRVY0b01Nc0xNMllCdHp6MkM5SU16M24wM3N3d1VZckNmYmRrWnpHSWNORDVrTkxQWTZCLXYzanNrOWVyMi1tbDM0Q0ZOVV96LVVsOGM3M1ZZVUVwU1d4bGZGNmg3cUxhQk9hZzdxUkpfUi1lMmxGODlEOVB3RC1LM2tQajVkTVdPdkQ1N1JoZDJDTGNadXMyeUJpUERTRG1mNXdjV2VsQjZZRGljdzN0TWkwbkRTaHlXUG52bVBXdHJneUs0dzFZcF9IcDFJQmRfWTdZQkk2emZfazVxN1ZHSTJlbzk1dzFnOUVmaGU2LUpyeHJHbUhRNWFQdHh1cEY2UElXMDFWVWJheGt4OTd1SDEwa1I4U3c?oc=5"
-        },
-        {
-          "source": "The Daily Wire",
-          "title": "Mike Waltz Reveals Trump's Next Move - The Daily Wire",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBaG16QTJVSFdyaEFMTnR4VWZibkhEVTFvcUFKLUc2Q3pMS2VHclBkUktDRDR5VnByb0xtaGRVVlp1MXhNSjk0eTFudGtoMTdpVWZDSjJtZmdkbWc1cHZ0aUZGUmlJaEpGdUxwd09nWWRESHhtN2xCSg?oc=5"
-        },
-        {
-          "source": "Washington Examiner",
-          "title": "Rubio tried to inform lawmakers of Cuba strikes with late-night calls, Waltz says - Washington Examiner",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWC11dVR3bWRIX0J2ckxVaENTbUdxX3dncXJvWmZCZFFfR2hlVzAyejFQNnJkWDJ3cktYVXhIMnBraVlYUlF2QUgteFFtT1Z1TFRHanJrNzM0RUhlb185TnMwcWJsNjg0SUZIT3ZZVk5xUDFGbmlLbUNPZE5XSFU0aTVnX1ozYm5GQThqZGJZTWtQUEhETFY4d3pJaGhaMmgzU1BOQXo0UG1qY3NNRURF?oc=5"
-        },
-        {
-          "source": "New York Post",
-          "title": "US strikes Cuba live updates: Mike Waltz fires back after UN Security Council attacks US on Havana strikes - New York Post",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YTHJBTU01RFVDby1fTkpUZWpfT2lVN1NRWS1hbUs4bTZpYURIM2hJa3JCT1NYV3RYeEJDMlFqWTJweGJ2Uk91dzZ3b1N6T2I5WjZ6WG05b2kwSGdPNmFidmdwS2dpTzlCQVRwSUVienhWNnRxXzNMWmxVQVBOWUU?oc=5"
+          "source": "BBC",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aTXN1RjRXX19CS1M2amhlNF9jLXRtNzhnOGFZRHpZNlBsZ1J5X2VEV290Q0hOV282RnZTb1h1cWxhYTBrSWo2RG53V292ZENkcDVNMGo4b1RYYVk?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Mike Waltz",
       "place": "US",
-      "volume": 14085
+      "volume": 24200
     },
     {
       "headlines": [
         {
-          "source": "The Shadow League",
-          "title": "'You Was a Role Player, Bro.': Iman Shumpert Takes It There With Kevin Durant, While Fans Debate Hate Or Reality Check - The Shadow League",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDgyM1FFVXBzeDZJVHFBSlpzbWhrZS1Bd2U5LXFjODBjYTBLZmJSWHFYUmx0MEtYaVpDdGpudGpSSmxMUmJqaGk1ZHp3U2N5UWVqaklrTV9PSHRId1hlV1ZscGhRb2xmOXpGVmwzc3VJSGZISjU0YnBTSGFHcFBvSlpwVXhJT0t1cVdVWWcxUklBbGc?oc=5"
+          "source": "USA Today",
+          "title": "US defends Cuba strikes at UN, China, Russia condemn attacks: Live updates - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRkNNdlNWcVplMmlmMG5yRVlRSlVHaXR6MjJkOG1jWVRxLVpJMVJBNEU4dGFhRnJCLTIweWJjSFdkTTBDRFd2RlRMVU9VbXdJTDZ2REc0NG44WG9HZGFTa0hfcHdoWERVMjFTLXBRUkc5Q01xQ1lGd3ljRzVsdVNZMWZsaTJaYmpyMWdyNmVnMlJaQXROcUJTdXozSVVucTVaWjdv?oc=5"
         },
         {
-          "source": "Basketball Network",
-          "title": "“You can say that about Bron” – Jeff Teague turns Iman Shumpert's Kevin Durant argument against LeBron James - Basketball Network",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZi11Q2hwajNsNlFKd1Faem1WTVBhVDhWV01lVzlOLWxQWG5HMDVFYnM4ZUlueFp3TTgwaXJKQ3hUQ0pVM1BReTVnLWV2RVItQ2xrWDBwR1Y2Vmk0MWdZRkg4N2NRWGctM1B1d29JRS1Ta1hWRDNxYmhPam1oT0F4c21uSkdDTGVyWHprTDZwUDNHR0xtajdLNVlFYUlabnRtZS1fT0dCVkRuN0ZXR09NSGFXTlkyOExENDVkNFNlU0M?oc=5"
+          "source": "CNN",
+          "title": "US defends Cuba strikes during UN Security Council meeting - CNN",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MY3R2LVhBZFZCdnV1bVFRa0dNSndyam1GczhLdVc3YS1qOFJUOENqdmxSN1NyRXdXOGFBSXJNcUZwcVY1cjhVbmI2UjFJQjhjWHZUY2E0SzA4eHBkTk9KRDRCMFluNDVVc0lrcFRWOTdhYUw0S181UQ?oc=5"
         },
         {
-          "source": "New York Post",
-          "title": "Iman Shumpert eviscerates Kevin Durant in four-minute, profanity-laced tirade - New York Post",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUpZSm5GTUFPM2NVY05LMkluc0JuX3YtWXRKT05jVjFncHJ5ZUt2NUpiaE90Z2JtRVRBbnBfLXl6YklmZjNRWDd0ckJjRE1aSEVYaUFGQXRMWWt4UVp2Y0d3X192V25rVVVJLXdsTzJlWWUyNjYxeFlZTHRSc2NJVE1jaS1uQVJ2b2pxenRubFIwOEFwTHJtN2VBWlk0cTJrN1E?oc=5"
+          "source": "CBS News",
+          "title": "U.N. Security Council holds emergency meeting after U.S. strikes on Cuba - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR21jd0lpLW82UC13WnBFVUk1X21nc2NLelNzaElGZ2tEbUtxTld4R0d5eEgtdDlZUmN5OUx2VERQaUJEZjJ2eVNVNDlMRFhoT3p3a0FQLWR0eDJJVUVwVEZxWlRua21FZExoMmNJeFhHdFR3bVJ6RXdDRURDel9jZWFOUF9Pc0FxZU9wR2JWVFNidFVjaVBmZ2NyNE1Sd1RqZXEtcTFzeFZWNms?oc=5"
         },
         {
-          "source": "EssentiallySports",
-          "title": "\"You Wonder Why We Don't Respect Your Ring\": Iman Shumpert Goes Off on Kevin Durant By Resuming Warriors Debate - EssentiallySports",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNnBDSkE2ZVpkOTZuZFJiUGFxT3hFQkFYYkMzSTJiVTYzX2szdTBYWGJGMnhxbVU5Ylk1SG10bkloN2lwZ1hpcVhNQ0FvblFZUHA2ZEZZampOZ1ZVMzBSQWFxclJzamR0RUQ1R3FTLXlOd19ZZFFrZzhiaTZTM0trMXZ2TFItMUlIc2JMd0hwYktWQ3JxMURwOW5YQ3FJdzMxSzEtdmhDZWlqZFlSRUg2aV9JQXAybXg4dEFGb1ZZSmNjWm4xZzhITEZpcXoySjdNaGdhcjJfTGhLbFRpOGRxM3QyZDFhczFLeHZ0ME84V3AtQU1MTGZzUjVfbmQwOUk?oc=5"
+          "source": "The Guardian",
+          "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTGx3cmtRR0hXUHBWQVVyOUdWMVdzMmZ4TnVvTm51Q3hVcGxTT0hudVlBTU1Xb2lCMGhxXzhfaUNSZGVjQ29iVTB5cmM1cWtYMXdJaVNtRjRsbnBzSmk3bDBmTjhQWktDM3Fzbnd2dEJqVThRcnotWFlESDhiRWdGOGJHMzYyQzY3LWlGOTNFbmtwQzA4REZacFEzVmZ4LVVRbm84dDVkTXNHNVRhSm9FS3FuNWZuc0xwNjlYRnV0SFZGdjFxUjVCWVdOR2NhYjlqOG1BZ0l6dlBSaDZDYlRLS1JxZTBJTnBLOWxVNmhn?oc=5"
         },
         {
-          "source": "Cassius Life",
-          "title": "He Had Time: Iman Shumpert Calls Kevin Durant A \"Role Player\" - Cassius Life",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRGFyVkhTM01xaHhxSU9PTGtOOEh6QnUyaUoxR2E1ZDc1MTYtZ2RiR0hwSFlITlhhZDlCYk15aXNGRlpwRzlKbzdVMVNQRFliZTFhRDdDd0NhNm9IWWZxa3ZTV2dyQnZwWXQ1dkR1eHpyd3JtTzhrdWMwQ1dIWVJ4SQ?oc=5"
+          "source": "CNN",
+          "title": "Cuba strike latest: UN Security Council meets to discuss US attack - CNN",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GUjZ6eVN3c1prMS1vcWlCblhSa3VOODhDY1duX2Vxc0wyZkFpZ0g2RE10LVNjYV9vM1NyWEFhdlU1WTFmWXhJUWlNb3JHbGExZXdOSjlKSFpmWHFYOWFmS0FvaGVXeVJSOEx3TlQ5ZEVVRWhZU0h0NG9GLTU2UQ?oc=5"
         }
       ],
-      "hits": [],
+      "hits": [
+        {
+          "section": "Standing orders",
+          "sub": "global",
+          "terms": [
+            "council"
+          ]
+        },
+        {
+          "section": "05 World threat board",
+          "sub": "war-ukraine",
+          "terms": [
+            "council"
+          ]
+        },
+        {
+          "section": "05 World threat board",
+          "sub": "global",
+          "terms": [
+            "council"
+          ]
+        },
+        {
+          "section": "Weekly look-back",
+          "sub": "newSince",
+          "terms": [
+            "council"
+          ]
+        }
+      ],
       "matched": "",
-      "name": "Shump",
+      "name": "UN Security Council",
       "place": "US",
-      "volume": 14058
+      "volume": 14360
     },
     {
       "headlines": [
         {
-          "source": "BBC",
-          "title": "PDC World Darts Championship results: Beau Greaves claims historic win after Martin Schindler hits nine-darter - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oeW8yWDZYMmlqTVM4bFgyUEhWT3IyX1NyTXZHcHdUTzdpdFpnbGdHRDFpdFV2Y3E1cWVMbTd3aFpkOGtxYjJyZVZoMmRuNndWYllVNzRnRzF1dldzOTlOdkZfQ0g?oc=5"
+          "source": "FOX Sports",
+          "title": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 - FOX Sports",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXdKbzZMamRpR3VQdjRuMnREbzgxRUhYNHQyb0tEZTdNSE5wNDM3dDFGQnVsSDZ3YUg5Z0JpMVVHUzZ0Nm9jbFZKc1NWN3dnWGNxYWJNUmljSlFXbUUtYTBYWXpWdVBncFdlYk1GbjBIREN0ODBkRVd2OUNiTmpnZmZrUEt2TU9GcDJmaS1BcFNpN2lDRVZveDBpRDdGQdIBngFBVV95cUxQV3NHeGVmWWh4X1Y5Q2NSZF9lUjJZcnhaemxmR3dkNDVFN0diMEpTRWNHSVlwT082NWhxc1M3ZS1Gc2VkOXRqd0hqalBURXhPQVcza29TRGxjdkdYXzZBWWVMWmUzbDNMOHNrcnliYWRQdWM1YWx4XzViVW1oMzFkdWxGZ0s4QXhiVDduRS1kenRrUmFYMW51MmZMVEI2Zw?oc=5"
         },
         {
           "source": "New York Post",
@@ -1461,14 +1337,14 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFdRekYtU0VXZVpjM0g5T2lZd0hwek9aSG9UMUlaNV9rckxyMjZtb1UzQnpXRmNsMm80MnZrU0NJaDRrQ1EteEdPM0tXYzVDTU5ONk9BdmliSTUwZWtmYi1VMElhdHE4Y0lRdVRDN2IzYk9tUmpsdGVVZm9nSzdvcmk5RnduUlFnWWpVbS1CVTZsVnBqMlJQdnF3TmFFUUFFWUdjM3FObmhDNmgwTlRWWGV2TmVpVW9HRUNoNQ?oc=5"
         },
         {
-          "source": "FOX Sports",
-          "title": "J.J. McCarthy To Finish Season As Giants' QB1; Jaxson Dart The Plan For 2027 - FOX Sports",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXdKbzZMamRpR3VQdjRuMnREbzgxRUhYNHQyb0tEZTdNSE5wNDM3dDFGQnVsSDZ3YUg5Z0JpMVVHUzZ0Nm9jbFZKc1NWN3dnWGNxYWJNUmljSlFXbUUtYTBYWXpWdVBncFdlYk1GbjBIREN0ODBkRVd2OUNiTmpnZmZrUEt2TU9GcDJmaS1BcFNpN2lDRVZveDBpRDdGQdIBngFBVV95cUxQV3NHeGVmWWh4X1Y5Q2NSZF9lUjJZcnhaemxmR3dkNDVFN0diMEpTRWNHSVlwT082NWhxc1M3ZS1Gc2VkOXRqd0hqalBURXhPQVcza29TRGxjdkdYXzZBWWVMWmUzbDNMOHNrcnliYWRQdWM1YWx4XzViVW1oMzFkdWxGZ0s4QXhiVDduRS1kenRrUmFYMW51MmZMVEI2Zw?oc=5"
-        },
-        {
           "source": "Big Blue View",
           "title": "NY Giants news: Helmet catch, McCarthy-Nabers dinner, Jaxson Dart status - Big Blue View",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaDNXd2twR05VNG1jcEZJYS1pQWpnV2Q1V0dfWWQxV3Y3Ykt5aEtWZmszS0NMek92U2JxQXdsNjZQQW96ZmhLUWs4Nk1CWTFzY2JWUUdCSGNkYlpvS2NNdV91NkFtZGxaX1BENzExYlRRMVV4dHN0UlZvYVJSdkxBNDgxZjF0aHlaaElhTEZMeHY4cWgtRHlCclFQaDNwdnN2cGFKYnRWZjBHSFJCLU1n?oc=5"
+        },
+        {
+          "source": "BBC",
+          "title": "PDC World Darts Championship results: Beau Greaves claims historic win after Martin Schindler hits nine-darter - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oeW8yWDZYMmlqTVM4bFgyUEhWT3IyX1NyTXZHcHdUTzdpdFpnbGdHRDFpdFV2Y3E1cWVMbTd3aFpkOGtxYjJyZVZoMmRuNndWYllVNzRnRzF1dldzOTlOdkZfQ0g?oc=5"
         },
         {
           "source": "Sky News",
@@ -1480,7 +1356,7 @@
       "matched": "",
       "name": "Dart",
       "place": "US",
-      "volume": 10869
+      "volume": 11169
     },
     {
       "headlines": [
@@ -1500,223 +1376,191 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wQ3VMOUxXdEZwdEdiUVVyV0RmR1lRSnZQVG03NTFGY2cxNllkQ1A2RHdsa2FyZWN3MHFKVVN5SFMxRUQ1bzA1OWl4LWdTTXozVTZqbnJDcEY3aXlYaGE4RmZOYmRUVE1yWF81X1l4UnA0bFk?oc=5"
         },
         {
-          "source": "Legal 500",
-          "title": "It Takes Two To Taco: Taco John's Abandons \"Taco Tuesday\" Trademark Registration - Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcWhkNmM4a2hWdGV2WlphalBuSXlZRm85czdBblhrVDQ5QlJObkM0MXBMUmRkYjI1VWZWMy1IVHdSemsxVHhaTEo1N01YLU9qd3AwdWFLSmk1SXlhNFVYMXF6Sl9WaDBzVzVMdHJMbGlWbDFtRzhxYm9jTWp5RmNybWQtejFmX3BLb3F2TzJ0ekMySXBKUmt6UlBfYTRIcGx2MjZjSm1MSkE2ZXd2dlRPQVJvQkZCbElxQjBkRlozN2F6MXZtc3VudHk3YWpCX1NDTHFhNjJWSXRFOFNWN01DcjNXUUo4UQ?oc=5"
-        },
-        {
           "source": "WTOP News",
           "title": "Celebrity singing coach Stevie Mackey’s ‘Taco Tuesday’ tour hits DC on Sept. 25 - WTOP News",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzFOZ1d5Zk5xU0dTamhRV1BzakFmMlE4b1hOMi0xX1BaYzY2RlZXZWJHRmtPR0ZxbEJfalhzd09SOFY2UlFnSFJhU205S0JxSXdfeEJKdGV2MncxR0hLYXNoeGdQbGk0bHlOWEpXM05uOVRodmpZUU4zYXkxTW1Zb1VFWkVIbVF3MDVON2U2YTVZQmV5am9wc0U0NzJlWWNJYmJJd2xDYw?oc=5"
+        },
+        {
+          "source": "Legal 500",
+          "title": "It Takes Two To Taco: Taco John's Abandons \"Taco Tuesday\" Trademark Registration - Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcWhkNmM4a2hWdGV2WlphalBuSXlZRm85czdBblhrVDQ5QlJObkM0MXBMUmRkYjI1VWZWMy1IVHdSemsxVHhaTEo1N01YLU9qd3AwdWFLSmk1SXlhNFVYMXF6Sl9WaDBzVzVMdHJMbGlWbDFtRzhxYm9jTWp5RmNybWQtejFmX3BLb3F2TzJ0ekMySXBKUmt6UlBfYTRIcGx2MjZjSm1MSkE2ZXd2dlRPQVJvQkZCbElxQjBkRlozN2F6MXZtc3VudHk3YWpCX1NDTHFhNjJWSXRFOFNWN01DcjNXUUo4UQ?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Taco Tuesday",
       "place": "US",
-      "volume": 10351
+      "volume": 11154
     },
     {
       "headlines": [
         {
-          "source": "New York Post",
-          "title": "Giants’ Cam Skattebo brushes off lack of usage after viral sideline incident with John Harbaugh - New York Post",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeU1EemFkSnFRTEFoelE5QVlQMDhqRFNQR29wY01wckJheVZKbHRmWWMxREpUUzdBUHBmYUdJQzdNSDBGcWNTT3dha1Faby1xS2pPT1poYlFQa3NUOW1wWnNQTGNEZVZhZXJNbndxTDNFaG5tYzI0TGdDVWxZQ1h0M0l0Rk1nRXhUeGJPZnhpZ09QUzJ5MHh0ak1ILWpjT0FITHVtT0drbFhraWZrSEE?oc=5"
+          "source": "Yahoo",
+          "title": "US strikes on Cuba disrupt flights. Which destinations are affected? - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVEJqajdXSl9hdkVjMDJBUllrcVFuQ1pIVG15X3cyWDA5QzVndUhQaDhYNVlmanFBOV9vVFRaOFQ1MDF3NGpEczZHMDFpa3lWN1U4UUV1OTcxNkJZWnZqOXJuMHQzeU1DVWNZeHdqcGZGRldoXzJ6YjJHR2RtVWlYdDYwMnpKZnlrT2JYTDRB?oc=5"
         },
         {
-          "source": "NBC Sports",
-          "title": "John Harbaugh on possible kicker change: Tell me who those guys would be - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlB3aE1UTFN3azktTjBxSG5ROHZEUU9PSEgtWTVZbHV0Y3VXOTBsYW9wWmpPeXpGdE9pR1lQQUVLbXVra1dLVllsOWRFVzA1OFYyZXdsWlV5ZUJmOVpqTHdybDVabkc4UGtLT25qUURvbWY2UGh5YUFpN2lFc2dkSWlpZnA1aFJacTJXYnhoRFAwdm1zRlZtdE4wQVJVV21Xcm82M3lmM1RwWFdUNzJ5X2d3V1MzV1hCZG1XWnFHYkNXWUtEakFSUS1UbVoxZw?oc=5"
+          "source": "The Tennessean",
+          "title": "Tennessee signee David Gabriel Georges named USA TODAY high school All- America Team - The Tennessean",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa0pwTDY0Nl9tZVNkS2U2ZkVrRFdUcHZ2SGtUZXhIaDctelE0SmNhWWt0Y2Q3V3BUVXlLYTF5eGJIZFEwR0lCTkswdWlkUDhXUG16U0VHUzY2Q0FTbTMwX3hRZUVzS2Y1bndDTWlDcXN6M3l1TDlNRkJud1dYYlhQUFhrZmhza2xJdWJqWi1oQlhwX00zeEpEVFZGWUtSeHZSSE9LaWhoQVZRa092VTZEZFZRbFFPYXRTc1lkTHNZM1hyQUVFV0pfOEpycVdEUk94eG1qaTlQM2cxYVYxcVBlRlNfMlR0dmZiejFDRmFoemZ4QQ?oc=5"
         },
         {
-          "source": "Giants.com",
-          "title": "Postgame Quotes (12/28): Coach John Harbaugh - Giants.com",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EUE1QV1dWRWE5YXhCTXNqbjR4WnUwNEl4QlkwM3M2ODdWNFpLcUpBM3FrcEg2OV9zV182VjRUSlVCSG5JX0Nma19adjVEUzhuZVllVE9JTFd4QnpYTHpDQkVSQ3RKakdZMDIxaA?oc=5"
+          "source": "On3",
+          "title": "Where Tennessee basketball ranks in post-Christmas USA Today Coaches Poll - On3",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNUNqQ3J2UG5fS2VxS0FqdWNfaHRtcktUTmdDVXhCNk1wMmJOSjFlODV6SVEyWUNtRzNWU1lUd3p0b0VtSWdQYV9XQ19rVkNoQ0MtZVZleUtKQV9nLTNBckU3ZkRyZ2RHREc4UTJXdVhHTDRqMlZPWnRoQWVpajJKak10YVE5T0lSZUhlbjNBUjZvMFZody1pXzNHcjBqVVd6UnAxS3QxejVtUQ?oc=5"
         },
         {
-          "source": "Bleacher Report",
-          "title": "John Harbaugh 'Can't Even Comprehend' Reporter's Question About Giants-Commanders NFL Playoff Race - Bleacher Report",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS0t0LVlJWXVBMWgtT2RqNVowZHRiaWJZMWU3SWF1T2psckFTSzhIRmhROE5wNG55N1FVM2N3Wi1RZ0szYWJTM1ZqbUJrQTV0di1BM2V6c2VDZHpMcW9aaHdzZHBoUS1JbW1MdXQ4bWdsSWJEaDZuSWMtQjFPZ0dmVUhOWFNtYzM1NmEtMzBSejZ3QjZFRnpNNWVYY0JqbGphZk9LVUFFN0ZCaXhoMzl6aUFMSi1mOUp3cl8yRnNFcUhZSFNGSVlDSFBxMHJtUF9MMnZPS0RR?oc=5"
+          "source": "Mediaite",
+          "title": "USA Today TV Critic Refuses to Review Harry Potter Series Over J.K. Rowling Derangement - Mediaite",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamVzWmJkazRnM2VrRVI4Nm43Y0FJcklqQ0JqZzlsdHlYd2hOclA4bmx3dlFISENjU29wWE5iVnRld0x5WkUtMDcxalFrVTZzVGttR2hmOV9XQ19Bd1o1ajRJUkxIWG5STUVhaHFQQ3FnUFh1Z3QwdFAwZXgxcDljWTJxc25GQ2tBbUZibnJjNVM5VktLX1F0WmRZZTdld1hQRm5TQWZ0TTNNaUdqdU43NXhFNjJtS3QzQ1BuVk9UOXNWQQ?oc=5"
         },
         {
-          "source": "The New York Times",
-          "title": "Cam Skattebo sees little action in loss to Lions after sideline spat with John Harbaugh - The Athletic - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSnZEZEFhdGk4Vk1MczVjV3ltTEVsMU1PbWVNUXcwYUo4TzFXVkVSZF9XR3AxZVAzQUlEeGFHSS0tekhiOTRrak1JbldwSmpCMWI1bVd2WXJsS1dHWklkQVhGZzVXc3ZhSjBEV0UwR2RsQzFNeVRfXzgwT05UVVdlenN0MUczRFEtR2ZoZlhmWXJNclNzdDlDQXk2UmlQa3dBVjBjZXA0UjB1VFBVNVZJ?oc=5"
+          "source": "Yahoo",
+          "title": "Nor'easter to disrupt travel, could reach 'bomb cyclone' status - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalVERi1jX3pyaDdDRXQxcHlkU25iTDV0U2o2enBjQzBwS1djSXRqbHV4Q0FHRURGVmpiV2ZGTXlYc0s4aFRvM0N2S2ZVNGs0RmROWDFZUTR4NzFfZ1NVaEZpQ3J0N0F6dk1STmhWTFg4SEQ2SjZSdjRTVzVUQlh5QVJmZFZWa2hrbnZRVVBPWXdlQzUzLXlSQW9IVTJmMnBjZ2c?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Harbaugh",
-      "place": "US",
-      "volume": 10057
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "LA Times",
-      "place": "US",
-      "volume": 9917
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Harlem",
-      "place": "US",
-      "volume": 9752
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Out of Africa",
-      "place": "US",
-      "volume": 8477
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
       "name": "USA Today",
       "place": "US",
-      "volume": 7895
+      "volume": 8785
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "East Carolina University Athletics",
+          "title": "East Carolina-South Carolina Square Off In 2026 JLab Birmingham Bowl - East Carolina University Athletics",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeTBRWTlsWmE5aFIxNXhlQWVVMVpzTXlWTXNTNkZyUDRfdjFxcDVMOEZxQVVWNkhxNXd6RkJLR1EyX3hoSGVRN2s2MWJUU2hsTzl0anB0blZDYkltVTNTallPOUdIeXVUVFNHbk1fWWhaREItTnM3ZnB3bmJaNkZiaVFYamtSbTZIUF9Bc1RhS29jTENQVnRadC1JNmlRMkRBSTNJdXVR?oc=5"
+        },
+        {
+          "source": "USA Today",
+          "title": "Birmingham Bowl opt outs: Who's in, who's out for South Carolina vs ECU - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZDVIak5adEhMdGtySVNOeEtXSmMzaFN4VmVJTC00LXdWOGVYcHNnTkF0S2ZDWEsxc2Z0YmJ0TGV2U050Yk04TGw2LTE3T043SkUxMHZhYlhMelMwSlJmR2pXclM4amg1RHFIX0dnV2NadUl0dHNURW95Z0pLOEgwMXJoX3VTOXBJUzZHMUlOcEVpRG9USUZpSXZSVHN1Z3cyTUd0dDB2THdzeG02cC1vWTBPNUI4UzRGS1dlYVYtYy1kNUJTOHVDclgtMXhIeFVvZ1J2RUpFSEdmWDVXOE9ITg?oc=5"
+        },
+        {
+          "source": "CBS Sports",
+          "title": "South Carolina-East Carolina odds, picks, start time: Use Polymarket promo code CBSSPORTS for up to $70 bonus - CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPS3BGUGxZTkVmanRBX3RrRDlYcUp5dVNCYlRHM0Vsa0JoYUo2aV90NXZhV2hFRE15RWxwM3B2ZU1VNFZkc2Q4NVg5M0x2VzJBQXhFZi1acWRYcUlFQW5CUWpaczFsMm5xVzdCZXp0dEx5WVJhR1NiUjd6a3BzVFVVWGZVSG1hbnZkRFRNMFUzTFh1azFMR1ZaNzZvOG9DQmVOcC1nYzZMT1BXRkE3TzFjVlZId1pFc19PdDYzY2ZVanA0N0EyUHRQY3Rad1c1ZjZQMzdvTUlxWjJkYUFCc3dfOThpWTVrS0dGWlE?oc=5"
+        },
+        {
+          "source": "247Sports",
+          "title": "Countdown to tipoff: South Carolina vs. S.C. State - 247Sports",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNmg1bzBEWHc0eGtMM2xZRUxUNmFjWUFXN1VOREM3Q19CZzJFalFDRHQ1blI5bUVaclhLb0hZTWI2SFVkVE9VOFpva2l5TzdvMkE1OVdnWmxZOVdGdnZSWXo3TV90ZlY2Z05lYktVNzBMT2xVQ0h5TnY0YVRBM0Rabjc4NU1EN054RlE3UlFJdng3SFdrbER2c0EzYkpMUEZ1NExaRmVvaUlkZDEyZ2N5ci1rQm5mcmZ1dFNvamZEbjd3VTg?oc=5"
+        },
+        {
+          "source": "USA Today",
+          "title": "Women's college basketball coaches poll: Top 10 unchanged in latest rankings - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTnJWWFMxb0MxQjN1WE02OHNwQndiS3RTUEJGMFkxb2l5bDNHem9mYW02aVVEdGNqNUo5QjlKeWtsa0FMVmNkcG41TEplVGZpVDVma2VmcUZvRl9rajZpOGdINXJwcVpGdEFyVjM4bFM1SWZHNER3S0JXSnNaLUtObHRaaTU2eE5Pa3BLRXFaUGtJQUs4WG9CTExub1ZacUhaT0pvcXlJWVJ3Q0p5N2h6RUx2eDhpZWMtbXpPUE1UaUtTeEQzSFpKamp6Wjk5ZHZRMjB0dw?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Palmer Luckey",
+      "name": "South Carolina",
       "place": "US",
-      "volume": 7111
+      "volume": 7650
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "The Stein Line",
+          "title": "The latest Late Night NBA Intel from NBA Trade Season - The Stein Line",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TQnlJUkdtdVAyTUtQWDVZNDBxRU5BN1ppVTJiSG9FaU82NzdwMGNMVVdmN1N4aV9jXzZzVWk5S3dBWFJOLWUzVzlwdG5QRXd6N1VHellfbzRFcDZ0N0YxcXBnZzVyS0hvSjlLOVBqMW4xZDVONnZWNA?oc=5"
+        },
+        {
+          "source": "On3",
+          "title": "KSR Today: Kentucky's Undefeated December, Stein Takes Stage at Music City Bowl - On3",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGNGMDIyX2tFa3F4NXNDTnFWNFFZSGVwUldlenp0SV9ZSG44akZ5amh1VGJ4NUpvYkd3elJFeGUyMFBGQjhPbXUwYTgwVkZldG1IejVLSWg1cTNvN3J3a3FrUEZ3T05VeXVWWWltNEFSaEpBaFRBZmtKaU9fbWVjZVJmSHRCMXg3ZDJ4WllGVzhNYUNIX1podWFYQnRiT1dLZUp4UkFzalBMcExuR0NmR0NlbXhHZ29n?oc=5"
+        },
+        {
+          "source": "Hoops Rumors",
+          "title": "Stein’s Latest: Markkanen, Pacers, Gordon, Lively, Trent, Bucks - Hoops Rumors",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSmNjdmhBcU0zSndXaFJydE1xVm13MDM5c0MyR192d3oxM2ZiWVlfamFHX3laYzBLVFBLam1fdC1mOGxDZlRXc1dIb1pjMURmU1VLTWJFeFNibFk2X1ZoMGsyeFYxdHJWV25ndUZJQ2k4SzRBb0RkUVllT1oxZTNDd3dzTkplZDZCRW5ob0M1RFpyWFZMR2pCQ3EwYUVydw?oc=5"
+        },
+        {
+          "source": "Inquirer.com",
+          "title": "Longtime event producer Fred Mitchell Stein, who orchestrated Eagles’ Super Bowl parades, has died of ALS at 75 - Inquirer.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmJoaGVnNGhyemVrTkhEUkVNMHQ0cHFTMTU0Qkt6em9PVjNzWFRicVpuNlVoeVNrZmhmMWNqZ21wSENMRlQ1OV9ZUzgtTlVtQU9iY1c0SHVxb0xYcklLLWtORFkya1hDb3dMcTMtTXNudmM1UzJyekZGMmFYaU9ObW1lazBKVDh4N1FQMw?oc=5"
+        },
+        {
+          "source": "Yahoo Sports",
+          "title": "Pacers rumors: What Marc Stein is hearing about trade deadline strategy with Tyrese Haliburton out again - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVEhrc2VNRktuejJqZVpOOUxvQTJleWh5RGJRdUJ4UnpwLXFlamN6U25FdlVYeWs4Nm5ydjhCUzBoZEY2WC02blNTQldJSEg4VkhtRV9lMVdPX2hGamVtV3hwVWs0eDFHTEpjYnpYOWxtTlhwTlZXbzlzRmJ2MlB3RnM2Y25PNGs0M2NLdUhB?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Happy Taco",
+      "name": "Stein",
       "place": "US",
-      "volume": 7009
+      "volume": 7647
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "Yahoo Sports",
+          "title": "Giants QB JJ McCarthy reportedly fractured his thumb, Jameis Winston to start Week 17 game that could clinch the NFC East - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTG1QdHdER3FNMjZRZ1FEYmVWcEFxMUJMb0I0dUlGX1hHdldJbkZubV9aNXVtRy1mZUxYYWRPRzZpMlRQam9NdjZPMWNUODJMRndLbHdWZ2wxdjJObEZTR2JDNzh6M0dlWU5KSHFucnFuUm92Ui1YMUdNaFBGWXZsUEgxaDJFZk1ZcEdlbjM4NVVyeWVrNzlTMzhpUmxCWnZDd2VmcVNHdlFhMFlwQnhQRENjMEVPQ0pSaFB0S05MMFNNUnFBUnpXeEFVRmcwWXJjTW5VenBvTVZhbEpVUFZDem1yRFF6ME9UblY2czB4SFlRWVMtZ0dlY29FUU15TlNVM25tbTA3bXI1MzdOMDYxdWZXcS0?oc=5"
+        },
+        {
+          "source": "New York Post",
+          "title": "Six things we learned from Giants' Week 16 loss: Jameis Winston could face perfect opponent - New York Post",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOTk3OExnQ0l3TklyUDExb2VlT3pYeDB2VElpQU0tSHotWWhuTjhOVGpqSUFiTFI0U2NJeEtGa2phVy12UUZzTFBORk5QYjk0dUt2XzJSUDNUVFdKUmZ2TXNRX0FYRlVZZWQ5M1VoQ0xPRUhyaHhmSGZtYzZ2Z1cwQXFiRlBlM3Vfb2ZQc0hjWFYtSy0teXNqTC12enBrTkttRUVUMHplRnZEaG9fcDJBcWRyTVBuM296RWV3NTdUYlpiM1dOeXc?oc=5"
+        },
+        {
+          "source": "NFL.com",
+          "title": "New York Giants quarterback Jameis Winston’s last-second Hail Mary attempt falls incomplete inside the end zone - NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSmlWbWNRaGc3WDRFNm5rMFp0aElqX0dQTTVCU2VsdjMwUVRNcERoZmIwOFVCQWJUMGVZWDFHOUdhZFFxSHdqelluN0RkN29BUDIxTTV1RUY3amd3RkVBX2pNQXlUeU5DSUhJVlZDb1c4SDgxVG9uenJQbHBwWlM4WjlZaURPRGp4N25IMVRTaGVERFJFLTY1MkNUNmdRSlo0XzJBczZsaEE4cHJHLTNJ?oc=5"
+        },
+        {
+          "source": "Fantasy Footballers Podcast",
+          "title": "Jameis Winston Fills in late for McCarthy - Fantasy Footballers Podcast",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWTlTQ3NzS2FKZkpHZWU4eVJGRUMxNnJuVTJUX3Foa1NKZlBVTEVmRjJJWXI0M2FHRjFTMmd0UTNHRmYxbTY1LWFuOXZoTEQ4U3VSU3VESDRQRVpLdE5LZEI5VDZKNlI1dkZjSi1Id2xDX3JrT3hnMl96ZnA2S2ZHelQzZ3VJRHQ4UndkZnk3WWNaWXNjLWpF?oc=5"
+        },
+        {
+          "source": "NBC Bay Area",
+          "title": "Giants QB J.J. McCarthy out with fractured thumb as Jameis Winston takes over - NBC Bay Area",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQazFOaHNyRUdSZU4wVllHdmNrMmN5TWZJRDJqMHBoYS1yZ21KT0llcmEyU2R6ck05a0o2a1VDLVh4VmJFNEpkM1N3VlhWU1kzQTh2RVlGajdxWE1kRWxHem9sUGxBSVNLSWZzNkhhSGZQSHh6LWN3czZyelE5cXVaOW1Jc3lLRGtscDVhZGpnWE9nUE82QWYzd19ucXpnZ9IBpgFBVV95cUxOWG9lNjkzeXRJaEY2eFlGYUh4YTdoTnVhSUxaQ1VPdnRfMVQxX0tiVFdNSEtFQmliMnQ1TjlwMWZyMWNtUlE4WWJINElsMzdIZmpXTW9yRzF2bjByWVdpZzBDR1FTcERicXZKZjhCUWQ1c3lJUlZ1QVVnNWlzMlkydUpFdDlscUhhcWM1QnhyVVkzbFZXR0l3NHFqQkZXeGEwTzFhSzln?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Clemson",
+      "name": "Jameis",
       "place": "US",
-      "volume": 4345
+      "volume": 6612
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "WESH",
+          "title": "SpaceX seeks FCC approval for 605-satellite Lunarlink network - WESH",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlhlRmFYVU5Hd3VIVlczdGJaZE00em1WZU1FWFRlbFVjX2ZwakZxcDhqc1NUUGt1cDFPMXR3SzZXVWtwN2dvbVBoeFM4eWNXS3YxbjQ2S18zbVpqa01ySXRNR2J3MVh1NWQ1eng3eDBrMmRTQzRxZTMyMnRXbGxleE9GOEl4N1lDRVd1UFdn?oc=5"
+        },
+        {
+          "source": "Reuters",
+          "title": "SpaceX seeks US approval for Lunarlink satellite network around moon - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5"
+        },
+        {
+          "source": "WSJ",
+          "title": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3E1ODI4UTdCSWtNYUdrSDN1OUdPQ290bElSa2hYTUFqVVBSbnplMnFJS1FiSk9EVHZlemJQYWtuU25aUXptbkpaMVIySkxVQThpblgyQWhvdVdtVjZRSW5jbmFMdHM2UFoxNFZWRHdwUUxLY2MwVFZSYmY3MTRTVEdOZlplY2k0cGdRRmJnclRvWWdRaTRsQTln?oc=5"
+        },
+        {
+          "source": "Aviation Week",
+          "title": "SpaceX Seeks FCC Approval For Lunarlink - Aviation Week",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenMxT2F0RmZVdkt6YlF0Q1BRZ3NmWU15Ym9ITTdPYmFkTDFRY0xGa1kzekZLRzZKQUN4RXNJY0ROU1E3V01jd3MxV1pqMlM0VEFxdlhJNVE5dHJPaHVXMUhmWFpqUUp1b0NtWEtrS2pEUmF6YkFCRTVfMU1kYTZOUlpTcWpkTVNRRVBjOA?oc=5"
+        },
+        {
+          "source": "The Defiant",
+          "title": "SpaceX Seeks FCC Approval for Lunarlink Moon Network - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVRSZ3JOQlJVSVp3dThYNEkwYkJPQUNuYVlZM2FUQWZOQVBqc1ZDUVlmaTBoMFIxU3JGOUtfeVZYaEJPQXBxRFdLUGhfYldueXUyYWFfZjlkLWNpSEI3RS01NmEtY2c3ZkgyUll3cFlLcUFlSVBoTFhxWTRyemM3U1Q2Y0Z0NFdROE53VmZ4d05IcnNpYVFmRmUxUXhtUkU?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "Tuesday of 2026",
+      "name": "Lunarlink",
       "place": "US",
-      "volume": 4140
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Good Tuesday",
-      "place": "US",
-      "volume": 3857
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Bosh",
-      "place": "US",
-      "volume": 3313
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Kazakhstan",
-      "place": "US",
-      "volume": 2900
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Publix",
-      "place": "US",
-      "volume": 2839
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "NFC East",
-      "place": "US",
-      "volume": 2554
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Jameis Winston",
-      "place": "US",
-      "volume": 2099
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Jeffrey Sachs",
-      "place": "US",
-      "volume": 1921
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Skat",
-      "place": "US",
-      "volume": 1829
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Border Czar",
-      "place": "US",
-      "volume": 1649
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#PopTartsBowl",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Minchey",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "DeSean Bishop",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Xavier Gilliam",
-      "place": "US",
-      "volume": null
+      "volume": 6549
     },
     {
       "headlines": [],
@@ -1737,7 +1581,79 @@
         }
       ],
       "matched": "",
-      "name": "Gemini 4 Hydrogen and Carbon",
+      "name": "Gemini 4",
+      "place": "US",
+      "volume": 6403
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Clemson",
+      "place": "US",
+      "volume": 4881
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Big Ben",
+      "place": "US",
+      "volume": 4533
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Good Tuesday",
+      "place": "US",
+      "volume": 4052
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Bosh",
+      "place": "US",
+      "volume": 3494
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Publix",
+      "place": "US",
+      "volume": 2938
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Jeffrey Sachs",
+      "place": "US",
+      "volume": 2162
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Oklahoma State",
+      "place": "US",
+      "volume": 1382
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Minchey",
+      "place": "US",
+      "volume": 1032
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Ken Anderson",
       "place": "US",
       "volume": null
     },
@@ -1745,7 +1661,79 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Ninja Storm",
+      "name": "Eli Manning",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Torry Holt",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Joe Jacoby",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Reggie Wayne",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Gronk",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Ben Roethlisberger",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Willie Anderson",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#PopTartsBowl",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Pro Football Hall of Fame",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Frank Gore",
       "place": "US",
       "volume": null
     },
@@ -1754,6 +1742,86 @@
       "hits": [],
       "matched": "",
       "name": "East Carolina",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Leslie Marshall",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "DeSean Bishop",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Richard Sherman",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Darren Woodson",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#Fliffmas",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "07 Frontier lab",
+          "sub": "technology",
+          "terms": [
+            "moon"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "Earth and the Moon",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Jennifer Welch",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Dino Thunder",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Xavier Gilliam",
       "place": "US",
       "volume": null
     },
@@ -1777,22 +1845,6 @@
       ],
       "matched": "",
       "name": "Time Force",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#PapergamesBetraysGlobal",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Jennifer Welch",
       "place": "US",
       "volume": null
     },
@@ -1823,7 +1875,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Houthis of the Caribbean",
+      "name": "Karen Carpenter",
       "place": "US",
       "volume": null
     },
@@ -1831,7 +1883,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Vince Coleman",
+      "name": "Birmingham Bowl",
       "place": "US",
       "volume": null
     },
@@ -1840,53 +1892,6 @@
       "hits": [],
       "matched": "",
       "name": "Mystic Force",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Langlands",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [
-        {
-          "section": "01 Economic watch",
-          "sub": "North America",
-          "terms": [
-            "mexico"
-          ]
-        },
-        {
-          "section": "04 What changed",
-          "sub": "prices",
-          "terms": [
-            "mexico"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "México y Venezuela",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Will Stein",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "S&P MidCap 400",
       "place": "US",
       "volume": null
     }
@@ -1898,7 +1903,7 @@
       "matched": "",
       "name": "JASPER FLAREY AVENGERS",
       "place": "worldwide",
-      "volume": 347426
+      "volume": 381536
     },
     {
       "headlines": [],
@@ -1906,7 +1911,41 @@
       "matched": "",
       "name": "#SFxJASPERFlarey",
       "place": "worldwide",
-      "volume": 320652
+      "volume": 358399
+    },
+    {
+      "headlines": [
+        {
+          "source": "Wilson Sonsini",
+          "title": "Firm Advises Cypher Games on $75 Million Series B - Wilson Sonsini",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbkJ3bXJ5UUJ5QWZDbU9IVGZBbUF2YlVfckY4M0ZjN1JfTlNiWncycEJfRFBGY3Q4czU5VVptUXRuUUxTcWhXVnRZbldnM0s3aHRUV25Qc1o5cERkdERXQmZiR2dpbTR1Q21kcE4xMS01UjlDTklMZzFUbDFnRmIwWlluOTZIWFBNTkdpRDJMTDVBOXJOSEZF?oc=5"
+        },
+        {
+          "source": "remio",
+          "title": "Cypher Games Series B Raises $75 Million - remio",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UTzVUZ1lPeDloN0UxdGxKSmMzYjJSUTJOZ05CLTEwT1V6aVJUdUROeGxSY2lYVlpfTDYxRmx0VEp5UnNQSVBMWGEwNUpMTDdQbVpWSzVMYk1yZEp0TGFDVWZrVG5HRFZWWnpVUXhFR0gwSWJ3NmNtNQ?oc=5"
+        },
+        {
+          "source": "Pocket Gamer.biz",
+          "title": "Türkiye’s Cypher Games raises $75 million - Pocket Gamer.biz",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LX3VJVmdIZDBqNVhnTDMyM29wdGpKeXJmbFZaSmNyY0NabUs2NFdWY1QyRklQVXRQM01rbDRRc3JuZ2FCZUhQY2tMMXlZVWZDX2JBWFpQcGJqMEZjemIzTTkzazlQU3NNS1ZnVGJKVDhPQlJ3dnc?oc=5"
+        },
+        {
+          "source": "Canes Warning",
+          "title": "QB commit CJ Cypher gave Miami fans a glimpse into the future, and it's looking good - Canes Warning",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0lCckRtNnp0aWdFV3U1MFJ0Q3hLNWphNzlFVGtMeHBsYzBJUnVicFUxQXdZY1lWODl4eEgtd1ZDbFI5MlVvNV9nakJXbng2cWxwX0tMRW9GUFQ5aVl1WnBrS0MtX09vaGNXbk1Gc2c1WlZDYXUtTVJrUUJuRk52aExSQ2tRZ1JEWFhaRjJpMW1XWHNIZk40UFlxbHBwSHdpcE8zLWhYbjNJVHlF?oc=5"
+        },
+        {
+          "source": "Fox Funeral Home, Inc.",
+          "title": "Obituary for Leo John \"J.C.\" Cypher - Fox Funeral Home, Inc.",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CcHlIaGJ0ZXhkQl9NdE0tcUs2dDdIOWVEN1BNa0hnOHM2cDY5cEVfYXUwNVNGYlFIX0tyR0cyR0hLYkJjLUZtZXdXN1RXaHZMQ2xvWGcxWkZOUmJ6bm1UdkZucw?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Cypher",
+      "place": "worldwide",
+      "volume": 200792
     },
     {
       "headlines": [
@@ -1940,7 +1979,7 @@
       "matched": "",
       "name": "#HAPPYVDAY",
       "place": "worldwide",
-      "volume": 163316
+      "volume": 188303
     },
     {
       "headlines": [],
@@ -1948,15 +1987,7 @@
       "matched": "",
       "name": "#シクスト",
       "place": "worldwide",
-      "volume": 143323
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "NANI AT THE MALL HAPPINESS HQ",
-      "place": "worldwide",
-      "volume": 90387
+      "volume": 144043
     },
     {
       "headlines": [
@@ -1990,21 +2021,7 @@
       "matched": "",
       "name": "#HappyBirthdayTaehyung",
       "place": "worldwide",
-      "volume": 82540
-    },
-    {
-      "headlines": [
-        {
-          "source": "X",
-          "title": "Stray Kids' Bang Chan Posts Late-Night Gym Workout Video - X",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YM21KVWhPYWV3bjNmNDZ0UDY2eTBLQlZONjBObnE4RzQ5R2NlQWFfQ1NvQVNzVjFtNkpUYVJVMy1rcmpGenY2eUxWYUc1ZmpNYzlqLVNSQQ?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "TTP YEAR END TKN LIVE",
-      "place": "worldwide",
-      "volume": 71321
+      "volume": 98589
     },
     {
       "headlines": [
@@ -2038,41 +2055,7 @@
       "matched": "",
       "name": "Kim Taehyung",
       "place": "worldwide",
-      "volume": 68620
-    },
-    {
-      "headlines": [
-        {
-          "source": "MMA Fighting",
-          "title": "‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win over Jake Paul - MMA Fighting",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUU5TWnIyWmVBcVU4czNIZmZ6UzZ1d1VQOExxVDRiazFubXFfZ2VqREdMVndOVUJTVEttNEVia1RqRk1sWk1vbGVXY1FubTMzdXJnWE5WRXlTOVJDMzNvVlBIY0VGdXB2WHI0cjF2R2YyVEZMbGhheU9HblJZZ2dLUUUyRkJ6emloc1hLS0taTm5qUVJwaWNsR1d2QkthTzFmVXNTZHpHejR2cnJuWUdwd3ZGMG45TFg0NkxLQkhOSzBMUExLTGVIM2xvQk5nNlJzeFJ5ZQ?oc=5"
-        },
-        {
-          "source": "Complex",
-          "title": "Nick Cannon Responds to Mike Epps Saying He Wasn’t Paid for ‘School Dance’: ‘I Owe You’ - Complex",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORURGWG1jenFoVU92eXRaUkNFcFpadU5RcnVXRlc3TnZyMWdPeWRUWXFVT3d0V3hqU09KclB6QzJlWExZUVdWTjNUcmEwQXZybHNkanNlUmw0U3M2YUg0MHNrUVVBVzJtbHpnQkZFX0ZMNzNZNGNJMzUwSk40ekFSNXJkSlpTbHpIR3I1dWhjcHFsYXZqaXc?oc=5"
-        },
-        {
-          "source": "Yahoo Sports",
-          "title": "\"I'mma wait 10 years before I buy a Rolls-Royce\" – Former No. 3 pick explains why he refused to blow his NBA money - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZDl0QUlpVUQwMVp3LUUyVFVmOHFVWExvSnJQN2VCZUdiN3RiSGhDQnU3RnRYYWZWTi1wenhadm1GYkRUaVhHbnZGNzNRMlgxcjJoMHprU3RQcUcyZTJ2S0lSNzdMNHJLTUxFenZvLUlvQWhyMV9acWxhOFhjd1dCeA?oc=5"
-        },
-        {
-          "source": "Shockya",
-          "title": "Sauce Walka “I’mma Be The Next Jay-Z of Houston” – Drake’s Connection - Shockya",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUzdKeTluME8zekx4SlhRbTNaTXJZcGNReG9jV0RHVVhSVkx0bEMyUkdzWUY5SmktVVNOaTh1YnZnbGpBMkFLZ1JZUkEtVTNweFptVkZQWUR3ejBraW9McmhNS2hRLURUYWZ1d2R5eHluS2plbldyaUJkaUxKQ09QN3o5NVhJb2lZX2Fua3pRVkFaYklDb3JCRmp1T3o5UmR5ZXJsbWVKQQ?oc=5"
-        },
-        {
-          "source": "MMA Fighting",
-          "title": "Cedric Doumbe destroys Jake Paul with devastating 6th-round knockout; Paul nearly brawls with KSI after fight - MMA Fighting",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNUZVRVRhS0RJRnhlYTNpbXM4dUVQNEN6MWFRXzNvMXpxQkdqOHhJcEhiek5DeHEwTXcyUFlqNHlNVEZJbHJObC1jQWotQ1hOMDhpRm51ekdvZ2pFZjVMVHRnWDBBTnZOWjFBVzNoaUxYNVRNTktGckZPUTJXdHo2RUxXel84d0RZWmRTbEw5MGVQb1FmQ2pxLVhkZGRmZmdKUWxKU200R3pfZWxHdUozS2pmZ2ZNRDFBb3RsMmI0TGtERlJ3M3c5MUhPVm1jekNYdWEyWm50UWE5bUhYLWlCQlJQR0I?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "I’MMA",
-      "place": "worldwide",
-      "volume": 65234
+      "volume": 72389
     },
     {
       "headlines": [
@@ -2106,75 +2089,7 @@
       "matched": "",
       "name": "エンドゲーム",
       "place": "worldwide",
-      "volume": 53281
-    },
-    {
-      "headlines": [
-        {
-          "source": "NBC Sports",
-          "title": "Browns file appeal with Ohio Supreme Court of order that blocks $600 million in stadium funding - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRFVicDY4d0YwTmpwQ2RRWGFXY2JxeENKbG5kUFdqTUFSUl9tcHBPcnk0eldXR1BMVGlzbUF4ck82YndIUTNmQXB4R3l0OUJvalhVWThjY01qdzFGMjVyS2R0WUJ1Yy1VRzdITzRGN1pKVnFzTHhja0hYaDVBNHBMR2VLOHMtRGJETHMzam82QkdzMUhOVGFVamVHVUl5Y2paMVdaUWJHQ0E3a3JmTnRScWdJSU16QnJIaXUxYTQxMURidHIyZUpTNk1GcnVCOGZzdGc4NUs2SVhhV2VoOGVpdmZYSDlTTlF6eWd4VQ?oc=5"
-        },
-        {
-          "source": "FOX 8 News",
-          "title": "What the Browns are saying about PSL sales for new stadium - FOX 8 News",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObW9kYXFZV3NWNWxfYkVzMHBJakdITDY5UXFHQlk5VUo2MWxJSDlIU1RnbGRQcnZSOVppZTltQjZaSWlMQzV1UWUtMTRGOG9xRU54SWpEUGMtRXN1QnRwR0FyLXptS0k0VHFmRm9YOG1sTTNxd2FnNU9wMVdMcVQzMDR5UFhfVWF5ZDZqLUdwNEVPQdIBlwFBVV95cUxNUnl0OFZYVWQ3M19kdjhRWEFlMjJkTUhzTjZqcFJUcFZGcEstYnJIN0pIZXMycDgxVWlGT2c4Wmk0SDdHd05kMnNvM0o3dnl6ekNBY285Vndsdy1MbGlYUFpXakVUd1loWjF5VUg0RkZJcGNuYnFWLUxjWVFGUTNHRTJrdnc3X3ZTcnNFbGhDLUk0cU8zel9N?oc=5"
-        },
-        {
-          "source": "Nashville Banner",
-          "title": "Nissan Stadium's time as Tennessee Titans' home ends Sunday - Nashville Banner",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZXlSeWpzeWM3b21FQ0lQV0R0UEpIMVh4N3NEZWdaNGhmWjlBLXlFN1JXcGdkSnNESkl4NUZYdjFOTFk4dEM3TXJTeXc5UDRiOWpYTHozQmRSeE1KWVpsYnlJSjFNbmdBZ29rSml6cWJOV0ppSENQUF9xSG9hYmp2NjBqOXpCZTZZYkE?oc=5"
-        },
-        {
-          "source": "CNN",
-          "title": "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper - CNN",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZEtrSmc2U0s0T21zOEJtRklhQ3NsdXFtemVQYzluUW5GY0szT0Zjd0t6dWJ1NmoxcDNfSjdpbkFHZkQ2RHF0XzFxc0tzUW9OWkZ6MlpUZl9CaGEwVXgxbUxsX0VzM3hDSVcybkh6OHd0dmE1Tno0RlhWWEVmdw?oc=5"
-        },
-        {
-          "source": "Reuters",
-          "title": "At least 21 killed in Cameroon stadium crush ahead of concert - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "スタジアム",
-      "place": "worldwide",
-      "volume": 52164
-    },
-    {
-      "headlines": [
-        {
-          "source": "IGN",
-          "title": "Niflheim Language Ciphers - IGN",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvenZPNGVoX25IZTRDVFQwTWtYZkhKR2xCZWloazdpcEY3M2tOT2xyYzQtMXA1WHo4d2N1X2pHSGFjV3hMdmU1OFR2MG5pZVphMXB2UHlRUFRwaE5fbDAwY0NLMjltaUh3TUR4UWxSSFRLeG9IWHc?oc=5"
-        },
-        {
-          "source": "Cleveland.com",
-          "title": "The moment 4-star linebacker Quinton Cypher knew he wanted to be a Buckeye — and it wasn’t the win over Michigan - Cleveland.com",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORHlEREVzd2JnSGo0cHpUWDZlamxYeENpQk5qLWhtcXJVTF95TU9VMEt0Z1ZlNjZsYlRwRzVxNXlVNVhJTWhyR2pua1BKcjVQWXFnbmNGYVEySS13SVlLcWdGNUd1cVJKTEpwSkowVzJZa1FpQ0lMeGxEYmdZR3djVTBPQl9qMV8xOFZrVlhNSDBZNWN3Vjh3b1lwdU84dy1ncWozbUdhcXNjMERJSTZNeUo0dFpkN3NVWHoyS3pYWWlxYTR4Rm9wZmtBQnZSVi1qdzJSVnJvZV9aNW83TkNZQ3I1YWVBdEgxcVZuT2Vn?oc=5"
-        },
-        {
-          "source": "On3",
-          "title": "Miami 4-star QB commit CJ Cypher sets new Georgia record for TD passes in a single season - On3",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTVJtMkVHV0FQaG83dzJNNHVPbTZ6c1V0Rm1CZ0I0R2pkalZXZXlLT0JUZ3NaU1QzZUhheU56d2gzVWxVMVR4MWFYTWpzNFJucE1FOVIzcU1mbVRQQzhEVnY1RmZxTnlOYlpkbmZVZGwxY3ZhOE1pVmpjdXVfaUs1eVFjdVMwS0lSS2tNcVRLZEFnNUphc0xXZVBXMTVLdXM0VG1nSEY1VU5PTHN3czV4aE91TV96UHpnM2ZiWmFYekZtUzYyUmc?oc=5"
-        },
-        {
-          "source": "Bethesda.net",
-          "title": "Quake® Pro League Stage 3 Recap & Stage 4 Schedule - Bethesda.net",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOXNYenVTX0dtc1prUHd1NG5nakc1aDRsZ01VRFprZllLMk90ekZKRy1zSS1ObjdubTJBNVFMQmNranhmZTFObUE4UnJpMXpTanRJLUk1ZTN0eFNqaHQyY3M1RDZEWmszemtIR3VWVTNUamJ0dl9yZXR3SkQyb18wdlhjMUM5NWNSbHZzWU9R?oc=5"
-        },
-        {
-          "source": "Canes Warning",
-          "title": "2029 Miami quarterback commit is already being treated like one of the nation's best - Canes Warning",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnR4dHQzeGowcTBRbTY2YXgyNy1RNlA0ekFVNS0zNGZTQ0RGRlVtS29SUmJyUUgzUDBLZkE0R0JSbEdPWTAydnFkdGNUWXVDRHUwYk14ZTBKUWVGeWJwd0g3bWZBdHR0QkZteHNhYV9lUEtjRVMyWGtYS1drY3ZiY3VqSjZWS0k1VFBMTDQwSDI3LUVYV2s0UWVzUmMtbzFsNW9WWmYxMmM5YU5GZnc?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Cypher 4",
-      "place": "worldwide",
-      "volume": 49754
+      "volume": 53761
     },
     {
       "headlines": [
@@ -2208,7 +2123,7 @@
       "matched": "",
       "name": "HAPPY TAEHYUNG DAY",
       "place": "worldwide",
-      "volume": 39683
+      "volume": 45518
     },
     {
       "headlines": [
@@ -2223,6 +2138,11 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5"
         },
         {
+          "source": "Inside Climate News",
+          "title": "Life Near America’s Deadliest Coal Plant - Inside Climate News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzJ6LXdEWDh2bDBIbkFsSVF5eTQ2M3JOdDNSYTcxd1hLZGRPSlVsWTVJQVdxTWRHZTJlbVdjcUxKa2ZsbHg0TUFnSE9NNi1qUGFHZFF4SlJWZFdYMloycjR1bnZ1TFg4QjhlZHV4MjdFZVRDNW8xQTE5SkwyVlFwVUtKZUdha3VrcVdCcg?oc=5"
+        },
+        {
           "source": "Akron Beacon Journal",
           "title": "Preservationists want community voices in plan for Firestone plant - Akron Beacon Journal",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTmltZ3JGY19SaWxLYzFsRUl5YnNYdkFadDh1NFI3em4wUTFtc3dBVmVYSWpvc2stbTVhU19nWjdzcWo0NHlwOUYxRHVIS2J0NEhHQTYtcFk1UDd1VEQ4M3pBSVlqV3Q1X1lBbEIydlkyWnZSM3ZmRTI5YS1lV1B3NWwtQ0tTQVBiYWRwcEU1LXFwY0h3TG5zbHpadnNCN1YyZE9WQTd5WEVybXdFTEswcV8xd3hCMEVMZnNuYWFvUVdEMUpKMXlpb3ZhZEFHajFack4yUVQ2WXo?oc=5"
@@ -2231,18 +2151,21 @@
           "source": "SiouxFalls.Business",
           "title": "Specialized pork processing plant begins construction in northeast Sioux Falls - SiouxFalls.Business",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUW05OTJpUEktZV8wbzEwbWc5N09ZNzk2MGFhZEloeG02REdzVWVSdW0ycUdwTGMtRzdPcVIySVpOOW85UFc3TWl2RzVHM2tYMl9heW1ESnQwNzhQR004VWNWOVZiVW1wY0FfWVphX2RBcEo0bmdHNkhsbXp1ek5BTWtYc1AwOHhmVmRvd3R3ZEJwOUdYN2VuMEJiOWpVQm9HOFNvcWhRSElrZHc?oc=5"
-        },
-        {
-          "source": "GeekWire",
-          "title": "Mystery solved: Who’s taking over the big Seagen drug plant left empty by Pfizer - GeekWire",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNllPbW10aGdUTUlteDYtS2VGZVNkeUtYVzl1RXM4ZDRRS3hHREpzaG9qUjFWeWRNaEdrcGd2LU5UT3lqcTdJYmZqUEEtLXljeXgySV92cHlwMlQ2OUJpcFlWTUFqZ29WbkhpUjRWWEM3OWI1bmlob0EyMDdVcy1FcnBuX0dnZHZJX2lwRWQ5UWZfTlFHaTh5X1A2aGVFbnlZZE9fMXlfTFc5NERVanc?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Plant",
       "place": "worldwide",
-      "volume": 37623
+      "volume": 38925
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#TaehyungBornToVLoved",
+      "place": "worldwide",
+      "volume": 36706
     },
     {
       "headlines": [
@@ -2276,63 +2199,109 @@
       "matched": "",
       "name": "放送決定",
       "place": "worldwide",
-      "volume": 32484
+      "volume": 32832
     },
     {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#TaehyungBornToVLoved",
-      "place": "worldwide",
-      "volume": 31395
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "taetae",
-      "place": "worldwide",
-      "volume": 19896
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "BLUE AND GREY",
-      "place": "worldwide",
-      "volume": 19803
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "ワルファリン",
-      "place": "worldwide",
-      "volume": 18665
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "ジェシー",
-      "place": "worldwide",
-      "volume": 17779
-    },
-    {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "The Hill",
+          "title": "Waltz: Cuba’s regime is ‘losing its footing, it’s shaky’ - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW54b0taSk41Y1FYREluRkNzQ3EwWWJPYzlaZzdhZ0ZsS0JyNWw0LVgwLXhvZ00tRTdTYW54WHBmei1ONWpCN1RwNHg4YmYzS1BzeW9FTE9SSUoxamJUMzNQNm9lNU93QVc5LTdYdXE5eFpUcnlzQ1FrQXNjaGYybEN1cUZVUnNV0gGOAUFVX3lxTE5MUEFPWDBkTVdZSElwbmNxMEhjYnNoV0JEWFR2SlNwRmNZWlZVRWVFUjN1cWFJNTVWaWhVVWxpTmlGNU53ZFktdno2QzJicG83dEIwcDdsdDRZQmt1UWpJMjVGWUkyN1ZvaDJ3N3UxVTkwdi16MWhDQlNEM2JPenZxdkdmVUNaV1V6cGZnbGc?oc=5"
+        },
+        {
+          "source": "Breaking News, Latest News and Videos",
+          "title": "Cuba live updates: US Ambassador Mike Waltz defends military action at UN Security Council meeting - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFhyZlVzdlJ4S0xISDZyZmFjTnBCZEkyNmtUcWxYRm5SRDQzUFkzeTRQdElKXzN6YXY5TDViM2t3VDVScUJ3Ym53MGFVOHRpTXB0RlpCR21fMmtYcnQ1VWE2TW5jN05jMHF5WkNQcU5USGpPTkE5dXh0ZGp3Qi13STVRWTZTR0J6SU5HT0tMVWVqSWRBQmdsbFNGdG1sMDJBOGpkTlVXRFFXUGg5VHfSAbMBQVVfeXFMT2RFYzNPTE9VcHFjMkpUUnNfY1lqNXRkaUt3UFd1YzZybkhaMlFHMTJobGtWRGktdW45QkxNNWVVRmp0Z2NWOWpmNnFCUm9kVXR0blZQb3daeVg2dEE5cVFmNlRwVW45S29aNm9VSHFsWjJ5anJIU2ZmTF9YTzJlNklrT0M4QkIwN3pzdTJrWlp3NzVFUTNYY1hkNndDc3dlSlA5VmhicmRjMzRZT3VUUjNVTXc?oc=5"
+        },
+        {
+          "source": "NBC News",
+          "title": "U.N. Ambassador Mike Waltz addresses Cuba strike in remarks to United Nations - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGllVTRHUTY5dWlUR050VHYxTzJCakVWNVloYUh6TXpmMkN2UjcxRWtMVWZNVF9md3VVVEw5cmt3anBBaGxDUVpiUVg3YjR1LUdBTFptNWY3a3VadmFsQktoSS1oOTQya3Z3ZFNoNnh5NnkyQnk5cDJWZjlSY1BWcEZIQVZObTdpVU1sSGlaaFV5NzF2MUhkVE4wWEJSdkVhOGh1VXdPZ0IxZ2o2UkFrM09SdzRwZzhYZ0Ew?oc=5"
+        },
+        {
+          "source": "NewsNation",
+          "title": "Watch: Waltz tells UN Security Council Trump ‘did his duty’ in striking Cuba - NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rYWFHOUJ2dGxRTmUteG0xVmlNSzRzVVlPb200eExNMm9jcWRfZDRLT1M4bnBBQTNyR2x5c1RaSHpQdGp4RlFkQTcxQlhrVkJURjRJbi1YZ1RNOGVQTUJlNmlIdGlGWWkySzRRbEo4cGd0ekROVFkzUNIBfkFVX3lxTE41d1NjNWs5MXRoM2RQMmsxS1pEY2o5R3VWTktWanF1VWtkVkhqQTNBYUw2OC13cHA2N0VUNUd3VzR6OXNfTV9tQUpLdWFHcEJnaUpxTDhzRzVVU1g4amROT0NpZGU5VndmSWdWVmhDeHpxRV81aVFHWlNzN3RZZw?oc=5"
+        },
+        {
+          "source": "BBC",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aTXN1RjRXX19CS1M2amhlNF9jLXRtNzhnOGFZRHpZNlBsZ1J5X2VEV290Q0hOV282RnZTb1h1cWxhYTBrSWo2RG53V292ZENkcDVNMGo4b1RYYVk?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
       "name": "Mike Waltz",
       "place": "worldwide",
-      "volume": 14085
+      "volume": 24200
     },
     {
-      "headlines": [],
+      "headlines": [
+        {
+          "source": "TEAMtalk",
+          "title": "David Moyes sack: Friedkins forced into rethink as Everton eye Eddie Howe appointment - TEAMtalk",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNklfNVE1YnNpdWdUVml4RnVyY2x6Q25uSklEdVBjODAwV0wtU1Z5cFhDZXBmUWFTTkZILWVQZUdTelRhZEdGbkl1dW1CdlhJVG1wZDRyMm5DdjVvNWdTWTk1dlhBdFNsYnVPSEVNRFU3MzNTdjRWR3JzY2UyeWo1SWItRE00M3BzZzZiVklvUnp3XzRWbnhKeDZHWjJQZkZLNVBHOA?oc=5"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Everton make enquiry over potential move for Espanyol striker Roberto Fernandez - The Athletic - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVEhXNVFIQ25rYml6Mm9kUDFPMHVmc3VoSXV5eHV1djBPRDEzN1FaTXZibjktMVg1TUNaRF96QUZQRjd0RVV0X1huRUZDVDlXLVhyVldUQ1dRZklOcDlyTmg0YmJfTGVydkJlU2xVQndiajRrVjFMcmNEZTEzVXFTZkp1MEV3cW1KTTUyTEFQZEV3MUFZRTYta3hyQmxuNXY0RnQxbXVWZw?oc=5"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Everton vs Manchester City live updates: Premier League match team news, predictions and more - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGtSb2Fuazl3ZzlCUm9oWjN5cHlNUGJmbF9zaTBqUDB3XzJoTDhMeGtaNEpQVVhSQjUwWEwxbnJLcVZEb3BzR3VXeDZlSzhMUjdrMEd0Zm1FTEg2cnRVS3dZdi16Rk00LXh3NF8zT056UHlZTy05NUMtcU91Szk3ZkM1ZXZLM2p2SDFHM2pZaGdNMUlsMGw2dFRaTmRVWF9JQ1dKMVp5N1ZGemFicy0yUVBmRFBvUEV6UXFCbDkxbm5Rbmc?oc=5"
+        },
+        {
+          "source": "Goal.com",
+          "title": "Last chance at the old price: will Everton snatch Arsenal and Manchester United's target? - Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdElZcFVzeFBpY0Iyc0w2QWFDSWJvRlBENmhlUV9QRlJldU5GTFZPdUJDNEVGQkxmeDVpNnVSQ0FlajctcHBLY3dyVlhsT09OZjZGcTU0Y2NTclpPRG5DaFhaSlFTMXozLUhuU3JMaGdubDVremllMVZ0eFl6RVlkMnpYYU5IbTBSTExCQldScVU2bjNRTzIzajcxRXpnb2FOWWUwWGpQR24tZVBtQ0M5YmpkS0pPT0lGRkJyV2NUU01FRlkyWndmNEtJNVNGSWxLZnc?oc=5"
+        },
+        {
+          "source": "Yahoo Sports",
+          "title": "Man City Starting XI vs Everton: Confirmed Team News and Predicted Lineup - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUXZBaG9lREh5NWVENy1tTnFTREJFQ19JcGhlLUR1SU96aXZDMjNUNkFldndZVFU0RnZQSEg0WUhxeWpHSHB3bk5hdWtTYVlUSnRQbTA4Q1NIZ2FwLTkwbG9pRm5UdlVpdThzXy1ZZHFpNTN6YXR2MHhuVk1qcFdhc0tJSXFTQQ?oc=5"
+        }
+      ],
       "hits": [],
       "matched": "",
-      "name": "浜田さん",
+      "name": "Everton",
       "place": "worldwide",
-      "volume": 13859
+      "volume": 23931
+    },
+    {
+      "headlines": [
+        {
+          "source": "Weverse",
+          "title": "BTS Community Post - taetae when pakista - Weverse",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45dHBzQmx6aTFadHlQb096N1d6TG1VTVdEMFpqZ0ZrQ1J5OFBjU19jb1ppQ2E0VkpRRnVFdUFsd2xXOWdKZDhibkt5eE9nNkl0QV9BZw?oc=5"
+        },
+        {
+          "source": "스타뉴스",
+          "title": "BTS V \"Greeting Taetae\" [★Photo] - 스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUOERTNDAtZktQSVdfTGtZSlVMSk5RSW8tVFR4ZndTTzl5R2xhZlRsWm1wbkhzWUhtX2k4OGxabzdFaThMNjNJeVNyeURGYVZLX3pBb0Vsd2V1VngydUNic1RsOUtTMlp0X3l2WmcxLWpmZWJ5MUFMNQ?oc=5"
+        },
+        {
+          "source": "Illustrate Magazine",
+          "title": "Kokaine Feat. Eh La & Tae Tae by Star2: Review - Illustrate Magazine",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XczVlOGNfX2pYa0xYdFhURFhqZTdicEQ1UmUyY3ZmeEFneGdkLVM1UHNBQTR3LXlVUWFpSHhyNlBZRGdwX1MtZ0Rwa01ueVpHZE4xc3hxdlZYZ25qNzBiQS10WFNYODBjYTZyLUxlZy1IOGtuUVhjWVNqbmxwQjQ?oc=5"
+        },
+        {
+          "source": "스타뉴스",
+          "title": "BTS V 'Twinkle Taetae!' [★Photo] - 스타뉴스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51RTh0dnlVaEdTLVZqYllaYzhGaC1QaTZ3YVlvUHJVVmtlT3U4ZzVxV0VYQjI4NnExOC12UVZrUnBHTmlxM1RJb3lmSW9LUUpEM1d3MktYcWo2dEFTTG1JNUcyT1NRY3VvZUR1WFpJdTcwTE1QaEI0cw?oc=5"
+        },
+        {
+          "source": "ESPN",
+          "title": "Tae Tae Crumes Career Stats - NCAAF - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnlBTC13R2NEYlpWOHZKbkZnNlFOME1mMlVrZVVwc24xLTRqUWFKTTFVQ1p2endyVlpkdEJRdmtWNzZhU1hRZ09yUWdtS2NpUGFsUFg0VllBQ3Y3MUZmMWNtT2lNREU4UWpzUnY0eEZtZnBJVEFaZ3E5N0NRa1pTRGNQSV8?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "taetae",
+      "place": "worldwide",
+      "volume": 21603
     },
     {
       "headlines": [],
@@ -2340,7 +2309,7 @@
       "matched": "",
       "name": "BUTTERBEAR COUNTDOWN ICONSIAM",
       "place": "worldwide",
-      "volume": 11952
+      "volume": 13435
     },
     {
       "headlines": [],
@@ -2348,15 +2317,15 @@
       "matched": "",
       "name": "HELLO ITS JOSHUA DAY",
       "place": "worldwide",
-      "volume": 9850
+      "volume": 10246
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "HOOK ME WITH A KISS",
+      "name": "USA Today",
       "place": "worldwide",
-      "volume": 9034
+      "volume": 8785
     },
     {
       "headlines": [],
@@ -2364,7 +2333,7 @@
       "matched": "",
       "name": "カフェシナモン",
       "place": "worldwide",
-      "volume": 7517
+      "volume": 7762
     },
     {
       "headlines": [],
@@ -2372,23 +2341,23 @@
       "matched": "",
       "name": "私の相性1位",
       "place": "worldwide",
-      "volume": 7429
+      "volume": 7482
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "HAPPY BIRTHDAY MY LOVE",
+      "name": "EfeShine",
       "place": "worldwide",
-      "volume": 6998
+      "volume": 6896
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "浜ちゃん",
+      "name": "Jameis",
       "place": "worldwide",
-      "volume": 5949
+      "volume": 6612
     },
     {
       "headlines": [],
@@ -2396,7 +2365,55 @@
       "matched": "",
       "name": "Lunarlink",
       "place": "worldwide",
-      "volume": 5046
+      "volume": 6549
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "浜ちゃん",
+      "place": "worldwide",
+      "volume": 6025
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Clemson",
+      "place": "worldwide",
+      "volume": 4881
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Maraga",
+      "place": "worldwide",
+      "volume": 4526
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "09 Intel briefs",
+          "sub": "Lex Fridman",
+          "terms": [
+            "money"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "Mr Money",
+      "place": "worldwide",
+      "volume": 4271
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "AkpDönemi ZulümDönemi",
+      "place": "worldwide",
+      "volume": 3918
     },
     {
       "headlines": [],
@@ -2404,7 +2421,7 @@
       "matched": "",
       "name": "KNOW TEASER IMAGE 1",
       "place": "worldwide",
-      "volume": 3188
+      "volume": 3602
     },
     {
       "headlines": [],
@@ -2412,7 +2429,15 @@
       "matched": "",
       "name": "シックスストーンズ",
       "place": "worldwide",
-      "volume": 2936
+      "volume": 2959
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "SemraKuytula DerhalTahliye",
+      "place": "worldwide",
+      "volume": 2889
     },
     {
       "headlines": [],
@@ -2420,7 +2445,7 @@
       "matched": "",
       "name": "チキンライス",
       "place": "worldwide",
-      "volume": 2598
+      "volume": 2625
     },
     {
       "headlines": [],
@@ -2428,23 +2453,7 @@
       "matched": "",
       "name": "楽屋ニュース",
       "place": "worldwide",
-      "volume": 2115
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Jameis Winston",
-      "place": "worldwide",
-      "volume": 2099
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Ayumuくん",
-      "place": "worldwide",
-      "volume": 1740
+      "volume": 2477
     },
     {
       "headlines": [],
@@ -2467,21 +2476,93 @@
       "matched": "",
       "name": "Gemini 4 Hydrogen",
       "place": "worldwide",
-      "volume": 1712
+      "volume": 2237
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "아디오스",
+      "name": "TalimatBitsin AdaletGelsin",
       "place": "worldwide",
-      "volume": 1162
+      "volume": 1845
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Blue & Grey",
+      "name": "FİLİSTİN KANIYOR",
+      "place": "worldwide",
+      "volume": 1699
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Siyonist Zulmünü Durdur",
+      "place": "worldwide",
+      "volume": 1273
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Clipur V2",
+      "place": "worldwide",
+      "volume": 1198
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "バナンザ",
+      "place": "worldwide",
+      "volume": 1078
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Minchey",
+      "place": "worldwide",
+      "volume": 1032
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Burhanettin Duran",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Tuzlu Kahve",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "الدوري الايطالي",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Ken Anderson",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Eli Manning",
       "place": "worldwide",
       "volume": null
     },
@@ -2497,7 +2578,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "イカスミ君",
+      "name": "Blue & Grey",
       "place": "worldwide",
       "volume": null
     },
@@ -2505,7 +2586,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Clipur V2",
+      "name": "MiniCPM-o 5.5",
       "place": "worldwide",
       "volume": null
     },
@@ -2521,55 +2602,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ジェッタシー",
-      "place": "worldwide",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "トシムリン",
-      "place": "worldwide",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "魚豊さん",
-      "place": "worldwide",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "SemraKuytula DerhalTahliye",
-      "place": "worldwide",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "AkpDönemi ZulümDönemi",
-      "place": "worldwide",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "TalimatBitsin AdaletGelsin",
-      "place": "worldwide",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "バナンザ",
+      "name": "Torry Holt",
       "place": "worldwide",
       "volume": null
     }

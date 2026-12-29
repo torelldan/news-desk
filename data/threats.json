@@ -252,6 +252,36 @@
       "confidence": "reported",
       "date": "2026-12-28",
       "guest": "",
+      "id": "gdacs:4c380b43f7ba3d36",
+      "kind": "gdacs",
+      "label": "Dec 28, 2026 6:00 PM CT",
+      "lane": "threat",
+      "lat": -10.6589,
+      "lon": 164.8563,
+      "note": "Green alert. Solomon Islands",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-28T18:00:00-06:00",
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "GDACS",
+      "sourceCount": 1,
+      "sourceId": "gdacs",
+      "tags": [
+        "gdacs",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Earthquake in Solomon Islands",
+      "url": "https://www.gdacs.org/report.aspx?eventid=1585054&episodeid=1755212&eventtype=EQ",
+      "weekday": "Mon"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-28",
+      "guest": "",
       "id": "gdacs:47e8c496107436a9",
       "kind": "gdacs",
       "label": "Dec 28, 2026 6:00 PM CT",
@@ -430,36 +460,6 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-27",
-      "guest": "",
-      "id": "gdacs:a54646683246a9da",
-      "kind": "gdacs",
-      "label": "Dec 27, 2026 6:00 PM CT",
-      "lane": "threat",
-      "lat": 13.291,
-      "lon": 50.3283,
-      "note": "Green alert. Eastern Gulf Of Aden",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-27T18:00:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "GDACS",
-      "sourceCount": 1,
-      "sourceId": "gdacs",
-      "tags": [
-        "gdacs",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Earthquake in Eastern Gulf Of Aden",
-      "url": "https://www.gdacs.org/report.aspx?eventid=1584871&episodeid=1755013&eventtype=EQ",
-      "weekday": "Sun"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
       "date": "2026-12-19",
       "guest": "",
       "id": "who:6c5ef79b77434e16",
@@ -482,6 +482,90 @@
       "title": "Middle East respiratory syndrome (MERS) - China",
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
       "weekday": "Sat"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-29",
+      "guest": "",
+      "id": "cyber:29b478a31f599850",
+      "kind": "cyber",
+      "label": "Dec 29, 2026 12:00 PM CT",
+      "lane": "threat",
+      "note": "Added to CISA's known-exploited catalog. Ransomware campaign use: Unknown.",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-29T12:00:00-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "CISA",
+      "sourceCount": 1,
+      "sourceId": "cisa",
+      "tags": [
+        "cyber",
+        "alert"
+      ],
+      "timeKnown": true,
+      "title": "CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211",
+      "weekday": "Tue"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-29",
+      "guest": "",
+      "id": "cyber:fa2ed0a239df936c",
+      "kind": "cyber",
+      "label": "Dec 29, 2026 12:00 PM CT",
+      "lane": "threat",
+      "note": "Added to CISA's known-exploited catalog. Ransomware campaign use: Unknown.",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-29T12:00:00-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "CISA",
+      "sourceCount": 1,
+      "sourceId": "cisa",
+      "tags": [
+        "cyber",
+        "alert"
+      ],
+      "timeKnown": true,
+      "title": "CVE-2020-15175 GLPI Project / Teclib Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175",
+      "weekday": "Tue"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-29",
+      "guest": "",
+      "id": "cyber:5609bbd0f76ffa70",
+      "kind": "cyber",
+      "label": "Dec 29, 2026 12:00 PM CT",
+      "lane": "threat",
+      "note": "Added to CISA's known-exploited catalog. Ransomware campaign use: Unknown.",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-29T12:00:00-06:00",
+      "severity": "ALERT",
+      "soWhat": "no action needed",
+      "source": "CISA",
+      "sourceCount": 1,
+      "sourceId": "cisa",
+      "tags": [
+        "cyber",
+        "alert"
+      ],
+      "timeKnown": true,
+      "title": "CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358",
+      "weekday": "Tue"
     },
     {
       "action": "no action needed",
@@ -572,57 +656,28 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "guest": "",
-      "id": "cyber:b35bcb959608ffa5",
+      "id": "cyber:664f9e27a900ab83",
       "kind": "cyber",
-      "label": "Dec 28, 2026 12:00 PM CT",
+      "label": "Dec 29, 2026 10:45 AM CT",
       "lane": "threat",
-      "note": "Added to CISA's known-exploited catalog. Ransomware campaign use: Unknown.",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-28T12:00:00-06:00",
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "CISA",
-      "sourceCount": 1,
-      "sourceId": "cisa",
-      "tags": [
-        "cyber",
-        "alert"
-      ],
-      "timeKnown": true,
-      "title": "CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-23",
-      "demoted": "older than 72h",
-      "guest": "",
-      "id": "cyber:e88afe11cbe3c087",
-      "kind": "cyber",
-      "label": "Dec 23, 2026 12:00 PM CT",
-      "lane": "threat",
-      "note": "Added to CISA's known-exploited catalog. Ransomware campaign use: Unknown.",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-23T12:00:00-06:00",
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-29T10:45:00-06:00",
       "severity": "STANDBY",
       "soWhat": "",
-      "source": "CISA",
+      "source": "The Record",
       "sourceCount": 1,
-      "sourceId": "cisa",
+      "sourceId": "cyber-news",
       "tags": [
         "cyber",
         "standby"
       ],
       "timeKnown": true,
-      "title": "CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
-      "weekday": "Wed"
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "url": "https://therecord.media/starlink-hack-vienna-students",
+      "weekday": "Tue"
     },
     {
       "action": "no action needed",
@@ -818,63 +873,6 @@
       "timeKnown": true,
       "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
       "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-28",
-      "guest": "",
-      "id": "headline:8974170fe0619206",
-      "kind": "cyber",
-      "label": "Dec 28, 2026 1:17 PM CT",
-      "lane": "threat",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-28T13:17:25-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Healthcare IT News",
-      "sourceCount": 1,
-      "sourceId": "cyber-news",
-      "tags": [
-        "headline",
-        "cyber",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "Orlando Health restoring systems after AI-powered cyberattack - Healthcare IT News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTF4M1lnYTN1N3d2bTZKUTVoNU9Ed3JZdHcwRW12cmpTbDJ6MFhISnFKMWJkN1JBbFgxNm1sdlRoZmgtN2xvUEZneU9ybzBrdE1ydVJuTXFsMXVjNUFHRmt5UXBmdWpYX3JTNFRORzZRbDZBczJ5Qy1VQ1MtY0VsWUxWeHNtclZKSlJxRFdxekFhb3daUHRxb0FmX1RCb0Vx?oc=5",
-      "weekday": "Mon"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-28",
-      "guest": "",
-      "id": "cyber:76c963b2652e95cd",
-      "kind": "cyber",
-      "label": "Dec 28, 2026 1:15 PM CT",
-      "lane": "threat",
-      "note": "",
-      "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-28T13:15:00-06:00",
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "The Record",
-      "sourceCount": 1,
-      "sourceId": "cyber-news",
-      "tags": [
-        "cyber",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "University of Arizona delays classes after cyberattack",
-      "url": "https://therecord.media/arizona-cyberattack-university-ai",
       "weekday": "Mon"
     },
     {
@@ -1118,9 +1116,9 @@
         "MIT News",
         "Observer",
         "NAACP",
-        "Turner Construction Company",
         "New Security Beat",
-        "Transport & Environment"
+        "Transport & Environment",
+        "Clean Air Fund"
       ],
       "severity": "STANDBY",
       "soWhat": "",
@@ -1343,14 +1341,12 @@
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
       "published": "2026-12-23T06:37:40-06:00",
-      "related": 1,
-      "relatedSources": [
-        "AFP.com"
-      ],
+      "related": 0,
+      "relatedSources": [],
       "severity": "STANDBY",
       "soWhat": "",
       "source": "Reuters",
-      "sourceCount": 2,
+      "sourceCount": 1,
       "sourceId": "headline",
       "tags": [
         "headline",
@@ -1433,12 +1429,12 @@
       "guest": "",
       "id": "neo:714caa6756eb975b",
       "kind": "neo",
-      "label": "Dec 29, 2026 11:08 AM CT",
+      "label": "Dec 29, 2026 12:09 PM CT",
       "lane": "threat",
       "lunar": 1.08,
-      "note": "Miss distance about 257,754 miles (1.1 lunar distances). No Torino or Palermo impact risk on this flyby.",
+      "note": "Miss distance about 257,710 miles (1.1 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-29T11:08:24-06:00",
+      "published": "2026-12-29T12:09:03-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1462,12 +1458,12 @@
       "guest": "",
       "id": "neo:2e05f383a6fc4bef",
       "kind": "neo",
-      "label": "Dec 29, 2026 11:08 AM CT",
+      "label": "Dec 29, 2026 12:09 PM CT",
       "lane": "threat",
       "lunar": 2.19,
       "note": "Miss distance about 523,827 miles (2.2 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-29T11:08:24-06:00",
+      "published": "2026-12-29T12:09:03-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1491,12 +1487,12 @@
       "guest": "",
       "id": "neo:658e78f8510e2646",
       "kind": "neo",
-      "label": "Dec 29, 2026 11:08 AM CT",
+      "label": "Dec 29, 2026 12:09 PM CT",
       "lane": "threat",
       "lunar": 3.69,
       "note": "Miss distance about 880,628 miles (3.7 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-29T11:08:24-06:00",
+      "published": "2026-12-29T12:09:03-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1520,12 +1516,12 @@
       "guest": "",
       "id": "neo:7b85606f3b77e4fb",
       "kind": "neo",
-      "label": "Dec 29, 2026 11:08 AM CT",
+      "label": "Dec 29, 2026 12:09 PM CT",
       "lane": "threat",
       "lunar": 3.71,
       "note": "Miss distance about 885,670 miles (3.7 lunar distances). No Torino or Palermo impact risk on this flyby.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-29T11:08:24-06:00",
+      "published": "2026-12-29T12:09:03-06:00",
       "severity": "STANDBY",
       "soWhat": "no action needed",
       "source": "NASA/JPL CNEOS",
@@ -1549,11 +1545,11 @@
       "guest": "",
       "id": "clock:bulletin",
       "kind": "clock",
-      "label": "Dec 29, 2026 11:08 AM CT",
+      "label": "Dec 29, 2026 12:09 PM CT",
       "lane": "threat",
       "note": "The official setting is published by the Bulletin. This row is only the link.",
       "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-      "published": "2026-12-29T11:08:24-06:00",
+      "published": "2026-12-29T12:09:03-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "Bulletin of the Atomic Scientists",
@@ -1638,7 +1634,12 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUh1ZDRIZEVHWlVLU0FJRXBRVmhoWklPbEJfbFh4RVptN2FUdEdfSTJHWWp0blBadkY4R1JFOXoyQVBCMFpiQVVoS293amZ1ZE1sZzBnbDFUSWZabk5GaVN1NzRXVS11WDN6RkxwUlJldzBZeWNRSVYzNGpGeGhadVhkdE5Ob1g4MmVkZFRrMHlxMUZvSUhiN1ZFdEFHSDRuYVFreUZtT04tSnp5V3BYa2ZTOFRLYXlJLUZHeUp2NS1GUVdLZHBsTWJnMDNzZl9CVzNIatIB1AFBVV95cUxPMUdXR2hqUXE1cTk2N0d1aGtwU0gxYUltWWpnVzVrb3pESktxV282dUdEQ0dMSncteVFQV3h0VEo5UG5iV1JKQ0l5M0JGWHJZZEtvOUVpN2J0VHh2Mk4xRGx3TWJISHRBdmJOaDM2dVp6SUdxSWRCa0xIZmliY0VLc3hVa2sxeUhpRXg0di1aRWFvM0lvTFE4VlFGaUdWQmt0bnpnZFZyQkJWc3ctUG9EWXhCWDFsRml0c2R4ejM0TF83MzhjSUIwUHo5ZkRiY1lmNEJtMQ?oc=5"
         },
         {
-          "source": "AP News",
+          "source": "The Washington Post",
+          "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5"
+        },
+        {
+          "source": "AP",
           "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5"
         },
@@ -1656,7 +1657,7 @@
         "PBS",
         "Reuters",
         "South China Morning Post",
-        "AP News",
+        "The Washington Post",
         "Al Jazeera",
         "The New York Times"
       ],
@@ -1679,43 +1680,6 @@
       "arrowDay": "→",
       "arrowWeek": "→",
       "confidence": "reported",
-      "date": "2026-12-24",
-      "guest": "",
-      "id": "headline:3d1f252a45c5e4c2",
-      "kind": "global",
-      "label": "Dec 24, 2026 5:40 AM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "Global Sanctions and Export Controls Blog",
-          "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-24T05:40:07-06:00",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "soWhat": "",
-      "source": "Global Sanctions and Export Controls Blog",
-      "sourceCount": 1,
-      "sourceId": "headline",
-      "tags": [
-        "global",
-        "standby"
-      ],
-      "timeKnown": true,
-      "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5",
-      "weekday": "Thu"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
       "date": "2026-12-29",
       "guest": "",
       "id": "headline:4d5f918fd47c7309",
@@ -1727,6 +1691,16 @@
           "source": "NPR",
           "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack - NPR",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1lVQW94M1BKaF94Uk9qdjg2el9PSW0zcWNGdW02bmR0NEJuM3QzbUFDZElicE9QUmNXc05nU0lxZXZXLXp3RnFJc09CZmNoRnRGaGctcVNpN3d6cmlGUHI2RHpFWXc1bmpuZVRldWJyN3dybXh5enVLOHJRODE3V2F4QmFIdmJVTHBzUjVQemtWdEdMdWI5YlpXTmkwWWcwSkE?oc=5"
+        },
+        {
+          "source": "United States Mission to the United Nations (.gov)",
+          "title": "Remarks at a UN Security Council Meeting on Cuba - United States Mission to the United Nations (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMno4YUtyYXA4TVl1YUNyMUNRVWlhbi1zVXZqZmlRVjE5NjV2eGQ1dEtrenYyb3MxaWxnV1Rha3d3c2FBMnpKcERSM0EzU1M2U19Scl8tWkwyVk5mVFFPZ2VCSkRKYWVJU1NpT1hXV1FVMEFVa0x3SHhCMTJzTHhxY3BB?oc=5"
+        },
+        {
+          "source": "NewsNation",
+          "title": "Watch: Waltz tells UN Security Council Trump ‘did his duty’ in striking Cuba - NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rYWFHOUJ2dGxRTmUteG0xVmlNSzRzVVlPb200eExNMm9jcWRfZDRLT1M4bnBBQTNyR2x5c1RaSHpQdGp4RlFkQTcxQlhrVkJURjRJbi1YZ1RNOGVQTUJlNmlIdGlGWWkySzRRbEo4cGd0ekROVFkzUNIBfkFVX3lxTE41d1NjNWs5MXRoM2RQMmsxS1pEY2o5R3VWTktWanF1VWtkVkhqQTNBYUw2OC13cHA2N0VUNUd3VzR6OXNfTV9tQUpLdWFHcEJnaUpxTDhzRzVVU1g4amROT0NpZGU5VndmSWdWVmhDeHpxRV81aVFHWlNzN3RZZw?oc=5"
         },
         {
           "source": "UN News",
@@ -1744,45 +1718,37 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVCM3hJRU5PVXZYRjA3V3FlOVNKZXRHNDJTYVdEM2xPVWdlUkZmNDVCUWIxcHcwekxWZGpWeU5RZ2p2R3BwREQxQVlXS2xoeThLdlNtZ2hsOUJ6NlM0YlM4WTFlbXdyazk3cW0yYXp0RGloUjRXclBCM1NYX0RmRVBCMlNLc2VUZDlDcUdnTEo2cUJrUTRhTjU0d0Mwa0xpdTdDbUxPNHB0RmUwQnF2OXBlLVEzQkNSLW9kc29Mdzg?oc=5"
         },
         {
+          "source": "ABC11 News",
+          "title": "UN Security Council meeting over US strikes on Cuba - ABC11 News",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5US2ZnVjhfcHZhZkpKTVA4SzJjckxla28zc1JXcTZZX0ZzQXo4MnljNG93TzJXNVpHUzdRMXdvOXpvaDhmRFdScFIxek5oYXhWME0zWDdJMTB6YjFZbmZmNFIzTGlNbWRFNWk4dndSeXJKaUEtdzNwenZR0gF_QVVfeXFMTmNYWkVCcmpaWE5yTHpqTURkMGpTNmhuTUJnak5nT1FZZFBQaWtId1NaY0JwTUpOTlc5NGxZanlqSWZvN1VRUVRzbFhiUS1sY1owYUZ5VllIU1BSOVFUQ3JuUDJmWkR5QU5NRGl1Z0o5aVZpdzBrVnVMQXdXT0h4dw?oc=5"
+        },
+        {
           "source": "WPDE",
           "title": "Trump calls Cuba strikes 'Phase 1' as UN Security Council prepares to meet - WPDE",
           "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOOTZIZ3pUcGo3SHFIMGJ3M2lPaEpzMEZpWTh5NXo5Y21FTVRuWC1aQlRvMExud0I0MXJxSHAzT3pVdEg5ZkQtSHlUMjVZbEYxQm9EV0cza3g2TG54N3VfNHlfOW1yck1GbXlYcW52WjRXRGtrUGNya19wcS1iWEx0NFRkc05BQ3ROeGFWVTdnWHRXSjh4RmFheXFnTDQ3NkFjdTBYbUp1M3JCTjRUUTZkOHlubGZRV3JNT2NqT3lCck54VzU5NG1PdXlVZzdGcE9EMGhJZUdSb0dVbmtWRHdHVHNXbURob3p6UEJjd1l1NFhWYjN5YU9lLWJMTkRNZzI0akVXZl9sMGR0bHdVblFtaW9aSFNFVWpoVW1zOU9iaXRiSllxWHBwdnhFWVJlejFfeHg0Wkhoa0lWTWo0U25pM1VNNzBMeGp4bk8wTllZeENLSUw0Ykx6Q01RQklZZTcxZHpfenYxejF4N25fZVM4b2lsSlpFLUZIc3ZsZw?oc=5"
-        },
-        {
-          "source": "KSNV",
-          "title": "Trump calls Cuba strikes 'Phase 1' as UN Security Council prepares to meet - KSNV",
-          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNZllEbC1QZGo3RW9naFpjWTJiSXZOM3VmelN0MmZWLVBxZV91OFFNUmhhOUJjQzI4TjBmcGc4elB4d1RVWjJtMGtLUTkzelNfR21EQktGZ2pmVmZsd09KaDh2WlRTYm12TEVFS0NzajhzVVpNT0xsUTlSMFZyOV92RjVTczlkYXR6b3hQV3RSS09USHEtdTlHcUJVNGxtalZTTl9KaTBZWUo4WkxmY1N3ZGZCekR6cGRiVXRjOWRUVndwNnN2aExCT0NTOG5jMXpzRFc5RkJpQnkxNHNndXZCZk5NbVhSa2NuVVRSY0RWMFlSUGJVdmttZ2VwV0s2b1dvV3JzNEVhbFRLTUNpanlLaFJ3Q2lHRE40amRtX1ZHZThoMW02TG1HLWM0c0h3amZCMlZpdVQwNWNHd3JzM3lEb3d0MnJSTkt6X0lJSGh2SzlGcHNyRmpSdmthMDNpV3Z2VXVQU0FNUm15QVFDOE91bDFGeUc5dHZPVG9xZUxhV2w?oc=5"
-        },
-        {
-          "source": "FOX 5 New York",
-          "title": "UN Security Council holds emergency meeting on US strikes in Cuba; Trump warns of more - FOX 5 New York",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0MzV6dmJSc2hKb1NkYzBQMHJxZjVWQXBlNG1WNFN0V3VkcDBmR215emdSamxyQldZaG1oZkRKeV9EVnRkV1hXbm1MMDRUOGJJamhTelRvM29IaEViT1HSAWNBVV95cUxPdU4wZmNscHZiVlg4MUZVb3lDMlIxQWxkTV9iSnU4SmRlNFJsZUMzMnBaZ0VjaGhTVDNQY3E0QVVVVDRSQ0haVWFLbTYxeThlZHItb25UTXBLRXM2YTY5VHpnNUU?oc=5"
-        },
-        {
-          "source": "ABC7 New York",
-          "title": "UN Security Council to meet over US strikes on Cuba - ABC7 New York",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSeENqaURzMlpzcGExSF9MRUl6TUJKb2NvS1FzN3lEWFhhVDBkWWFkZ2l4bi1od1M4RzFJMTlnUF9aSTEtTFFrcncxbG0yQ2pnMS1lRmFGNkVhZjJ1R0cwSnJWNTNQUFRkbXkzQmNfUWNBQjF1UkxidlhqTdIBgAFBVV95cUxQUzBYV04teTNaWmtCQTlqeURYblgxcU83M2VLRTR5MUxFM1lsSldXVTBIekZ0MnpBTGp0QXBqWnJfelc1XzRVeXFLMFpQWWk1bGtvaEM5NGczbjdYbElWa2QybGFVdVRCRkxRVVdSX2xNeGpFNWpUZW4xSk1TdklJRQ?oc=5"
         }
       ],
       "note": "",
       "outlook": "First reading. Watch the next 72 hours.",
       "published": "2026-12-29T05:20:54-06:00",
-      "related": 9,
+      "related": 11,
       "relatedSources": [
         "Anadolu Ajansı",
+        "United States Mission to the United Nations (.gov)",
+        "NewsNation",
         "UN News",
         "Forbes",
         "PBS",
+        "ABC11 News",
         "WPDE",
-        "KSNV",
-        "FOX 5 New York",
         "ABC7 New York",
-        "Common Dreams"
+        "KSNV",
+        "13newsnow.com"
       ],
       "severity": "ALERT",
       "soWhat": "no action needed",
       "source": "NPR",
-      "sourceCount": 10,
+      "sourceCount": 12,
       "sourceId": "global",
       "tags": [
         "global",
@@ -1792,56 +1758,6 @@
       "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack - NPR",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1lVQW94M1BKaF94Uk9qdjg2el9PSW0zcWNGdW02bmR0NEJuM3QzbUFDZElicE9QUmNXc05nU0lxZXZXLXp3RnFJc09CZmNoRnRGaGctcVNpN3d6cmlGUHI2RHpFWXc1bmpuZVRldWJyN3dybXh5enVLOHJRODE3V2F4QmFIdmJVTHBzUjVQemtWdEdMdWI5YlpXTmkwWWcwSkE?oc=5",
       "weekday": "Tue"
-    },
-    {
-      "action": "no action needed",
-      "arrowDay": "→",
-      "arrowWeek": "→",
-      "confidence": "reported",
-      "date": "2026-12-28",
-      "guest": "",
-      "id": "headline:37b65fd68fda84a8",
-      "kind": "global",
-      "label": "Dec 28, 2026 12:28 PM CT",
-      "lane": "news",
-      "links": [
-        {
-          "source": "AP News",
-          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5"
-        },
-        {
-          "source": "Reuters",
-          "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
-        },
-        {
-          "source": "Reuters",
-          "title": "Russian forces attack Ukraine with ballistic missiles, hit infrastructure and homes ahead of ceasefire - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5"
-        }
-      ],
-      "note": "",
-      "outlook": "First reading. Watch the next 72 hours.",
-      "published": "2026-12-28T12:28:00-06:00",
-      "related": 2,
-      "relatedSources": [
-        "Reuters",
-        "AP"
-      ],
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "AP News",
-      "sourceCount": 3,
-      "sourceId": "global",
-      "tags": [
-        "global",
-        "alert"
-      ],
-      "timeKnown": true,
-      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-      "weekday": "Mon"
     },
     {
       "action": "no action needed",
@@ -1877,6 +1793,50 @@
       "title": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade - AP News",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDdJRV93VUh6NExzNzJwYUppTUVSbEEyak1KYWM0OXRIQUJxWnVJUmxub2hRT0V5WHA1OFc4dU0zdWNoSnpzUzhMSDViQ214MVhTUDhONkY2YXhnOHlRS0FXaXdGQ2lULUF2dFZPeWticDRNa2VMS1NhLXhXQU1oNXpocWJrVC0xSUt3N3dTZDQ1ZVdZeDg4dw?oc=5",
       "weekday": "Thu"
+    },
+    {
+      "action": "no action needed",
+      "arrowDay": "→",
+      "arrowWeek": "→",
+      "confidence": "reported",
+      "date": "2026-12-28",
+      "guest": "",
+      "id": "headline:37b65fd68fda84a8",
+      "kind": "global",
+      "label": "Dec 28, 2026 12:28 PM CT",
+      "lane": "news",
+      "links": [
+        {
+          "source": "AP",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5"
+        },
+        {
+          "source": "Reuters",
+          "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+        }
+      ],
+      "note": "",
+      "outlook": "First reading. Watch the next 72 hours.",
+      "published": "2026-12-28T12:28:00-06:00",
+      "related": 1,
+      "relatedSources": [
+        "Reuters"
+      ],
+      "severity": "STANDBY",
+      "soWhat": "",
+      "source": "AP",
+      "sourceCount": 2,
+      "sourceId": "global",
+      "tags": [
+        "global",
+        "standby"
+      ],
+      "timeKnown": true,
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+      "weekday": "Mon"
     },
     {
       "action": "no action needed",
@@ -1934,8 +1894,8 @@
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1kxVE1MR2g0VkIwUzNFbWJiRG5qRnUxQW9LQ0NzNjFIUFRfd1kyQWFnX1MycDl5dlhHbkFMd085X2txN0QxekJoMkwyMU9MQlJ5Q1FWSWgtM0JMcXlGa0hmdkphWC1ZX1FsRGlrdlJrMjluNGxvaVRHLTdiUWM2aW5HNndkcGNJYlQtY2l4NzlGaXlIMWQ4QzVSajlsNmE3R01TSm9pbGhEdXpPcTF6WDdXaURicmtwLTNTZUtR?oc=5"
         }
       ],
-      "market": "Brent -3.01% over 5 days · TTF -6.47% over 5 days",
-      "note": "Brent -3.01% over 5 days · TTF -6.47% over 5 days",
+      "market": "Brent -3.4% over 5 days · TTF -6.47% over 5 days",
+      "note": "Brent -3.4% over 5 days · TTF -6.47% over 5 days",
       "open": true,
       "published": "2026-12-24T02:07:33-06:00",
       "region": "Baltic Sea",
@@ -1972,8 +1932,8 @@
           "url": "https://subtelforum.com/japan-submarine-cable-budget-proposal/"
         }
       ],
-      "market": "Brent -3.01% over 5 days · TTF -6.47% over 5 days",
-      "note": "Brent -3.01% over 5 days · TTF -6.47% over 5 days",
+      "market": "Brent -3.4% over 5 days · TTF -6.47% over 5 days",
+      "note": "Brent -3.4% over 5 days · TTF -6.47% over 5 days",
       "open": true,
       "published": "2026-12-25T08:00:00-06:00",
       "region": "",

@@ -14440,7 +14440,7 @@
     },
     {
       "date": "2026-12-29",
-      "label": "Dec 29, 2026 11:08 AM CT",
+      "label": "Dec 29, 2026 12:09 PM CT",
       "outlooks": [
         {
           "id": "quake:47fba144cbf371c0",
@@ -14478,6 +14478,11 @@
           "severity": "STANDBY"
         },
         {
+          "id": "gdacs:4c380b43f7ba3d36",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "gdacs:47e8c496107436a9",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14508,14 +14513,24 @@
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:a54646683246a9da",
+          "id": "who:6c5ef79b77434e16",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "who:6c5ef79b77434e16",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
+          "id": "cyber:29b478a31f599850",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
+        },
+        {
+          "id": "cyber:fa2ed0a239df936c",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
+        },
+        {
+          "id": "cyber:5609bbd0f76ffa70",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "ALERT"
         },
         {
           "id": "cyber:eda1aeef1e1cee46",
@@ -14533,13 +14548,8 @@
           "severity": "ALERT"
         },
         {
-          "id": "cyber:b35bcb959608ffa5",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "ALERT"
-        },
-        {
-          "id": "cyber:e88afe11cbe3c087",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "cyber:664f9e27a900ab83",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14575,16 +14585,6 @@
         {
           "id": "cyber:05b4e4d3f142dc74",
           "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:8974170fe0619206",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "cyber:76c963b2652e95cd",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
@@ -14708,23 +14708,18 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:3d1f252a45c5e4c2",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:4d5f918fd47c7309",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "ALERT"
-        },
-        {
-          "id": "headline:37b65fd68fda84a8",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
         },
         {
           "id": "headline:ce9e982e0656fcad",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:37b65fd68fda84a8",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14787,6 +14782,12 @@
           "title": "Winter Weather Advisory"
         },
         {
+          "id": "gdacs:4c380b43f7ba3d36",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Solomon Islands"
+        },
+        {
           "id": "gdacs:47e8c496107436a9",
           "kind": "gdacs",
           "severity": "STANDBY",
@@ -14823,16 +14824,28 @@
           "title": "Earthquake in El Salvador"
         },
         {
-          "id": "gdacs:a54646683246a9da",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in Eastern Gulf Of Aden"
-        },
-        {
           "id": "who:6c5ef79b77434e16",
           "kind": "who",
           "severity": "STANDBY",
           "title": "Middle East respiratory syndrome (MERS) - China"
+        },
+        {
+          "id": "cyber:29b478a31f599850",
+          "kind": "cyber",
+          "severity": "ALERT",
+          "title": "CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability"
+        },
+        {
+          "id": "cyber:fa2ed0a239df936c",
+          "kind": "cyber",
+          "severity": "ALERT",
+          "title": "CVE-2020-15175 GLPI Project / Teclib Teclib GLPI Files or Directories Accessible to External Parties Vulnerability"
+        },
+        {
+          "id": "cyber:5609bbd0f76ffa70",
+          "kind": "cyber",
+          "severity": "ALERT",
+          "title": "CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability"
         },
         {
           "id": "cyber:eda1aeef1e1cee46",
@@ -14853,16 +14866,10 @@
           "title": "CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability"
         },
         {
-          "id": "cyber:b35bcb959608ffa5",
-          "kind": "cyber",
-          "severity": "ALERT",
-          "title": "CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability"
-        },
-        {
-          "id": "cyber:e88afe11cbe3c087",
+          "id": "cyber:664f9e27a900ab83",
           "kind": "cyber",
           "severity": "STANDBY",
-          "title": "CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
+          "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty"
         },
         {
           "id": "cyber:e69d6815e56d79d6",
@@ -14905,18 +14912,6 @@
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation"
-        },
-        {
-          "id": "headline:8974170fe0619206",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Orlando Health restoring systems after AI-powered cyberattack - Healthcare IT News"
-        },
-        {
-          "id": "cyber:76c963b2652e95cd",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "University of Arizona delays classes after cyberattack"
         },
         {
           "id": "headline:c0dc3387bd710568",
@@ -15063,28 +15058,22 @@
           "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire - AP News"
         },
         {
-          "id": "headline:3d1f252a45c5e4c2",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog"
-        },
-        {
           "id": "headline:4d5f918fd47c7309",
           "kind": "global",
           "severity": "ALERT",
           "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack - NPR"
         },
         {
-          "id": "headline:37b65fd68fda84a8",
-          "kind": "global",
-          "severity": "ALERT",
-          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News"
-        },
-        {
           "id": "headline:ce9e982e0656fcad",
           "kind": "global",
           "severity": "STANDBY",
           "title": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade - AP News"
+        },
+        {
+          "id": "headline:37b65fd68fda84a8",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News"
         },
         {
           "id": "headline:db8b92e1d3e3c9fd",
