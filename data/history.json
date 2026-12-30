@@ -14484,7 +14484,7 @@
     },
     {
       "date": "2026-12-30",
-      "label": "Dec 30, 2026 10:55 AM CT",
+      "label": "Dec 30, 2026 12:33 PM CT",
       "outlooks": [
         {
           "id": "quake:b66d80056977a2f8",
@@ -14597,6 +14597,11 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:2c003981e13854a6",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "cyber:b79a358d74dcea74",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14613,11 +14618,6 @@
         },
         {
           "id": "cyber:e69d6815e56d79d6",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:af73b0b39dd898dc",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14642,22 +14642,32 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:f88254433c2d0437",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:cc9bab0187d4d53d",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:e5200dac9622b594",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:faa32b21aaedca25",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:aa4e2af17eb8e304",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:56853efbab11ef25",
+          "id": "headline:f20cb46511acb35c",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:293e92e66b8703e9",
+          "id": "headline:56853efbab11ef25",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14668,16 +14678,6 @@
         },
         {
           "id": "headline:f6e9311d81321781",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:7dce887ddcc367a3",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:95ee7b97588e4de0",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14732,22 +14732,17 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:90dc5a8067c6a5bb",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:f2bd665c036205a5",
+          "id": "headline:c7951af2a5e60e19",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
         },
         {
           "id": "headline:61a3a4e199a81182",
           "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "ALERT"
+          "severity": "STANDBY"
         },
         {
-          "id": "headline:4e9923f636c4dd7f",
+          "id": "headline:37b65fd68fda84a8",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14901,6 +14896,12 @@
           "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight - Yahoo Finance"
         },
         {
+          "id": "headline:2c003981e13854a6",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Vendor Data Breach Early Detection Guide - Recorded Future"
+        },
+        {
           "id": "cyber:b79a358d74dcea74",
           "kind": "cyber",
           "severity": "STANDBY",
@@ -14923,12 +14924,6 @@
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
-        },
-        {
-          "id": "headline:af73b0b39dd898dc",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research - The New York Times"
         },
         {
           "id": "headline:75dd2efba1a12b1e",
@@ -14955,28 +14950,40 @@
           "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post"
         },
         {
+          "id": "headline:f88254433c2d0437",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba - The New York Times"
+        },
+        {
+          "id": "headline:cc9bab0187d4d53d",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "As Democrats vow to investigate Trump, here’s what Congress can and can’t do - PBS"
+        },
+        {
+          "id": "headline:e5200dac9622b594",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "Rubio Says No Need for Major Combat Operations on Iran Given US Economic Campaign - EnergyNow.com"
+        },
+        {
           "id": "headline:faa32b21aaedca25",
           "kind": "war-ukraine",
           "severity": "STANDBY",
           "title": "Russia, Ukraine exchange deadly strikes hours before New Year truce - AFP.com"
         },
         {
-          "id": "headline:aa4e2af17eb8e304",
-          "kind": "usgov",
+          "id": "headline:f20cb46511acb35c",
+          "kind": "israel",
           "severity": "STANDBY",
-          "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba? - Al Jazeera"
+          "title": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence - Time Magazine"
         },
         {
           "id": "headline:56853efbab11ef25",
           "kind": "usgov",
           "severity": "STANDBY",
           "title": "Congress Must Reassert Its Constitutional War Powers - Brennan Center for Justice"
-        },
-        {
-          "id": "headline:293e92e66b8703e9",
-          "kind": "israel",
-          "severity": "STANDBY",
-          "title": "Netanyahu refusing to leave Israeli prime minister's residence, citing security at private home - CBS News"
         },
         {
           "id": "headline:7578d2508de207d1",
@@ -14989,18 +14996,6 @@
           "kind": "usgov",
           "severity": "STANDBY",
           "title": "Rubio's plans for early 2027 leave door open for presidential run: Sources - ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "id": "headline:7dce887ddcc367a3",
-          "kind": "usgov",
-          "severity": "STANDBY",
-          "title": "President Trump & Secretary Rubio are flat out lying. - U.S. Senator Chris Van Hollen (.gov)"
-        },
-        {
-          "id": "headline:95ee7b97588e4de0",
-          "kind": "war-iran",
-          "severity": "STANDBY",
-          "title": "Iran Update, December 28, 2026 - Institute for the Study of War"
         },
         {
           "id": "headline:4d94600cdd95a0b3",
@@ -15063,28 +15058,22 @@
           "title": "Doomsday Clock"
         },
         {
-          "id": "headline:90dc5a8067c6a5bb",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters"
-        },
-        {
-          "id": "headline:f2bd665c036205a5",
+          "id": "headline:c7951af2a5e60e19",
           "kind": "global",
           "severity": "ALERT",
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
+          "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins - AP News"
         },
         {
           "id": "headline:61a3a4e199a81182",
           "kind": "global",
-          "severity": "ALERT",
+          "severity": "STANDBY",
           "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting - NPR"
         },
         {
-          "id": "headline:4e9923f636c4dd7f",
+          "id": "headline:37b65fd68fda84a8",
           "kind": "global",
           "severity": "STANDBY",
-          "title": "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire - The Guardian"
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News"
         },
         {
           "id": "headline:f27f5d0282098628",
