@@ -1,6 +1,14 @@
 {
   "calls": [],
-  "escalated": [],
+  "escalated": [
+    {
+      "note": "STANDBY → ALERT since 2026-12-22",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News"
+    }
+  ],
   "fizzled": [
     {
       "note": "On the board 2026-12-22 at ALERT, absent now.",
@@ -44,13 +52,6 @@
       "relatedSources": [],
       "severity": "ALERT",
       "title": "OMS Group Cuts First Steel for CS ALLIANCE"
-    },
-    {
-      "note": "ALERT → STANDBY since 2026-12-22",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire - Al Jazeera"
     }
   ],
   "newSince": [
@@ -73,7 +74,14 @@
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack - NPR"
+      "title": "Civilian casualties in the Gulf during the Iran war: briefing - Airwars"
+    },
+    {
+      "note": "New since 2026-12-22 · now ALERT",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "UN Security Council members spar over US strike on Cuba, international law - Al Jazeera"
     },
     {
       "note": "New since 2026-12-22 · now ALERT",
@@ -88,7 +96,7 @@
       "relatedSources": [],
       "severity": "STANDBY",
       "source": "",
-      "title": "Opinion | Can the G7, Brics and G20 keep the world economy together? - South China Morning Post"
+      "title": "Opinion | How to keep G7, G20 and Brics talking – without splitting into rival blocs - South China Morning Post"
     }
   ],
   "note": "Compared with the stored board on 2026-12-22.",
