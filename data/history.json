@@ -14413,7 +14413,7 @@
     },
     {
       "date": "2026-12-31",
-      "label": "Dec 31, 2026 12:53 PM CT",
+      "label": "Dec 31, 2026 5:57 PM CT",
       "outlooks": [
         {
           "id": "quake:2d2d22828651893c",
@@ -14446,6 +14446,11 @@
           "severity": "STANDBY"
         },
         {
+          "id": "gdacs:a4e42005d12a7390",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "gdacs:f03bc255ecf1b8e9",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14468,11 +14473,6 @@
         {
           "id": "gdacs:fd311712245efece",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:3b92898e270f0834",
-          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14511,17 +14511,17 @@
           "severity": "ALERT"
         },
         {
-          "id": "headline:a680b4a47016b993",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "cyber:3d54bfda36275572",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
           "id": "cyber:2ddcbc0ce6089e08",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:17a337936365de59",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14551,22 +14551,12 @@
           "severity": "ALERT"
         },
         {
-          "id": "headline:c0dc3387bd710568",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:3869b826d8ef20c0",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
           "id": "headline:bb369760a9d31250",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:f6e9311d81321781",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14578,6 +14568,11 @@
         {
           "id": "headline:18dd78e6d8e4b0f1",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:f6e9311d81321781",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14611,11 +14606,6 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:d86570dc5db2e678",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
           "id": "headline:313eb5f83ee0a470",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
@@ -14633,6 +14623,11 @@
         {
           "id": "neo:2e05f383a6fc4bef",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "neo:65ab8d57de7331df",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14656,18 +14651,28 @@
           "severity": "ALERT"
         },
         {
+          "id": "headline:72109fde1bd2ab96",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:61a3a4e199a81182",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:fe42ea70af7d07ec",
+          "id": "headline:9396ebf948bbfd7b",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:37b65fd68fda84a8",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "headline:48e00a5dae6b633e",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:fe42ea70af7d07ec",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14719,6 +14724,12 @@
           "title": "M5.5 190 km SSE of Baubau, Indonesia"
         },
         {
+          "id": "gdacs:a4e42005d12a7390",
+          "kind": "gdacs",
+          "severity": "STANDBY",
+          "title": "Earthquake in Vanuatu"
+        },
+        {
           "id": "gdacs:f03bc255ecf1b8e9",
           "kind": "gdacs",
           "severity": "STANDBY",
@@ -14747,12 +14758,6 @@
           "kind": "gdacs",
           "severity": "STANDBY",
           "title": "Earthquake in Fiji"
-        },
-        {
-          "id": "gdacs:3b92898e270f0834",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Forest fires in South Sudan, Central African Republic"
         },
         {
           "id": "cyber:47d03f0504d1ac2e",
@@ -14797,12 +14802,6 @@
           "title": "CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability"
         },
         {
-          "id": "headline:a680b4a47016b993",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "After AI cyberattack, Orlando Health's medical record system moves toward recovery - WUSF"
-        },
-        {
           "id": "cyber:3d54bfda36275572",
           "kind": "cyber",
           "severity": "STANDBY",
@@ -14813,6 +14812,12 @@
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
+        },
+        {
+          "id": "headline:17a337936365de59",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters"
         },
         {
           "id": "headline:14f16afc6be7e293",
@@ -14845,12 +14850,6 @@
           "title": "Civilian casualties in the Gulf during the Iran war: briefing - Airwars"
         },
         {
-          "id": "headline:c0dc3387bd710568",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations - NPR"
-        },
-        {
           "id": "headline:3869b826d8ef20c0",
           "kind": "war-iran",
           "severity": "STANDBY",
@@ -14863,12 +14862,6 @@
           "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters"
         },
         {
-          "id": "headline:f6e9311d81321781",
-          "kind": "usgov",
-          "severity": "STANDBY",
-          "title": "Rubio's plans for early 2027 leave door open for presidential run: Sources - ABC News - Breaking News, Latest News and Videos"
-        },
-        {
           "id": "headline:eb3f7f10303f6d32",
           "kind": "war-iran",
           "severity": "STANDBY",
@@ -14879,6 +14872,12 @@
           "kind": "usgov",
           "severity": "STANDBY",
           "title": "Most Latin American, Caribbean allies of US back Rubio’s call for democratic Cuba after US strike - VOA - Voice of America English News"
+        },
+        {
+          "id": "headline:f6e9311d81321781",
+          "kind": "usgov",
+          "severity": "STANDBY",
+          "title": "Rubio's plans for early 2027 leave door open for presidential run: Sources - ABC News - Breaking News, Latest News and Videos"
         },
         {
           "id": "headline:3730cbaeb09af804",
@@ -14917,12 +14916,6 @@
           "title": "Israel’s new leader faces turmoil at home and escalates abroad, killing Hezbollah’s commander in Lebanon - NBC News"
         },
         {
-          "id": "headline:d86570dc5db2e678",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Ahead of Holiday Truce, Russia Pummels Ukraine With Missiles - The New York Times"
-        },
-        {
           "id": "headline:313eb5f83ee0a470",
           "kind": "war-ukraine",
           "severity": "STANDBY",
@@ -14947,6 +14940,12 @@
           "title": "Close approach 2026 XP5"
         },
         {
+          "id": "neo:65ab8d57de7331df",
+          "kind": "neo",
+          "severity": "STANDBY",
+          "title": "Close approach 2026 YS3"
+        },
+        {
           "id": "neo:658e78f8510e2646",
           "kind": "neo",
           "severity": "STANDBY",
@@ -14968,7 +14967,13 @@
           "id": "headline:cb893f89e6226dfb",
           "kind": "global",
           "severity": "ALERT",
-          "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners - AP News"
+          "title": "Russia-Ukraine war: New year ceasefire appears to hold - BBC"
+        },
+        {
+          "id": "headline:72109fde1bd2ab96",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News"
         },
         {
           "id": "headline:61a3a4e199a81182",
@@ -14977,16 +14982,22 @@
           "title": "Remarks at a UN Security Council Meeting on Cuba - United States Mission to the United Nations (.gov)"
         },
         {
+          "id": "headline:9396ebf948bbfd7b",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "China Sets Framework for Retaliation Against Financial Sanctions - Bloomberg"
+        },
+        {
+          "id": "headline:48e00a5dae6b633e",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Congo and rebel groups agree to one-month ceasefire for delivery of humanitarian aid - AP News"
+        },
+        {
           "id": "headline:fe42ea70af7d07ec",
           "kind": "global",
           "severity": "STANDBY",
           "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed - Reuters"
-        },
-        {
-          "id": "headline:37b65fd68fda84a8",
-          "kind": "global",
-          "severity": "STANDBY",
-          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News"
         },
         {
           "id": "infra:d678797fc5e18ff5",
@@ -15005,11 +15016,6 @@
         {
           "category": "iran-war",
           "name": "iran war",
-          "volume": null
-        },
-        {
-          "category": "ukraine-war",
-          "name": "ukraine war",
           "volume": null
         },
         {
