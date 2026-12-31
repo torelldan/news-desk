@@ -14413,7 +14413,7 @@
     },
     {
       "date": "2026-12-31",
-      "label": "Dec 31, 2026 11:05 AM CT",
+      "label": "Dec 31, 2026 12:53 PM CT",
       "outlooks": [
         {
           "id": "quake:2d2d22828651893c",
@@ -14511,17 +14511,17 @@
           "severity": "ALERT"
         },
         {
+          "id": "headline:a680b4a47016b993",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "cyber:3d54bfda36275572",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
           "id": "cyber:2ddcbc0ce6089e08",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:17a337936365de59",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14561,17 +14561,17 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:bb369760a9d31250",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:f6e9311d81321781",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
           "id": "headline:eb3f7f10303f6d32",
-          "outlook": "First reading. Watch the next 72 hours.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:b961c7a8c6b1ea20",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14591,8 +14591,8 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:6d18c4f4543d6863",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:f20cb46511acb35c",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
@@ -14603,11 +14603,6 @@
         {
           "id": "headline:4d94600cdd95a0b3",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:ce05d58544d75da6",
-          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14802,6 +14797,12 @@
           "title": "CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability"
         },
         {
+          "id": "headline:a680b4a47016b993",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "After AI cyberattack, Orlando Health's medical record system moves toward recovery - WUSF"
+        },
+        {
           "id": "cyber:3d54bfda36275572",
           "kind": "cyber",
           "severity": "STANDBY",
@@ -14812,12 +14813,6 @@
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
-        },
-        {
-          "id": "headline:17a337936365de59",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters"
         },
         {
           "id": "headline:14f16afc6be7e293",
@@ -14862,6 +14857,12 @@
           "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS"
         },
         {
+          "id": "headline:bb369760a9d31250",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters"
+        },
+        {
           "id": "headline:f6e9311d81321781",
           "kind": "usgov",
           "severity": "STANDBY",
@@ -14872,12 +14873,6 @@
           "kind": "war-iran",
           "severity": "STANDBY",
           "title": "Iran Update, December 30, 2026 - Institute for the Study of War"
-        },
-        {
-          "id": "headline:b961c7a8c6b1ea20",
-          "kind": "war-iran",
-          "severity": "STANDBY",
-          "title": "Trump Weighs New Round of Major Strikes Against Iran - The New York Times"
         },
         {
           "id": "headline:18dd78e6d8e4b0f1",
@@ -14898,10 +14893,10 @@
           "title": "As Democrats vow to investigate Trump, here’s what Congress can and can’t do - PBS"
         },
         {
-          "id": "headline:6d18c4f4543d6863",
+          "id": "headline:f20cb46511acb35c",
           "kind": "israel",
           "severity": "STANDBY",
-          "title": "Israel's government bracing for more protests by far-right as tensions rise - NPR"
+          "title": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence - Time Magazine"
         },
         {
           "id": "headline:7578d2508de207d1",
@@ -14914,12 +14909,6 @@
           "kind": "diplomacy",
           "severity": "STANDBY",
           "title": "Opinion | How to keep G7, G20 and Brics talking – without splitting into rival blocs - South China Morning Post"
-        },
-        {
-          "id": "headline:ce05d58544d75da6",
-          "kind": "israel",
-          "severity": "STANDBY",
-          "title": "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news - PBS"
         },
         {
           "id": "headline:054365261c61a3f4",
@@ -14979,7 +14968,7 @@
           "id": "headline:cb893f89e6226dfb",
           "kind": "global",
           "severity": "ALERT",
-          "title": "Russia-Ukraine war: New year ceasefire appears to hold - BBC"
+          "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners - AP News"
         },
         {
           "id": "headline:61a3a4e199a81182",
