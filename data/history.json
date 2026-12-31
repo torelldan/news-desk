@@ -14484,8 +14484,13 @@
     },
     {
       "date": "2026-12-30",
-      "label": "Dec 30, 2026 12:33 PM CT",
+      "label": "Dec 30, 2026 9:39 PM CT",
       "outlooks": [
+        {
+          "id": "quake:2d2d22828651893c",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
         {
           "id": "quake:b66d80056977a2f8",
           "outlook": "First reading. Watch the next 72 hours.",
@@ -14512,43 +14517,33 @@
           "severity": "STANDBY"
         },
         {
-          "id": "quake:0166c3325d4b9621",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:6b196c5dfdfcd902",
+          "id": "gdacs:4a08ca6497df88b4",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:58609dff8778eb5e",
+          "id": "gdacs:fd311712245efece",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:eeca742d8611223f",
+          "id": "gdacs:3dcaec53b79afe84",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:cd009c7c816eddb8",
+          "id": "gdacs:417dc2e91d1b5606",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:c63f8f9f0fe20c22",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "gdacs:cb41a81250a02dc8",
+          "id": "gdacs:e59a7b30c8fa4999",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "gdacs:7cf3d9e2a6ae548d",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "id": "gdacs:d0935973902fff13",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14592,12 +14587,12 @@
           "severity": "ALERT"
         },
         {
-          "id": "headline:14f16afc6be7e293",
+          "id": "cyber:35ee7988d77752d1",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:2c003981e13854a6",
+          "id": "headline:14f16afc6be7e293",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14607,17 +14602,17 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:940c593cae2cd095",
+          "id": "headline:732a03dce88bb0f0",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:664f9e27a900ab83",
+          "id": "cyber:e69d6815e56d79d6",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "cyber:e69d6815e56d79d6",
+          "id": "headline:af73b0b39dd898dc",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
@@ -14637,12 +14632,12 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:7c99eefcf182984c",
+          "id": "headline:18dd78e6d8e4b0f1",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:f88254433c2d0437",
+          "id": "headline:399432456caee3d0",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14652,12 +14647,7 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:e5200dac9622b594",
-          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
-          "severity": "STANDBY"
-        },
-        {
-          "id": "headline:faa32b21aaedca25",
+          "id": "headline:8b723b98c0afde9a",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14677,8 +14667,8 @@
           "severity": "STANDBY"
         },
         {
-          "id": "headline:f6e9311d81321781",
-          "outlook": "First reading. Watch the next 72 hours.",
+          "id": "headline:7dce887ddcc367a3",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
@@ -14742,6 +14732,11 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:84f255529a7643a5",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "headline:37b65fd68fda84a8",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
@@ -14763,6 +14758,12 @@
         }
       ],
       "threats": [
+        {
+          "id": "quake:2d2d22828651893c",
+          "kind": "quake",
+          "severity": "STANDBY",
+          "title": "M6.0 144 km S of Boyolangu, Indonesia"
+        },
         {
           "id": "quake:b66d80056977a2f8",
           "kind": "quake",
@@ -14794,52 +14795,40 @@
           "title": "M5.5 190 km SSE of Baubau, Indonesia"
         },
         {
-          "id": "quake:0166c3325d4b9621",
-          "kind": "quake",
-          "severity": "STANDBY",
-          "title": "M5.5 199 km N of Palu, Indonesia"
-        },
-        {
-          "id": "gdacs:6b196c5dfdfcd902",
+          "id": "gdacs:4a08ca6497df88b4",
           "kind": "gdacs",
           "severity": "STANDBY",
-          "title": "Earthquake in Greece"
+          "title": "Earthquake in Southwest Indian Ridge"
         },
         {
-          "id": "gdacs:58609dff8778eb5e",
+          "id": "gdacs:fd311712245efece",
           "kind": "gdacs",
           "severity": "STANDBY",
-          "title": "Earthquake in Philippines"
+          "title": "Earthquake in Fiji"
         },
         {
-          "id": "gdacs:eeca742d8611223f",
+          "id": "gdacs:3dcaec53b79afe84",
           "kind": "gdacs",
           "severity": "STANDBY",
-          "title": "Earthquake in Solomon Islands"
+          "title": "Earthquake in Central Mid-Atlantic Ridge"
         },
         {
-          "id": "gdacs:cd009c7c816eddb8",
+          "id": "gdacs:417dc2e91d1b5606",
           "kind": "gdacs",
           "severity": "STANDBY",
-          "title": "Earthquake in West Chile Rise"
+          "title": "Earthquake in México"
         },
         {
-          "id": "gdacs:c63f8f9f0fe20c22",
+          "id": "gdacs:e59a7b30c8fa4999",
           "kind": "gdacs",
           "severity": "STANDBY",
-          "title": "Earthquake in Japan"
+          "title": "Earthquake in South Indian Ocean"
         },
         {
-          "id": "gdacs:cb41a81250a02dc8",
+          "id": "gdacs:d0935973902fff13",
           "kind": "gdacs",
           "severity": "STANDBY",
-          "title": "Forest fires in Australia"
-        },
-        {
-          "id": "gdacs:7cf3d9e2a6ae548d",
-          "kind": "gdacs",
-          "severity": "STANDBY",
-          "title": "Earthquake in South Sandwich Islands Region"
+          "title": "Earthquake in Tonga Islands Region"
         },
         {
           "id": "cyber:095e4796d7c41245",
@@ -14890,16 +14879,16 @@
           "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure"
         },
         {
+          "id": "cyber:35ee7988d77752d1",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Rhode Island cancels New Year court dates after cyberattack"
+        },
+        {
           "id": "headline:14f16afc6be7e293",
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight - Yahoo Finance"
-        },
-        {
-          "id": "headline:2c003981e13854a6",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Vendor Data Breach Early Detection Guide - Recorded Future"
         },
         {
           "id": "cyber:b79a358d74dcea74",
@@ -14908,22 +14897,22 @@
           "title": "ezTaxReturn Data Breach Impacts 2.6 Million People"
         },
         {
-          "id": "headline:940c593cae2cd095",
+          "id": "headline:732a03dce88bb0f0",
           "kind": "cyber",
           "severity": "STANDBY",
-          "title": "U of A hit by ‘sophisticated cyberattack,’ will take months to fully resolve, dean was told - Arizona Daily Star"
-        },
-        {
-          "id": "cyber:664f9e27a900ab83",
-          "kind": "cyber",
-          "severity": "STANDBY",
-          "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty"
+          "title": "Google is the latest victim of a cyberattack - The Washington Post"
         },
         {
           "id": "cyber:e69d6815e56d79d6",
           "kind": "cyber",
           "severity": "STANDBY",
           "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+        },
+        {
+          "id": "headline:af73b0b39dd898dc",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research - The New York Times"
         },
         {
           "id": "headline:75dd2efba1a12b1e",
@@ -14944,16 +14933,16 @@
           "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi - PBS"
         },
         {
-          "id": "headline:7c99eefcf182984c",
-          "kind": "war-iran",
-          "severity": "STANDBY",
-          "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post"
-        },
-        {
-          "id": "headline:f88254433c2d0437",
+          "id": "headline:18dd78e6d8e4b0f1",
           "kind": "usgov",
           "severity": "STANDBY",
-          "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba - The New York Times"
+          "title": "Most Latin American, Caribbean allies of US back Rubio’s call for democratic Cuba after US strike - VOA - Voice of America English News"
+        },
+        {
+          "id": "headline:399432456caee3d0",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "Trump convenes Iran meeting as he considers fresh strikes - Axios"
         },
         {
           "id": "headline:cc9bab0187d4d53d",
@@ -14962,16 +14951,10 @@
           "title": "As Democrats vow to investigate Trump, here’s what Congress can and can’t do - PBS"
         },
         {
-          "id": "headline:e5200dac9622b594",
+          "id": "headline:8b723b98c0afde9a",
           "kind": "war-iran",
           "severity": "STANDBY",
-          "title": "Rubio Says No Need for Major Combat Operations on Iran Given US Economic Campaign - EnergyNow.com"
-        },
-        {
-          "id": "headline:faa32b21aaedca25",
-          "kind": "war-ukraine",
-          "severity": "STANDBY",
-          "title": "Russia, Ukraine exchange deadly strikes hours before New Year truce - AFP.com"
+          "title": "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review - Al-Monitor"
         },
         {
           "id": "headline:f20cb46511acb35c",
@@ -14992,10 +14975,10 @@
           "title": "Why the UN Climate Summit Still Matters: Takeaways from COP31 - Metropolis Magazine"
         },
         {
-          "id": "headline:f6e9311d81321781",
+          "id": "headline:7dce887ddcc367a3",
           "kind": "usgov",
           "severity": "STANDBY",
-          "title": "Rubio's plans for early 2027 leave door open for presidential run: Sources - ABC News - Breaking News, Latest News and Videos"
+          "title": "President Trump & Secretary Rubio are flat out lying. - U.S. Senator Chris Van Hollen (.gov)"
         },
         {
           "id": "headline:4d94600cdd95a0b3",
@@ -15061,13 +15044,19 @@
           "id": "headline:c7951af2a5e60e19",
           "kind": "global",
           "severity": "ALERT",
-          "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins - AP News"
+          "title": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap - Al Jazeera"
         },
         {
           "id": "headline:61a3a4e199a81182",
           "kind": "global",
           "severity": "STANDBY",
-          "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting - NPR"
+          "title": "Remarks at a UN Security Council Meeting on Cuba - United States Mission to the United Nations (.gov)"
+        },
+        {
+          "id": "headline:84f255529a7643a5",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Ukraine war: New Year ceasefire begins after POW swap - DW.com"
         },
         {
           "id": "headline:37b65fd68fda84a8",
@@ -15098,11 +15087,6 @@
         {
           "category": "iran-war",
           "name": "iran war",
-          "volume": null
-        },
-        {
-          "category": "ukraine-war",
-          "name": "ukraine war",
           "volume": null
         },
         {
