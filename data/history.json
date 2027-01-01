@@ -14256,8 +14256,13 @@
     },
     {
       "date": "2027-01-01",
-      "label": "Jan 1, 2027 11:16 AM CT",
+      "label": "Jan 1, 2027 12:19 PM CT",
       "outlooks": [
+        {
+          "id": "headline:f362ac9904b01e40",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
         {
           "id": "cyber:6c7173a993f81213",
           "outlook": "First reading. Watch the next 72 hours.",
@@ -14320,6 +14325,12 @@
         }
       ],
       "threats": [
+        {
+          "id": "headline:f362ac9904b01e40",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Another US State Has Declared an AI-Powered Cyberattack Emergency - Business Insider"
+        },
         {
           "id": "cyber:6c7173a993f81213",
           "kind": "cyber",
@@ -14397,7 +14408,12 @@
         {
           "category": "tornado",
           "name": "Tornado Warning",
-          "volume": 2777
+          "volume": 3569
+        },
+        {
+          "category": "tornado",
+          "name": "tornado warning irvine",
+          "volume": "2000+"
         }
       ],
       "triggers": [
