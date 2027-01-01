@@ -1,68 +1,40 @@
 {
   "calls": [],
-  "escalated": [
-    {
-      "note": "STANDBY → ALERT since 2026-12-24",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations - BBC"
-    }
-  ],
+  "escalated": [],
   "fizzled": [
     {
-      "note": "On the board 2026-12-24 at ALERT, absent now.",
+      "note": "On the board 2026-12-25 at ALERT, absent now.",
+      "related": 2,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "sourceCount": 1,
+      "title": "CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
+    },
+    {
+      "note": "On the board 2026-12-25 at ALERT, absent now.",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day"
     },
     {
-      "note": "On the board 2026-12-24 at ALERT, absent now.",
-      "related": 0,
+      "note": "On the board 2026-12-25 at ALERT, absent now.",
+      "related": 1,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins"
-    },
-    {
-      "note": "On the board 2026-12-24 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Trump says Doral charged 'peanuts a day' for the G20 summit. A top Democrat wants the receipts - AP News"
-    },
-    {
-      "note": "On the board 2026-12-24 at ALERT, absent now.",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "South Korea Sets Terms for SK Broadband Cable Split"
+      "sourceCount": 1,
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires"
     }
   ],
   "newSince": [
     {
-      "note": "New since 2026-12-24 · now ALERT",
+      "note": "New since 2026-12-25 · now ALERT",
       "related": 0,
       "relatedSources": [],
       "severity": "ALERT",
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
-    },
-    {
-      "note": "New since 2026-12-24 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Civilian casualties in the Gulf during the Iran war: briefing - Airwars"
-    },
-    {
-      "note": "New since 2026-12-24 · now STANDBY",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "STANDBY",
-      "source": "",
-      "title": "Opinion | How to keep G7, G20 and Brics talking – without splitting into rival blocs - South China Morning Post"
+      "title": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian"
     }
   ],
-  "note": "Compared with the stored board on 2026-12-24.",
-  "since": "2026-12-24"
+  "note": "Compared with the stored board on 2026-12-25.",
+  "since": "2026-12-25"
 }

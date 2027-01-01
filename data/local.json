@@ -1,19 +1,19 @@
 {
   "gaps": [
     "Power_TN row hidden (2025-10-06, affected 0, served 0).",
-    "TEMA: the news page returned HTTP 403, so there is no state notice on this check."
+    "TEMA: curl: (35) Recv failure: Connection reset by peer"
   ],
   "items": [
     {
       "action": "no action needed",
       "confidence": "reported",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "id": "local-nws-none",
       "kind": "nws",
-      "label": "Dec 31, 2026 9:44 PM CT",
+      "label": "Jan 1, 2027 11:16 AM CT",
       "lane": "local",
       "note": "api.weather.gov answered for 35.802,-86.907 and returned no alerts.",
-      "published": "2026-12-31T21:44:47-06:00",
+      "published": "2027-01-01T11:16:09-06:00",
       "severity": "STANDBY",
       "soWhat": "",
       "source": "NWS",

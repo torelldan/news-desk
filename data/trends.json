@@ -1,5 +1,19 @@
 {
   "bySection": {
+    "01 Economic watch": {
+      "Latin America": [
+        {
+          "matched": "",
+          "name": "New Year's Day",
+          "place": "worldwide",
+          "source": "X worldwide",
+          "terms": [
+            "year's"
+          ],
+          "volume": 77125
+        }
+      ]
+    },
     "07 Frontier lab": {
       "ai": [
         {
@@ -11,7 +25,7 @@
             "introducing grok",
             "spacex super"
           ],
-          "volume": 49488
+          "volume": 83007
         },
         {
           "matched": "",
@@ -22,19 +36,19 @@
             "introducing grok",
             "spacex super"
           ],
-          "volume": 49227
+          "volume": 83007
         }
       ],
       "technology": [
         {
           "matched": "",
-          "name": "Here's to 2027",
+          "name": "HERE COME THE IRISH",
           "place": "US",
           "source": "X US",
           "terms": [
             "here"
           ],
-          "volume": 17728
+          "volume": null
         }
       ]
     },
@@ -42,25 +56,25 @@
       "American Alchemy": [
         {
           "matched": "",
-          "name": "Here's to 2027",
+          "name": "HERE COME THE IRISH",
           "place": "US",
           "source": "X US",
           "terms": [
             "here"
           ],
-          "volume": 17728
+          "volume": null
         }
       ],
-      "Shawn Ryan Show": [
+      "Julian Dorey": [
         {
-          "matched": "",
-          "name": "Ethan Burke",
+          "matched": "matches: tornado",
+          "name": "Tornado Warning",
           "place": "US",
           "source": "X US",
           "terms": [
-            "burke"
+            "warning"
           ],
-          "volume": null
+          "volume": 2777
         }
       ]
     },
@@ -68,925 +82,803 @@
       "American Alchemy": [
         {
           "matched": "",
-          "name": "Here's to 2027",
+          "name": "HERE COME THE IRISH",
           "place": "US",
           "source": "X US",
           "terms": [
             "here"
           ],
-          "volume": 17728
+          "volume": null
         }
       ],
-      "Lex Fridman": [
+      "Huberman Lab": [
         {
           "matched": "",
-          "name": "Here's to 2027",
+          "name": "Start 2027",
           "place": "US",
           "source": "X US",
           "terms": [
-            "here's"
+            "start"
           ],
-          "volume": 17728
+          "volume": 47445
         }
-      ],
-      "Shawn Ryan": [
+      ]
+    },
+    "Storms": {
+      "spc-watch": [
         {
-          "matched": "",
-          "name": "jason statham movies",
+          "matched": "matches: tornado",
+          "name": "Tornado Warning",
           "place": "US",
-          "source": "Google US",
+          "source": "X US",
           "terms": [
-            "jason"
+            "tornado"
           ],
-          "volume": "200+"
+          "volume": 2777
         }
       ]
     }
   },
-  "dynamicTermCount": 40,
+  "dynamicTermCount": 34,
   "googleNote": "Google Trends US daily list answered (10 topics). None of today's search trends matched.",
   "googleSeen": 10,
   "google_all": [
     {
       "headlines": [
         {
-          "source": "KOMO",
-          "title": "Drew Carey wants to compete on 'The Price is Right': 'I'll see you at the showcase'",
-          "url": "https://komonews.com/news/entertainment/drew-carey-wants-to-compete-on-the-price-is-right-ill-see-you-at-the-showcase"
+          "source": "Geo News",
+          "title": "What happens to 'The Bachelor' filming if Sam Hartman and Commanders reach Payoffs?",
+          "url": "https://www.geo.tv/latest/697288-what-happens-to-the-bachelor-filming-if-sam-hartman-team-reach-payoffs"
         },
         {
-          "source": "KMPH Fox 26",
-          "title": "Drew Carey wants to compete on 'The Price is Right': 'I'll see you at the showcase'",
-          "url": "https://kmph.com/news/entertainment/drew-carey-wants-to-compete-on-the-price-is-right-ill-see-you-at-the-showcase"
+          "source": "NewsBreak: Local News & Alerts",
+          "title": "Jesse Palmer teases ‘unbelievable’ new Bachelor season after 2026 franchise hiatus",
+          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5095338121612-jesse-palmer-teases-unbelievable-new-bachelor-season-after-2026-franchise-hiatus"
         },
         {
-          "source": "KOKI FOX 23",
-          "title": "Drew Carey wants to compete on 'The Price is Right': 'I'll see you at the showcase'",
-          "url": "https://fox23.com/news/entertainment/drew-carey-wants-to-compete-on-the-price-is-right-ill-see-you-at-the-showcase"
+          "source": "cwibc.co.id",
+          "title": "Jesse Palmer Predicts NFL Teammates Will Roast Sam Hartman",
+          "url": "https://cwibc.co.id/en/palmer-predicts-hartman-teammate-reaction"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "drew carey",
+      "name": "jesse palmer",
+      "place": "US",
+      "volume": "10000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Centre Daily Times",
+          "title": "Why Penn State head coach Matt Campbell decided to fire Terry Smith",
+          "url": "https://www.centredaily.com/sports/college/penn-state-university/psu-football/article318823321.html"
+        },
+        {
+          "source": "PennLive.com",
+          "title": "Terry Smith’s impact at Penn State, and what’s next for both",
+          "url": "https://www.pennlive.com/pennstatefootball/2027/01/terry-smiths-impact-at-penn-state-and-whats-next-for-both.html"
+        },
+        {
+          "source": "gopsusports.com",
+          "title": "Terry Smith Concludes 13-Year Tenure on Penn State Football Staff",
+          "url": "https://gopsusports.com/news/2026/12/31/terry-smith-concludes-13-year-tenure-on-penn-state-football-staff"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "terry smith fired by campbell",
+      "place": "US",
+      "volume": "5000+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "Awful Announcing",
+          "title": "TNT has introduced the CBS college basketball theme song on its broadcasts",
+          "url": "https://awfulannouncing.com/college-basketball/tnt-cbs-theme-song.html"
+        },
+        {
+          "source": "NewsBreak: Local News & Alerts",
+          "title": "TNT makes major change to college basketball broadcast",
+          "url": "https://www.newsbreak.com/awful-announcing-1601134/5101049532503-tnt-makes-major-change-to-college-basketball-broadcast"
+        },
+        {
+          "source": "Yahoo",
+          "title": "Don’t Miss All Seasons of Hit TNT Crime Series Before They Leave Netflix",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/don-t-miss-seasons-hit-140000802.html"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "tnt",
       "place": "US",
       "volume": "2000+"
     },
     {
       "headlines": [
         {
-          "source": "AL.com",
-          "title": "Dead actor’s wife reacts to family’s first Christmas without him: ‘Emotions have come bubbling up’",
-          "url": "https://www.al.com/life/2026/12/dead-actors-wife-reacts-to-familys-first-christmas-without-him-emotions-have-come-bubbling-up.html"
+          "source": "NBC 7 San Diego",
+          "title": "Rain intensity timeline: When will the heaviest downpours arrive in San Diego County?",
+          "url": "https://www.nbcsandiego.com/weather/series-of-storms-expected-in-san-diego-county-when-will-the-heaviest-rain-arrive/4119546/"
         },
         {
-          "source": "IMDb",
-          "title": "James Van Der Beek’s Widow Kimberly Reflects on First Christmas Since Actor’s Death",
-          "url": "https://www.imdb.com/news/ni66172678/?ref_=nwc_art_perm"
+          "source": "San Diego Union-Tribune",
+          "title": "Massive storm will begin pounding San Diego County shortly before noon Friday",
+          "url": "https://www.sandiegouniontribune.com/2026/12/31/volatile-storm-moves-into-san-diego-county-with-heavy-rain-strong-winds-and-towering-surf/"
         },
         {
-          "source": "People.com",
-          "title": "James Van Der Beek’s Wife Kimberly Reflects on Christmas After His Death",
-          "url": "https://people.com/james-van-der-beek-wife-kimberly-reflects-on-christmas-after-his-death-12431856"
+          "source": "FOX 5 San Diego & KUSI News",
+          "title": "San Diego River expected to flood low-lying roads near Fashion Valley Mall",
+          "url": "https://fox5sandiego.com/weather/san-diego-river-expected-to-flood-low-lying-roads-near-fashion-valley-mall/"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "james van der beek",
+      "name": "san diego weather",
       "place": "US",
-      "volume": "2000+"
+      "volume": "1000+"
     },
     {
       "headlines": [
         {
-          "source": "Yahoo",
-          "title": "Hayden Panettiere’s parents make new legal move in late daughter’s $6M estate",
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hayden-panettiere-parents-legal-move-022648811.html"
+          "source": "ESPN",
+          "title": "How every CFP quarterfinal was won and what comes next",
+          "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis"
         },
         {
-          "source": "Us Weekly",
-          "title": "Hayden Panettiere’s Parents Support Wladimir Klitschko in Daughter’s $6 Million Estate Battle",
-          "url": "https://www.usmagazine.com/celebrity-news/news/hayden-panettieres-parents-make-move-in-6m-estate-battle/"
-        },
-        {
-          "source": "NewsNation",
-          "title": "Hayden Panettiere parents side with daughter’s ex-fiancé in estate case",
-          "url": "https://www.newsnationnow.com/entertainment-news/hayden-panettiere-estate-fight/"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "hayden panettiere",
-      "place": "US",
-      "volume": "2000+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "People.com",
-          "title": "Rebecca Gayheart Celebrates Daughter Georgia’s 15th Birthday with Sweet Tribute Featuring Snap with Late Eric Dane",
-          "url": "https://people.com/rebecca-gayheart-daughter-georgia-birthday-tribute-including-photo-late-eric-dane-12430531"
-        },
-        {
-          "source": "InStyle",
-          "title": "Rebecca Gayheart Shares Rare Photo of Eric Dane and Their Daughter Georgia for Her 15th Birthday",
-          "url": "https://www.instyle.com/rebecca-gayheart-rare-photo-eric-dane-daughter-georgia-15th-birthday-12431499"
-        },
-        {
-          "source": "Page Six",
-          "title": "Eric Dane’s widow Rebecca Gayheart marks teen daughter’s first birthday since actor’s death with touching tribute",
-          "url": "https://pagesix.com/2026/12/30/celebrity-news/eric-danes-widow-rebecca-gayheart-marks-teen-daughters-first-birthday-since-actors-death/"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "eric dane",
-      "place": "US",
-      "volume": "2000+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "Baltimore Ravens",
-          "title": "Adam Randall, Bilhal Kone Set to Make NFL Debuts vs. Bengals",
-          "url": "https://www.baltimoreravens.com/news/ravens-bengals-inactives-adam-randall-bilhal-kone-debut-secondary-kyle-hamilton-marlon-humphrey-chidobe-awuzie-2026"
-        },
-        {
-          "source": "CBS Sports",
-          "title": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
-        },
-        {
-          "source": "Baltimore Beatdown",
-          "title": "Ravens rule out Kyle Hamilton, 3 other starters vs. Bengals",
-          "url": "https://www.baltimorebeatdown.com/baltimore-ravens-game-information/89303/ravens-rule-out-kyle-hamilton-3-other-starters-vs-bengals"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "boye mafe",
-      "place": "US",
-      "volume": "500+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "IMDb",
-          "title": "\"John Wick Meets Rambo\" in a 91-Minute Action Thriller Masterpiece Being Cut From Free Streaming",
-          "url": "https://www.imdb.com/news/ni66172228/?ref_=tt_nwr_1"
-        },
-        {
-          "source": "Collider",
-          "title": "Keanu Reeves’ (Very) R-Rated 101-Minute Action Thriller Becomes a Chart-Topper Before Streaming Exit",
-          "url": "https://collider.com/john-wick-streaming-success-peacock-december-2026/"
-        },
-        {
-          "source": "Yahoo",
-          "title": "Forget 'John Wick,' The Best Assassin Action Thriller Is Being Cut From Free Streaming",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/forget-john-wick-best-assassin-013016933.html"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "keanu reeves",
-      "place": "US",
-      "volume": "500+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "Yahoo",
-          "title": "One Of My All-Time Favorite Matt Damon Movies Is Streaming For Free Right Now",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/one-time-favorite-matt-damon-010100225.html"
-        },
-        {
-          "source": "Polygon.com",
-          "title": "Matt Damon's Blockbuster Space Survival Story Is About to Leave Free Streaming",
-          "url": "https://www.polygon.com/the-martian-matt-damon-leaving-tubi-january-2027/"
-        },
-        {
-          "source": "AOL.com",
-          "title": "Matt Damon’s 142-Minute Sci-Fi Masterpiece 'The Martian' Is Officially Leaving Free Streaming",
-          "url": "https://www.aol.com/articles/matt-damon-142-minute-sci-041918000.html"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "matt damon",
-      "place": "US",
-      "volume": "500+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "Barrett Media",
-          "title": "iHeartMedia’s ‘Mornings with Mario Lopez’ Sets Initial Affiliate Roster",
-          "url": "https://barrettmedia.com/2026/12/30/iheartmedia-mario-lopez-morning-show-affiliates/"
-        },
-        {
-          "source": "RadioInsight",
-          "title": "Over Four Dozen Stations To Launch Mornings With Mario Lopez",
-          "url": "https://radioinsight.com/headlines/379332/over-four-dozen-stations-to-launch-mornings-with-mario-lopez/"
-        },
-        {
-          "source": "KTLA",
-          "title": "Join Mario Lopez in the New Year’s Eve speakeasy during Coast-to-Coast Countdown to 2027",
-          "url": "https://ktla.com/nyecoasttocoast/join-mario-lopez-in-the-new-years-eve-speakeasy-during-coast-to-coast-countdown-to-2027/"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "mario lopez",
-      "place": "US",
-      "volume": "200+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "Yahoo",
-          "title": "Jason Statham Officially Has 2 (Very) R-Rated Thrillers Dominating Streaming at Once",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/jason-statham-officially-2-very-120019668.html"
-        },
-        {
-          "source": "Comic Book Resources",
-          "title": "John Wick Meets The Last of Us in Prime Video's New Jason Statham Action Thriller",
-          "url": "https://www.cbr.com/jason-statham-shelter-2026-john-wick-meets-the-last-of-us/"
-        },
-        {
-          "source": "Collider",
-          "title": "Jason Statham’s 2026 Action Thriller Officially Revived as a Prime Video Hit",
-          "url": "https://collider.com/jason-statham-shelter-streaming-success-prime-video-december-2026/"
-        }
-      ],
-      "hits": [
-        {
-          "section": "Situation log",
-          "sub": "Shawn Ryan",
-          "terms": [
-            "jason"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "jason statham movies",
-      "place": "US",
-      "volume": "200+"
-    },
-    {
-      "headlines": [
-        {
-          "source": "The Boston Globe",
-          "title": "Gone but not forgotten: Notable sports deaths of 2026",
-          "url": "https://www.bostonglobe.com/2026/12/31/sports/sports-deaths-2026/"
-        },
-        {
-          "source": "Fox News",
-          "title": "In Memoriam 2026: Honoring Mike Ditka, Lou Holtz, Tom Jackson and the sports legends who left legacies",
-          "url": "https://www.foxnews.com/outkick-sports/memoriam-2026-honoring-mike-ditka-lou-holtz-tom-jackson-sports-legends-left-legacies"
+          "source": "Bleacher Report",
+          "title": "College Football Playoff Picture 2026-27 Latest Bracket After Fiesta Bowl Quarterfinal",
+          "url": "https://bleacherreport.com/articles/25550795-college-football-playoff-picture-2026-27-latest-bracket-after-fiesta-bowl-quarterfinal"
         },
         {
           "source": "Yahoo Sports",
-          "title": "In memoriam: Mike Ditka, Ted Turner, Kyle Busch were among those the sports world lost in 2026",
-          "url": "https://sports.yahoo.com/article/in-memoriam-mike-ditka-ted-turner-kyle-busch-were-among-those-the-sports-world-lost-in-2026-161312619.html"
+          "title": "'The U' is for Utah: Underdog Utes humble Miami with stunning College Football Playoff statement",
+          "url": "https://sports.yahoo.com/college-football/article/the-u-is-for-utah-underdog-utes-humble-miami-with-stunning-college-football-playoff-statement-073219046.html"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "mike ditka",
+      "name": "cfb playoffs schedule",
+      "place": "US",
+      "volume": "500+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "USA Today",
+          "title": "Western Michigan football coach Brian Kelly set to add former Notre Dame coach to staff",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/mac/2026/12/29/brian-kelly-western-michigan-chansi-stuckey-notre-dame/93415167007/"
+        },
+        {
+          "source": "FootballScoop.com",
+          "title": "Ferris State defensive coordinator Tony Annese headlines Brian Kelly's growing Western Michigan staff",
+          "url": "https://www.footballscoop.com/2026/12/30/brian-kelly-western-michigan-staff-tony-annese-chip-long-dylan-roney-chansi-stuckey"
+        },
+        {
+          "source": "Saturday Down South",
+          "title": "Brian Kelly adds 2 names from prominent SEC programs to first staff at Western Michigan, per reports",
+          "url": "https://www.saturdaydownsouth.com/news/college-football/brian-kelly-adds-2-names-from-prominent-sec-programs-to-first-staff-at-western-michigan/"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "notre dame football coach",
+      "place": "US",
+      "volume": "200+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "毎日新聞",
+          "title": "「被害者」と見られがちだが…「カストロ氏の娘」が語るキューバ",
+          "url": "https://mainichi.jp/articles/20261231/k00/00m/030/041000c"
+        },
+        {
+          "source": "Reuters",
+          "title": "キューバ反体制派を拘束、米攻撃の数時間後 所属団体発表",
+          "url": "https://www.reuters.com/jp/world/security/RHKWGTIOAVLI3GMJPPTK74CBLY-2026-12-30/"
+        },
+        {
+          "source": "Chosunbiz",
+          "title": "キューバのラウル・カストロ氏、新年声明で団結呼びかけ",
+          "url": "https://biz.chosun.com/jp/jp-international/2027/01/01/2SPUNK6PVNAVXKT25N4DOC6AEE/"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "tbs",
+      "place": "US",
+      "volume": "200+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "BBC",
+          "title": "Burnley v Sheffield United: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/ck3ww874z2zpt"
+        },
+        {
+          "source": "Sports Mole",
+          "title": "Preview: Burnley vs Sheffield United - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/burnley/preview/burnley-vs-sheff-utd-prediction-team-news-lineups_612112.html"
+        },
+        {
+          "source": "Yorkshire Post",
+          "title": "Burnley v Sheffield United: Boss on 'disrespect' as striker prepares to run the gauntlet - again",
+          "url": "https://www.yorkshirepost.co.uk/sport/football/sheffield-united/burnley-v-sheffield-united-chris-wilder-on-disrespect-as-ben-brereton-diaz-prepares-to-run-the-gauntlet-again-9533940"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "burnley vs sheffield united",
+      "place": "US",
+      "volume": "200+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "The Indian Express",
+          "title": "Salman Khan’s photo with bruised eye sparks concern among fans",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-photo-with-bruised-eye-sparks-concern-among-fans-11029934/"
+        },
+        {
+          "source": "NDTV",
+          "title": "'Bhai Ko Bhi Pyaar Mil Gaya': Salman Khan 'Hard-Launching' Iulia Vantur Was Not On Internet's 2027 Bingo Card",
+          "url": "https://www.ndtv.com/entertainment/bhai-ko-bhi-pyaar-mil-gaya-salman-khan-hard-launching-iulia-vantur-was-not-on-internets-2027-bingo-card-12538479"
+        },
+        {
+          "source": "Mid-Day",
+          "title": "Murder accused hacked to death inside Nanded court premises in Maharashtra",
+          "url": "https://www.mid-day.com/text-shots/nanded-murder-case-murder-accused-hacked-to-death-inside-nanded-court-premises-in-maharashtra-gang-rivalry-suspected-23666459"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "salman khan",
+      "place": "US",
+      "volume": "200+"
+    },
+    {
+      "headlines": [
+        {
+          "source": "IMDb",
+          "title": "‘The Price Is Right’ Model Amber Lancaster Announces Engagement",
+          "url": "https://www.imdb.com/de/news/ni66173147/?ref_=nwc_art_perm"
+        },
+        {
+          "source": "TV Insider",
+          "title": "‘The Price Is Right’ Model Amber Lancaster Announces Engagement",
+          "url": "https://www.tvinsider.com/swooon/1346471/the-price-is-right-model-amber-lancaster-engaged-second-marriage/"
+        },
+        {
+          "source": "IMDb",
+          "title": "‘The Price Is Right’ Model Amber Lancaster Announces Engagement",
+          "url": "https://www.imdb.com/news/ni66173147/?ref_=nwc_art_perm"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "amber lancaster",
       "place": "US",
       "volume": "200+"
     }
   ],
   "items": [
     {
-      "category": "iran-war",
-      "confidence": "reported",
-      "date": "2026-12-31",
-      "id": "velocity:4ee4bc978244e41e",
+      "category": "tornado",
+      "id": "trend:774bb6b92c05a190",
       "kind": "trend",
-      "lane": "news",
-      "look": "news",
-      "matched": "matches: Iran",
-      "name": "iran war",
-      "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-31T21:44:47-06:00",
-      "rise": "4 outlets this window",
-      "samples": [
-        {
-          "date": "2026-12-29",
-          "published": "2026-12-29T06:46:05-06:00",
-          "source": "Airwars",
-          "text": "Civilian casualties in the Gulf during the Iran war: briefing - Airwars",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15UzVXV2dtd0NLdkY0S3JGSWMyb3REOTJ2dTZkVVBaeEF4R3BSV1JrTl9aR3hBalNLTGg5T08xQUprUDdLRC1sRm1PeTdNaUFhOUpnXzNuSVZ0R3M0eXc?oc=5"
-        },
-        {
-          "date": "2026-12-31",
-          "published": "2026-12-31T11:41:41-06:00",
-          "source": "Axios",
-          "text": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes - Axios",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBcTltdjRfdlR0M0FyMmpEXzMwNG0xVVlzOHVqcnJuQm1VWGRVeHUxQk54cEJzMURHenZEMW12cGRicExmZldwT3pVXzlSdHBIM2tjSE9EMlZCZTNVeEJNUE1OaV91MnJ5X0dtQ1NQOUl5YVJtbDZiXw?oc=5"
-        },
-        {
-          "date": "2026-12-30",
-          "published": "2026-12-30T20:38:15-06:00",
-          "source": "Institute for the Study of War",
-          "text": "Iran Update, December 30, 2026 - Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa1EwTXdkc2NjZmlXRXZuUkh2Nk9FOExNWmRQYXBydXRyQXpMY2FrUFdIeWJZWjFETjZCMG5DTVJyN25aTU9oQnJjSEx2UV9iaXNQUDNHV0J6am9GODRkVi1hclNFeWlta09zYXhqMnlzbnBlNDhULTcxbkRyR3ZZSXlIZTRhUQ?oc=5"
-        }
-      ],
+      "lane": "x",
+      "matched": "matches: tornado",
+      "name": "Tornado Warning",
+      "note": "US trend · matches: tornado",
+      "place": "US",
+      "samples": [],
       "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "News velocity",
-      "sourceCount": 4,
-      "title": "iran war",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15UzVXV2dtd0NLdkY0S3JGSWMyb3REOTJ2dTZkVVBaeEF4R3BSV1JrTl9aR3hBalNLTGg5T08xQUprUDdLRC1sRm1PeTdNaUFhOUpnXzNuSVZ0R3M0eXc?oc=5"
-    },
-    {
-      "category": "us-gov",
-      "confidence": "reported",
-      "date": "2026-12-31",
-      "id": "velocity:bd817662251631b7",
-      "kind": "trend",
-      "lane": "news",
-      "look": "news",
-      "name": "us gov",
-      "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-31T21:44:47-06:00",
-      "rise": "4 outlets this window",
-      "samples": [
-        {
-          "date": "2026-12-31",
-          "published": "2026-12-31T08:53:04-06:00",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "text": "Rubio's plans for early 2027 leave door open for presidential run: Sources - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1JfMG1zczdEREc3dVJidTZXSl9aOXlieFQtYldXbWRoSTlZQ05zbm9QdVJOekZlWll4VUY4TXhqUG9xSk5mZE9HN0ItZVFJYUhiWFZldUlVVlR3N2JpdDhMSU1VRHRpem1POF9pcXFPLU9GalQ2TmZTM1hqeEFNcHJ1bG1mTENvV2t3ZzVSVHpMV0tBZmQtRHJvQlFFRkMyRFHSAacBQVVfeXFMTWdoalNoczFING1MRzZ0aDIxSkVsNkVFS2szdmstTUNLVHExUkY1YnhxLTUxQkpIcTZELUYzd19kZE5iYmdvdUd6Z0luYUFaTk5CVmh0NzJoLTZYbHNXdUpQQ2p3TC1vVlBpSzMxSHloRlU2Qm03Rm42MFAzWnpXWFhwZ3hPekQzeXpndzVneFAxLWRoUDdCcjRtZzRNQlpaYnFaUEN1dUk?oc=5"
-        },
-        {
-          "date": "2026-12-30",
-          "published": "2026-12-30T15:30:29-06:00",
-          "source": "VOA - Voice of America English News",
-          "text": "Most Latin American, Caribbean allies of US back Rubio’s call for democratic Cuba after US strike - VOA - Voice of America English News",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOUQ5V1A5bWhJTFJZaHJ6ajc0YWpKZGh0RUVUeU45WTUyVUNvY1k3dnRVSGhISEtEdlM3ZjlyVnItYmpUVUJWUDdrdmVPRGV6TGxmREpWa1N0ZGRNaUJUQzZxLUUtZmZ1MHk4M0Zrd2ppR3Y4cW5kZUROOTdRaVJwU1FqdjMzZ1JMczc1RTlGOW5MLXBvdlI1aVV2RXZtVVJvc21qd2tXaTFPU1gzWmctcUM3Wnktc0JVcG9QZkVuNTJCaHFIZGhkSHNzR09CUWZy0gHTAUFVX3lxTE1mM1k1Uk9PdklzX1NkTEN4R0lEWGo0Yl9WcWdxbGl5emlMNjZfZWMwN0xUa0RiZm44SzV6MEdlc2QxbDV1bVZOWGh5SDE2REMycDFsRXNWWFNmalo4SlRtVndaT042cWN1aVlCM0daM0xRcWMtYVNtRHZzTjNWTzlnYW1USE84V0N0bGNHeU43YXR6SHZySndyRm9UdFFNUEVZNk1qSUNZaFVVcU84TG1MS1FVbGhzVGJ4WUprNUNWRUppem1YNGZrOHduWlhxN1ltUnM?oc=5"
-        },
-        {
-          "date": "2026-12-30",
-          "published": "2026-12-30T11:55:49-06:00",
-          "source": "U.S. Department of State (.gov)",
-          "text": "Secretary Rubio’s Call with Canadian Minister of Foreign Affairs Anand - U.S. Department of State (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdWc5cGNwakNTdTFHdzdKNkJ1Sy14WWlGMEhmQWk5NGtBOTV2VjJmLXRUWElkUTlRUnZwMHllOXZ6UnZZc3J4bXQ0aHI5SGY4ZDRCX1hzcVNmODJ4aGh1VFRJRXFvYU0tOGdDcThjeVNGbHRqVC11LXVTUkNINWdCblBmOS1ZS2dXYlR1Q1VMeXRqTUt4NzUyWHBkcWRZemY5Q1lEWWF4d2plYU5LcVRZQ2hPNzkzbHkxUENBYkxsYnZwemE3SW5JMnlMUnhkVWM?oc=5"
-        }
-      ],
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "News velocity",
-      "sourceCount": 4,
-      "title": "us gov",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1JfMG1zczdEREc3dVJidTZXSl9aOXlieFQtYldXbWRoSTlZQ05zbm9QdVJOekZlWll4VUY4TXhqUG9xSk5mZE9HN0ItZVFJYUhiWFZldUlVVlR3N2JpdDhMSU1VRHRpem1POF9pcXFPLU9GalQ2TmZTM1hqeEFNcHJ1bG1mTENvV2t3ZzVSVHpMV0tBZmQtRHJvQlFFRkMyRFHSAacBQVVfeXFMTWdoalNoczFING1MRzZ0aDIxSkVsNkVFS2szdmstTUNLVHExUkY1YnhxLTUxQkpIcTZELUYzd19kZE5iYmdvdUd6Z0luYUFaTk5CVmh0NzJoLTZYbHNXdUpQQ2p3TC1vVlBpSzMxSHloRlU2Qm03Rm42MFAzWnpXWFhwZ3hPekQzeXpndzVneFAxLWRoUDdCcjRtZzRNQlpaYnFaUEN1dUk?oc=5"
-    },
-    {
-      "category": "global",
-      "confidence": "reported",
-      "date": "2026-12-31",
-      "id": "velocity:8001c27439650c5c",
-      "kind": "trend",
-      "lane": "news",
-      "look": "news",
-      "name": "global",
-      "note": "The same topic showed up across several outlets.",
-      "published": "2026-12-31T21:44:47-06:00",
-      "rise": "5 outlets this window",
-      "samples": [
-        {
-          "date": "2026-12-31",
-          "published": "2026-12-31T14:15:31-06:00",
-          "source": "BBC",
-          "text": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5"
-        },
-        {
-          "date": "2026-12-29",
-          "published": "2026-12-29T11:43:41-06:00",
-          "source": "United States Mission to the United Nations (.gov)",
-          "text": "Remarks at a UN Security Council Meeting on Cuba - United States Mission to the United Nations (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMno4YUtyYXA4TVl1YUNyMUNRVWlhbi1zVXZqZmlRVjE5NjV2eGQ1dEtrenYyb3MxaWxnV1Rha3d3c2FBMnpKcERSM0EzU1M2U19Scl8tWkwyVk5mVFFPZ2VCSkRKYWVJU1NpT1hXV1FVMEFVa0x3SHhCMTJzTHhxY3BB?oc=5"
-        },
-        {
-          "date": "2026-12-31",
-          "published": "2026-12-31T15:19:08-06:00",
-          "source": "Bloomberg.com",
-          "text": "China Sets Framework for Retaliation Against Financial Sanctions - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5"
-        }
-      ],
-      "severity": "ALERT",
-      "soWhat": "no action needed",
-      "source": "News velocity",
-      "sourceCount": 5,
-      "title": "global",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5"
+      "source": "X trends",
+      "title": "Tornado Warning",
+      "url": "https://x.com/search?q=Tornado%20Warning&src=typed_query&f=live",
+      "volume": 2777
     }
   ],
   "mode": "trends",
-  "note": "X trends by WOEID (US 23424977 and worldwide 1). The endpoint answered and none of the names matched.",
+  "note": "X trends by WOEID (US 23424977 and worldwide 1). 1 of 94 X trends matched today's board.",
   "raw": [
     {
       "place": "US",
       "trend_name": "Happy New Year",
-      "tweet_count": 7048588
+      "tweet_count": 10160149
     },
     {
       "place": "US",
-      "trend_name": "Bengals",
-      "tweet_count": 36035
-    },
-    {
-      "place": "US",
-      "trend_name": "Al Golden",
-      "tweet_count": 2073
-    },
-    {
-      "place": "US",
-      "trend_name": "Derrick Henry",
-      "tweet_count": 5201
-    },
-    {
-      "place": "US",
-      "trend_name": "#CNNNYE",
-      "tweet_count": 1609
+      "trend_name": "Iowa",
+      "tweet_count": 26554
     },
     {
       "place": "US",
       "trend_name": "Happy 2027",
-      "tweet_count": 109829
+      "tweet_count": 239518
     },
     {
       "place": "US",
-      "trend_name": "Gage Larvadain",
+      "trend_name": "#GoIrish",
+      "tweet_count": 3372
+    },
+    {
+      "place": "US",
+      "trend_name": "Cotton Bowl",
+      "tweet_count": 4321
+    },
+    {
+      "place": "US",
+      "trend_name": "Rose Bowl",
+      "tweet_count": 7173
+    },
+    {
+      "place": "US",
+      "trend_name": "#PValley",
+      "tweet_count": 28187
+    },
+    {
+      "place": "US",
+      "trend_name": "Wake Forest",
+      "tweet_count": 4181
+    },
+    {
+      "place": "US",
+      "trend_name": "Starting 2027",
+      "tweet_count": 50584
+    },
+    {
+      "place": "US",
+      "trend_name": "Georgia",
+      "tweet_count": 40269
+    },
+    {
+      "place": "US",
+      "trend_name": "Welcome to 2027",
+      "tweet_count": 65804
+    },
+    {
+      "place": "US",
+      "trend_name": "El Rollo",
       "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Tee Higgins",
-      "tweet_count": 3318
+      "trend_name": "Go Dawgs",
+      "tweet_count": 2423
     },
     {
       "place": "US",
-      "trend_name": "#BALvsCIN",
-      "tweet_count": 1474
-    },
-    {
-      "place": "US",
-      "trend_name": "#WhoDey",
-      "tweet_count": 2870
+      "trend_name": "Go Hawks",
+      "tweet_count": 1825
     },
     {
       "place": "US",
       "trend_name": "Grok 5",
-      "tweet_count": 49488
+      "tweet_count": 83007
     },
     {
       "place": "US",
-      "trend_name": "Al Michaels",
+      "trend_name": "Frankie Muniz",
       "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Ole Miss",
-      "tweet_count": 11737
+      "trend_name": "#LastFourWatched",
+      "tweet_count": 1158
     },
     {
       "place": "US",
-      "trend_name": "#RavensFlock",
-      "tweet_count": 1688
+      "trend_name": "RED Friday",
+      "tweet_count": 2040
+    },
+    {
+      "place": "US",
+      "trend_name": "AT&T Stadium",
+      "tweet_count": null
     },
     {
       "place": "US",
       "trend_name": "Baylor",
-      "tweet_count": 4636
+      "tweet_count": 19807
     },
     {
       "place": "US",
-      "trend_name": "Barrett Carter",
+      "trend_name": "#LetterboxdFriday",
       "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Joe Burrow",
-      "tweet_count": 7375
-    },
-    {
-      "place": "US",
-      "trend_name": "#RockinEve",
-      "tweet_count": 3159
-    },
-    {
-      "place": "US",
-      "trend_name": "Cheers",
-      "tweet_count": 101403
-    },
-    {
-      "place": "US",
-      "trend_name": "Jacoby Brissett",
-      "tweet_count": 1374
-    },
-    {
-      "place": "US",
-      "trend_name": "TJ Tampa",
+      "trend_name": "Texas -3.5",
       "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Yoshi",
-      "tweet_count": 49931
+      "trend_name": "Brad Jackson",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Feliz Año Nuevo",
-      "tweet_count": 269576
+      "trend_name": "CDMX",
+      "tweet_count": 20293
     },
     {
       "place": "US",
-      "trend_name": "Chase",
-      "tweet_count": 80323
+      "trend_name": "Marcus Freeman",
+      "tweet_count": null
     },
     {
       "place": "US",
-      "trend_name": "Zay Flowers",
-      "tweet_count": 2209
+      "trend_name": "Burrow",
+      "tweet_count": 37186
     },
     {
       "place": "US",
-      "trend_name": "Mizzou",
-      "tweet_count": 2975
+      "trend_name": "#1of1Day",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Roberts",
+      "tweet_count": 24812
+    },
+    {
+      "place": "US",
+      "trend_name": "John Gibson",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "HERE COME THE IRISH",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Wages",
+      "tweet_count": 9292
+    },
+    {
+      "place": "US",
+      "trend_name": "KJ Duff",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "CJ Carr",
+      "tweet_count": 1135
+    },
+    {
+      "place": "US",
+      "trend_name": "Anahuacalli",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Tornado Warning",
+      "tweet_count": 2777
+    },
+    {
+      "place": "US",
+      "trend_name": "Dieter",
+      "tweet_count": 4415
+    },
+    {
+      "place": "US",
+      "trend_name": "College Gameday",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Mother of God",
+      "tweet_count": 10910
+    },
+    {
+      "place": "US",
+      "trend_name": "Solemnity of Mary",
+      "tweet_count": 3204
+    },
+    {
+      "place": "US",
+      "trend_name": "College Football Playoff",
+      "tweet_count": 2356
+    },
+    {
+      "place": "US",
+      "trend_name": "Good Friday",
+      "tweet_count": 1459
+    },
+    {
+      "place": "US",
+      "trend_name": "Pasadena",
+      "tweet_count": 5147
+    },
+    {
+      "place": "US",
+      "trend_name": "namjoon",
+      "tweet_count": 142645
+    },
+    {
+      "place": "US",
+      "trend_name": "Texas ML",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Start 2027",
+      "tweet_count": 47445
+    },
+    {
+      "place": "US",
+      "trend_name": "Tlaquiltenango",
+      "tweet_count": null
+    },
+    {
+      "place": "US",
+      "trend_name": "Laba",
+      "tweet_count": 1361
     },
     {
       "place": "US",
       "trend_name": "Communist Control Act",
-      "tweet_count": 92208
+      "tweet_count": 130537
     },
     {
       "place": "US",
-      "trend_name": "Lincoln Riley",
-      "tweet_count": 1664
-    },
-    {
-      "place": "US",
-      "trend_name": "Anderson Cooper",
-      "tweet_count": 2350
-    },
-    {
-      "place": "US",
-      "trend_name": "Zollers",
-      "tweet_count": 1079
-    },
-    {
-      "place": "US",
-      "trend_name": "Andy Cohen",
-      "tweet_count": 2070
-    },
-    {
-      "place": "US",
-      "trend_name": "Here's to 2027",
-      "tweet_count": 17728
-    },
-    {
-      "place": "US",
-      "trend_name": "Ja’Marr",
-      "tweet_count": 4391
-    },
-    {
-      "place": "US",
-      "trend_name": "Wishing",
-      "tweet_count": 372487
-    },
-    {
-      "place": "US",
-      "trend_name": "Times Square",
-      "tweet_count": 23546
-    },
-    {
-      "place": "US",
-      "trend_name": "Ethan Burke",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Wyatt Johnston",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Evan McPherson",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Happy NYE",
-      "tweet_count": 18677
-    },
-    {
-      "place": "US",
-      "trend_name": "Dick Clark",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Hope 2027",
-      "tweet_count": 67063
-    },
-    {
-      "place": "US",
-      "trend_name": "Declan Doyle",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Hotty Toddy",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Ashanti",
-      "tweet_count": 1757
-    },
-    {
-      "place": "US",
-      "trend_name": "Carson Cooper",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Bud Dupree",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Conwell",
-      "tweet_count": null
-    },
-    {
-      "place": "US",
-      "trend_name": "Altadena",
-      "tweet_count": 2905
-    },
-    {
-      "place": "US",
-      "trend_name": "Goodbye 2026",
-      "tweet_count": 81093
-    },
-    {
-      "place": "US",
-      "trend_name": "Feliz 2027",
-      "tweet_count": 139216
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Happy New Year",
-      "tweet_count": 7048588
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "#星野リゾート旅みくじ",
-      "tweet_count": 5422
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "新年の運だめし",
-      "tweet_count": 7993
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "開運のカギ",
-      "tweet_count": 5458
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Feliz Ano Novo",
-      "tweet_count": 402363
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "新年早々",
-      "tweet_count": 230714
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Feliz 2027",
-      "tweet_count": 139216
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "#ちいぽけみくじ2027",
-      "tweet_count": 13122
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "#新春ちいぽけ2027",
-      "tweet_count": 12796
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "初日の出",
-      "tweet_count": 166270
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "#新年初星運試し",
-      "tweet_count": 7265
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "#ポケモンおみくじ",
-      "tweet_count": 2905
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "黒田朝日",
-      "tweet_count": 3974
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "謹賀新年",
-      "tweet_count": 598412
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "吉兆全開",
-      "tweet_count": 6064
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "夢のEBiDANシャッフル福袋",
-      "tweet_count": 11471
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "EBiDANユニット",
-      "tweet_count": 11730
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "ニューイヤー駅伝",
-      "tweet_count": 31365
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Bengals",
-      "tweet_count": 36035
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "新年の運試し",
-      "tweet_count": 110598
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "あなたのひつじタイプ",
+      "trend_name": "Sam Roush",
       "tweet_count": null
     },
     {
       "place": "worldwide",
-      "trend_name": "Que 2027",
-      "tweet_count": 72363
+      "trend_name": "#النصر_الهلال",
+      "tweet_count": 33732
     },
     {
       "place": "worldwide",
-      "trend_name": "Lazさん",
-      "tweet_count": 5867
+      "trend_name": "#日向坂46_アーカイブ",
+      "tweet_count": 13151
     },
     {
       "place": "worldwide",
-      "trend_name": "新年一発目",
-      "tweet_count": 197606
+      "trend_name": "Arthur Sales",
+      "tweet_count": 17561
     },
     {
       "place": "worldwide",
-      "trend_name": "KPレスゲーム",
-      "tweet_count": 5216
+      "trend_name": "#なんのたね",
+      "tweet_count": 3048
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "كوليبالي",
+      "tweet_count": 1636
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "مندش",
+      "tweet_count": 4369
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "#LoversAndGangstersEP10",
+      "tweet_count": 92644
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "#الاهلي_نيوم",
+      "tweet_count": 2910
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "نيفيز",
+      "tweet_count": 4258
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "New Year's Day",
+      "tweet_count": 77125
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Barış Yüksekkaya",
+      "tweet_count": 1502
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Mamelodi Sundowns",
+      "tweet_count": 13055
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "FORCEBOOK LAG EP10",
+      "tweet_count": 42864
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "神戸くん",
+      "tweet_count": 10644
     },
     {
       "place": "worldwide",
       "trend_name": "Happy 2027",
-      "tweet_count": 109829
+      "tweet_count": 239518
     },
     {
       "place": "worldwide",
-      "trend_name": "Al Golden",
-      "tweet_count": 2073
+      "trend_name": "CUPIDS UNANG KILIG",
+      "tweet_count": 76062
     },
     {
       "place": "worldwide",
-      "trend_name": "マイナビ仙台",
-      "tweet_count": 6911
+      "trend_name": "Notre Dame",
+      "tweet_count": 21041
     },
     {
       "place": "worldwide",
-      "trend_name": "立石くん",
-      "tweet_count": 1701
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "飛鳥ちゃん",
-      "tweet_count": 9645
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "正月早々",
-      "tweet_count": 10767
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "もりばやしくん",
+      "trend_name": "تمبكتي",
       "tweet_count": null
     },
     {
       "place": "worldwide",
-      "trend_name": "立石さん",
-      "tweet_count": 2011
+      "trend_name": "Visit Sant Rampal Ji YtChannel",
+      "tweet_count": 6135
     },
     {
       "place": "worldwide",
-      "trend_name": "Lynnさん",
-      "tweet_count": 1979
+      "trend_name": "Pamplona",
+      "tweet_count": 10143
     },
     {
       "place": "worldwide",
-      "trend_name": "齋藤飛鳥",
-      "tweet_count": 38205
+      "trend_name": "右京さん",
+      "tweet_count": 10711
     },
     {
       "place": "worldwide",
-      "trend_name": "概念ちゃん",
-      "tweet_count": 2991
+      "trend_name": "ユーキくん",
+      "tweet_count": 2532
     },
     {
       "place": "worldwide",
-      "trend_name": "健康第一",
-      "tweet_count": 40963
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Welcome to 2027",
-      "tweet_count": 26788
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "Derrick Henry",
-      "tweet_count": 5201
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "新年の挨拶",
-      "tweet_count": 390852
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "守りポケモン",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "새해 첫날",
-      "tweet_count": 6259
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "ホットプール",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "あけおメェ",
-      "tweet_count": 127435
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "星のや沖縄",
-      "tweet_count": null
-    },
-    {
-      "place": "worldwide",
-      "trend_name": "उत्तम स्वास्थ्य",
-      "tweet_count": 3932
+      "trend_name": "سافيتش",
+      "tweet_count": 1954
     },
     {
       "place": "worldwide",
       "trend_name": "Grok 5",
-      "tweet_count": 49227
+      "tweet_count": 83007
     },
     {
       "place": "worldwide",
-      "trend_name": "榎木さん",
-      "tweet_count": 1953
+      "trend_name": "HamalBugün Atvde",
+      "tweet_count": 4035
     },
     {
       "place": "worldwide",
-      "trend_name": "キャラ診断",
-      "tweet_count": 2200
+      "trend_name": "人ランキング",
+      "tweet_count": 8985
     },
     {
       "place": "worldwide",
-      "trend_name": "スタバの福袋",
-      "tweet_count": 1169
+      "trend_name": "Ross Smith",
+      "tweet_count": 1668
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "RIP Sales",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "ايمن يحيى",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Hawkeyes",
+      "tweet_count": 4701
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "오토 생일",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "BLOCKBUSTER HYD QAZI CONCERT",
+      "tweet_count": 19880
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "MaGEHLEEgayang BAGONG TAON",
+      "tweet_count": 31919
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Al Hilal",
+      "tweet_count": 8918
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "日本1.2億人中",
+      "tweet_count": 966869
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "الحمدان",
+      "tweet_count": 82943
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "دفاع النصر",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "フリーズ回転数",
+      "tweet_count": 1138
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "قول هلالي",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "wonwoo",
+      "tweet_count": 86716
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "大河内さん",
+      "tweet_count": 2760
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "سالم النجدي",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "ناصر الدوسري",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "TAKAHIRO先生",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "GREATBRIGHT LAG EP10",
+      "tweet_count": 5688
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Rose Bowl",
+      "tweet_count": 7173
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "꼬들 1827",
+      "tweet_count": null
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Gopalganj",
+      "tweet_count": 3579
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Wake Forest",
+      "tweet_count": 4260
+    },
+    {
+      "place": "worldwide",
+      "trend_name": "Starting 2027",
+      "tweet_count": 50584
     }
   ],
   "sources": {
@@ -999,375 +891,137 @@
       "headlines": [
         {
           "source": "The Guardian",
-          "title": "Rio, UK, Europe and Middle East welcome in 2027 as world celebrates New Year’s Eve – live - The Guardian",
+          "title": "World welcomes in 2027 with sparkling New Year’s Eve celebrations – as it happened - The Guardian",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1RsTTRQOFJJWlExX0NCUGxIaDJXWlZ2LW5iZ01OV2dwbkZCZzZjZHhxZEJzSmxDbmVyYWxyOFBTMG50ZURCWEQ4cDdxSldTT19UOGJSc3Z4aTI2eU54TWhmcUExOXdmZThEcEhEZVluNEtQYkE2MDBlcl9jS2NRT0J6MmJYOVRyYjFJNEhPQ3ZnbUpTaVFRZ2h5ZXpjbDdLdWttbDEyYWdMUlNVYTZ1SDZhUkJib1RaNUwxQ1ln?oc=5"
         },
         {
-          "source": "WWMT",
-          "title": "'Happy New Year!': Kalamazoo, Hastings residents share their hopes & resolutions for 2027 - WWMT",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX3dIWUlzSWNaOEFIUjBsMWE0Zm5VOHpmTEJneElzNXN6V1NRbG9jMUxGLXk3RWdXX1ZOQndxMG5NRXFoZnpfcm51SnFqblU3ekp1VEpFR3NBTmZ5dW9TYTlHNWFXdmppRjExUTBqa082TktZZEVUcmt2di12X2E3VmVhWGJkNGw0X2tNOGtOcW5fWlNfaHNtLXBsbUVPUzZaTW1tRTd3enMwVHdfbWJjQ0JRMHI1V0xQcnJwalZGT0hUbDc2dVFLTnZ2WFIyT0ZTX29mVnVQU1g4QU5wLUtYRnFVVWVLQUJiMnc?oc=5"
+          "source": "TODAY.com",
+          "title": "Taylor Swift Shared a Surprise New Year’s Message to Fans: ‘High Hopes and Good Vibes’ - TODAY.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOay1aeUszTHhJd2huTTlKYzh6LUtnZXd5WktGTlUyZEpHcTg3VGs3ejVjZDlPQVFkSmVDNkx2WWE5dWdqeUlUV0YtM3FoN1h1anY2UlkwUHA3RExHWW1STkp2aGduV2hUeS1SNkRLN2NaRkdTOFdSRjFsUFNCZ1MtVHFNX1JhUQ?oc=5"
         },
         {
-          "source": "Mental Floss",
-          "title": "50 New Year's Jokes to Kick Off 2027 With a Laugh - Mental Floss",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVWR01BaEh4bVN6SzNBSW9yOUV4Qzg3ZFplcTBVRW0yQ3NTNU1QS3BVV3EzZm9BM3AwaVFBV2JkZVdXQW1Idlp0TEhLRTlsWXJZdWZiSmd6dEZYLVpqSGtn?oc=5"
+          "source": "Yahoo",
+          "title": "Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’ Eve’ Appearance: ‘Happy New Year!’ - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3QxZlFYckdPUXNSY2Z1N2k1YS1DcHV1TjV4VElsZnJfWXcwWXB0NVRaQTBLdnVCdnFKLW5Id3pwQ2lMNUF6ZmtSSnRYS1pVR3RFbGpwcjRKcng2Zno5NDZrSkw4MGQtTDRfTlFWVTZhSTVrSnVFcndfTjVMdExjVi1jbG5pZG9NcGdkMHBvdHpwOGF3VWw5M1JpdkVRbEk?oc=5"
         },
         {
-          "source": "Whitman County Gazette",
-          "title": "Happy New Year - Whitman County Gazette",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNNQVpJSm96V2VOWmUyaFlWbXAyR0xqWWJHN0pOVGtPVjNMdmNlUUVHd3hqT0JsSC1iSHlaRDRpMW4xeDR2dHAzWGNzaGFJeW5wc19PU0ZVdVR2WnhQMGJHOHh6anpHTDVRNktWcnp4cWlWa01hZFdWTWQ0TE94MQ?oc=5"
+          "source": "Page Six",
+          "title": "Taylor Swift breaks cover in surprise New Year’s Eve 2027 appearance - Page Six",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa3RDTTRmYVMwZVoxVXJxSGNWZF91Si1MOEI3d2owakk4aHk2WmJSd1VFYjJLaDVZN1NKWGtiQ21rdUxBdUhRcUZ6cXBYbjdvUV9xaDM3VGdERl9TV2RKU1dFd2wtUldzNHhtQXdTTkJnZVE4eWwzYnFBWWpYcGo4bXlqTk9FVWk5X21xTlRhYTdmaFU1MmZaOUR2MDZlWDFQU0txZkdOR2EwVUo3TXFvUlpPOA?oc=5"
         },
         {
-          "source": "Buttondown",
-          "title": "[[\"GIFS\"]] HAPPY NEW YEAR 2027 GIFs and Midnight Wishes for WhatsApp and Facebook | 1 January 2027 - Buttondown",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmF4MGJmMkcyTHdHVkFna3ZNM2V6OUM5WGtPY25nTGRLV2F2Q3YxQVZocFBXUkxTeG0tQThmbnpyVVFEMVF1anp4SmZ6eTlCZ1FjRy1iVGNPVWlGR1l4R3NoeVhTY3lhbFpzY3l0Mko2VXNCUnRPQWJJQkJqNkphY2hjcnRNeEdKUElEQzFn?oc=5"
+          "source": "Dayton Daily News",
+          "title": "Happy New Year!: American Czech-Slovak Club in Dayton rings in 2027 (at 6 p.m.) - Dayton Daily News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQem5tNFp2TzRXRWRnbG1VMEdYWU1JTnhPODczVFdjQ0lENXIzTllvQ3pScFQzZWpkeURRX0h4S0pRVWRMeFVVNnN0NExVYTVCQ3NJSWV2a042ejE1aE9KakxlM3l3TlVOaWZ2QlA1VDZfQlNsVElvRG1oTGNzRVpWQjZ5WHBiUElEaGFMVlczQWw1bFVt?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Happy New Year",
       "place": "US",
-      "volume": 7048588
+      "volume": 10160149
     },
     {
       "headlines": [
         {
-          "source": "Anash.org",
-          "title": "Should We Be Wishing Each Other a ‘Happy New Year’? - Anash.org",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwY1hhMi1ONVN3bzZaUTM3b2ZvLXNiYXh1bmxwalFhODZPZU5oNDU0SDZKNEM2Z2NMQVNUUHNKM3YwNzdpMTdnaHduazJqQ2tlV2JzZF9nR1dVSTRsaDlOcHplY1R3ckF5ZDZGbGMwTExobkMzWEE?oc=5"
+          "source": "KXAN Austin",
+          "title": "Happy 2027: World rings in New Year with fireworks, drones and heightened security - KXAN Austin",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1RhX1JLNk5kLVhhQnhVakROUDNpT1BhV1d2M2lJRVBBb1pEakdIaEVzZ0lOSUlyaFhtQWg0a2JGVXVmUnotcldiZzNRZ0dFTVVETVlwWlM4UTRMWEoyRHppV2RLZnU1S3ZKZWZUT0t2OFZJMnNEY3FGdGpvRWpJUHMtRkctTHhfUGRNNllaTEtWUjhYUnRTUzRVZkloaWZsMHBXMmxUVjFhZnZfWHVSRjFfRFJBbVBvOWhocVV30gHDAUFVX3lxTE0xRnhHTlA5UjFBaXpQM2J6VFdLbU9kNjVkQXZHekdXOXZ4b3BONHEzTDJlbllZLXlnT3ZLbXVIUkRaYTRjLTdSZFg2TEtHRDdhc3gzUzlWUkNVOFRtNFJ6ZC1XVW9ZUmhqQzRrdXBpNVNmRUFPTnNENEtXQzVDOXpMWGczRGYySklrOW0ySEJpdS1JWEdnY3ZqYWc3a1JGOVR1TmZ0RS1JQi1VQjJ4WXg2ZXp3bVVqbWxKdW9HZHBMNzlwYw?oc=5"
         },
         {
-          "source": "CBS News",
-          "title": "\"Wishing Wall\" invites you to get involved in the Times Square ball drop from anywhere - CBS News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVppSGRnSmRxRnhzMnZSNDB0Z2YxVmRGTjc3Q3VFVlBsNm9zYnpQTjFpYzhIRHZwb2VaMTVzd19CYmYzNXFGNUpCbnIwamtpeDk4d0J1cHBpbW1BenRjU3YzNklrZWpVd21ZeVB6RHVQX1Q1NmxFbGw0MC1ObHFsSU5fR3hJVUNBd2Z4bjU5bWRiWmdaQ2dzUlZIRXo2dw?oc=5"
+          "source": "Nintendo Life",
+          "title": "Editorial: Happy 2027 From Team Nintendo Life - Nintendo Life",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNelRvbjZwaVREWHk5LWRpbWZJUVlPdEh0cHdaNHV5VlNNY1RXNmU5SUlmdjZfRXQzUV9xc2hoNWdOWnhTeGRNNjRFRzktSlFUcmt3aUktaXZRZWRCc1U4VGhkNVpTWWZrNUJxTXVvUlFza1hlZmJwS0VScUVmdVNfMGpTTWxFR1duNXc?oc=5"
+        },
+        {
+          "source": "Fox News",
+          "title": "Happy 2027: New York City rings in the new year - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CeG1DR05oWHpYSk54MFV1aXhUb1FJZ1Z0N29odDdVNXM5TVdYM1Z4R3ZFd2tQWnNVWVlIM3dzaXRtZTFLY0hRTUZCd051YjhtVy1yWG9B?oc=5"
         },
         {
           "source": "Depor",
-          "title": "🎇 100 Happy New Year 2027 Wishes for Family: Heartfelt Messages, Beautiful Quotes and Blessings to Share - Depor",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZGRSVEFxZHB3c2stdjVCNF91MGlwdmcxcEhSb1BpTzhFRTNPN1NFN29MZVM4dDhjckltcFJ2QU9hblVkSC1nSF83WVdRTmE0MkVBbjFjRldOdllYcU1ST05fQU1kd05PUmlucFd3Wno1bE9rWHU1QkJsOW9KOWx5aGZXbUJLaVhITTY4MXRiZGFPVEl6RDN0WnRaOTJBQ203dXhid3lpSGQwQTNneGVONjNPTG15X0pSdUlkMnMzM0lHS2tSZVV3Q2FtNzRRQy1LR0t0MjFsdEhrT3MzMlVtTTBDeW50NXk0YkZBTnhyNzk5LTI4NHpZU0JDNmJIZ9IBkgJBVV95cUxQRFVfRThiWTh3TlZ4N2F2SDBvZzlGMUk0SzA3ODFaTWtETC1ndE55UUkxSW55S2tlZkhQY2xJVXptUDhjQnl5b2dWZm1lZ2Jqb2JvMmRoOUprSjRuQlVTZWtFMGsxSWtFbGVmbXpURFZDWUFoWWhaYTBiOVZsQzA5WVFqbFR6cmxtcFNkUERmY21LaFEzdldnem51bnk4MzBjLWFZbkVjaHpzRjc1LUpWZDhocmM3VWxuWmFDdUlLa01aSW5IZGcycmhmdDVqeWpzV191R2h6T24wa2h1QjU2b1I1VGQtSDlRWE9kTzlsQmxfczgzdU1Lb0ZpQnBEYzBIQ3RDNzc1VmZtXzBwSVkzREhn?oc=5"
+          "title": "💛 100 Romantic Happy New Year 2027 Wishes for Him and Her - Sweet Love Messages and Heartfelt Quotes for Couples - Depor",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb1ItRTNwTFhXdmgxUEl0U0lBb1o2TUFlV2swdVZfVzl6aWdFZXdyVGJudE01U0JYSHBWX2ktSFJfUmg1RnRaS1ZTWDZPdW9NenNqOWVhZW5jYkltdGw5UmwwRHU2M2dQMVR3N2xBZlEtUlgyTU15UTB3cDNIb01Dd1ZHdlR3cGl5TXBVazBqRnZrazBwUURfRktIeERTM1hXZUhnVlp4QU5pazNsMHJ2a0IzaTA1TElOd2Z0bXR2M3ExaVNJcDVnR0hoSHkxX2laM1QwYnpVZDdzOG9yWXViQVdaQWFrbUdQRng5aW9VQ1JYcHZzb3Mya010RTdwdFBobjNmNkh5SnFRN3fSAZ8CQVVfeXFMTjZFczQtRTF1bHlNVF8yaWJBN2sxemdNV2tJZGRkNVY1TGtqazAtRDA1eGZQbDlZUUFrVTNMZTBVNWJ4b1ZyRjF1LXBNYTNTUWE5QzRKTllTOFJtTzByMFVqV1oyaVlqTTYxSjR5ZTRpQlJSYV91b2JXX3paSHU4SFBqNnFyNndpc05UV1BSQ25nNTNUelpzTGhJeVRta2JMa2l1WkdYX004TmJaNmg3alRxbkNIMWx6anFwQW44d3ZFeG9tS2RzbFJIY0s4TTJjdGxENVYtajlVVlNicGVqblk2RnZFWk5PN1dYbEtzQURhREd2QmlnbFJZcFRNSnN0MVRQNTJ6YTNsUnFXcFlKV3VuQURaWW0zdVJHMmFXY3c?oc=5"
         },
         {
           "source": "The Indian Express",
-          "title": "Happy New Year 2027 Wishes, Images, Status, Messages, Live Updates: India ushers in 2027 in style - The Indian Express",
+          "title": "Happy New Year 2027: Varun Dhawan, Suniel Shetty, Kartik Aaryan wish fans - The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1c5aUFvaXlFU1JkX200eWZBMkxIR0U2SjBkaEp1T0Z2UXY1OXhOR0VVTVFLQ3BQQmV2anAtY1RYbjFWU1NabHhUenBTVXFWdHRIS05NSXgzdld3SkhQWUxCcEVxeW1jZUo2TXlCOHdBOGpSeS1NaUM4Z3I1VDNYTklpY0ppYU85TFpSLUcwTzJGbzRDQ0dpN1NlQVlrQnBrT0hFbkhaYzBPZndVMk5OcGZUdzlsVVFZRWlOWUhFN1ZIY1VtOXVDcGp1T1c2ZUViR0tleGZR?oc=5"
-        },
-        {
-          "source": "Hindustan Times",
-          "title": "Happy New Year 2027: 128 wishes, messages, images, greetings, social media status to share with loved ones on January 1 | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQWklJU2UtYUxYTW9MUkxlN0dySkJGU2hHdG5WV0dZUlZnSDM0eTNvcGxPckFzMUNMWGdLTWwzQmp4SVlScjBaemZjY1pCb3U2cDN0Sm1TY25PT2NQT1g3aldTa092WVhfUUFRZWtVYUFNaTFUSzBHMGpaMWVnMmNNcC04cm9Gb0tjZlpfWGZiY3AyeDdxcDNnck54NTdpU1g1bXlzMzlSNFlxRmE2T19TRXFPMGRzVlRfR2Y4eUhzaml3U1liUWlxTTZRZjYyZ0JxY01QMHMwSElCdTZ0azJJekR3VFpWcWRQbUhRV3ViSjlYR0pNWFh3SXFjRFVnRURiRkNtSkdxNS04ZzZIcUVIczIydVo1d9IBmwJBVV95cUxPVXBfX1JQRFNNSTdmb01pSVZ4M2x6ekFUdjZBQlhKU29Pel8ySndadkpvdGNXckJ3TGVOS2dZUjNqcEszZ25HUWtTcEJwSzk0dG9NdWwwTG5VSFhmeGU3ZTl4ZHBQd0oyUjJSZVJ5WlBFdFp3Yko3aEdmRGFpU3V2UGFXMWF0RVU2dHR4QjliQjFIemNIVU4wV0M4X21iNUpGYmIxRHZteXNtLVg2cWNUX1FMTkJUc200a1pOQ2ItaEFrOTRGZnJGYXBJS0I1OEdael9uaTBKYTF2TExKQkZ0cmEwOEF2UVFkdGZNOEFIdldZQWNjLUpBVGRwX1VJUEFsbFRabWNwYjVGUk43VV9sSUFodUpHVmRJU20w?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Wishing",
-      "place": "US",
-      "volume": 372487
-    },
-    {
-      "headlines": [
-        {
-          "source": "Library of Congress (.gov)",
-          "title": "¡Feliz 2027! Grapes, Suitcases, and other Hispanic American Traditions to Ring in the New Year - Library of Congress (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zTHFGNFE4cy03ajVLdUEtUnA3Wl9ldlpaOWtDNWxkRkV6Ni14el91Rk5BQU1QUjI0b2tWTExPQnpJdFBOTW4xM2RvRUY2VXY3TmE1cHp3SHgtUC1nSGtnY0MyaXNEYkRxdXRaUFZDdnJCa3V2VEE?oc=5"
-        },
-        {
-          "source": "Olive Press News Spain",
-          "title": "Festive greetings in Spain: How to wish your local friends a merry Christmas and a happy new year - Olive Press News Spain",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVVZySUdUUlBYaXZpa2FtdjA4V0Z1WFF1YkZFbUJYeGl1clEtQ01NQlJfSi12QTFMZnY1Q2k0ZE01Y3ByVjZYTlZiZS0wcTRLSmhaT2xhcU9tdDJDWDBPdWQ0VDJyUk8xMV9TLTRDTEp4NUpnNkZSTlllZnlfME5Va18yLWhJM2xSZHZfem5xaVR2cDMzbjRrNy0zcm5XSjNoVEdzTkZlRQ?oc=5"
-        },
-        {
-          "source": "Idealista",
-          "title": "New Year’s Eve traditions in Spain for 2026 - Idealista",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVpweUxPaGlmUExwdHJWWTZ5aUhOSGNvd3VHRkhzNWJpbGM5bDRnT2xVUjBQMzBDRV9JMGx4cGpPc25Bam00SkhwczYyV0xWWlp1WTc4dnJqclNsc0ZWejJ1RDdHX2o4Q2hoUkVHNlFiWU00ei00c1k0MlZ0RXMxaUh4S0UydXBmb1Q3dlhiWXhPTVBsdXJ4b0JnbFZrY08xczZxSTdyTjHSAa4BQVVfeXFMT2FfVEQxWHJlenV6RlhNcDEyTExaaFhpVHg4d3RjdWpJUGFnSG1BRVFXTS1wcTRCNDI4QWh6ajZJSWtuMWQ2QU9HTVVsRWw1bzBkRXdQb2FYUTNINzlnbUZKZU5lbXNJRFJnTVZtWDhJQmtoOHZ2Uk1lTnU5SnRUZEprckxiMm84dnIySEV0V2RuUGhpbFZHSGFmSlF2UDNGWFU3UlVKUXZCRFV1ZGNn?oc=5"
-        },
-        {
-          "source": "Lynnwood Times",
-          "title": "2022 New Year’s celebrations around the world - Lynnwood Times",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTVZxRTVDdXVycFdSMkZNQVRxLUZfb0I0UmVXUDRsYjFJckhsRm1ieGpVa3lHZ3Rrd3NpbEhOdnlVNmk2azB1SlJoZGd3cUpGN0c3TVA2cm1XWFl2NURENUI0SHhibkpldkI1YjR6ck81NUtMQjBCMTlKMHFTNklTbVlid1llSkdPM0E?oc=5"
-        },
-        {
-          "source": "WSJ",
-          "title": "Spanish Town Prepares to Say 'Happy New Year!' in August - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMl9YZFFtUWptb2Nuc1k5Vi00b0JhYlZKd1FKRTFQVGYxV2JsOXBqX0Q1cGl3UkVIMEtvZEE2dmpsUThHMTZYNi1GT2hmaTVUeEhvUEtqNEVZUUMweFRaUU9uZVdWZl9ESXF6Z3NZRlI2WXlxTHNfTWY4WXU4X1I4RjZRWVVYVjIzUzJJdHRTVmE5X19adTBkcg?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Feliz Año Nuevo",
-      "place": "US",
-      "volume": 269576
-    },
-    {
-      "headlines": [
-        {
-          "source": "Library of Congress (.gov)",
-          "title": "¡Feliz 2027! Grapes, Suitcases, and other Hispanic American Traditions to Ring in the New Year - Library of Congress (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zTHFGNFE4cy03ajVLdUEtUnA3Wl9ldlpaOWtDNWxkRkV6Ni14el91Rk5BQU1QUjI0b2tWTExPQnpJdFBOTW4xM2RvRUY2VXY3TmE1cHp3SHgtUC1nSGtnY0MyaXNEYkRxdXRaUFZDdnJCa3V2VEE?oc=5"
-        },
-        {
-          "source": "Deadline",
-          "title": "A24 Acquires L.A.’s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations - Deadline",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uVFFUcjhPYVBRVktJVTkteTJSU1ljRkVDMHhNQlFGTUk5U0Fzd09SYjVqTmFnY3hnUjFudzV6T3NBc05uS01sd3VLN2ZTR3VaM2k1dGJQSmVHdVlLMkY5TThKdWNNNmVwcHN2SGp2TQ?oc=5"
-        },
-        {
-          "source": "WSOC TV",
-          "title": "Un saludo para nuestra Comunidad en este inicio de año - WSOC TV",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXJuTTBodGdzQ2NuQnRTZWtsRHh1aE5sSkFNTHRCS1owTHVWS05PVUJiSng3bmNHMlo3SzlQWXdsZWJmN3F0SmkyamU1Vy1IVms1LTF6YkNwZFhYalhrX3h0SmhxRlNzUDJtWUxaWkRJbFpZWXRKNURtV1M5UFh6SU9zQ1Rwa1BRbklfd3NyZE1PcnNtUklkeVpJMkZPamFkQ2xfSS1vOUwxa2dwVy1SX1dtc1VLRXZJdXlzNy1XRk9QT2s?oc=5"
-        },
-        {
-          "source": "TheWrap",
-          "title": "A24 Buys Los Angeles’ Los Feliz Theatre, Sets Late 2027 Renovation Plans - TheWrap",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uUWhJd3YxTHhjSFJvcjRhMlQ4QmNaaEZxSkVFQXVpci1YOFZGaE5IZE9INE1uSktpT2RHTmYxcVQ5TjFSLWlOM1hoNmFyUEhfWDltWTkzSG1hN0JXZWE4NDVtQWgtOFUxUVdYQUFiNlhXVFFSWURuUXdSYWdvRTA?oc=5"
-        },
-        {
-          "source": "Variety",
-          "title": "A24 Buys Los Feliz Theatre in Los Angeles, Will Close for Renovations in 2027 - Variety",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2wyb2tNaUx2eDRIaHFUblFxUVhtajBhWC1qM1J4a1ZMZ2d3bi0zSUd2V3BxZnRFVUhzS3JFN1ozOU83MGV3blpIMnBfWm5pZ3YxOWRRUnhzQ1FVcFladTBMWEExQnAxaXBURmV5aUlaTEhiU29kV0ZxNXdtZUpjelBCaFNuc2xDWXppRUJR?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Feliz 2027",
-      "place": "US",
-      "volume": 139216
-    },
-    {
-      "headlines": [
-        {
-          "source": "Buttondown",
-          "title": "[[\"GIFS\"]] HAPPY NEW YEAR 2027 GIFs and Midnight Wishes for WhatsApp and Facebook | 1 January 2027 - Buttondown",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmF4MGJmMkcyTHdHVkFna3ZNM2V6OUM5WGtPY25nTGRLV2F2Q3YxQVZocFBXUkxTeG0tQThmbnpyVVFEMVF1anp4SmZ6eTlCZ1FjRy1iVGNPVWlGR1l4R3NoeVhTY3lhbFpzY3l0Mko2VXNCUnRPQWJJQkJqNkphY2hjcnRNeEdKUElEQzFn?oc=5"
-        },
-        {
-          "source": "The Indian Express",
-          "title": "Happy New Year 2027 Wishes, Images, Status, Messages, Live Updates: India ushers in 2027 in style - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1c5aUFvaXlFU1JkX200eWZBMkxIR0U2SjBkaEp1T0Z2UXY1OXhOR0VVTVFLQ3BQQmV2anAtY1RYbjFWU1NabHhUenBTVXFWdHRIS05NSXgzdld3SkhQWUxCcEVxeW1jZUo2TXlCOHdBOGpSeS1NaUM4Z3I1VDNYTklpY0ppYU85TFpSLUcwTzJGbzRDQ0dpN1NlQVlrQnBrT0hFbkhaYzBPZndVMk5OcGZUdzlsVVFZRWlOWUhFN1ZIY1VtOXVDcGp1T1c2ZUViR0tleGZR?oc=5"
-        },
-        {
-          "source": "Hindustan Times",
-          "title": "Happy New Year 2027: 128 wishes, messages, images, greetings, social media status to share with loved ones on January 1 | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQWklJU2UtYUxYTW9MUkxlN0dySkJGU2hHdG5WV0dZUlZnSDM0eTNvcGxPckFzMUNMWGdLTWwzQmp4SVlScjBaemZjY1pCb3U2cDN0Sm1TY25PT2NQT1g3aldTa092WVhfUUFRZWtVYUFNaTFUSzBHMGpaMWVnMmNNcC04cm9Gb0tjZlpfWGZiY3AyeDdxcDNnck54NTdpU1g1bXlzMzlSNFlxRmE2T19TRXFPMGRzVlRfR2Y4eUhzaml3U1liUWlxTTZRZjYyZ0JxY01QMHMwSElCdTZ0azJJekR3VFpWcWRQbUhRV3ViSjlYR0pNWFh3SXFjRFVnRURiRkNtSkdxNS04ZzZIcUVIczIydVo1d9IBmwJBVV95cUxPVXBfX1JQRFNNSTdmb01pSVZ4M2x6ekFUdjZBQlhKU29Pel8ySndadkpvdGNXckJ3TGVOS2dZUjNqcEszZ25HUWtTcEJwSzk0dG9NdWwwTG5VSFhmeGU3ZTl4ZHBQd0oyUjJSZVJ5WlBFdFp3Yko3aEdmRGFpU3V2UGFXMWF0RVU2dHR4QjliQjFIemNIVU4wV0M4X21iNUpGYmIxRHZteXNtLVg2cWNUX1FMTkJUc200a1pOQ2ItaEFrOTRGZnJGYXBJS0I1OEdael9uaTBKYTF2TExKQkZ0cmEwOEF2UVFkdGZNOEFIdldZQWNjLUpBVGRwX1VJUEFsbFRabWNwYjVGUk43VV9sSUFodUpHVmRJU20w?oc=5"
-        },
-        {
-          "source": "Depor",
-          "title": "🕺 75 Happy New Year 2027 Images: Beautiful Pictures with Wishes, Messages and Inspirational Quotes - Depor",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMmlYcHV0SmdrbTV6MTUySFBqeWdtQjItdnhqUUtWVUJaZ21DOGdHbE9aQ1RBel9xY3V6dUUyQTllNXdxR0VXeFZ2NW50ODVWa1RTTk9leUV1Z2lfaDhMdU1Sb3NpN2dQZHpCYm1xb1J6Wm9OdExUTzJHTWR4azhacGI1dnRIZjVsanl4WjhvYVk1al9wbWlOTmxFbFlhdTJINFdlYWI3MFFSbUFZSF9v0gHDAUFVX3lxTE1UWTVIR2MzZEdEN2Vhczc5dkF2WWlkSDJBUHpsVllCczdCcERDaVJ3T3VBbHdlREdBbWlNeTZLYjNxeGo0WjFad2hoNzRTcTA1U1pJZjIya1FPWFBzSjdDY2NlODhjY3BBNGlHRjNsalItVmtHZHpoUDFJNkpxZDFRbHpRaHVLdkVFQkpTekNmR2dpTHkyU253Qy1FOFZRX2gzN2FZZzVuaDFmVmdJV21neXZmR1pGRmVkZnRfZDI0ZUtCTQ?oc=5"
-        },
-        {
-          "source": "International Boxing Association",
-          "title": "Happy New Year and best wishes for 2027 - IBA - International Boxing Association",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Cczhkem1WRDNZWVFpNGVFMXFLc1hXa3habWxVZUlKc3Q4YXpCMXJ5VENmNUI3eFFHbHQ1UWxjVlppb21mZEFybDJQemFfWHFHMkhFaHdlc2JIYmlPRlNLSGpLNmxYM0ZBWG1CbmRKQ1lyVmJS?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Happy 2027",
       "place": "US",
-      "volume": 109829
+      "volume": 239518
     },
     {
       "headlines": [
         {
-          "source": "The List",
-          "title": "Bebe Neuwirth Defined Elegance On Cheers — And She's Just As Breathtaking At 68 - The List",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1dZVS05b1N5N3F0Q3k3MG42Yk9OUExLSGVFWWY4NVIweU1VUmFlWTltOEFVZ3l2Wm4zZkVoWFp1bVF0V3lqYllOR3E1Y01YMk5QN05MeVlPRks4aEdnX2dPYk1wWGtZNzZlRE1fOFdjZEpuanEtaWJfQ2RGSXRXUQ?oc=5"
+          "source": "Billboard",
+          "title": "RM of BTS Made This Change to His Hair — Now He’s Trending on Social Media - Billboard",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUFNYUc5U3VHaWhDcHJnWjBnaEhVSUZGc1lHRUJ4ZEQ0WWd3bHRkU2dtanAxR0FLNlg5Q1FDWVVBTUxQa0V3TTJNb1h4c0hOSW1ubkVNSW1MWVVSWWJxRkNDbXJaeEdMY3ZDRnBlbkRESENxaVd1amJsclJlcG9mYTNyTzR5Q2ZISk45UjB3?oc=5"
         },
         {
-          "source": "BBC",
-          "title": "Crowd cheers as off-duty officer detains suspect in Nottingham - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UODlOUHE5V2R3Z2NEY0Zzc0pJZm5ZSEhKUWs5Vld1WkpjaE5tdU5VNEJQcTNuRDJDMVJla0R5aWxDTHZleURybWw1TC1BMXhkX2dKb19wLUVYNFE?oc=5"
+          "source": "Deadline",
+          "title": "BTS’ RM Explores Fame, Identity & Curiosity In Debut Art Exhibition ‘Between You And Me’ At SFMOMA - Deadline",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2lDNHVpMDlIaWhabVViNnhCQ3lGUUZYa2RReVAtaUJLTmdBajNJU2JTNFo0aDVWZGk0UTBnWkVjWXRBQ1JkQlhEZGxhekFBZXhiTDlwNmNWREJ5QmYzcWd2cUNCaE9xT2UzNU9PTS1UaDBzMElSRU1Oc0dNMjFPNWI4RnRGbnNDNWc2NVlQTzMzUFUyVmR5V25LakpKVnBKQ2N1TUNsWDE4c2ZsU1lZU2RlWXYxMVJ3ZDRGT2htZHI0bmM?oc=5"
         },
         {
-          "source": "Crux: Covering all things Catholic",
-          "title": "At Miami’s Our Lady of Charity shrine, cheers for US strikes mix with fears for relatives in Cuba - Crux: Covering all things Catholic",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDRzc0FDaE9iX2FhdTZXTERpSVBPbGhWX2Z2bENfb3FKVXB3enU5U0NqRXpWdEc5OElTMGczTzJUV2kzSThXV2ZKeHpmOFBtV1VxczlNNW04eC1SQ0VOZS1OWXRIX1NTR25SclRLRUF1QlN6RFpUY3hPSWk3UEFCM2RLY29KMU1UY3pSNncxTTlzQ19jTGU5Qm50S05vZGtVY1ZiYnd5QmZaZ290UldVMW1sTkVOOGQyLWtLZnVTV19mT0NFQ3ZPazBJVmxMR3pxWUZDbFdKM1RqZw?oc=5"
+          "source": "Weverse",
+          "title": "BTS社群貼文 - 🎉🎂🎉🎂HAPPY BIRTHDAY NAMJOON - Weverse",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1waUMxVEtrTTQ3RTUxRXhoYlMyQmFEVzlGcUNIWjRFS0tYb2tVZ1ZqSTU1ZW1ZdjNZMG0yV2FlWUlrRm9RV0RvOEVlcmhCR3pWZzQ3TWFDeEFUYnlEWEoxUA?oc=5"
         },
         {
-          "source": "Yahoo",
-          "title": "‘Seinfeld’ & ‘Cheers’ Actor Barry Cutler Dies at 79 - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcVRFZXNoNXdTWnVYWlN6UkU5VjQ1NS1acjZ0c3VKcll3WWJVdTBMaGlpWjllNDg2c05Bb0tLQkJ2YWpTdEtrM2tJY3RsQVBDTHlLejkwU1VBWWV4OUtDQXd6MTBsbHhZZk41RlJpMkU0c2VMbGRhUDVKbHczb084VUhPOGJZUGhkZ2UxSko5QnVnWFRQQWw3YktNMzBvVXdQcnFpNDNBdVBvOExpZzZFQ1JwaV9wZDlWWjJUcGJFMA?oc=5"
+          "source": "The New York Times",
+          "title": "A K-Pop Star Turned Art Collector Gets His Feet Wet as Curator - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PV19xRTV5cjU4djRVUmxMSDNnY2ZnOGFCTGw5cllJWUZ0S09FbFRuanlCY1c5RFhZWjZ5bzJiQ3pHUHRjaTdUQ05kZnF2NmlQZHBWenRPMURFYnR1UVdVeEtUZE02Tk51WG9acllGLV9Rei1pSmZNag?oc=5"
         },
         {
-          "source": "People.com",
-          "title": "Shaquille O’Neal Cheers on Daughter Me’Arah Courtside as She Puts Up a Career-High 27 Points - People.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTzJQbmxLOWlxNWtNd1R1QS1GS1JPN2dfZ1VnWXFGSTgtV0Z0V0pUOURKNUhXRHprTDgxTWZ1UmxMTUlMTW1BSjl3Sm9RRXREN0tqQXducGRKTWo3WE0xejhNOHp6YUJwMklsVzdvSmFaX3EzQkdKU0FpQjhOZjZid3JCSTl2clNoRVFvTjYwekx5aGRqN0NCM0RQcFNBWU9COVNkbWI0UGtPUQ?oc=5"
+          "source": "The Pixel Project",
+          "title": "Statement from The Pixel Project: Regarding Kim Nam-Joon (RM)’s Photo with Chris Brown - The Pixel Project",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2tWUUpMV0x2cHNXY2xkSmF3RGsxcXhDZi1ZZkpHUkR6NGM4TkdMRGZJUk90YW5YMlI0QjNNaUZ6NFVOcjE4T1BoeUJfTlpPdzY2V3d1WC1BZVVqZDY1clpqaElkRDJDSWNmS2dnR0JYUV8yYldIT0RPLUNvLWRteGoxcmh5N2VCSHc0YnFkMzBCeER6dm1XNDVfdjI1b0pNR1JDaVRabHQwQ1hzQWNTTWJGSC1xNnhvVjUwbUpocFpkU3E3?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Cheers",
+      "name": "namjoon",
       "place": "US",
-      "volume": 101403
+      "volume": 142645
     },
     {
       "headlines": [
-        {
-          "source": "The Guardian",
-          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIQ0pUb3BfVXpsUW1KTktUdHdSdFRUNno4WjdQVVZFRXlEbHVadGdINjhPQ2hrSjBNTWZ0Qk1IYXVOWlVubEE5TFpJQS1wTlVVUldZclhFRmJ5eVR3enRmZ3F1X1Z3RXpESm1mb1BKQWZjdy12Y05mMDNDeWE?oc=5"
-        },
         {
           "source": "PBS",
           "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism - PBS",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjQ2STNsamZITElRR2Nsbk0wdUNVTWhzMWJLR0dkS1JFTGhoNDk2RmdtWDRZNG92RmpydWdMNS1kSnNocFRPMUpJY05nY2Uzd2Ixa09mdmloVGlaOFVLRXhtVGlYNU5PVjZDTWRXTU5BeXdXbS1Ma0FySG1EMEc5cnFPUGRNdWxESU9nX2JpNkJKUXVhR2xuRTRDeXJOU0FqYXo3LU5pOFdUeWV3NnZwNmRsZWdRWGJS?oc=5"
         },
         {
-          "source": "Al Jazeera",
-          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEVmcURNQ2RVTkNzcngwbHRBV0JIakhGbjFETUJPR0djMzVyZjZObTVBX1lnOEtzYW5uZlFRMkxlY3IwWWZPVzFzZ0Y4RmczUjk2dXdsOGg5b0Q5QWZ4T1owWmxLR0JVa0dPZUpPajZmYnhfX1lBMHY4bWE5RkRULTRYSmJFNHFkV2N2bnpMQnZSaVlFU1pqc2JWemVNajVCOWlmR3VNc29JblBWaHfSAbMBQVVfeXFMT1lIRDhZNjVkN3FJamRlcHh0bFdpU0o2eE1ScWtLSjA4N1lkaHo4WUdkNDBXRnl2SGZER04zU2c4NndlM21XU181a3hyX2x5MEVLLU5KdzdfTGxaZ2Z3VUlJbVF0UDdkc1Vlay1pMmRyZzFNbzZnTHVDbWx0UUJNNEJfc19XMWJrUUhsYWhTWWRjaHYzbmZEUVdFbEFVTjBtZEdLemhBRGJBZ0ZpY1VPd2R6X2s?oc=5"
+          "source": "Diplomacy and Law",
+          "title": "Communist Control Act of 1954: Is It Still in Effect, and Who Can Trump Target? - Diplomacy and Law",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yUTYyVEx1Tmd3endZZ0xXUXhua2UxV0M3Y2lCZkp2VkNnZzBYRjlNdVBxTEhrMVBqM2tOOFpMU0VHRkZVSkNTQTNzNERaWHl1NkxvVEtBVUg2TXJaRW5jNF9jbWFJMURlSjlmMmtBa2diNnJ1?oc=5"
         },
         {
-          "source": "Lynnwood Times",
-          "title": "Trump Communist Control Act Memorandum Targets Cuba-Linked Groups - Lynnwood Times",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSVnBxYl9MeGFSR0ljdDRqSUlyTENid2RzbUxQSzNidVZaRDdUcmNXRWZ1TVdGaTh4RS1qelIzaW4tbzdFOHVmSy01UkZvZUpka2V4TmdvU25DQlA0cGFITHBGLTNVUExlU2M0?oc=5"
+          "source": "Law Commentary",
+          "title": "Trump Orders Enforcement of Communist Control Act of 1954 - Law Commentary",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVHp4VXFVS1lfTHNKU1F3TWxvS3ZabW81ZG8tc1NHLWlIMHc5OWtyNWdVN1FTdXpYSmlRdmw5WjBNWkY4OVBfa2hvQkFTaEpxSktTNzBFZ0hZZFlvbnpmdjdGcGdMalUtQkFaV1FlUTY1cFR0Q2hQNU5zWVR2bVBOYnNwNzNuZG41Y0JV?oc=5"
         },
         {
-          "source": "Washington Examiner",
-          "title": "Trump orders DOJ to target Cuba-tied groups using Communist Control Act - Washington Examiner",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNGtPTkFNSjA3OXhRNVhCS0FMUXZoZDBqRXBNenVlZWhiYzd2UDFzTFVienZORFc5cXF5cGdzRDdYbVJCeU9ObUo2d1hpNlhzUmc0S2Q5WWZ4QUhwVDJQVExKM2RhbUk3bWhaWnRYaGdNQWFXLUgwOENLZTZ6M3BiM0tBSGNBYjBDQlV4cEdRNEh3LVNYcFY2Rm5OQkVaQ0lsZk1mdlEwcTBBemVJaWc?oc=5"
+          "source": "Nacionale",
+          "title": "Is the Communist Control Act still in effect? What courts have said about the 1954 law - Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEM3UUZZQWtIc1ZYVm5DekdZdW5ScVBZc01yd1BsZ2QzbTdfSXppNUV4UXktNC1BZ2NVMW9DMUhVV1NVR05laHNHbFFzYXZRYk16T1Ztak9DeGRrSG1ucnRXcHU3OG9OSmp0bDJCYkdNYkpReFFtcmdGSmU0QW03QUY5UmlxRWczanV4NUIyT1E3WDQxaWttSmNjUWNUbU9uNzRGeGRrN1JUWUszeXJzMHpVTQ?oc=5"
+        },
+        {
+          "source": "The Center Square",
+          "title": "Trump dusts off 1954 anti-communist law amid backlash over Cuba strikes - The Center Square",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2dVLUF6SzlONHp3Q0pFbFhHcE5SY2NadThYZThjY0V4dXpTNGxhWnJidnkydUJ6UFR4enRzcnE4S1h2Z0tZT01UalhqWElHSlhRTmt2UUpqa2FlcmVpb285N0pCY0JncWlseFlxanNlYWpJQW02c2dNelV3cHVKMzFObnZiaGtqMGwwODFqVTFNS0R60gGaAUFVX3lxTFBZYlBRc1NkUnBvSUJNTHAzSDdNYXhLdnR3cnhpaTc1MWtiNEJBcFFQM0QyTGZTRHh2T2FZZ3ZieFpRbk1HUWkyRnJOU3c5a2I3N05QZlFxVUh1Rndod0F5X2g1Y2hsd19rekk2ekpsQnhZWExrQkdabm9fc294a0x4Y19yQ1hjSk5Rc1lDN1Z6ZXpVVHhsN1RjN0E?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Communist Control Act",
       "place": "US",
-      "volume": 92208
-    },
-    {
-      "headlines": [
-        {
-          "source": "https://www.beervanablog.com/",
-          "title": "Goodbye 2026 - https://www.beervanablog.com/",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LT1ctUkwtNHJfOWVsd3gxcjJlcjREWVZMX0tiNlBXMUo2MmZ6eUNKSXRPLXc3ZTJFREV5eXczVXFKRmlZVTREbTI3MVdJbUIyeUdHaU9Qd3NXanFRQTV5REJ5Y2g4R08xTElFUVln?oc=5"
-        },
-        {
-          "source": "Depor",
-          "title": "🎊 100 Goodbye 2026, Hello 2027 Quotes and Wishes: Heartfelt Messages to Welcome the New Year and Share on Social Media - Depor",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTEtTbm1hQjktLUtLbkZnMDVWZFI1QndKem96bUhWSnNUNmhWSXlNZnMyeXBOT0dNU2VGUlFpMEtXVExWRlQ4OGlQSHJrcmsydE8zZFM1ZU5xOHl6UGxXV0x2TFl3NkR5UGs0ZV9kaDBmZ3FSQnBaRzdJMlA0WUFMMUpTd2tTQkdtZTVFZ0puYlJSM3hlOGhiTlRnMk50OHV4dHdoWEhfV2lSeDczODV6SDRIdEt0X0t4RXY2eHZUV3VXM0FvQ3RURGVOM1Y3X0tlTUVJRmpvTXJZa2s4ZTJiZHFWRDRka0R5OHZyTlpnMi1lVWF0NFVlZG5XeWdzWmE1V29rdW1iYkE5UmxvbTJhb2pBU3BFOFXSAasCQVVfeXFMUHFYRkFnVDk2YjVMVHJ3V3RhTmRPMWJBQXd3M2x4V3pNVkY3djI0aDBNLTUzeGZzVm94U2VpdldwalpkRjJDcVlCQWdrWV91aXRNcHhYTWYwc0RBU3MxaGs4Vml5VUg4SmxfY1F4cFB0N3I1ZDlHZ0NPRXEtLTRuVnFfZ2NZQzJVdEY3QUR0akVNUUFuLTc5WHZyZUktRFoxRkpNZWRJTzV2NTZDZi1BRnBJV25HNnZzaG9URlBfNERYN2hCdmhvc0JGX2QyNkwtSnpDNHZEdDV3WTVsSzQxclowbHk0Z0ZFajZqSFBFanJmejc4cUpJZnJORlBLZjRWUmMyajRmZGdYOE13eVBxRUxTT3hhcHZYYndlRE9OejNQdTFuUUJrN01rcm8?oc=5"
-        },
-        {
-          "source": "Central Oregon Daily",
-          "title": "Goodbye, 2026! Residents reflect on the highs, lows and hopes for 2027 - Central Oregon Daily",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYjh5Mnd1WnpvLUF1TVd5YlNBUXgwTXdSV1B5U0JPQjM2MG1OMUQ4a3k5Y1ZRNmxVc3hWeGRaLVcwZHZIX3FNR3l6ajBQQU1SbVp5dWJmV2UxN0l0bHhBOUJaRHlaQTR5LU5QWGJxdlRnQlFZODVQX1lNRVItMXM3Y1RyalJ4WFY1anI1d1F4aktQOWE1SHFRVUMtZWlscjgwVGtObktCX29wNXRUQ1lxdjZfbS1HTXB5ajF6Vmh3eGRlY09OVnVkZTRxd3dfZDJfVDB1R0lRWGI3aUxSSEdvRU9MdHc?oc=5"
-        },
-        {
-          "source": "West Seattle Blog...",
-          "title": "GOODBYE, 2026: This year’s 10 most-commented WSB stories - West Seattle Blog...",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVVpuRlRYRXZ0RGVyS3hzczE5ZEo2MHdON1JFcVJ4OFdoMkdVaVBDaTZXS1N4dVdGVDRsVGlwUGtoRHRNVU83cjZoancyM2JkSzZhV3BEaWE0UHhraDBIRDFvZEJLbnZQNGd6VV9wRVBBQ1A0OHlacV9EUUwweElKNG5EWXpuRy1IQVdWM3M0TFFmQUpO?oc=5"
-        },
-        {
-          "source": "Facebook",
-          "title": "NBC 6. . The sun may be setting on 2026, but your brightest days could still be ahead. Here's to new dreams, fresh starts and beautiful moments in 2027. - Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYU1YSTlPS3pTb3ZBazNEdHYyWEluWFZISFpsdUI2UEo2RFozN2FFWkZWbmY5WTc3T1VTSElsTWJQMmxGRW9RWWRxRXpVOGZTVngtZFEyVWt0eWY5eE1rT3FxRVhHa3FUQ1BQSWpnMHZ0c2dMdmF3ZHZtazgyeFRmNDRZd3Z5dl9rNUlNbDdic08teWVocHA2TlQ2TmJBUHpiZ1NUUW5nTUFtZVcyT2ZuZmdCNUdkWXdPVjUwaFZFcUpidlo1TExYTVVuWWxBZmU3U0pqVFViUlYxRUJoZ2pJWA?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Goodbye 2026",
-      "place": "US",
-      "volume": 81093
-    },
-    {
-      "headlines": [
-        {
-          "source": "WOAI",
-          "title": "Robbery suspect shot outside Chase Bank before leading police on wild pursuit - WOAI",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPdE1uc21WWHJEcFFFNU44VHFEejZuc0E4ZURrRDlRV0VLbFI4V0FTajk0WmZjaHpfeGlJZ2RFT3Y1VWV0Y1Mzc2dNU3hocW9aMEtaSVRqV1lyQlB3VzRMYnptdEF4MnVkODNhaUlwV2cxVW9SU0ZVeFdIamgyQWtDNW43WTVIdzlBeU5jWXR0ZUxtckpxY2RrMHNxenN2aERORHRLbXQzc3NyRXNWaFJhTExhMEVRNXNOMEY2M29teXQ2WmVNNUZkdlIzMGhLWHFvcC1NTUxaZ04tOTFiYmVNMDNiQVNGM3FKelNOdjdJZ2FodXdUSWE0V2RwWW1ONDAtTHdpOWllRXJETnViSUltMUpDcjNDSGc?oc=5"
-        },
-        {
-          "source": "9to5Mac",
-          "title": "Apple Card is moving to Chase soon, here’s what we know - 9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGd1MG1lN3ZqS1kybE5fTzRPc1hKMk1DMmtmandER2JSZ2NNc0laT09TbmljQmRoeXpQZXBnNVpfMlZPc0JqZEphUS1WdXdxVHpxOHJlcVFmbUxVNU9nZHhYYVV4cUxkVG02Zlk0V01FeVZ5Zi1YOWEyR2V0SHNpQktvVklUVkU4dm9ud3JwSQ?oc=5"
-        },
-        {
-          "source": "NBC Sports",
-          "title": "Chase McLaughlin “frustrated” and “disappointed” Bucs haven’t offered contract extension - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZUJNMDR1UmtyUWdVV1VyUDVMZkVYRFk5VGFKV002cWpZYXlVOXRoU2NTRklQaWlaekFZMU9UNFBINUxUU0FXWlBZWHNqTE9LaHkzby1lem14bWxmcDVOWEhlOTFDY1RheHlfUU4wdUtreFZrUF9XbF9hX3AwTGE2a1p6WVZNcEdvWlJGZ2FQYnM2VlNJeHI3WGlDWF9reEI5cmR4ZVhWbC16Y2xPRjFpOW9PVDJGN3VoOW5Edkp1UE53VnExbkd1a3JaZFFEWWpXeDdiVmU0ZWxFUExVT0E?oc=5"
-        },
-        {
-          "source": "Tampa Bay Times",
-          "title": "Kicker Chase McLaughlin the Bucs’ lone Pro Bowl selection - Tampa Bay Times",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQl9qNUtwcTI3Vloya1pnRWN4bEVpMGJaNGtGNkpYWGVVQ1NuUHRSZEZORFJkWlpwc1JYamJOSUMxNkc3RktBX3hlYzdya3dyQVpGeEpWb0RWQkFac21id01aMlJJV0w4TFFOQXRMVGItSGpRQ3ZfckZNcXhVWUJBZ0d0eG8xRFhFU1RlYTAzS0FDWlRUTVE?oc=5"
-        },
-        {
-          "source": "Tampa Bay Buccaneers",
-          "title": "Bucs Kicker Chase McLaughlin Named to Pro Bowl Roster - Tampa Bay Buccaneers",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWEdpSTFDQ1V5a2ZkV3M2djdHcTNUM09XYTBQck1sTENGbk4zREdYcThSYTlBWFVPR1RvQTBEdkN2U2xNbUpOckM0aFJ6dkYtMmxMY0tWeU9PdnBNTktVSlhIWFVYZjhJSkpKZ2hCaEJXUFJSell4MFdQMUNrSVNWS1NDVHQzZVhpQ1E?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Chase",
-      "place": "US",
-      "volume": 80323
-    },
-    {
-      "headlines": [
-        {
-          "source": "Field Level Media",
-          "title": "Devils hope to recapture magic in 2027, pay visit to Ducks - Field Level Media",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkpCWDkxZXBSc1A2Q2VLclE1SWkwWnowSUhoZFQ2WnRUNUV6TElTMXFvT1JuTEZFUDdMVWV4R3p5RmVkRDBiRDV0elNrd2t2UWxUUk1aRHB3aFFrYVEwRTFuQTA2d0dGdjM0YjZpRndPc2dCd0xlT3BOVWpTZE9wU1BfQ0E2aTc5TDMtbGo3R1NTb2xYSHc?oc=5"
-        },
-        {
-          "source": "Pagosa Daily Post",
-          "title": "READY, FIRE, AIM: The Best 2027 We Could Ever Hope For - Pagosa Daily Post",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNmFhajlYX2kzVDVuLVVlVFJHdDJuRmVlQWUwdUE2WmI0b3JDYmJSRU9KOWJDcTE2VzBmRlpoWDZ2Y3R3T1NsMnN6a2ZmYTBsTjdRZW9BMDZab25oOHhRRlZLY2o0Z1h6YzVIT0tKM0NoMjNUZVRpdVlsRDBVMDRPbWg0TjBSaTlYLS1TQWF2cl9ySG5yYmc?oc=5"
-        },
-        {
-          "source": "OKC Thunder Wire",
-          "title": "Here are 3 2027 New Year's resolutions OKC Thunder hope to accomplish - OKC Thunder Wire",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR290dnpGX1ZRalBCVVRfWTgtQmp6UUxleEVBaE5oaUFtQ3J3N2Jsa0lKeWtidDZWRTlDTEZ1Vjh4bHpVVHNTNVJIUjdNN3hfTWx4N0hpcTdhUWh5UGtTclB6cUI0QjBYUVhjb2tzNW95REFOVk0wb3VDWVFBQXBfR25IbUpTYzR2RHV4OHZLRU9fSzBHQndDLTU0YnV5WElzZ1M4bmJlci1GVF85c2Jjejl2cGNkRFBoSlFRRXhGanFKUm1fX2lzNG84cDA1bGVEaTFHRUhZZVk0OWVRalAyTTlOVzlQZm5Z?oc=5"
-        },
-        {
-          "source": "WGN-TV",
-          "title": "The 2027 housing market: Hope for a rebound, plan around reality - WGN-TV",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONjlVTWpYV3VkNHlQT0d5OUhkWXhzNjVNa1NhRk1XY1hCblFMcmpsTFR2ZFQzbFNLNHVaVXdtdWt6Yy1CQjg5cV81RmdkN0tpUUJFaHRsZjhaeDhySWRPZXRjZGcxeHBsM0hiVmRhWDhXSElZVzlocHlJQ1B4N0c3bXI0RTZ4RkJXZjNjSUFnRjZOenJqOUFCbzhHZ9IBoAFBVV95cUxQbkJNNi1rMHpqSXB1aVdnWFFoMlc2VnB6T0gybTF6Q2xFVUNyMmVYaG1JQmM5b3lyeFlQVldMTlZhZ2tzcVUzVlhGNENSM1JMbzlfXzluY3V5WnI4UzJLeENRaDlfTzlCODk2Mk5QZXFvSkFSS25xM0licWhQREZua3A3elFwVmZzY0lIUWtMdkhnT2o5TXRhcThCbWY2MHJU?oc=5"
-        },
-        {
-          "source": "EA WorldView",
-          "title": "EA on Talk TV: Hope and a Better World in 2027 - EA WorldView",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hM1FLUGJ5T1FjRnNPRlpVZGlWVFlhU3RVNGtwZjlrN2VkWDNjUXdmTzFSdWIxeE4xbXcwS1ZjNUlYT05HbzhqVkpMbWlfQVpBeG1PV2hhVW9DbFhTbUJNWkVHYWhvQzNBY0VqU3BWalZBdw?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Hope 2027",
-      "place": "US",
-      "volume": 67063
-    },
-    {
-      "headlines": [
-        {
-          "source": "Jazz Journal",
-          "title": "JJ 12/96: The Marian McPartland Trio – Live At Yoshi’s Nitespot - Jazz Journal",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVJ6TXcxRklsTjlZRTloMzZQdTBSWVBtZkdzbDV4TmJ3dmNudEpicXZzZ0RzY2pRdkViZXdnMndWQ293VGc2Z0g5Z29PMmN4cHdSc1k3RlpoUGdFX1RQcjNyS3R4UnhxM1hOeWlBeWx5MEFRbUEtWkFtM0dXWGRBMFozUlhoeWQ4OGV4eURFU2x6SW1vbEszUE9DdC1SQQ?oc=5"
-        },
-        {
-          "source": "Nintendo Wire",
-          "title": "Rare Super Mario 64 and Yoshi’s Story film slides preserved and shared online - Nintendo Wire",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkQyVmc2ZzRDNzhIUk8zamx4amt3Zm5RTV93akJ5MlVGb2J4OUtsbnpRRWZLblMyVVo3bWd0WnZWUFpqS3hfMkRaUjJPNGRxOW9XaUZRb3dtSGtMVy02TnAzMWpmY21TemJMVmphNjZoUzFLZERLZm44YlUyUXNqLUUyUHViekJLRUU1SnlOOHVic3Itcmt6clhDaHBSeHlIOGgwTkdHa1BCZWs2VzFUck1nb0ItZ0NDaFE?oc=5"
-        },
-        {
-          "source": "USA Today",
-          "title": "Just when you thought you were done shopping, viral Hatchin' Yoshi is 50% off - USA Today",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc1dxdjUxN2pxUlBxVzV6YWtvSW04cWVDWVZ1LUVLWm1sSC1zeFJ3ZGFTY3drQktWWmhZMUIzd0F5RE5oT2VoU1gzUVlnTlE0bGdSUUg2UU9YSUNUeGxXeUpsakJsN2dkbm1FNlNqcmhlRVpzNUZjWW9lMHp4VEEySk5sUmZ1X1gwUTEyOWhRQ1hlN0JrQVZaUTRn?oc=5"
-        },
-        {
-          "source": "IMDb",
-          "title": "I Found Yoshi Brother!! Droshi!! (Super Mario Bros. Wonder) (Part 6) (2023) - IMDb",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGpRbUhvczlGYnpJVTBwd0lxZDFVWGJ1ZkFwRlZVNWo4UzktSk1oMTY1eTFSaEpUQ0lGSjRnV2h4SFFzc2tLZWVERjhINmw0a2o3MTlsR09hZlpHZV9xcVFzY2lHMUxwMVQ1aHpqS3MtMWpleW9iMWRlREJHeDFLM0xrS3B1Zw?oc=5"
-        },
-        {
-          "source": "SNKRDUNK",
-          "title": "“HEAD HUNTER” YOSHI-HASHI TD [FD/S140-T26](Trial Deck \"New Japan Pro-Wrestling：Forbidden Door\") - SNKRDUNK",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YRjVScVdCa253dWlHYlQyZHRnN3EydExSbFZrOGdhTjUyai1LVVl4b3k5SXRIMkh1Ti13Njh3blF1RV9FSFh4dzVpV3c3ZnNXbWU2RVNPOA?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Yoshi",
-      "place": "US",
-      "volume": 49931
+      "volume": 130537
     },
     {
       "headlines": [
@@ -1377,14 +1031,14 @@
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5"
         },
         {
-          "source": "SiliconANGLE",
-          "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFo2V2Y1OGRmMGlNcXVBalMzOGxxNUJGWnJzcmdSbmZPY0xUX3Exekh3U2JKd2E3Mk9BaElSWFAyWjZWVHJZN2llR0l1Ql9LeFVYb1Y3NTNJVVZtWnNMX0paR1l4dDRQRkFKSk9HbU12eVRMdDlfR0NZUHRsNEIzRW5TMG1TQUgxNy1yT19NeXhCWjJNNlp6cnVVRXAxdUNBRU42M2RvS3JmMzNOMjlkRmRlMUJBQXg3RS15U2JoQQ?oc=5"
+          "source": "shattered.io",
+          "title": "Grok 5 Beta Tops Claude Opus 5.6 by 2.6 Points - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSno3M25qUzBnNXU0ek9qVnY5S1lZYlpLUHdxWUhmcjJPX0U3UDdfa3FObW5lUlFFVHd4MWtCSUYycm52dERJMXhpV2lpempEV3duN3ZYaWoyZFp3MlJwQWY1bjhqdUxxdG5wWGlDaldxel95V3ROeTFCVlVHYnd5ODA5N0VJdnB1VGlJbDk0dUplZw?oc=5"
         },
         {
-          "source": "9to5Mac",
-          "title": "Grok 5 beta launches with faster replies in Grok Bot - 9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRzgxYmZsN25TTGQ2WWlaWGxqUkdQZUpuc3lHc3BUMEdqNlNEdjBNYW9rNnVSM1dQQkEtck5QaFlLYV9Nb2FFakNsck05bFJwWkNPX0lYZ0VoNThBSWdR?oc=5"
+          "source": "The Decoder",
+          "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5"
         },
         {
           "source": "Nacionale",
@@ -1410,109 +1064,586 @@
       "matched": "",
       "name": "Grok 5",
       "place": "US",
-      "volume": 49488
+      "volume": 83007
+    },
+    {
+      "headlines": [
+        {
+          "source": "The Guardian",
+          "title": "World welcomes in 2027 with sparkling New Year’s Eve celebrations – as it happened - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1RsTTRQOFJJWlExX0NCUGxIaDJXWlZ2LW5iZ01OV2dwbkZCZzZjZHhxZEJzSmxDbmVyYWxyOFBTMG50ZURCWEQ4cDdxSldTT19UOGJSc3Z4aTI2eU54TWhmcUExOXdmZThEcEhEZVluNEtQYkE2MDBlcl9jS2NRT0J6MmJYOVRyYjFJNEhPQ3ZnbUpTaVFRZ2h5ZXpjbDdLdWttbDEyYWdMUlNVYTZ1SDZhUkJib1RaNUwxQ1ln?oc=5"
+        },
+        {
+          "source": "The Washington Post",
+          "title": "See how the world celebrated to welcome in 2027 - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFkwdl9RUzA4ejU1REVYVFR2bTlsRVl5NWNrWlgtMmwwdnR3OVVSQ1M0MTJTWDZOdzBWNmtjUXdSaGh3SldXUFpDUlZ3c19NVU5YRjdVRkpObVdsQ1R5VGp6VXRKa0N0SzRmd2Q0eFJyVUV4UkJZVjdyUXRfS1NzbGtRaktDQk00MnBENC1yZw?oc=5"
+        },
+        {
+          "source": "Reuters",
+          "title": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5"
+        },
+        {
+          "source": "BBC",
+          "title": "World welcomes 2027 with spectacular fireworks in London, Sydney and New York - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrNFQzdnQ0X1YyTVpDb3B5dHRWeW9Qc3hYQ0ZjaVpQZmZyOF8xTHBQdnBweVNqZ1RvdVVJWnBVQ1VUU3I5b1UzU3V5YUl6QWJqSVJ4NjFn?oc=5"
+        },
+        {
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "title": "How Australia celebrated New Year's Eve and welcomed 2027 - ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1F0ODlXQnVRaUZjTUtvSDFBc2ptZmJNYTNIaG1OLXlEXzRRclUxVDh0TW9KOEZOR1JmZGlLQU1rZEc3Z3g2OVBrdkxWTzMwNzZsTDJ0Y0E5ZVZHRl84WEhZVnVwSFg2dnN0U3Bnd3UwZUpYUWtORTZEaFIxV2had295Z1J2NTVxdmc?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Welcome to 2027",
+      "place": "US",
+      "volume": 65804
+    },
+    {
+      "headlines": [
+        {
+          "source": "WKMG",
+          "title": "Walt Disney World to cut spousal health benefits starting 2027 - WKMG",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTg0cFRaTGgtakFuR09fUmVWTklGY1pKSkZqQVBRcTlxMk1rZlNzTmtwTlJLX0dac3cwU1JHbXZ2Vkl1NF93OHRsZ2JrT2Z0cFh1YW9WdlExWXNid0VIaFAzOFNGTjlzTzdtTGdNQWQwb2VvSlJycGJUckM4Q2xLLXQtd1ZxOHJoQjRIZ1JyRU1YZXBUWThiNDJFTm1OMExockRYSzVNQzAzLUNVZXQtSGoxLUpadw?oc=5"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple TV to face new Brazilian content requirements starting in 2027 - 9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQkxBREQ1bWIteXoybm9EckdNc2tGSFZVWW9yaFZJUk81ZGhGNld4RzdDTWdTeHhNLTlvbGtqMUxNY2dBbVhnNWZxbFFZMWRxbUNKOW9uUWR1YlpIQ3BFblhTbEhtR2M5dkxtZTV4aElmVEpvLVZIRERzNndqT2ZJOTNIN1h6R1dSaHpsbHpDU0xmSWxWVHhXTUI4TmZ1NFFTRHc?oc=5"
+        },
+        {
+          "source": "College Football Playoff",
+          "title": "CFP to Expand to 24 Teams Starting with the 2027-28 College Football Season; Announces Exclusive Media Rights Agreement with ESPN to Televise New CFP Games through the 2031-32 Seas",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83S3pXWm9keE5HT0xaRGowM2VseXVRMzE1ZXB2bUxKS2NZc0NvSzFON2xqVUJhSHo3aUNhcF9RNXphaUJSeGpHaGRoRFRsTmMxd05qTDN4WENVQWxzalExSGY0Nkowd3kxLXRFTV9UZk1tR3ZHQ1E?oc=5"
+        },
+        {
+          "source": "The Decoder",
+          "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027 - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWRWaHUtRkRrdXBXcV9CUEY5c0dGVWFYZUFtUExvV2RZZzhBR1RUOG9qSlRtRkxEd1hWeGtJdkNhb09fSGFuY3Vqb3piYlpEZkRCaUtLZzhWUkRwSjhWS2NTSnB5MFA5ZDlpSDRSSEhzN29uZmZxenFYbFgzZjNXY0dTbEVLT1pnS2JEVVN3UTZ6blI4YlJXRWhDb21ia0lSWDdUMmhmNjA0dkk?oc=5"
+        },
+        {
+          "source": "Morningstar",
+          "title": "What’s a Safe Retirement Spending Rate for 2027? - Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWmRBMmFxS00yX1RwYTZJaHpWWk1INDlEREdYUDJveGJIbEdDdjhVM2F6N2xPaHlQUTZwUWJzSnA4QXJkVnM1ZFNOZ21wZlc1WktVdEd1dVFvWl9xOENlNUJBcDJaYnlTeExXNXhtdGZzd0FvQWtjYVVGRHkyb3dYNjVwQ1ljQWRPVjlGQ09RbkJQcEloTTF5SF9NZmxqVVUtRncwdHpOa0NTQQ?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Starting 2027",
+      "place": "US",
+      "volume": 50584
+    },
+    {
+      "headlines": [
+        {
+          "source": "Hawaii News Now",
+          "title": "Hawaii fireworks shows set to start 2027 with a bang - Hawaii News Now",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZHlJcnpsYjBHcmZDR2FsMElMMUNPeDcwbC1oSmE4UlEtTEJUSkFaWUJtLUJtMS1Ec191RlZyTjdwYkxaeVpJTFdMbFI4OTBubXZSVWlvRmdEblM3Z3JFd1g0N2lEb2dkTWZoeGdYd0MtenIyaklXMy1yeUxsR29xYUJnY3l3YmRqUmg3REtMeWtpOGfSAacBQVVfeXFMTnd1UWJuQmNGblV0UE9FMmlXNzVSXzVFR2ROTElucnA2d3NCLW9lYkNKdUVKSkRDSUwzdC1VVk1iRFdDeVRCSlgxMXNXOG9Hdmc1Mmp6djR2MzA0azh5cGJ5SGlGWnhIcW1xVHhOTFRJRHpmMzE4SkZnd21FeC1RejBRenN1YlRwclRvQ3ppXzFLd19fSnFRYUtqdDhPdXh3ZFlCMjBLNkU?oc=5"
+        },
+        {
+          "source": "Dallas News",
+          "title": "Cooper Flagg 'doing well,' but Mavericks might be without their star to start 2027 - Dallas News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDMyZVNScXM1U0hsS0pvcnZMdzRFUFR2Ul85blV6N1cwdVdiaTFVRmIwbUo0dFRpd3NWRW9XNkVHWW94ZFp2aG5UN1oyaV9iVGFWajBzVzg3VUFSX3RkdlZ4UTJQNGJsZUVNMFlhb29kZVNuN0l4Ql9tQjl4LU5RRXhKbXdveHFocmdSN0ZjOF92T2hLalZJY2lZQlJ4Yk5XSWl0WWF5WEZ2WHlySGdTeXFB?oc=5"
+        },
+        {
+          "source": "FC Bayern Munich",
+          "title": "How FC Bayern will start the new year 2027 - FC Bayern Munich",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWTZSQVNrVWxpajdaY2JvWU5xdnRqUEd1U3JPT3IyMjhnNWt5bmtjRTJST0VEU0NTam5uVDctRE1lckFhakFTX053R0RpRkVTQnpnR19ETXlhQmpuOEJLUkZvTkNKSjNfREt3UDgwMmpxNGVLT0hsSnBMay13SUdTWnBOQzBrdWVCSVN3U3lUcTg5a2Q0SjQxSUlhUQ?oc=5"
+        },
+        {
+          "source": "BBC",
+          "title": "'Fireball' meteor shower to end the year and start 2027 - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PNEdvNDQ1blZSb1UxMGd6aWV5NF9OaDJlR21xZTZhWEZqZGd2MW5sWlQ4OFRONVNXTzd0aHBEbnBiQl9UbUUxalFpd1JVOEpVQUgyT25vVk4?oc=5"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Geothermal promises to start reshaping the grid in 2027 - TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVBjSGN2eEctNnVhR2tUckN4dzhKRmtQc1h3UGpLbVUtY0ZMZzZsRktfMWFfM29aSjlRRHBuYktIMzl2eWNPZkQ4anZCaVpNNU5aUGl0bFd1QnR6aVVOck1aLUxNcDB0OWpoUmdyZkRyanZMOEdfVzdzSGxVWkZXNGZOdmJGRVh0bDd3N0xnMTREU2tF?oc=5"
+        }
+      ],
+      "hits": [
+        {
+          "section": "Situation log",
+          "sub": "Huberman Lab",
+          "terms": [
+            "start"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "Start 2027",
+      "place": "US",
+      "volume": 47445
+    },
+    {
+      "headlines": [
+        {
+          "source": "Deseret News",
+          "title": "How to watch BYU play Georgia in the Peach Bowl - Deseret News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnRfTHptN3RoN244OHRDUDdXejJKZnhjVXpDSWNkR2lyTHZLRnU3NWY0V1EyVWZjcTJScjB3OEtaRGs0SGJyTDVtTHlhX3F2TkZ0TU9JNHBlVlZXZ2NoSGVrMS1qdlZhaXJjUW4zWWVlQXJGVzN5ZXVOMHYtb01mVjJJaFFoSXE5UXBROUNfRmxBcUh3YnVzT0NBMUhZNEp3THVMUTRaSDdmOXgwTk9nb3N3?oc=5"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Signs Legislation Making Ocmulgee Mounds Georgia’s First National Park - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNnozbXJFcU1nTVpTdDlZczhsT3Nia3g4eXNQRUJORjNrS0kwejlicE8zWFJlUk5oWWFvQkVISnlmTzc2bm9lMlUzNFF4a3JkZEFhd1Z1MjdzSFRDczRiMzJoQVB2QVI4VzVCbndOeUNVcmxDV3UzclZNTXdXczNzYTFkWC15VXg0eHduZg?oc=5"
+        },
+        {
+          "source": "CNN",
+          "title": "America’s newest national park is in Georgia - CNN",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamN5ZlZlQW1BcE55Q1p1T0pFVXFscTA0YTRCU3ExRHRhZHlEZ2dVVDNxUGwtTlVwcmdsX1pWQ3NFU2U0NE5LbFpBeEcyX2QtN2VUTHpTQ3JiZ0VELUZNTndUbFlidk0yLVVTbHRVR3h6SWdRWEdmaUU1STdVWlFMRw?oc=5"
+        },
+        {
+          "source": "FOX Weather",
+          "title": "Say hello to America's newest national park and the first in this southern state - FOX Weather",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlp4VjUtRzkyY3JiQWV1WW5NYk55cGhLVGZXX2tNaFNiU1ZydUVmVlRUaDBUSFpfbi1CQ0l4bnRPSmNGc0FQOTU0eElhQndkOEVhNWlhajJmZ01GcTQzX1ZJX3h2SHhCZ1lCTnlTMlZWRXhpVDljZi1jelJ5d0hrVWREQzh5Q2x3ckxxZ1pLXzTSAZYBQVVfeXFMT0g5d1hjUEN5ZkhzdkZidld5dEM3ZGtnbW9EMlpaNWhHOERrRHlkbHMzUWtscElrdGpLTzYxY0V4SGtWcU12R2xicmwtM3M4NkJLTVoyOXUxdERlYkY1dnlhYXhGeU42c1ZTYlBiZGZsbWpfZ0dHdHlYM0g2Z1laVnRya09ock94ZmVVTUw2ZGJIcU5ZWG9B?oc=5"
+        },
+        {
+          "source": "11Alive.com",
+          "title": "GloRilla indicted on felony drug charge in Georgia as questions arise over travel approval for New Year's Eve performance - 11Alive.com",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOUEY0UHBrbkhyMXF3MFlIR3hjeElfN2xvYVl6Um4tYW5JLVRNMlpoSjlfYkN3bnJPUFZxMUo0aGFoUi00SXFpcDRZcjRYTDlGUVFXT2tJUzhFVGw4RFphbnZkVnJOWEJHaXBGYmEyaXlNRVBaRGJwbVVwZ2JjU0FFTDlIQmx1Z05haE9Makxkbi1RT0pTbkRFZ2twRG1lNWowSlRLRDdWMHZzYndjcWZJOTEzOGd3WGtRRWJIZ3BIUEZETnlIRnc3V3NZRHpIb2plUjlGdXZldXlmcVVsZlhrd29KUEtja0lDNVZCM2JhX1JqeWxHLUg4ZjN3ekNKUmdfcExYcWZtS3hEY2lRZm5WbWltTy1MVkM5RVR1clhSNjByX0doaXVQVUZkdjZjdUtmSDZmTmdJTHdVckdw?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Georgia",
+      "place": "US",
+      "volume": 40269
     },
     {
       "headlines": [
         {
           "source": "ESPN",
-          "title": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection - ESPN",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRVV3V0RrUFFFQnVhMTg0blJ5SmZlWlhQWnJWQ0RhQ3QxRkx2RldocExkNGlaYy1QdFRpcFdUVFR3dmdNWkNEdF8zQWRqLXVVSW5TdUhXSVA0czIwcUxRT0Y1Y1I2VWpMN3gweGN5eFhaZjZ4UDB1SjdvOTFlOXhrUGpLZTVCNkJ2eXBsWHRIRVNjZUN4dXZ6SkY2NVk2UQ?oc=5"
-        },
-        {
-          "source": "NBC Sports",
-          "title": "Bengals G Dalton Risner had surgery to clean out infection in knee - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTFRhelBKcDU2OExoQzk3TTY0eHF2U1J6bTZlUGkxYjQ5elJLUVBnbi1UQzZPNVhJUWlNOUFwRFh6TGtXaFBYYXNVRmRTeDB3Y1lHWmY5MnI5cml3UWM5XzNJamdHX1FvazN0LXRvX2hDSnpJVXZhb0dXaGJDVnVkZDQ3cDRJNDAwdFVvX2dIdEVaYU0tc0h3VzdDeGRfa3dpZGhwSDd5TGNTd3JyUkdPd1ZqOXlfbVQxZWVrc3N5MS1WcDB0R0I4?oc=5"
-        },
-        {
-          "source": "CBS Sports",
-          "title": "Bengals' Dalton Risner hospitalized after emergency knee surgery, ruled out vs. Ravens - CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnNtUEVickpRQ2xwNjRfSmpXNDlwQTJwb2xzeUk3RUxGZ2hvbFlxR0NpQXJMTjJuLVNTMllHZ1U3X2JMUzlxbVc5UUNKOGNUa3ozNDVXTFNDQU1Ndm55aWdZelJIbmFOSHI0azJOVGJSX2p6elZxNGhVY2lWYlJFSG5Ia3BFNERidEtjMWNKeUhld0xX?oc=5"
+          "title": "Joe Burrow rallies Bengals to AFC North title, calls it just 'a stepping stone' - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFZBUXRaRkZpVnV3a01TNFV5VGZGUEhENjFLRU5sOUtBRmxwZUltMUJMbjE2S3N3anozaXdoMXQwX2dfTFlFU3A0UjFoUlRuMkd2cm53MTI4NTRIb194S3dEMWNRZFB3OFl1Z29KQkRER0ljVENaV3oyT1VjMEYwaDNzRVRpSFNNc0FsLWVWUmNwOXNwWkdoNlhfT0ZOYVBOZTgxUWZRODhIUQ?oc=5"
         },
         {
           "source": "Yahoo Sports",
-          "title": "Ravens vs. Bengals live updates, inactives, where to watch: Cincinnati eyes AFC North title with win or tie over Baltimore in Week 17 - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1RjWmx2QUpOVG5aaGhuZE5YQ0JkUzd3LUxZRE1lcjFhWkdlYkl5N2hfODhXeXAtaXIzVU5EMGl1X0pkUlNiZjR4WWZtcGJNOUdRbWVjVGVIQVBsU0haMXlOYmtPMHFvaUVxOFJ0eE9td3Buc1NacTl1aE1wWUxrNW9IYUI4azhIQ3U1NXh1OVdNb0tIa1hHa210RGd3d0hsTFJIVUp1RGctR2F2NUczWGFxcUpLeVNwZmwteEVxZHhOTWpKa0FVSnhMdw?oc=5"
+          "title": "‘You Tripping,’ ‘Imagine JSN With Joe Burrow’ — NFL Fans Split Over Super Bowl Champion CB Putting Jaxon Smith-Njigba Above Ja’Marr Chase - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUW43WVJvMzI5ZmVObTNIMTFLVmFMYXhNSjY3ZVhoZmpVQWhGSjZjTld6dl83UXFtbm9CRjdHUTBnV3FKMWEya29DNGQzNHdLbHYtbnF0ejRSN19XSTJTZlIyYV9JcF9xclpLMnpUODhQMjJDRzdmNGZIcW1FYW12X2c4RFpZSFYxd3E5Tg?oc=5"
         },
         {
-          "source": "NFL.com",
-          "title": "Evan McPherson's 45-yard FG gives Bengals the lead in Cincinnati - NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN0N2aVNrVVBDaE9IYU04SDJaR2lncnJCSG5IT0hJVF8wMTAtWVpVQnkzcjdaR3MwTFB3ejFBMWpvc0NjNnE3cHh2d2s1SHdrcU9YRHNCQi1IUE1IN1VIdGlPZnV0UnllV193SWVpN1JGbnotVjV6aGF0bWRqdEZTLThIQ25FeTVqbGR3bkljYlpNeTRrRkE?oc=5"
+          "source": "Cincinnati Enquirer",
+          "title": "Joe Burrow endorses Ken Anderson for Pro Football Hall of Fame - Cincinnati Enquirer",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWjItUDZHUVNaQVhhbHk5QUpUSkdDOGFsNW90TUJVLUhIM25jcFZRNDA5NjRCNVpSRVNBVkpMUWlXVHVsWThnNThtbGg3RVAtdHBGdHRNTE1uT21fV0VYT2dLWWk4THFHd0RGZ0l3T1RlLXdKNkJ6ZlZqYnY1OWFXY2dEWEM1SS1qVnVnSGtLY0ZkT3AyQXJvczBoYk9OaDVOZDJ0dl9EMGRNOF9YRm1qNVFnRGtycElBQmpmV2NwYmpXRjJR?oc=5"
+        },
+        {
+          "source": "The Sun",
+          "title": "Chloe Burrows deletes VERY rude drunken New Year's Eve caption about boyfriend Ruben after sobering up - The Sun",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm5Ib2UzaTYzV2hqU0pLRVljSDFXRGwzcDRmbmhEblhjSFdYLW81OGZVZ1RPQWlBZUpoM3NkOHBpblN6Z2pRanZ4UjNjN19rSW04R0R3Vmp1SWlWS2lMbmpwOS16VjV3emxaUkYwc2xEYVBsZ0hQeTBVMVNyVjhWdGZTLXctQUJFbm1wdFRwRmM4c2d2T19CcDhDcmNKRGtm?oc=5"
+        },
+        {
+          "source": "BBC",
+          "title": "NFL highlights: Cincinnati Bengals 37-30 Baltimore Ravens - BBC",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oVEY5RGpWU2t6Qk9yTHQ4R2FxY0VGczlCM0lvWVF5UXVyc0J0U0pnY3pUanBzYXVrVmZWUG42WERRNXJTbVRLUE9ZQ2h3dzhTT0I2b2hieDNKNGx0R1pOUVI0VS1yaHdmTFhWMkFlZzVxZV9w?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Bengals",
+      "name": "Burrow",
       "place": "US",
-      "volume": 36035
+      "volume": 37186
     },
     {
       "headlines": [
         {
-          "source": "Bloomberg.com",
-          "title": "NYC Olive Garden’s $1,099 New Year’s Eve Celebration Sells Out - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZlRGY0tDUXRrcjI1SWtWMnpublVVTzdLTDlBZTl0NVVYejdZdWM0ODZEdHlTVk1jdk5icnN6Ykp5dmN3MkFWdnRMNTM1LXVDY2VxSDAtYVBTYzUtOWRmMXV6eExkX1VtcVN4a0prVERPRUcwQ0RNTUNUeWNZNzFKekJra0tTTmhYWGNfeDNLeVVuamhhMDVLc2dJVUhHdUgyZDBZMmliQXg0UUhPNEFHTkxR?oc=5"
+          "source": "EBONY Magazine",
+          "title": "Tyler Lepley’s P-Valley Return & Real-Life Love Story - EBONY Magazine",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxdmdlaTRWZ3UtNDluZXBtMDhBUVppcnNqZjhCZUFRdzQtUkJjTnl6RWhxb1hkTzBONUdwZ3Riem9hZnEwLUlWZzYtUDVNOFpLcUFkVWNJVTRqX0Rib3FmVGNjaU9EWlJveFA2VjlXT3BRazVYdU9uYTVVWQ?oc=5"
         },
         {
-          "source": "ABC7 New York",
-          "title": "Times Square New Year's Eve 2027: Ball drop, viewing areas, arrival times and security - ABC7 New York",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOei1oVHh6aVh4SHFkdmdmckJseEV5VEdCNXotanhELVJEQy1MVl91aHljZWtLbGdGVzFQVXBQUjhuVzZNNzJ1c0VKYlUyaXBUZ21FZy1pVTUwazB4NjlSZ2lLbXNTS2RjN3JVcEFWTF96MU11UUVMZWpzVzhQd2FtT1JqRWtGVjBhZnd6bUdhdVhhWUJwNEtuZWdlaEF0LU9sbGRXWUt0Sm53QdIBrwFBVV95cUxOYTlRcHo1TThOMUg1d1laZ0JyQ0JrUmRzX3dvM1FEYWZELUVFOUJGX0hHUkttX1dnLTRJX3FoWlMxSVJZUnRveWRiQ3daakN6UGpxWXJONm00T3VoS0dYRFZrV3JNelJ3YzV1RDZMM0xOYm1RaFpzTFhZSFc1M1RDX3gwdHczQ0tZVjZkVWxqR2laUWJHWVA5dkl6UEsxVE8xN2JQRDdjVm9MOHVNUTM4?oc=5"
+          "source": "People.com",
+          "title": "‘P-Valley’ Kills Off Major Character in Heartbreaking Twist During Season 3 - People.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQVROSWVOZnRrd1QzSVZWTEstYVh3bGhWTllrWExUbWxhSTYtdDl4YmctbGxNLWFfMmwtU0ppSkRoOEl6VGdNYkU3aUlRVWZyUGROOTlUbDV6ckE3bUlWc01rOWxQWVRPbFZ2cFVYaGM5LVhsWVYzZzhrenhnTGJQNzg2X3l4RUJtbHA0ZE1uSzVtX0RWTmFQWXlDWWhnVVE?oc=5"
         },
         {
-          "source": "ABC7 New York",
-          "title": "Tens of thousands of revelers ready for Times Square ball drop - ABC7 New York",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTlJbmdxMjBpekl5ZThUUi1PckJ1YTBlTE5rd214Zl9Fb0JfaUJqeFJVUnhjYXotZl9iYkx6Nnh3aTlucHg3M1oydjFNbmN0dVRZVXFCM3pQY3g4R0x0MWtNUmkzUmJuRGFYSy1kdzhwTFFGZUlPUmR3bVBIVUhWb0VWNEV2bHlhUzJGcl9MT0ZhNUNPeDQtY3hrcThFZHRf?oc=5"
+          "source": "PinkNews",
+          "title": "When is the P-Valley finale? Season 3 schedule and why there’s no episode next week - PinkNews",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXQxdnBxaHQ1S051VDZvQUJCZ09GV3N5UUlLanlsSWdrd1llbmxueWxVOUZ2aEZyMDJtM1hkY2R0bEJwVG13SHZoRnJQRGRPUzM5UTV6a3BTU3NPbnZ0VThEWXdBQWdCSWFXUlkxcnNYWTBWbXdEcXo3ZVhnRzl2R2wzRmw?oc=5"
+        },
+        {
+          "source": "Black Girl Nerds",
+          "title": "Uncle Clifford Said What She Said: Celebrating ‘P-Valley’s’ Iconic Run - Black Girl Nerds",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdElwb2ZZRzZSTzZsTE9UY2J1SWJQOXFISjY3amUzQWdadEFEVEltWHRxNDdwU1lJMmc2U2Z1ZXRPYW93MVpZdUc1OV9RX0x1ejRfUlc4SWo4VzJLeEZfbTd6TjJtVnQwOV84NDhBUjBTMU0yZUN3N3VPWXFzNHZKTTZINlhKZE9iM0dpS2NQTXh2dGlPSDJ5N2ZR?oc=5"
+        },
+        {
+          "source": "The Music Universe",
+          "title": "Warner Records releases ‘P-Valley: Episode 6’ soundtrack pack - The Music Universe",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYjNFWTh6RWlfWlhxazNSdDc5RG5zbWpheEZFZk5rMEZRcGNrbzBTQkVxMVptRzVHYVJyYzRpS2swY2o1WUdpRXRqenFsdmtGSS11ZlU4aURfSWhoSURNOUpFZk91Z3UwamhaX18wc0JDT3FjUkxmN3Rhc2h0RHhEUVNSNXBUem42MUdVRUpYX1ZiUQ?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "#PValley",
+      "place": "US",
+      "volume": 28187
+    },
+    {
+      "headlines": [
+        {
+          "source": "ESPN",
+          "title": "Kirk Ferentz, the last man standing - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVEswRE81ZkI2UlRjbTVDYVdwT2ZEYW85TEJnQXZYRXlfdmdreTBKXzdqNWFJclA5ajZqcjZuZmNGQzl4T0xOZlhDUm5Bb21nSVVTeWYzWFJSQlhwWVJ3X2x2TC1Qa0JMSV9jMDRZc1E3LVM1cGhfWi1JUy1CbUF4amREQ1ZUM1NwMmF4alZrcXlQaEIxU19Sbk9VYw?oc=5"
+        },
+        {
+          "source": "KCCI",
+          "title": "Jayden Montgomery exemplifies the Iowa way - KCCI",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORXFUZksxRFlIbkxVYzFyQTAtRlhTa2dUaW5VNWpsREpDR1loZElyOHZqR0Njb3l4NktXMGFNbXNyVTlpZ3dlMUt3Z2dHeU9vajZjN2g4SWpmZWltZFUyblhRSjNFVXQ4TUd0SnpzYWhXRHczWjhLalJaMmVGV0Q2Q3dTVWp6SnNKcDNydFM1RDlOa0M5bU5mLXd4TWNTcEdKWHJMSFdFeVA?oc=5"
         },
         {
           "source": "Fox News",
-          "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square - Fox News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVngzWUJQYzlJYXRSbENhME5sZExSTUdVZUFzNGtLVG9jNXpfYlRBaHlhLWlYQ3pSNmIzeEl3NEJpN3ZjZWxYb0FpeGtmQWJob19pazNpQ0ZONkNxbGlOQnlhS0ZxdW14amdKb1hjSG82R2lYaWxTekE3cDR6cjVRbVRYUHBZVWYyWEZYanhhdl85X191dWfSAZsBQVVfeXFMTUpWd2xKNXpsRGZFLW9pZG13VzFoRXFYQjZKVHRTdlRtZmhDRWU1eUVGQUtsZGh4MXJwTW5qT1Q0ZmlscEpuMGs3b1FjNHJBLXMtczhKSS1OYXBTVmNmNld5d2NFaUJxczkyX1htUDNWdVNDQl9xcG9ZeVExcFFuRW1SN3hQNm50MFktZVhqbmZTZVpZdENGcjdDV0U?oc=5"
+          "title": "Cotton Bowl tickets remain the CFP’s most expensive as Notre Dame, Iowa quarterfinal kickoff nears - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMTZPWFRiVTRKTHpDd3NQVFpEeG1ITmNkeWNHTDVFWE9fdktScVp4MmV1enZWT0FxT2s3ckptcFJuZlBIZTJTVWtVRjJZUXBHcVVYMVkzUTlEdUdTamxhWjAtb0t0RlJnMzMtUDJ2cEtwR0NuSHR3bzNvTEdUMVl5MU9zT0hfVk9Oc3FZcEZwellpMlpKd0ZjZl91YXJtOGZvVDJSaXJwTU5IdlQyOHQ3c3g5c2RJaVpyMDV6bWgxbWI2MzVRNXc?oc=5"
         },
         {
-          "source": "FOX 5 New York",
-          "title": "LIVE: Here's who’s performing in Times Square for NYC New Year’s Eve - FOX 5 New York",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWlITWtxMUxHenhjWGwybGQ3dzJpR2FuZmpnMmNQaC1pYzJBRzloNGtQOUdxdnF2Tm5XWnhhZlIzaERaa3VVeUVoczFwOEJRUzdlZ3VTa0pDMEFEZ254Nm95RzFfTDdxWndZU1ZJMG15aXJFaDd3aDY3SXhzbDdLTDJUS2FKdGFSbEJJQXpXQ25PWWNLNzZPaFlzdkxLZ9IBowFBVV95cUxNZ2dNSmdIc3pWa18wRlhEaEFTZWo2UU11dlcybDJCZU9nRzdHNGRDYUh3T2ZWVndSRW1DSW9yZ3dQelhqa29yMV9XTDRfSUUzQVFwb0kwQXBvbzJnRlpiZlZZQkt6VTZoSndya2NEVmtDOXR5UFI2UHJIYUo4b2FlX3EzcEhmdXZIcFFhQkkyZU8yb0pqbERPM3A0R3drN0lfNVdF?oc=5"
+          "source": "KCCI",
+          "title": "Iowa State stuns No. 10 TCU after trailing late - KCCI",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2szaFNtdHZNSzdLQlJmMHRxZDF3R2xTMVI1Q3k5LVdSeTYwRW16dnBuZlRYd2F5YTVwWkdORGVibmp6T3ktUjg0b3k3NFBNWXUzemJleS14dFRwcUpTUG1NZEctaTA1cnZDWUFmbjdWc2l3YzZja1ZxUHFUYlUydjJCUGFyYVJLMkJWMw?oc=5"
+        },
+        {
+          "source": "Yahoo Sports",
+          "title": "Game preview: Iowa State MBB hosts No. 11 Arizona - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2NlNmJuNVpTczdJTmxPVGtzcmQ2ZDVVZW9Ec2dQMkFYSGExUUxyazlrRmEwYVk5MlF0RlM1alNLXzBCMlVNekFta0dldmM2VlhDZTlTdml1UjJ5TmFic0FhZXBmTkRUNUtqV2dSY2ZBMGpHVktTcnNucTNmZVJOUURWdEFRRDVScXBxd3BQWVBob2gtSmpHM2lwV3VNQ0xERVE?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Times Square",
+      "name": "Iowa",
       "place": "US",
-      "volume": 23546
+      "volume": 26554
     },
     {
       "headlines": [
         {
-          "source": "Facebook",
-          "title": "Happy (almost) New Year everyone!\n\nCopley Square in downtown Boston is buzzing for the celebration of the city’s 50th First Night.\n\nAll day musical performances, food trucks, vendo",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWp6MmVkVGFoSTBsUGxFNDl1X00tV2xNci0yaTFnYkZwMVFPenlsVVR3VDViLWNnWG45dFBVTGVKd0tLV1BMeWNPV1AtTmgxSjR3TmdmajEtR0FtZ3h2ZEduV3luY0V0MjRTX3JVTW9rSTRtZHhEcHVIMW1zVHEtaXBWRUdZOExqQ29NeGdzWl9xb0lNV1U1WXVlTW5aR2FWbzlNQWtYbEhMdmQycTdaWXozZENhWW0xdjRFckhqSTMyeGVYWndzbWlQaXN2VTNQcXBWRHFyVkdfQQ?oc=5"
+          "source": "The New York Times",
+          "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQlM1cjBQbUNOUzB3cnlkdThWaFYzV3pvY3lRdG5wY2Z3ZDFLenVDMG5hM2VIM29HREViV2QwN0JMby1DTWdCNjhpTUhlREtlU1NjMmItVDFwUmctYmFSS1RjN2g2LXFuQTZiT3R4VjE5RWg2ODhIZGpWUXBQWHl2MThXTnE3alZERzN0Z2IyZmw?oc=5"
         },
         {
-          "source": "Vallejo Times Herald",
-          "title": "Thomas Gase: Wishing for a happy new year … with baseball - Vallejo Times Herald",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaVNlNTVSVFE4eV9nZDk5WGlnUDBrR0VyOTFZclJXZGdBbEtZNFdIQ2VmRlBkXzhGb3A2UHlJa2U2UjRxRTlnVTRxNmVMbzFFcHZUUkdBNTFldzF0WE1femZxdUctSkRyOV95bEt0LW9FWm5peVZCVUs3T3duRXJ0MVNVZENKdG1fdmxxUE9BUkVHQnp0Y3JNWFlZbzR2eXFYY3c?oc=5"
+          "source": "Jamieson & Yannucci Funeral Home",
+          "title": "Obituary for JUDY D. ROBERTS - Jamieson & Yannucci Funeral Home",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hbDBzVVFUM0JkeU1pX1E2amp3d3g4Yms3NVdjcjdVei1hdENzNFVyR1pNaFRDbHRiUVFCZ0RsbkFfOG9rdlRZRHRmeXVNYmVpQXM5cVJBOXo5b2piSGE5OW1fT1Q3SF9L?oc=5"
         },
         {
-          "source": "Lost Ark",
-          "title": "Happy Holidays and Happy New Year! - Lost Ark",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRMXVIYy12bWltNXAzb0Z4WjE0Smk3SWhRMDBpY1d4ajd2TlVEWEQ2a09mTjNDSHdPVHh1THhnSnhDNkpDZXZyblhubl9HNUZaLVVkOWpNSnRac2QwcWV0Y1E4d211SnJGa3F4VzRjQk1jYlZUUWc?oc=5"
+          "source": "New York Post",
+          "title": "Justice John Roberts warns against threats to judges after attacks from Trump and Democrats - New York Post",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRXNZN0FJMXY0eWVxV1JNS2doSGJjRllmbFpoRkRua1gwVzhFNHhkR1NsZms3QzRTNE9jeGticWQ3dl9OWmluSVRLM0hJdjhiVWJENG41U3RaNXdVOUY2TDFILVdDUlVGQlNLVWZXRGZ6TjdZYVJqSjZLZVd1dk9oUWdYSTNHaTZTamNydG9TQzd0QjJSWXdIaG42Y0xpelFVaDV1bkFLV095eXdVODRmQnVtaXpZajBxT1gxZDBkdGZ5RHNydU5pcUlB?oc=5"
         },
         {
-          "source": "AppleInsider",
-          "title": "Happy New Year from all of us here at AppleInsider - AppleInsider",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVzV2M08wUlZwT0ZMN1dybjBNdkNCVG1hWmN5VW04OW45VEQ4eEw0YmVSblFfUTJRU0hoTzkteFVJSFNRV083NDFUNk9lcnhtYmJDSWJtdXV3a0hNeUhnZkFCZDdZOERNcEFKTklqZnBGcnBCVlkxaVI0WVNfNkNtanA5Y0xxUTctZUNRSHJfR0V1N0JHQ21sUg?oc=5"
+          "source": "Politico",
+          "title": "Roberts seeks ‘respect’ for courts from Trump, Congress in annual message - Politico",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVNHaTBFMkNoU3dsWVZWeWRad1pubV9wc2Fmek9NeUlhLTNyLUVjZkZkcTUtNHh0SWYtbjNJcVNJck5rUk1yTnZPd296bEdKVVdRdXAtdTlfejFQbGxiTjRBM2x0VGtlSzFLT3lIRW4wQ0dkRHg2bjR1VXNnOFVaWGZBMzdtN1hBVG5uZGFNWkRFdldYdWg1aWVNM3o?oc=5"
         },
         {
-          "source": "Dayton Daily News",
-          "title": "Happy New Year!: American Czech-Slovak Club in Dayton rings in 2027 (at 6 p.m.) - Dayton Daily News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQem5tNFp2TzRXRWRnbG1VMEdYWU1JTnhPODczVFdjQ0lENXIzTllvQ3pScFQzZWpkeURRX0h4S0pRVWRMeFVVNnN0NExVYTVCQ3NJSWV2a042ejE1aE9KakxlM3l3TlVOaWZ2QlA1VDZfQlNsVElvRG1oTGNzRVpWQjZ5WHBiUElEaGFMVlczQWw1bFVt?oc=5"
+          "source": "Nacionale",
+          "title": "What did John Roberts say in his 2026 year-end report? A call for 'mutual respect' among the branches - Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlA2NGZTLWp0MXVGZV9pZDUwUFBxZ016TVFQLXhDM201NjlCZm8yYnhqVkctQnlEbHVCWFZiSFB4Nlk1bk9zNXZjdFcySEtwNU51YWFNLWt0NUsyVDljcXV0MGloZFFoVkdkSVliZERjUVplanFhT3hjdGxPQmt3NWdRbl8zUkJna1k4N2FwRmp3YVZqcmEzY05nMWVLbjcwR3p4MmxuNWxaeTVSeElPbmJtdw?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Happy NYE",
+      "name": "Roberts",
       "place": "US",
-      "volume": 18677
+      "volume": 24812
+    },
+    {
+      "headlines": [
+        {
+          "source": "Mexico News Daily",
+          "title": "MND Local CDMX: Art Week, Lunar New Year and ballet - Mexico News Daily",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5aElWanRyQlpwVnN3VDQySkcwTzRPWTZYdjBNVkV4Y2lKYVU5cEhaV0d0S2pxRVd4eUY1SVNwOE80SHRkTDBqWXRmVlJxQm5tZHc0aUY3b1hnRHlrdHRyb01BaFRxQ3VFWWFubGhNUmdsellrRmU3Rw?oc=5"
+        },
+        {
+          "source": "Ciudad de México Secreta",
+          "title": "Learn how to make chocolate using a metate at this museum in Mexico City: there are seven winter workshops, and some are free - Ciudad de México Secreta",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNS2Mxb0l3WGh3MTY0VUk5VVlheEdlQkd1c3RiamRSWkNwV2dBUFRpcTI2NWRqTFBnTEtjVHROQzBzV3JlNXFXM0dieWJCd2s2VkViWFVEZG95NUd4VXhtWGVxYXZjU2tqZGZUSUxOWmdidzZxTWh2R0VuLUhIdw?oc=5"
+        },
+        {
+          "source": "Mexico Business News",
+          "title": "Protesters March in CDMX Over Cuba Energy Ties, US Pressure - Mexico Business News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmFyaWc4U2dCZWZBdmFSUGZUSnoxTkNUM1FlWFNRWlRUaTM3SU5rX1g2dU5UckthVXZzT3NWZms4NzlMdmxpWkpqQ3BkWUI1WEY0cWc3Rlowc2ZEWWdtaXZvVmV2VF9KbHRQTTFWUnpGU1R2SDNxU2pQNzNUdThpbzN1RmNVbUVLZmlPb3RKV0xKemtEZEdOOURidWdNb2l4SzNscnpjalFDWGM2OXc?oc=5"
+        },
+        {
+          "source": "GO Magazine",
+          "title": "Mexico City is Calling: A Sapphic CDMX Travel Guide - GO Magazine",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSXRpLVpRWlBzT25jTklqeXhKNkNfNEFBemVfeTI3TEZlbUZadnRuVTBZak44VlQzdVBtbTlmSmlfVzVXS3VKUUh0MmhocDBMVUVIQUZGN1pZX2VUbGdfOVNtZXZ6TVRuWUgzU3BhRmFGMUdJb2V1NFduRF9sQUpiWjkxVQ?oc=5"
+        },
+        {
+          "source": "Ciudad de México Secreta",
+          "title": "There will be a drone show on Reforma Avenue to ring in the New Year 2027: it will replace the fireworks display - Ciudad de México Secreta",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94aHBhMDI1bTlLR2FiXzh3cWZ6QmhfcENHTDBTXzdaTm94YkxSQVk1RENiZGJlcExNUXNuaW5vak12aXBEeDlFMmlLZ2wwWlA5UlFadndacjc2ZjlqWmw5LUxtODh4TURKZXpR?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "CDMX",
+      "place": "US",
+      "volume": 20293
+    },
+    {
+      "headlines": [
+        {
+          "source": "ESPN",
+          "title": "Eight ejected in ugly Mizzou-Baylor brawl after late onside kick in Texas Bowl - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUHZGUzN1VlBkbldEdlplRG9EU2tGZTFoWWUzZW80TG5WODJDeFFMYjVGdExxdjZkUktTTmFTNUhtaUt1bWpCa3B2XzRVbHA3emlpWEdJUXJoLVZHWWhHSHZJNjdWQ3pUWmlPTndmMElFQmQwcmJFRXU1b05KUmZid1RTemUtcEFTQmxVN3BGMTVFTmlxRW10ejgzWHk2RjBRb3A2S0xHMA?oc=5"
+        },
+        {
+          "source": "BaylorBears.com",
+          "title": "MBB Opens Big 12 Play Against Kansas State in Waco - BaylorBears.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUQ4LWZ3S2RRTHZNbzQ5cVJVWG04aE5xMjJadEdlMU9SVHliREJmcGl6eW1lOHNzdDhEM2FrcGhHbEdRVWFrdlptVUVYYjZzeTJjZlZEQ3lqdDNZZzVTUVZIRjBXckVOWHNwdlVJN3ZxemhBYy0zVnBKbGlxU1BxRU12SVVCTXFUb3JsYmdpQzBIZVRPSy12WHJtZFlzSXMwTDlYZEZVcw?oc=5"
+        },
+        {
+          "source": "BaylorBears.com",
+          "title": "Missouri Holds off Second-Half Rally to Claim Texas Bowl - BaylorBears.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QZWc5cDk1dE1CSWRjYWpSOFpjUXhfR0lfLURxdFVTNUkzU1NNNHBaeGtHdXdIeHB3bTlTd1U1d1Q3Ry03NlJpWUFTLW9YTC1EV1ZoaHRndmJQTm1BclJTQ084SjdEMl9VRG12U0hvOEEtVDQ0?oc=5"
+        },
+        {
+          "source": "Yahoo Sports",
+          "title": "Eight players ejected as Baylor-Missouri Texas Bowl ends in ugly brawl in final minute - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVjhhZjI0czQtWFJUd3VERm8tRE45LXZrZE9OWWxwNm9xMlZGR1B2dEVOQVVQTk8tQXItWmtTQndndGl1MmNvQmVScFRBMWpOYmYtanNUSlJTUVNuQjJfUHZCNXNpZ09IMVN6bGdQZmd6LWlUalM3TDNyd1BUeUlScWxpUEpSZGRWT2FiakhXdXZTZHY0UVNqWXItQ19PcDZXX0dGZGlR?oc=5"
+        },
+        {
+          "source": "FOX 2",
+          "title": "8 players ejected after Missouri and Baylor brawl during New Year’s Eve bowl game - FOX 2",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLTBURTRMb3VydUMwUnVrbTZyZjNuenNrLU1ncFRuTEdaa09wOWJKZWktSlpzOFAyaGFwMDBHbGc4OHJ2V1FXcnVqZlZ3VDVGLTAyalVPaWFmUEItYUloNklCZV9BMFJzN1ZmU1M2aFBsTHduSHF6MnpzUklaTHJIcU9WbTNDUdIBiwFBVV95cUxOVW9YaWh3cWNvTExXU3dpcUhWNUpxXzhWMmU4VF9lcmc1MEZnbDlvb29YcnJ3NFhhTnplSk5BNUpGRGF2amxJSm9xRmJCdUQzanpPOWNqQ0hzSy1oaER5LTdIejBLRnBZdmVkaXFlZV8wd19vUUNaS1pPLUttYktRUzI3a3Z4S0ZJNjVj?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Baylor",
+      "place": "US",
+      "volume": 19807
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Mother of God",
+      "place": "US",
+      "volume": 10910
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Wages",
+      "place": "US",
+      "volume": 9292
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Rose Bowl",
+      "place": "US",
+      "volume": 7173
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Pasadena",
+      "place": "US",
+      "volume": 5147
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Dieter",
+      "place": "US",
+      "volume": 4415
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Cotton Bowl",
+      "place": "US",
+      "volume": 4321
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Wake Forest",
+      "place": "US",
+      "volume": 4181
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#GoIrish",
+      "place": "US",
+      "volume": 3372
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Solemnity of Mary",
+      "place": "US",
+      "volume": 3204
+    },
+    {
+      "headlines": [],
+      "hits": [
+        {
+          "section": "09 Intel briefs",
+          "sub": "Julian Dorey",
+          "terms": [
+            "warning"
+          ]
+        },
+        {
+          "section": "Storms",
+          "sub": "spc-watch",
+          "terms": [
+            "tornado"
+          ]
+        }
+      ],
+      "matched": "matches: tornado",
+      "name": "Tornado Warning",
+      "place": "US",
+      "volume": 2777
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Go Dawgs",
+      "place": "US",
+      "volume": 2423
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "College Football Playoff",
+      "place": "US",
+      "volume": 2356
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "RED Friday",
+      "place": "US",
+      "volume": 2040
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Go Hawks",
+      "place": "US",
+      "volume": 1825
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Good Friday",
+      "place": "US",
+      "volume": 1459
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Laba",
+      "place": "US",
+      "volume": 1361
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#LastFourWatched",
+      "place": "US",
+      "volume": 1158
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "CJ Carr",
+      "place": "US",
+      "volume": 1135
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "El Rollo",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Frankie Muniz",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "AT&T Stadium",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#LetterboxdFriday",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Texas -3.5",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Brad Jackson",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "Marcus Freeman",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#1of1Day",
+      "place": "US",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "John Gibson",
+      "place": "US",
+      "volume": null
     },
     {
       "headlines": [],
@@ -1533,13 +1664,6 @@
         },
         {
           "section": "Situation log",
-          "sub": "Lex Fridman",
-          "terms": [
-            "here's"
-          ]
-        },
-        {
-          "section": "Situation log",
           "sub": "American Alchemy",
           "terms": [
             "here"
@@ -1547,183 +1671,7 @@
         }
       ],
       "matched": "",
-      "name": "Here's to 2027",
-      "place": "US",
-      "volume": 17728
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Ole Miss",
-      "place": "US",
-      "volume": 11737
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Joe Burrow",
-      "place": "US",
-      "volume": 7375
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Derrick Henry",
-      "place": "US",
-      "volume": 5201
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Baylor",
-      "place": "US",
-      "volume": 4636
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Ja’Marr",
-      "place": "US",
-      "volume": 4391
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Tee Higgins",
-      "place": "US",
-      "volume": 3318
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#RockinEve",
-      "place": "US",
-      "volume": 3159
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Mizzou",
-      "place": "US",
-      "volume": 2975
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Altadena",
-      "place": "US",
-      "volume": 2905
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#WhoDey",
-      "place": "US",
-      "volume": 2870
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Anderson Cooper",
-      "place": "US",
-      "volume": 2350
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Zay Flowers",
-      "place": "US",
-      "volume": 2209
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Al Golden",
-      "place": "US",
-      "volume": 2073
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Andy Cohen",
-      "place": "US",
-      "volume": 2070
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Ashanti",
-      "place": "US",
-      "volume": 1757
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#RavensFlock",
-      "place": "US",
-      "volume": 1688
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Lincoln Riley",
-      "place": "US",
-      "volume": 1664
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#CNNNYE",
-      "place": "US",
-      "volume": 1609
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "#BALvsCIN",
-      "place": "US",
-      "volume": 1474
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Jacoby Brissett",
-      "place": "US",
-      "volume": 1374
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Zollers",
-      "place": "US",
-      "volume": 1079
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Gage Larvadain",
+      "name": "HERE COME THE IRISH",
       "place": "US",
       "volume": null
     },
@@ -1731,7 +1679,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Al Michaels",
+      "name": "KJ Duff",
       "place": "US",
       "volume": null
     },
@@ -1739,7 +1687,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Barrett Carter",
+      "name": "Anahuacalli",
       "place": "US",
       "volume": null
     },
@@ -1747,23 +1695,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "TJ Tampa",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [
-        {
-          "section": "09 Intel briefs",
-          "sub": "Shawn Ryan Show",
-          "terms": [
-            "burke"
-          ]
-        }
-      ],
-      "matched": "",
-      "name": "Ethan Burke",
+      "name": "College Gameday",
       "place": "US",
       "volume": null
     },
@@ -1771,7 +1703,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Wyatt Johnston",
+      "name": "Texas ML",
       "place": "US",
       "volume": null
     },
@@ -1779,7 +1711,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Evan McPherson",
+      "name": "Tlaquiltenango",
       "place": "US",
       "volume": null
     },
@@ -1787,362 +1719,95 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Dick Clark",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Declan Doyle",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Hotty Toddy",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Carson Cooper",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Bud Dupree",
-      "place": "US",
-      "volume": null
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "Conwell",
+      "name": "Sam Roush",
       "place": "US",
       "volume": null
     }
   ],
   "x_world": [
     {
-      "headlines": [
-        {
-          "source": "The Guardian",
-          "title": "Rio, UK, Europe and Middle East welcome in 2027 as world celebrates New Year’s Eve – live - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1RsTTRQOFJJWlExX0NCUGxIaDJXWlZ2LW5iZ01OV2dwbkZCZzZjZHhxZEJzSmxDbmVyYWxyOFBTMG50ZURCWEQ4cDdxSldTT19UOGJSc3Z4aTI2eU54TWhmcUExOXdmZThEcEhEZVluNEtQYkE2MDBlcl9jS2NRT0J6MmJYOVRyYjFJNEhPQ3ZnbUpTaVFRZ2h5ZXpjbDdLdWttbDEyYWdMUlNVYTZ1SDZhUkJib1RaNUwxQ1ln?oc=5"
-        },
-        {
-          "source": "WWMT",
-          "title": "'Happy New Year!': Kalamazoo, Hastings residents share their hopes & resolutions for 2027 - WWMT",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX3dIWUlzSWNaOEFIUjBsMWE0Zm5VOHpmTEJneElzNXN6V1NRbG9jMUxGLXk3RWdXX1ZOQndxMG5NRXFoZnpfcm51SnFqblU3ekp1VEpFR3NBTmZ5dW9TYTlHNWFXdmppRjExUTBqa082TktZZEVUcmt2di12X2E3VmVhWGJkNGw0X2tNOGtOcW5fWlNfaHNtLXBsbUVPUzZaTW1tRTd3enMwVHdfbWJjQ0JRMHI1V0xQcnJwalZGT0hUbDc2dVFLTnZ2WFIyT0ZTX29mVnVQU1g4QU5wLUtYRnFVVWVLQUJiMnc?oc=5"
-        },
-        {
-          "source": "Mental Floss",
-          "title": "50 New Year's Jokes to Kick Off 2027 With a Laugh - Mental Floss",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVWR01BaEh4bVN6SzNBSW9yOUV4Qzg3ZFplcTBVRW0yQ3NTNU1QS3BVV3EzZm9BM3AwaVFBV2JkZVdXQW1Idlp0TEhLRTlsWXJZdWZiSmd6dEZYLVpqSGtn?oc=5"
-        },
-        {
-          "source": "Whitman County Gazette",
-          "title": "Happy New Year - Whitman County Gazette",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNNQVpJSm96V2VOWmUyaFlWbXAyR0xqWWJHN0pOVGtPVjNMdmNlUUVHd3hqT0JsSC1iSHlaRDRpMW4xeDR2dHAzWGNzaGFJeW5wc19PU0ZVdVR2WnhQMGJHOHh6anpHTDVRNktWcnp4cWlWa01hZFdWTWQ0TE94MQ?oc=5"
-        },
-        {
-          "source": "Buttondown",
-          "title": "[[\"GIFS\"]] HAPPY NEW YEAR 2027 GIFs and Midnight Wishes for WhatsApp and Facebook | 1 January 2027 - Buttondown",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmF4MGJmMkcyTHdHVkFna3ZNM2V6OUM5WGtPY25nTGRLV2F2Q3YxQVZocFBXUkxTeG0tQThmbnpyVVFEMVF1anp4SmZ6eTlCZ1FjRy1iVGNPVWlGR1l4R3NoeVhTY3lhbFpzY3l0Mko2VXNCUnRPQWJJQkJqNkphY2hjcnRNeEdKUElEQzFn?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Happy New Year",
-      "place": "worldwide",
-      "volume": 7048588
-    },
-    {
-      "headlines": [
-        {
-          "source": "SoraNews24",
-          "title": "Hayao Miyazaki draws Year of the Dragon illustration for New Year’s card to Studio Ghibli fans - SoraNews24",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVWpDYnYzZjFYNy0yN210dkRpUjBtWTRieWtORWFzNnRsMkstSk13akpZTEtQTk5QSW1fVXVhOTBGUC1qMWUxX28wVE5yRVBrc2RUWTNhcUV1YnU5Sk9VM0tJQlRBU214NG5SZDdMMmpZOUlTcFBBZmR3OUNYVUcwV2hyLUhvbldkZ29GYzdyNU1sX1pjNTU0LTdXaG9mUXFSSDByQmJ2cDNtMzVBWG1UWmFrOWxaek9RdzVtNUJwUDVOVzhmeS000gHMAUFVX3lxTE1palFKWjJWZ0JNY2VCRkVrMUt1QVM2dm5fdHNuanZzU0N5bVRrY1h5NkdYc2gyS0xTcmtUTjdOeEJMT1d2cGswY1J6ZmJMMVJoS2pCaVZFOEdjMHRwVVFIVEhzRVlKekZuZ0czS0RibFg1V3Y3ZGFMbUdXLVl1V2t2NDI1bFBsTHlJNERLU2NabWc0YzZKc2gzOHp1SnBVeXM3WW1kUEdUdmthYnREaXlBSUktV1k3ODN5Wm9nRVFjT28zQlZSNVlFUnp4RQ?oc=5"
-        },
-        {
-          "source": "Noisy Pixel",
-          "title": "NEO: The World Ends With You Shares Celebratory 2022 New Years Artwork - Noisy Pixel",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VMEx0T2lfMG16ZGFzLVFBYUZUVUh3R2Y4cG9sb0NqaDMtaWc1N29BdjREQnFwaHpwZXRfazk4ZUVPdW9BMXh5Sm9mZXFiLWo3SG1tcmxLRDlwb05MdWZoQm5nc0oybkZZdkl6M1dMWkN5ODBKdmpzQ2twcFFpSDA?oc=5"
-        },
-        {
-          "source": "ComicBook.com",
-          "title": "Edens Zero Creator Hypes 2023 With Fun New Art - ComicBook.com",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbDQ2bHlZTjU4MFBiVFktYkl0M25LWUdnd3BBUW1EMzlGbmJGT21PXy1YVl9xRUF5MnpiYm9DM2hRUjVVT2RVOFczQ3ZCWUk1Q2lvUjJLU04xb3VMNWlOWFBuY0xsTERVbVh1YWlOajlRdnBBcmdEbi02clI5cUh4bzdBbmU?oc=5"
-        },
-        {
-          "source": "Bloomberg.com",
-          "title": "Japanese Billionaire Fires Up Twitter With Free Money Pledge - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVR4cXBGX0ZORjlNQkpNS0pVdU9Ic29QNDBMTkVlcW9qdlo4Q3lLQms2U0NWYnJjUkRNcnZ2Rll0amJjNTNyeXNsNHh5cmZFMkhoWnhRUEh5dmVoVjg0UmEzVXVUN1k2WDFnSGZfSTFqT3RPcVpVM0NkOExPbnZKTnJrWTVPTEwwWVo0Tkkxb0hGX3VremsyQ1RDZDN3LTJ1UHY5QUxCb3FJb1lGZ2dQUw?oc=5"
-        },
-        {
-          "source": "Moviefone",
-          "title": "Haruka Ayase Movies: Our Little Sister, Cyborg She, ICHI - Moviefone",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ndVo4WEFQQmFIMmlNU215MUdKV2FCdUdJLV9sRm9ad3lMaHJZNGR4aUxJSlk1MHZnM1N4RmZsYnBkak5uaTFZaDdBcThMME45TXhCZHh2WHBBc3VTcE0yVVdtelA1SS1YX2NNVGYzMjF2WnFNbHhoX1dB?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "謹賀新年",
-      "place": "worldwide",
-      "volume": 598412
-    },
-    {
-      "headlines": [
-        {
-          "source": "Howl.Link",
-          "title": "FELIZ, ABENÇOADO E AFIADO ANO NOVO!!! - Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jLUllbVF3LVhKMnFzVTJFaEQ4ODh0SUpUWmpNTUsxbndDamxSa2dGVjNCbkhxNTUyUll3?oc=5"
-        },
-        {
-          "source": "Lynnwood Times",
-          "title": "2022 New Year’s celebrations around the world - Lynnwood Times",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTVZxRTVDdXVycFdSMkZNQVRxLUZfb0I0UmVXUDRsYjFJckhsRm1ieGpVa3lHZ3Rrd3NpbEhOdnlVNmk2azB1SlJoZGd3cUpGN0c3TVA2cm1XWFl2NURENUI0SHhibkpldkI1YjR6ck81NUtMQjBCMTlKMHFTNklTbVlid1llSkdPM0E?oc=5"
-        },
-        {
-          "source": "Business Insider",
-          "title": "I rang in 2025 on a solo trip. Now, I'd happily celebrate every New Year's Eve abroad and surrounded by strangers. - Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ2hCdXVBVV9MQWVUd3NNRVk4VkR6M2FBYjV3dWFpWXZqSWVXazN4SDJWTzBmbUUzeWZfc0o0OXRtZkVzbmFZRDYweDhDNE1YMEl1SHFCNkF6T2ZDYm1NMHNvTTRIWWNNY09JNmJlOFBYWXk2S1FuOVE5cHJoS0J5WEJZUks0UVdNTHlNdVpSam1jTk92STJYQw?oc=5"
-        },
-        {
-          "source": "Metro.co.uk",
-          "title": "How to say Happy New Year in Spanish, German and 13 other languages - Metro.co.uk",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYl9Vdzl2N3ZrYmJMdnM0UmF0QlZFOVRPX001OC1zV2w3VlN5elFRSHpjUGcyeU1ib3h2WW5OakJRMFFIM1F4bk9fOGNwRVNkdXpYMm5mczRCX1VrUWhaVEpxbGZ4a0d6Wnp0VFR5M29wZHVsYzY4SHlKSU1rVEFvLVI2bGRucVpzYWlyVU9BaFJaYms1NTR3NVh6Nk5WRkwtb3EwVmxuZmNxVUHSAbABQVVfeXFMT0htWG0zc0hrTi1GM3hkOF9rZXpHM0NYdDFvYldxand2TGo1Wi1YM1VLOXotLU4zT3dwdDhzVEh1UjdkcVlRMFdmSXV6alNEVjl0YUlFZ3V4Ym5abXByVG4zdUhxVy1YcG1Rd2JTRjBRS2Vxdmg3R3ZXbVJkRDQxR1NoaEE0WVhBLWFLVF9FYnVqSkh5UnplLWw3REJ4RHc3a08yT2VueGZweFg5aHNWdFY?oc=5"
-        },
-        {
-          "source": "Matador Network",
-          "title": "How to Say \"Happy New Year\" in 40 Languages - Matador Network",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUEFyMW1WZXNQeVJJa0Nqa2VaUGRhRXNob2VRMUt2bVhsTjVwdHM4WDZOZElja0RyWUlIMHJNQU8tWE1OaVpEckNJTWg0bUlIMmcwVTNpemwyOTdpRVFmN3VRd1JnVFc1WUYtTW5Mck1mSGloVll5SXFjc2cwS2c0R1dR?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Feliz Ano Novo",
-      "place": "worldwide",
-      "volume": 402363
-    },
-    {
-      "headlines": [
-        {
-          "source": "Gematsu",
-          "title": "Games industry New Year 2027 cards and messages - Gematsu",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTy1LWEpLanVOcVV1dmJCZ3hjN0luVVlfeGYyZWJpeDFSX0pQeXRaNEQ2blNaamlDejlPQnN2TXBGOWtLV041bXhnaE02bnZWMmk2d1RnakRCcjlLNUl2UnBoU2VSOG5hd2tGeHl6azNCanJuNWllYkJ2QWE2cXcwWTVWb19aZw?oc=5"
-        },
-        {
-          "source": "The Japan Times",
-          "title": "In Japanese, you can express your new year tidings in more ways than one - The Japan Times",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajh5czNyY2NJRE5uaWh3TFh2S1NENkFYYXZWa1dyeUhsU054RjVxSUc0VUpLMWdZeHVrT3J6RU1VdFZwdkxpMU1JU3piSnZ5TkZWWkxBUk1lRXRiTWw3TUhaSFRDeDdCc3BkNlJsRkRRTlVGUF9DdVpSbDlSSEJQbm9HZjc4VFcxOEFMVTc4TlVuY3ZaTlBjR3V1V2QyeS1TbTQ4?oc=5"
-        },
-        {
-          "source": "Unseen Japan",
-          "title": "Most Japanese Say “Meh” to Nengajo New Year’s Cards - Unseen Japan",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DajVtVHM1OW13QmdiNGV3R2hZSVRGMVRVRE54ckloakEwdUVSVlRfbUJ1dWlMTVlHR21DWUlTMTVibTBjZmR5dVg0dV9EVkpON3MybVdxaDkwM1FIclBLeHdtYTFHN2g1?oc=5"
-        },
-        {
-          "source": "Japan Anime News",
-          "title": "\"Oshi no Ko\" New Year's Card Illustration Released, MEMcho as the Representative with Horns (?) Wishes \"Happy New Year\" - Japan Anime News",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YV2xvbks3dE9qemtqNFdkaWxzc2hYVHpoRDJsaWVJbFhaWk1scXZjNmswWWJfc1JQc29sZUZQUDdKdVlqSWluM1o4Wk9PZw?oc=5"
-        },
-        {
-          "source": "The Japan Times",
-          "title": "Are new year postcards becoming a thing of the past in Japan? - The Japan Times",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZUtobE9oQzdpVWJzUUFHNnVUOU4wNmNOMWZBMkpzcDVnU0pwYjYzMVBTd0F2aVNGUDFiNzlfRHhXbUF4X19udTYtRHZQVVZXVmp4b2hEaG4tQmVnN0VTcXZUeUp0YUc5MWdkS3dSakhObEtQR1lqd2paQWJzMF9hZ2Npaw?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "新年の挨拶",
-      "place": "worldwide",
-      "volume": 390852
-    },
-    {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "新年早々",
+      "name": "日本1.2億人中",
       "place": "worldwide",
-      "volume": 230714
+      "volume": 966869
     },
     {
       "headlines": [
         {
-          "source": "Saiga NAK",
-          "title": "New Items to Celebrate the 2.5th Anniversary of Nijisanji's Eden-Gumi Released on January 1st! Eden-Gumi Collaboration Stream Also Announced - Saiga NAK",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83ZEZmU0V1VHU3bnd4dkYzRzN1VGtQTXh2NFF3d2lxWTBLcVFGZU5fMDhlY0J4QzhfNmtrbHhFS1hnNWpqVUNMaUFiM3RzY19kcnQ2SXAyZWxfQmdubmVOdkloc3hMYmZxdU44T202Y3QwN2QwM1HSAXtBVV95cUxOMzY2N2RfbnR6RGdCeHpHRlFScnBEaXNiOUlhOXVPaFJiTExEVWU1TkZDTGZVNzUwUGtGeXU3eWhjNDNaQWR6UklkMEtNNTVuY24tN05WLWgtYjIxU0sxbG1TVS1weENiX0txNHU4dHdEWDRyM1RKZ0t2Q0E?oc=5"
+          "source": "KXAN Austin",
+          "title": "Happy 2027: World rings in New Year with fireworks, drones and heightened security - KXAN Austin",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN1RhX1JLNk5kLVhhQnhVakROUDNpT1BhV1d2M2lJRVBBb1pEakdIaEVzZ0lOSUlyaFhtQWg0a2JGVXVmUnotcldiZzNRZ0dFTVVETVlwWlM4UTRMWEoyRHppV2RLZnU1S3ZKZWZUT0t2OFZJMnNEY3FGdGpvRWpJUHMtRkctTHhfUGRNNllaTEtWUjhYUnRTUzRVZkloaWZsMHBXMmxUVjFhZnZfWHVSRjFfRFJBbVBvOWhocVV30gHDAUFVX3lxTE0xRnhHTlA5UjFBaXpQM2J6VFdLbU9kNjVkQXZHekdXOXZ4b3BONHEzTDJlbllZLXlnT3ZLbXVIUkRaYTRjLTdSZFg2TEtHRDdhc3gzUzlWUkNVOFRtNFJ6ZC1XVW9ZUmhqQzRrdXBpNVNmRUFPTnNENEtXQzVDOXpMWGczRGYySklrOW0ySEJpdS1JWEdnY3ZqYWc3a1JGOVR1TmZ0RS1JQi1VQjJ4WXg2ZXp3bVVqbWxKdW9HZHBMNzlwYw?oc=5"
         },
         {
-          "source": "SoraNews24",
-          "title": "Idol manager resigns after attack on singer, company claims no group members broke law - SoraNews24",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRnFTTmg1OEZMb3hVcVdPWHlsQVhOYVE1NHZBOFJXWGpyX1VNOEdqYWdqbzQ4Zlh4ZlFFRng4WXFKd1dRSFk5UVNpdVJUaG01aGxWcEFqLUhFa1pEaWRQcXlzY2JBX21QajVvQTFneFF3RUdUVVBVZkM2WnVrTURyM0NveUppdzdzYWhlY3RrZGpQeGh1eWVocV9HSEpuQ1B0R3hDUndBWFFsMUZMNzkxZUFENjN2MmtjZTdIZtIBwgFBVV95cUxNd2xlS2tVYVRVSGhGQkpENU1VVDFSMHo1TDNFVXdic0RNU2dBZkNyaTFmLVlkNlVHWlNHT3k3bWExMFpqdDZsb1NaN0FtVGcxUHRTRGJvMzVfenFWSmt0ZkpUejFHNkJOdnBUcXNxaFlCTTlsNXJNT0pDbnVGQ0xieDEwQUNVNGxwSWtMVEdDSDhqenRWTXBNdjJiWGw4bGJWUE02NkxxZzdpeS1QTGppZGRBVVgxeV9sR1k3dnlFblFtZw?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "新年一発目",
-      "place": "worldwide",
-      "volume": 197606
-    },
-    {
-      "headlines": [
-        {
-          "source": "Department of Land and Natural Resources (.gov)",
-          "title": "12/27/24 – ANNUAL FIRST DAY HIKE EMBRACES MULTIPLE CULTURES - Department of Land and Natural Resources (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FRmxqQ2FDUGp6V3hBUzJaM1NBVmpSNnV0RVRWdG5HUFJFRUdFQk5ualNpWlI5ekQybDlTWGFxOHhTdmZDbkhFQ2dDTUU1YnJodk9TWHU4c2F4ZUNvVFE?oc=5"
+          "source": "Nintendo Life",
+          "title": "Editorial: Happy 2027 From Team Nintendo Life - Nintendo Life",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNelRvbjZwaVREWHk5LWRpbWZJUVlPdEh0cHdaNHV5VlNNY1RXNmU5SUlmdjZfRXQzUV9xc2hoNWdOWnhTeGRNNjRFRzktSlFUcmt3aUktaXZRZWRCc1U4VGhkNVpTWWZrNUJxTXVvUlFza1hlZmJwS0VScUVmdVNfMGpTTWxFR1duNXc?oc=5"
         },
         {
-          "source": "Time Out Worldwide",
-          "title": "First Sunrise at Miura Beach | Things to do in Tokyo - Time Out Worldwide",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VaFAzd3hqeTZ4T0dkNTVBUVdxd0tPamJ4bjBRZ3IzVXlEV1FLZGpJNVl6dHhVX29uUktzLUZMdF9VdnZuUTBtWDZEdXVqNjFINVpMZmhDM2F2YUFhVm9zaTVRMnVWLXdkYzBKNllTREtlZ2Q4NGVJdlJGSQ?oc=5"
-        },
-        {
-          "source": "서울특별시",
-          "title": "Greet the new year at parks and mountains in Seoul! - - 서울특별시",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS2hGTmNvREIycjhFY1BMUzVFeHZjRWQwMnAyUVNZa0xZMm1vTzdOTDZPWDdQZjl6SDl0Wjh6aENnTWROT3A4SjgxMGV1ZGVfcU1xTEVXNTVTWHVhbXg3N1Z5WEdEMV9hVVJwOGNOc0pzUnJwYzNXdk5RNm05TDY5bmgxWUh6dw?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "初日の出",
-      "place": "worldwide",
-      "volume": 166270
-    },
-    {
-      "headlines": [
-        {
-          "source": "Library of Congress (.gov)",
-          "title": "¡Feliz 2027! Grapes, Suitcases, and other Hispanic American Traditions to Ring in the New Year - Library of Congress (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zTHFGNFE4cy03ajVLdUEtUnA3Wl9ldlpaOWtDNWxkRkV6Ni14el91Rk5BQU1QUjI0b2tWTExPQnpJdFBOTW4xM2RvRUY2VXY3TmE1cHp3SHgtUC1nSGtnY0MyaXNEYkRxdXRaUFZDdnJCa3V2VEE?oc=5"
-        },
-        {
-          "source": "Deadline",
-          "title": "A24 Acquires L.A.’s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations - Deadline",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uVFFUcjhPYVBRVktJVTkteTJSU1ljRkVDMHhNQlFGTUk5U0Fzd09SYjVqTmFnY3hnUjFudzV6T3NBc05uS01sd3VLN2ZTR3VaM2k1dGJQSmVHdVlLMkY5TThKdWNNNmVwcHN2SGp2TQ?oc=5"
-        },
-        {
-          "source": "WSOC TV",
-          "title": "Un saludo para nuestra Comunidad en este inicio de año - WSOC TV",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXJuTTBodGdzQ2NuQnRTZWtsRHh1aE5sSkFNTHRCS1owTHVWS05PVUJiSng3bmNHMlo3SzlQWXdsZWJmN3F0SmkyamU1Vy1IVms1LTF6YkNwZFhYalhrX3h0SmhxRlNzUDJtWUxaWkRJbFpZWXRKNURtV1M5UFh6SU9zQ1Rwa1BRbklfd3NyZE1PcnNtUklkeVpJMkZPamFkQ2xfSS1vOUwxa2dwVy1SX1dtc1VLRXZJdXlzNy1XRk9QT2s?oc=5"
-        },
-        {
-          "source": "TheWrap",
-          "title": "A24 Buys Los Angeles’ Los Feliz Theatre, Sets Late 2027 Renovation Plans - TheWrap",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uUWhJd3YxTHhjSFJvcjRhMlQ4QmNaaEZxSkVFQXVpci1YOFZGaE5IZE9INE1uSktpT2RHTmYxcVQ5TjFSLWlOM1hoNmFyUEhfWDltWTkzSG1hN0JXZWE4NDVtQWgtOFUxUVdYQUFiNlhXVFFSWURuUXdSYWdvRTA?oc=5"
-        },
-        {
-          "source": "Variety",
-          "title": "A24 Buys Los Feliz Theatre in Los Angeles, Will Close for Renovations in 2027 - Variety",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2wyb2tNaUx2eDRIaHFUblFxUVhtajBhWC1qM1J4a1ZMZ2d3bi0zSUd2V3BxZnRFVUhzS3JFN1ozOU83MGV3blpIMnBfWm5pZ3YxOWRRUnhzQ1FVcFladTBMWEExQnAxaXBURmV5aUlaTEhiU29kV0ZxNXdtZUpjelBCaFNuc2xDWXppRUJR?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "Feliz 2027",
-      "place": "worldwide",
-      "volume": 139216
-    },
-    {
-      "headlines": [
-        {
-          "source": "Howl.Link",
-          "title": "hiro(o^^o) (@illust_hiro) on X - Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBlaEVVem5NanNzV2NqXzVERGhUQUFnVXpUZVdIRUllc0NzVTZubzU0bXk4ZnA4Uk9WWHJz?oc=5"
-        }
-      ],
-      "hits": [],
-      "matched": "",
-      "name": "あけおメェ",
-      "place": "worldwide",
-      "volume": 127435
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "新年の運試し",
-      "place": "worldwide",
-      "volume": 110598
-    },
-    {
-      "headlines": [
-        {
-          "source": "Buttondown",
-          "title": "[[\"GIFS\"]] HAPPY NEW YEAR 2027 GIFs and Midnight Wishes for WhatsApp and Facebook | 1 January 2027 - Buttondown",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmF4MGJmMkcyTHdHVkFna3ZNM2V6OUM5WGtPY25nTGRLV2F2Q3YxQVZocFBXUkxTeG0tQThmbnpyVVFEMVF1anp4SmZ6eTlCZ1FjRy1iVGNPVWlGR1l4R3NoeVhTY3lhbFpzY3l0Mko2VXNCUnRPQWJJQkJqNkphY2hjcnRNeEdKUElEQzFn?oc=5"
-        },
-        {
-          "source": "The Indian Express",
-          "title": "Happy New Year 2027 Wishes, Images, Status, Messages, Live Updates: India ushers in 2027 in style - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1c5aUFvaXlFU1JkX200eWZBMkxIR0U2SjBkaEp1T0Z2UXY1OXhOR0VVTVFLQ3BQQmV2anAtY1RYbjFWU1NabHhUenBTVXFWdHRIS05NSXgzdld3SkhQWUxCcEVxeW1jZUo2TXlCOHdBOGpSeS1NaUM4Z3I1VDNYTklpY0ppYU85TFpSLUcwTzJGbzRDQ0dpN1NlQVlrQnBrT0hFbkhaYzBPZndVMk5OcGZUdzlsVVFZRWlOWUhFN1ZIY1VtOXVDcGp1T1c2ZUViR0tleGZR?oc=5"
-        },
-        {
-          "source": "Hindustan Times",
-          "title": "Happy New Year 2027: 128 wishes, messages, images, greetings, social media status to share with loved ones on January 1 | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQWklJU2UtYUxYTW9MUkxlN0dySkJGU2hHdG5WV0dZUlZnSDM0eTNvcGxPckFzMUNMWGdLTWwzQmp4SVlScjBaemZjY1pCb3U2cDN0Sm1TY25PT2NQT1g3aldTa092WVhfUUFRZWtVYUFNaTFUSzBHMGpaMWVnMmNNcC04cm9Gb0tjZlpfWGZiY3AyeDdxcDNnck54NTdpU1g1bXlzMzlSNFlxRmE2T19TRXFPMGRzVlRfR2Y4eUhzaml3U1liUWlxTTZRZjYyZ0JxY01QMHMwSElCdTZ0azJJekR3VFpWcWRQbUhRV3ViSjlYR0pNWFh3SXFjRFVnRURiRkNtSkdxNS04ZzZIcUVIczIydVo1d9IBmwJBVV95cUxPVXBfX1JQRFNNSTdmb01pSVZ4M2x6ekFUdjZBQlhKU29Pel8ySndadkpvdGNXckJ3TGVOS2dZUjNqcEszZ25HUWtTcEJwSzk0dG9NdWwwTG5VSFhmeGU3ZTl4ZHBQd0oyUjJSZVJ5WlBFdFp3Yko3aEdmRGFpU3V2UGFXMWF0RVU2dHR4QjliQjFIemNIVU4wV0M4X21iNUpGYmIxRHZteXNtLVg2cWNUX1FMTkJUc200a1pOQ2ItaEFrOTRGZnJGYXBJS0I1OEdael9uaTBKYTF2TExKQkZ0cmEwOEF2UVFkdGZNOEFIdldZQWNjLUpBVGRwX1VJUEFsbFRabWNwYjVGUk43VV9sSUFodUpHVmRJU20w?oc=5"
+          "source": "Fox News",
+          "title": "Happy 2027: New York City rings in the new year - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CeG1DR05oWHpYSk54MFV1aXhUb1FJZ1Z0N29odDdVNXM5TVdYM1Z4R3ZFd2tQWnNVWVlIM3dzaXRtZTFLY0hRTUZCd051YjhtVy1yWG9B?oc=5"
         },
         {
           "source": "Depor",
-          "title": "🕺 75 Happy New Year 2027 Images: Beautiful Pictures with Wishes, Messages and Inspirational Quotes - Depor",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMmlYcHV0SmdrbTV6MTUySFBqeWdtQjItdnhqUUtWVUJaZ21DOGdHbE9aQ1RBel9xY3V6dUUyQTllNXdxR0VXeFZ2NW50ODVWa1RTTk9leUV1Z2lfaDhMdU1Sb3NpN2dQZHpCYm1xb1J6Wm9OdExUTzJHTWR4azhacGI1dnRIZjVsanl4WjhvYVk1al9wbWlOTmxFbFlhdTJINFdlYWI3MFFSbUFZSF9v0gHDAUFVX3lxTE1UWTVIR2MzZEdEN2Vhczc5dkF2WWlkSDJBUHpsVllCczdCcERDaVJ3T3VBbHdlREdBbWlNeTZLYjNxeGo0WjFad2hoNzRTcTA1U1pJZjIya1FPWFBzSjdDY2NlODhjY3BBNGlHRjNsalItVmtHZHpoUDFJNkpxZDFRbHpRaHVLdkVFQkpTekNmR2dpTHkyU253Qy1FOFZRX2gzN2FZZzVuaDFmVmdJV21neXZmR1pGRmVkZnRfZDI0ZUtCTQ?oc=5"
+          "title": "💛 100 Romantic Happy New Year 2027 Wishes for Him and Her - Sweet Love Messages and Heartfelt Quotes for Couples - Depor",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb1ItRTNwTFhXdmgxUEl0U0lBb1o2TUFlV2swdVZfVzl6aWdFZXdyVGJudE01U0JYSHBWX2ktSFJfUmg1RnRaS1ZTWDZPdW9NenNqOWVhZW5jYkltdGw5UmwwRHU2M2dQMVR3N2xBZlEtUlgyTU15UTB3cDNIb01Dd1ZHdlR3cGl5TXBVazBqRnZrazBwUURfRktIeERTM1hXZUhnVlp4QU5pazNsMHJ2a0IzaTA1TElOd2Z0bXR2M3ExaVNJcDVnR0hoSHkxX2laM1QwYnpVZDdzOG9yWXViQVdaQWFrbUdQRng5aW9VQ1JYcHZzb3Mya010RTdwdFBobjNmNkh5SnFRN3fSAZ8CQVVfeXFMTjZFczQtRTF1bHlNVF8yaWJBN2sxemdNV2tJZGRkNVY1TGtqazAtRDA1eGZQbDlZUUFrVTNMZTBVNWJ4b1ZyRjF1LXBNYTNTUWE5QzRKTllTOFJtTzByMFVqV1oyaVlqTTYxSjR5ZTRpQlJSYV91b2JXX3paSHU4SFBqNnFyNndpc05UV1BSQ25nNTNUelpzTGhJeVRta2JMa2l1WkdYX004TmJaNmg3alRxbkNIMWx6anFwQW44d3ZFeG9tS2RzbFJIY0s4TTJjdGxENVYtajlVVlNicGVqblk2RnZFWk5PN1dYbEtzQURhREd2QmlnbFJZcFRNSnN0MVRQNTJ6YTNsUnFXcFlKV3VuQURaWW0zdVJHMmFXY3c?oc=5"
         },
         {
-          "source": "International Boxing Association",
-          "title": "Happy New Year and best wishes for 2027 - IBA - International Boxing Association",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Cczhkem1WRDNZWVFpNGVFMXFLc1hXa3habWxVZUlKc3Q4YXpCMXJ5VENmNUI3eFFHbHQ1UWxjVlppb21mZEFybDJQemFfWHFHMkhFaHdlc2JIYmlPRlNLSGpLNmxYM0ZBWG1CbmRKQ1lyVmJS?oc=5"
+          "source": "The Indian Express",
+          "title": "Happy New Year 2027: Varun Dhawan, Suniel Shetty, Kartik Aaryan wish fans - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1c5aUFvaXlFU1JkX200eWZBMkxIR0U2SjBkaEp1T0Z2UXY1OXhOR0VVTVFLQ3BQQmV2anAtY1RYbjFWU1NabHhUenBTVXFWdHRIS05NSXgzdld3SkhQWUxCcEVxeW1jZUo2TXlCOHdBOGpSeS1NaUM4Z3I1VDNYTklpY0ppYU85TFpSLUcwTzJGbzRDQ0dpN1NlQVlrQnBrT0hFbkhaYzBPZndVMk5OcGZUdzlsVVFZRWlOWUhFN1ZIY1VtOXVDcGp1T1c2ZUViR0tleGZR?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
       "name": "Happy 2027",
       "place": "worldwide",
-      "volume": 109829
+      "volume": 239518
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "#LoversAndGangstersEP10",
+      "place": "worldwide",
+      "volume": 92644
     },
     {
       "headlines": [
         {
-          "source": "PGA Tour",
-          "title": "Meet the five: See who earned 2027 Tour cards at PGA Tour Q-School presented by Korn Ferry - PGA Tour",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYlduMENiNEJuU2I0UUJCVTZXLXNFRUlYWkl0NWNhQVpaUEFfV3Z1Z1AyVnEwTW5ueHVTYWVnYkg4VkNEWDNwSFhNVUJKX0R2bW9NQmltSXdoWDBtZFBtYjlQcUozeEN2VTZ2NWVoZm4wWVhFd3RVX2lKdjVpenppN25mZjhXcDVSTjJfRUZuNms5TndWSnVuWTdnZF9lTmpzVExkaGRzSmdzZGpUZmJVb0VsVGlKOE52cnktemVzMktDY1pYMEhmeDJLZmJ0eFA0YXdnNktYTQ?oc=5"
+          "source": "Complex",
+          "title": "Joshua shares Happy New Year photos with Hoshi, Mingyu, Jeonghan and Wonwoo. : SEVENTEEN - Complex",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMHJQbHJZcDV6dFhCV2JoMzRJd2FWbTlSVzFPMENVWVZjamhyTXQzZjB1cmRqaWZOcmRqcVBCRkVkX3JITVZhbkdBcnN4ZXZLWmp0Q0JaUi15b0hyODJneldJSG42UW5CMFdnTVJSMA?oc=5"
         },
         {
-          "source": "Sports Illustrated",
-          "title": "Virginia Tech WR Que'Sean Brown Confirms Return for 2027 Season - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ0toRVNpUTAzVlc5bXo3U0NlUVRlNm9GMC1lWEhXcXo0TURNazN4RWhaY3hBYkM5ZXdBMmVNUlRFZjJTVXVzYUdhTFZwc0VUenY2TVUyNldBNVlyWmhXdzByTll2V3NsblZ2dk9xUW9HdmZPeklHclJuaU1hNmwyMm90a2pTZU1WN1V4bk1iRndMUzRlZEFVWXA1U2NNbmRPa0xjQ1FiMVNRd1NzNDJFWUFocjNPcmZ1bTZuN1czUHB1SlU?oc=5"
+          "source": "게임메카",
+          "title": "Puzzle Seventeen gives away 13 types of cat costumes to commemorate Wonwoo's return - 게임메카",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4waFJ2eG5HUHZod0hJWnZWVXlBTEFWZERlUnBFVmdWNFBSbmE1Nkt4di15S2kzTWgwSVNpQ2MxYjZmR3ExOW5GSk45QVkwWFFrZlFINFVNUTVFR01X?oc=5"
         },
         {
-          "source": "Golf Channel",
-          "title": "Greyson Sigg birdies final hole, among five players to earn 2027 PGA Tour cards at Q-School - Golf Channel",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdHF6cnUyMFlCRkNyVV9Zb3V1QzVBNExDZ0Z5VnZwbjZLdW43T01RZlpENUdhWHRjRTRGLWRvZDVyaVZ1eTJ0RTZVR3pNSFJiUXVGZnpmajVxY0RpR01pUHdTdDJnZXR1R0ZJQ1pXMnI1bHRKS09pQWpOTThuVGc5MFZjMl9fS1NaMlRfb21NVjJIZ2c1LVUycV8wVG9wMVlmUi1teHNyVGxYVU5UTEQyUFF6Wk00UDNkSDVyVmlrUlNDRHNWSnFiZkxmUjQ?oc=5"
+          "source": "Weverse",
+          "title": "Weverse SEVENTEEN Image - [EVERY WONWOO] Photo dump - Weverse",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1MXV5ODBpX2JudFpxNnRrSV9GV0xqTEdnMUE4Y1QwMmpyYmdoX1NUZUhwTnpHTVpuVjg4aDRmZS1UR2NHS0tzN1h5aWVuNkFjbzFsdVFrSUszZw?oc=5"
         },
         {
-          "source": "247Sports",
-          "title": "Virginia Tech Retains Leading Receiver Que'Sean Brown for 2027 Season - 247Sports",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkZzN2Q3bDdEeVVsRUNWLVRqWFA4Z01kMUdKZFF4YWlHV1pOeERzd0ttbkl6UE5VMjUySi05d3hOWGYybjVicUdLenJPWFJFczNmdVNPV2tibHEyWlFKbHUzX0hfOERhS1lCcGtjeUstZGNRWVZKYVNWcXRvaHF5aEp3UEp4T0J2QldKU09LeDhFaGhHNVd1SnhOWms2RVQxOUNxZVJXVUlpVzdpSzJCRWxlTzVleFFncmRXdm04LVdFVHM?oc=5"
+          "source": "Korea JoongAng Daily",
+          "title": "Seventeen's Wonwoo to unveil solo track 'Spring, Summer, Fall, Winter' on Friday - Korea JoongAng Daily",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTzREZGc5ZFc0S1loZVpGQVZ6VHJlT3Y3LUx6ZFpCeFpobW5ZZURwODJtLXJ4TFd4V2Vla0oyY0c1ZUhjWEJaV1ZjeUt1Vkl6ckt4eTd2M1hfQ25XWElLSFN4VGFBM0hjX1NsLXlmZklNWnFLVTFtYWdoRHBoYTFWLWJyY2NKWGtGOG1ST2tLalgyTmtFWkM0X0txQ25QdUNxZUFFN2hNX3pnQjVwS2VoWUJGbm9pUHBqVm5qWkpaQ3ZMVUVvem5oRnNrdU8?oc=5"
         },
         {
-          "source": "PHCPPros",
-          "title": "Q-PAC to Showcase Live Fan Assembly at AHR Expo 2027 - PHCPPros",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeFExcDduOXIwajdpRm1VQjNreHdkMTczMk53c3NHd19tSHFsQUhFMkhLSUdvVWhxcUZhV1k5aTFNVm9peHFMc2hUc2wzLVNDenBZbXVPdWhMbmdKWlNOWVliZ2RLcDd6VC0tTy03Vy1ZbzV5VUhBN21oMWF1WVRWbjVQUnZKZGliSEZqc3RvRjlqeE1ocXhN?oc=5"
+          "source": "Artsy",
+          "title": "HONEY I'M HOME (2026) by Wonwoo Lee - For Sale - Artsy",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GLVBLaVdlVUVNR1diaEZIZ3kxaFdkTU9IcW1QckN0ZHhVM3laQ1NkZ1p6ZVdaTzVHWDdDSUNLZXdxcHpGM3J4R3A1RFFoRzQwZktUd2VEYmtqNGpvY2ZHdzM5T2g0anE5?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "Que 2027",
+      "name": "wonwoo",
       "place": "worldwide",
-      "volume": 72363
+      "volume": 86716
     },
     {
       "headlines": [
@@ -2152,14 +1817,14 @@
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85WkhZbXlqb2FfdFlrT2Z6dDB2TTlsVTJ5MGlOQko3Sndaa3dyZlhiYnlmU2lUREljSU5MYnRGYlFlcHdMNlow?oc=5"
         },
         {
-          "source": "SiliconANGLE",
-          "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFo2V2Y1OGRmMGlNcXVBalMzOGxxNUJGWnJzcmdSbmZPY0xUX3Exekh3U2JKd2E3Mk9BaElSWFAyWjZWVHJZN2llR0l1Ql9LeFVYb1Y3NTNJVVZtWnNMX0paR1l4dDRQRkFKSk9HbU12eVRMdDlfR0NZUHRsNEIzRW5TMG1TQUgxNy1yT19NeXhCWjJNNlp6cnVVRXAxdUNBRU42M2RvS3JmMzNOMjlkRmRlMUJBQXg3RS15U2JoQQ?oc=5"
+          "source": "shattered.io",
+          "title": "Grok 5 Beta Tops Claude Opus 5.6 by 2.6 Points - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSno3M25qUzBnNXU0ek9qVnY5S1lZYlpLUHdxWUhmcjJPX0U3UDdfa3FObW5lUlFFVHd4MWtCSUYycm52dERJMXhpV2lpempEV3duN3ZYaWoyZFp3MlJwQWY1bjhqdUxxdG5wWGlDaldxel95V3ROeTFCVlVHYnd5ODA5N0VJdnB1VGlJbDk0dUplZw?oc=5"
         },
         {
-          "source": "9to5Mac",
-          "title": "Grok 5 beta launches with faster replies in Grok Bot - 9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRzgxYmZsN25TTGQ2WWlaWGxqUkdQZUpuc3lHc3BUMEdqNlNEdjBNYW9rNnVSM1dQQkEtck5QaFlLYV9Nb2FFakNsck05bFJwWkNPX0lYZ0VoNThBSWdR?oc=5"
+          "source": "The Decoder",
+          "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5"
         },
         {
           "source": "Nacionale",
@@ -2185,321 +1850,443 @@
       "matched": "",
       "name": "Grok 5",
       "place": "worldwide",
-      "volume": 49227
+      "volume": 83007
     },
     {
       "headlines": [
         {
-          "source": "玩具人 TOY PEOPLE",
-          "title": "Chicaca ✕ Yu Yu Hakusho 'Dark Tournament Arc: Yusuke / Kuwabara / Yoko Kurama / Hiei Dragon of the Darkness Flame' Soft Vinyl Figures Make a Classic Debut! - 玩具人 TOY PEOPLE",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ONVoyalFPOUxNeWRXeDV0TGdvWUpXX05MTnFEUWJjNmt0b3EwaUdpcnZ0a1NOSVBhX2wyS1daUUgyNy1SQVdCR2JrVXkzVlhE?oc=5"
+          "source": "Transfermarkt",
+          "title": "Abdullah Al-Hamdan - Player profile 26/27 - Transfermarkt",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aQXZ1NThqZlN5MEhabElhWmNkTjVxc3Y1Z2tvV2pnNWJYNjFNY215Qlh3WVNjcUd5R2c5WjJIYXYtbjBnd2MyOEpqYmtJdkhkLWVNQThWLWFXbXZISjFrNTl1S3NIZ1Y5OGVkTDhpUW1vWFVuU0dmYw?oc=5"
         },
         {
-          "source": "Sports Illustrated",
-          "title": "Qinwen Zheng Retires at China Open After Reinjuring Her Elbow - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmZfOENFWGY5S0t0UHh6QnhseWJ4TlhfUFRDM3Q0VUlrb0tWYUN5cmRURm5oNzVPbEhleXNJdjN4Vl82ZS12SkpQZVJJblBKLUN0aXB2U0dYbUpnUVpGMzlfdWQ1Vl9kUmp2Q2paMWI5Zk44a3ZXS2huVFRrb0pORkh5MEZVUkR1RWVmS3lPaEdzdjNRdFJGeXBOaGk?oc=5"
+          "source": "Goal.com",
+          "title": "A Saudi media figure sparks anger: Abdullah Al-Hamdan is an affliction from God! - Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeHFwNDNiYWRyUVpodGNoOGg1SjlMNG1GNjg0dWZCVktuZVN1cVhIWm1EVmFEWXBFbjE5ZlZ5cHFOdUR3dEZ5TG5KZ2lPR0c4azRTaHhSZ014RVd1cWZrbjBVVUZTTU4yNU91cFlfbVN5bFNOMjZJb2U4VWlHSHpJMWtPYUY4djliMVd3bG5PaExZUV91Y3E5SEpZZDJ2Vk5hcUlvUzJ1Y3dQakNqX2FRUmJ2UkNJZjduM2pwRkJjZnpiZXM?oc=5"
         },
         {
-          "source": "qz.com",
-          "title": "China’s new covid slogan is a U-turn on two years of “people’s war” against the virus - qz.com",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSlhpdEZUVTNlZmpyNWxvTUhnU0l6TzZkQVN2V0JWRHlFeWJFMXc0ZE95R210MllrTnpYUU5vajFMVlpQNGthWVM5VjE1N3N6NWNSSjNzdnJHTDZwNXF2blQwSnMtQXd1ZG5WN051X3lkc3E3am8zXzF3dUszeFJNbEhDWTl3UG8?oc=5"
+          "source": "Transfermarkt",
+          "title": "Abdullah Al-Hamdan - Stats 26/27 - Transfermarkt",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmUyYWhaZk1BSGFFakw3RktGTzRpcEdNSXY2S2N3cllzb2NvWC10VnBtblhjZm5CRGNBbXZsRHVHel9zR3NDMVdKRjQ1bnhVaFhEcUtUdWJaRTV2RjU5RjVPdHh1MFhkNHpfRE9kOXE2Rk5ZcWsyQnVxWWVrcS1RajQ5RW9pZFRCU2Z3OGxDZDFab1JNdnlVZXB5NWxtbkd1OHpja2ljUVQ?oc=5"
         },
         {
-          "source": "Sinocism | Bill Bishop",
-          "title": "Politburo study session; Regulation on Exit and Entry Administration; US-China; AI; Scarborough Shoal/Huangyan Dao - Sinocism | Bill Bishop",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZ2tTRnhSNDY2UVZMRkdHQlpQZHBSREw3Q2RBUHFYUnhrOGRHZnVqbWRQUGg5ZFhhc3Rkd1lRNjlSN3EwaHZOUW9LVGJ4V1VOaHRUeHh0dWdVc1ZiWEdxQ0Q1bDdHWkZT?oc=5"
+          "source": "Goal.com",
+          "title": "Postecoglou: We faced Abha frustrated because of Al-Ittihad, and the Ronaldo and Al-Hamdan option is a good one - Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSHlDcW9uQVRGejBybTZ2cklfUHdtTndnUXRVR0N2TWdsWVppSEp1dGNQUGUwX1VBaHBSbUZjaUxWZDJzN2VxVG8wLWF4NWpicW5qaDFWSGVjVEQxTThiQUw3clhieURIcktVRHE2VWNVaklNUFVsRlNjRkZSM2FPQmVzaVBnQmRncHhXdEpvQVNIZmxGUlZ2TXN5eGlkZTJLalFOZkIzeDlZOEd0dDg1Vml0WEZLajNTendRR0V2eHJqckkxeDgyVUwyZzItZUpIbjRRaVdfODZPZEdkdUNDeDJzazRmQ3M?oc=5"
         },
         {
-          "source": "The World of Chinese",
-          "title": "One Infographic to Understand China’s Covid-19 Timeline - The World of Chinese",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUzJCTElHbXBMMW1jMHM1eVBzcmE0RHR4amlidGRuOGJVZXF4T09fa1ZlcjZQX2xNN3FyeDk0MGljUU5URmNFcXRvdHhPcW10OEM1MlJMbVYyQ045OVdNcXVIS19UYXF2aHRKaHZMcVVxdHlQeHNVTmxaaWU1R1dGNkVRNWtkY0JyaHpQQ1Bnb2ZXV2MwbWZaanpETDhvdw?oc=5"
+          "source": "www.transfermarkt.us",
+          "title": "Abdullah Al-Hamdan - www.transfermarkt.us",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5UjRBcjA2OTh3OVhQTVJKUTY2MFU1Y2xaZGRKeEpzVmstSVRFREFFNXRqSk1Ga0ZiRk5xTG9WczdDNF9lVTc5X1FrYlZoNTF5SjRlSzZqci1iQ2pNcTVLNFM4SE9rT0pzQzBaa2phWWZ4cXl5cUVV?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "健康第一",
+      "name": "الحمدان",
       "place": "worldwide",
-      "volume": 40963
+      "volume": 82943
     },
     {
       "headlines": [
         {
-          "source": "Crunchyroll",
-          "title": "Oshi no Ko Manga Gets Live-Action Movie and Drama in Winter 2024 - Crunchyroll",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFFCRXVEVFhxWFNYd1ZrY3hIV1BHbWJydTJGbENKdy1CSWhjRlA3VEpSTVJQVHp5eUZxeTZaSzR5alRjS1dkc04tWUdUOUJwdGh4c2hMSGV2a09YNkFwU0g0aEVWZ1ZKN1R3dGtUU0taRHBxeFNlQ1BidGlkMFYwVjlNQkJGVHQwMTltdjE3bGc1SzdGZEVMZ2E5Tzk0OXJjcnA4Sw?oc=5"
+          "source": "CBS News",
+          "title": "New Year's Eve celebrations ring in 2027 around the world. See the photos. - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95aXV5TFlwR2NjbTJTbUhGenRJQWl0QTJvX0hMS0JYcVJobU0zQktWcTVSRDlheUN2cllKbU9mSEppM0ViWnRtVnpKVzI1MlhQOHpwNUZydTYtWXF5ZkZEMmdJdTI4ZWZrSi14YmlOeENBM2JzRjNUWDZKREowQm8?oc=5"
         },
         {
-          "source": "Saiga NAK",
-          "title": "\"Nogizaka 46\" & \"KNIVES OUT\" Collaboration Start! - Saiga NAK",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uY2pnMW5uYk1OT2d3Z2lucEFDMnRYeVQ2Z3djX0ZYTEVIWFdqUUdzeVFBaUZ6cUp6ejduV3dad3dTYl9yVmgxNmJBNndTZnIwZ29yakl6dU1EX3VLZTd6dlllSHRQZDJ5azlQYWJB0gFzQVVfeXFMTlVQVDdxR3VEQm81RVpsWktSQUlRNzh1ODZMRjF6THhVdWpCQ2ROMDBERTJ0YVMwMmdRQ3h5QXdYOUpnTGIxTjMxY2Vjc3hHYUw5RHd5RWNWcWhjZVN2eVFTSXI5bnFBMXVhLVVrWTd2UE8xVQ?oc=5"
+          "source": "WHYY",
+          "title": "Things to do around Philly: New Year’s Eve and celebrations for the whole family - WHYY",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6czZPSlh6WjBzeGJmQnNoSURlMDVfd25FMFdmTnVwSjNsZDFlbUZYMlM3NHJLNHBLaGdLQmE0V0wwUHlGdG1JN3g3Ui1tUGRadlNFbnlxcFRCcjRybG52NHRpRUlweTNv?oc=5"
         },
         {
-          "source": "GamerBraves",
-          "title": "Oshi no Ko Live-Action Unveils Release Date and Staff Details - GamerBraves",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFVLQzZ3OG9NQ3NBaTJmRHI2Vk1NYUpxdzc2T0JNdUtRbWpkTVZDYU1OSkdXTmd1cjkxS1A1VDNYN05IQnk1UTJraHF2Wm9HQlpBSDhsTjRNckRFTFlYa2N5MGxtdWRzWE5pcExXNjVadUpCeFhsYk9oMEtuU0Zyd3Y5cFJoaTlXeWRUMnk1NEdOMkhW?oc=5"
+          "source": "Euronews.com",
+          "title": "Six of the best: Free events to discover on New Year's Day - Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRW1KNUFsUmNFWUtsZV9rOUpKcXdfbU5QemRaVTUwQWtrcHNBUVBCcGdIT2pKQzg5dUh2Q0ZmLUlwY2JtOWtMaGpQbkhTYi11UjF6cElJSlYzdFN0Zmo1VTI0eGdDUHhDVWNUVEplUmp1SjBGLXZLUFV6TFpHNWhnWkwzZUJkUDlYRkZSZ1RZek5VRkZ5bnhxdW9MZ2IySktOUVFBVktMNjRoM0hoVTNXM0J6ZXM?oc=5"
         },
         {
-          "source": "Beebom",
-          "title": "Oshi no Ko Live-Action Adaptation Officially Announced! - Beebom",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kZ05BSlR0bWlZamZTaUxFeHVfRTg0VEhZZVYxeHZTWHFnNFoxd05kN1UtVzhQMkpRUWhYa2NwQWt0cEhHd2Q3VW15NE5jMnZnSUM3OFllbTFiRjM4V3JYVlhB0gFnQVVfeXFMTlR5VlpHRGVuaFRMYnNhOVNNNmJ2dmlCZlhCWG11UnFGLUVHeU9QVWw2X2RYT0JwLTVEeUhQTkRZd29IQnBYT3E5X2Z5VV9paVJzaGNGaVNYVlo1UUEzRXQ2S3RoUXRMWQ?oc=5"
+          "source": "Fox Business",
+          "title": "New Year's Day 2027: What's open and closed among major retailers, grocery stores and restaurants - Fox Business",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYS1hSGU2ajJFUUlJSW52aDVKbHEwZXhGM0doZDA3dWFNUGxETEtBM3FOQmZIckxldGJRcExUQ014NnU3RmtKQXh5N21FeWYtbDNaLTJFWGNVTlRrVmQ0YkhJdWx4OWgwVElBQkstMDNQa0h6ZGE3NE5pdkdMZzEyZUZ2LTN2QVM2S1IzMzkwNGhRLXdjSGV5b0p3UFF6QXJYSWNFLWcwT1BVMUZhRXNYMXdNXzFnbmtl0gG-AUFVX3lxTE1MbGtCYW5kY0pkSEJFcEhZSGd0R082UTBlbVdZeklrNE1wN3N5SVptZW1pM0tZTVVBRlVXV3Jpa3JpdHpqQjBwdTVGQ1V4YTJKYVFDUTVMN0xuYWZ2V2swV2MwZHJNLXhQVi1MLXpqSnhEWjB3b1VHSl9lUUtlb01Sbno2eXhNMXVHWjFJVjRaMDRZbnhVeFFXejVQUW9MOWM1WWVoa0UzV0VaQWxRMmdlM05yQXdaUG9TelB2Y1E?oc=5"
         },
         {
-          "source": "note",
-          "title": "[Hinatazaka46] Is a narrative necessary for the current Hinatazaka? And what about the Billboard charts?｜クレール - note",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PTlQwSmhybkNlbkdFVHZyT2kwSXNEa0FETnRSeE5sLVYtc0lITlIxMVRrTDlWeFk0VDdpMzM5UFI0eElTRkVlbTRSaUpuQUNJT3RRVl8wT0NXRm10a2c?oc=5"
+          "source": "New York Post",
+          "title": "Here’s everything open on New Year’s Day, from grocery stores and banks to chain restaurants - New York Post",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcUVqa2l0T21pS3hzY3V1VXd5Q0pQTjF6LUgwd2J5WnZPX3c4ZmpNUTY2bEJmN3dtbHc0ZWZoM0YtX3JXTzExWnc3Q1cwd21lZjZwUTNYSjJtQ3I0b0RmVVJzR05aZ09ITlpjcFd2RUdmeTdfcTZyUmJNNVV0aWc4S05teHZockw3TkpzZHNVMU1SQ3JaOUdnUUJ2OGh5aHQ2Mkx2TzRSWktHZktiMnBYY1Ryam1GZWR5UkgyTW1QRFVIMXNm?oc=5"
+        }
+      ],
+      "hits": [
+        {
+          "section": "01 Economic watch",
+          "sub": "Latin America",
+          "terms": [
+            "year's"
+          ]
+        }
+      ],
+      "matched": "",
+      "name": "New Year's Day",
+      "place": "worldwide",
+      "volume": 77125
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "CUPIDS UNANG KILIG",
+      "place": "worldwide",
+      "volume": 76062
+    },
+    {
+      "headlines": [
+        {
+          "source": "WKMG",
+          "title": "Walt Disney World to cut spousal health benefits starting 2027 - WKMG",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTg0cFRaTGgtakFuR09fUmVWTklGY1pKSkZqQVBRcTlxMk1rZlNzTmtwTlJLX0dac3cwU1JHbXZ2Vkl1NF93OHRsZ2JrT2Z0cFh1YW9WdlExWXNid0VIaFAzOFNGTjlzTzdtTGdNQWQwb2VvSlJycGJUckM4Q2xLLXQtd1ZxOHJoQjRIZ1JyRU1YZXBUWThiNDJFTm1OMExockRYSzVNQzAzLUNVZXQtSGoxLUpadw?oc=5"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple TV to face new Brazilian content requirements starting in 2027 - 9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQkxBREQ1bWIteXoybm9EckdNc2tGSFZVWW9yaFZJUk81ZGhGNld4RzdDTWdTeHhNLTlvbGtqMUxNY2dBbVhnNWZxbFFZMWRxbUNKOW9uUWR1YlpIQ3BFblhTbEhtR2M5dkxtZTV4aElmVEpvLVZIRERzNndqT2ZJOTNIN1h6R1dSaHpsbHpDU0xmSWxWVHhXTUI4TmZ1NFFTRHc?oc=5"
+        },
+        {
+          "source": "College Football Playoff",
+          "title": "CFP to Expand to 24 Teams Starting with the 2027-28 College Football Season; Announces Exclusive Media Rights Agreement with ESPN to Televise New CFP Games through the 2031-32 Seas",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83S3pXWm9keE5HT0xaRGowM2VseXVRMzE1ZXB2bUxKS2NZc0NvSzFON2xqVUJhSHo3aUNhcF9RNXphaUJSeGpHaGRoRFRsTmMxd05qTDN4WENVQWxzalExSGY0Nkowd3kxLXRFTV9UZk1tR3ZHQ1E?oc=5"
+        },
+        {
+          "source": "The Decoder",
+          "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027 - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVWRWaHUtRkRrdXBXcV9CUEY5c0dGVWFYZUFtUExvV2RZZzhBR1RUOG9qSlRtRkxEd1hWeGtJdkNhb09fSGFuY3Vqb3piYlpEZkRCaUtLZzhWUkRwSjhWS2NTSnB5MFA5ZDlpSDRSSEhzN29uZmZxenFYbFgzZjNXY0dTbEVLT1pnS2JEVVN3UTZ6blI4YlJXRWhDb21ia0lSWDdUMmhmNjA0dkk?oc=5"
+        },
+        {
+          "source": "Morningstar",
+          "title": "What’s a Safe Retirement Spending Rate for 2027? - Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWmRBMmFxS00yX1RwYTZJaHpWWk1INDlEREdYUDJveGJIbEdDdjhVM2F6N2xPaHlQUTZwUWJzSnA4QXJkVnM1ZFNOZ21wZlc1WktVdEd1dVFvWl9xOENlNUJBcDJaYnlTeExXNXhtdGZzd0FvQWtjYVVGRHkyb3dYNjVwQ1ljQWRPVjlGQ09RbkJQcEloTTF5SF9NZmxqVVUtRncwdHpOa0NTQQ?oc=5"
         }
       ],
       "hits": [],
       "matched": "",
-      "name": "齋藤飛鳥",
+      "name": "Starting 2027",
       "place": "worldwide",
-      "volume": 38205
+      "volume": 50584
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Bengals",
+      "name": "FORCEBOOK LAG EP10",
       "place": "worldwide",
-      "volume": 36035
+      "volume": 42864
+    },
+    {
+      "headlines": [
+        {
+          "source": "الخبر اليمني",
+          "title": "Storm 3: Documents about a Saudi operation to bury radioactive materials in Yemen - الخبر اليمني",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBja3IwZDB2OW9wRzJhSVQwNy1qX2REd1llZTZDdGxiMTdvbFctcTRYekpTaHJ1UXdPZjdvZmFUTjM2OHdTZ0hDbWt3MnFzcllRcHdDSE9kS3RoS1k?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "#النصر_الهلال",
+      "place": "worldwide",
+      "volume": 33732
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ニューイヤー駅伝",
+      "name": "MaGEHLEEgayang BAGONG TAON",
       "place": "worldwide",
-      "volume": 31365
+      "volume": 31919
+    },
+    {
+      "headlines": [
+        {
+          "source": "The New York Times",
+          "title": "Iowa vs. Notre Dame score, live updates: Cotton Bowl latest in College Football Playoff quarterfinals - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcDJPTHRJYWVfb01LM2J5QlF1b3d0YnB6VTBiRkJ3djBLeWkzN25qTXlzaUFEWTJxUjdaUGJTU05HR2ZON05BYXhERVFnM2hTdTVxS18zOWl0UjgwWHhmVlM0SzZWaG9HTHotX0FoT0E2ODJPZDhWa2dTcU1Gd0NFaTdyZG1fRE5fdGdUZHlac0xqWFRWSFV2VndxR085VXZLaUFyVzNIWVNvck5ITWZhRW5Wc1dWOHJtWURMREY5aGdFZUdiNnN5ajYwN2xpcC14RlpoV3lB?oc=5"
+        },
+        {
+          "source": "ESPN",
+          "title": "Why Notre Dame's Boubacar Traore doesn't take days off - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZW9fbUVVVzlhR1BNN0IxSW9jeC1CdGxsRXhBdHdoTEdYUjB3OWFONl9sZlZFNzc4by1mQ2puUDhlU29GQ0dMbF8tWHIyN3oxUWdNampKWFdCNXdaZnNaNEs2WFdhMFE2enk2S1pDYVYzWWZWSnhtcGh6SlE0ZzJBRWpVX0hfeU1sSmZTLTdabV9waG44c1V6VVlObkhRdkNOOEhGRnl3?oc=5"
+        },
+        {
+          "source": "Notre Dame Athletics",
+          "title": "No. 7 Irish Rally Back To Down Cal, 83-75 - Notre Dame Athletics",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZndFTmswMm1mMW1XeWdTSHNCZUpVZk1YcG1pZ1A1MndsbFZTR0xvaElieUc5TDlGZ1pqRXdZTTZRRkswZm5uWGNoQzBCNkdKdzR0WElwM1JSNmJ4M2lBUW1kdG93V09MZnh4cjE4eVVZZjJ4ZlVKNm9LZUczeGRDbDlHeWlfczAx?oc=5"
+        },
+        {
+          "source": "theScore",
+          "title": "Notre Dame choosing Cotton over Rose means staying dry for CFP quarterfinals - theScore",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN2pXNVE4MmJGOWRBWERXaGp3MGhFdTg0Rl81NER5UWhWMHZ1NHBSazhWVXA5SGlEMWxUMXppaE5jNDUwVnlQZGhGZE5scGlJZDZ1VDVLQ2M0WG5RVHhYUnJnV1VqZnprbXJ6SmVpVkhLcXpweDlWdFV3ZG5fV09HWGE4S0dDd0VzX2JFVTRjV21rdVhHM01kUzV0UkVnelYwNmtmNFl5ZHg1NDRjMHhNbWdDMHdJRGxEbFhQTg?oc=5"
+        },
+        {
+          "source": "Slap the Sign",
+          "title": "Kenny Minchey's potential Notre Dame return runs into a potential Kentucky roadblock - Slap the Sign",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1dkdlhXR1g5OWN0S00ybU9QZEtnc2xDTjZrVEdoLTIydldpeHFheFVOTExzaklFOUFaN0hKelRsY3BzOS1TcjZZVEQxY0JVUTlmYUlVbDF5NXFSWnJlQUI3U09saTBPNGZ1WHE4TVpkU2JwV3M4VElHUmkxQ0toMXZXYVVJaE5iM2RzeWlkcE5DbDZ1R05ZUWpMdnZUbE9icHVXRE5HNXdLYmNKc2c?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Notre Dame",
+      "place": "worldwide",
+      "volume": 21041
+    },
+    {
+      "headlines": [
+        {
+          "source": "The Siasat Daily",
+          "title": "Hyderabad went big in 2026: Top 11 entertainment highlights - The Siasat Daily",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGczTktqTjBjWEVsOEgtOG5icGpDcUFzYUNsdFgwalpSaDhlajFOMzByS2FodldSYjVianloSUNiVVJsdzB1ZVBzQWl1LXZjVkc1XzJmZFdjS0tQblUwUzVvdzFqeFd4NEZFSG9sc1NNRHRzeENtTEJySkJZYzBpQmhlMUZ6a3RlTDA2SjRPbF9oM2xMcnpFbTBHak1xbXNDN1E?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "BLOCKBUSTER HYD QAZI CONCERT",
+      "place": "worldwide",
+      "volume": 19880
+    },
+    {
+      "headlines": [
+        {
+          "source": "ESPN",
+          "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHlqUXdIa1RfUGh3d292Y2NqektWZUVnaGRtYjJ5SEN3Zy15OW5zVGRtR1g4RzQ1MnpIdW5tSUtYazB4TUEzX0NSYlZsN3Q5U0NpTVdLN3EzQTN4QTRYZnhBRVJ5ZDY0UUN5Q1JYd285cUpMcmtEWHpNdVhkUWhDbnNieV8?oc=5"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZXJ6RXFYUWRSREF3dEhxbk5jdzRXZ2RZbDItdEQzQVdFelJzV0NOR2kxYlIzaUkzT19BU0ItbkpJVVN1TnJjcGF3bTdFLVE2LW95b21faFpYeXNLNVVwdlhSN0VnZTI1ZjVaNjhVTHFjMTJpUGwxcWpZbE5zM2dsRG1SdDhIT0thQWk0NDU0N0YwUkt1czE3d2tJOUEzMGRJZ3NscVRnbGtLeWxxdnZHZTZTdUJPaUIwekdBb1pjckxDb1Z4THhadUpDOHk3Q0ZBNUdRejcydG8?oc=5"
+        },
+        {
+          "source": "The Independent",
+          "title": "Arthur Sales: Brazilian footballer and Mamelodi Sundowns player dies after sustaining head injury in training - The Independent",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUJDT252SWYycWQ5bndSRTlXdE1IcFNWdDZkNzRHYk96Z2FSSzE3dV9tVGlGRGtlQm4yTVJrT1JlbS1WT1NQVFdlU2otM3lzTWx3VW9VNFNWY3hDNTNSOGp3WmRZUEhTdFpJVjN6VHhMVkNNbE9WZ2swTlZJdGpXMW1JWVNhYjh0QWNaMU13WHVaQklJa1FtSktmTFJWSWJDSkF2N1VfRWFrZG8?oc=5"
+        },
+        {
+          "source": "Goal.com",
+          "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24, less than two weeks after suffering head injury in training collision - Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbVRxWkFBX0U4eFJPdmxlMGJHNlpRY21LMW1raHVuZngwSFJBU0E5WGdLLVg2dWdkbEVIcDdhdTZTdFZzdmN0S3R4aGdfcWQzMXhDdlhUOGRpLWVfWGFCa3IxRUUtSEF2anJ0UVNiMFFiaDAybXpXWGU0UDZwSF9QWXk4WFQzQ050M1duSjMzc0tTcVFzcGNiLW9aU2R6UGNkZ0ZUR3ZGMkxDd2NYbGhGWjhaQUFPLUdyeHpQN3ZIX2l6SXBLTzlYb0dLTQ?oc=5"
+        },
+        {
+          "source": "OneFootball",
+          "title": "Brazilian striker Arthur Sales of Mamelodi Sundowns dies aged 24 - OneFootball",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdjNXbU9ndGxPM3ZJZWlnTmdFSzdia01vbXZONXJWNGxqT0p5SGRHX0NDSHJmS2VYaV93MW41cHZyRkU1bnI4NVgzSDgzaTN1OFRnTFAxREVNLVdUaEZnZVlZSjNzck1TYzZXc3U3TFdrQjNlV2E1QzN0QWc2LUFzT1F6V3JKUE1tekRFNDVTM1hJcTJsMDctZ0JLcDFXZTl2UGFLSVR4Rm0?oc=5"
+        }
+      ],
+      "hits": [],
+      "matched": "",
+      "name": "Arthur Sales",
+      "place": "worldwide",
+      "volume": 17561
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Welcome to 2027",
+      "name": "#日向坂46_アーカイブ",
       "place": "worldwide",
-      "volume": 26788
+      "volume": 13151
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#ちいぽけみくじ2027",
+      "name": "Mamelodi Sundowns",
       "place": "worldwide",
-      "volume": 13122
+      "volume": 13055
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#新春ちいぽけ2027",
+      "name": "右京さん",
       "place": "worldwide",
-      "volume": 12796
+      "volume": 10711
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "EBiDANユニット",
+      "name": "神戸くん",
       "place": "worldwide",
-      "volume": 11730
+      "volume": 10644
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "夢のEBiDANシャッフル福袋",
+      "name": "Pamplona",
       "place": "worldwide",
-      "volume": 11471
+      "volume": 10143
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "正月早々",
+      "name": "人ランキング",
       "place": "worldwide",
-      "volume": 10767
+      "volume": 8985
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "飛鳥ちゃん",
+      "name": "Al Hilal",
       "place": "worldwide",
-      "volume": 9645
+      "volume": 8918
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "新年の運だめし",
+      "name": "Rose Bowl",
       "place": "worldwide",
-      "volume": 7993
+      "volume": 7173
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#新年初星運試し",
+      "name": "Visit Sant Rampal Ji YtChannel",
       "place": "worldwide",
-      "volume": 7265
+      "volume": 6135
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "マイナビ仙台",
+      "name": "GREATBRIGHT LAG EP10",
       "place": "worldwide",
-      "volume": 6911
+      "volume": 5688
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "새해 첫날",
+      "name": "Hawkeyes",
       "place": "worldwide",
-      "volume": 6259
+      "volume": 4701
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "吉兆全開",
+      "name": "مندش",
       "place": "worldwide",
-      "volume": 6064
+      "volume": 4369
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Lazさん",
+      "name": "Wake Forest",
       "place": "worldwide",
-      "volume": 5867
+      "volume": 4260
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "開運のカギ",
+      "name": "نيفيز",
       "place": "worldwide",
-      "volume": 5458
+      "volume": 4258
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#星野リゾート旅みくじ",
+      "name": "HamalBugün Atvde",
       "place": "worldwide",
-      "volume": 5422
+      "volume": 4035
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "KPレスゲーム",
+      "name": "Gopalganj",
       "place": "worldwide",
-      "volume": 5216
+      "volume": 3579
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Derrick Henry",
+      "name": "#なんのたね",
       "place": "worldwide",
-      "volume": 5201
+      "volume": 3048
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "黒田朝日",
+      "name": "#الاهلي_نيوم",
       "place": "worldwide",
-      "volume": 3974
+      "volume": 2910
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "उत्तम स्वास्थ्य",
+      "name": "大河内さん",
       "place": "worldwide",
-      "volume": 3932
+      "volume": 2760
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "概念ちゃん",
+      "name": "ユーキくん",
       "place": "worldwide",
-      "volume": 2991
+      "volume": 2532
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "#ポケモンおみくじ",
+      "name": "سافيتش",
       "place": "worldwide",
-      "volume": 2905
+      "volume": 1954
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "キャラ診断",
+      "name": "Ross Smith",
       "place": "worldwide",
-      "volume": 2200
+      "volume": 1668
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Al Golden",
+      "name": "كوليبالي",
       "place": "worldwide",
-      "volume": 2073
+      "volume": 1636
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "立石さん",
+      "name": "Barış Yüksekkaya",
       "place": "worldwide",
-      "volume": 2011
+      "volume": 1502
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "Lynnさん",
+      "name": "フリーズ回転数",
       "place": "worldwide",
-      "volume": 1979
+      "volume": 1138
     },
     {
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "榎木さん",
-      "place": "worldwide",
-      "volume": 1953
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "立石くん",
-      "place": "worldwide",
-      "volume": 1701
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "スタバの福袋",
-      "place": "worldwide",
-      "volume": 1169
-    },
-    {
-      "headlines": [],
-      "hits": [],
-      "matched": "",
-      "name": "あなたのひつじタイプ",
+      "name": "تمبكتي",
       "place": "worldwide",
       "volume": null
     },
@@ -2507,7 +2294,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "もりばやしくん",
+      "name": "RIP Sales",
       "place": "worldwide",
       "volume": null
     },
@@ -2515,7 +2302,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "守りポケモン",
+      "name": "ايمن يحيى",
       "place": "worldwide",
       "volume": null
     },
@@ -2523,7 +2310,7 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "ホットプール",
+      "name": "오토 생일",
       "place": "worldwide",
       "volume": null
     },
@@ -2531,7 +2318,47 @@
       "headlines": [],
       "hits": [],
       "matched": "",
-      "name": "星のや沖縄",
+      "name": "دفاع النصر",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "قول هلالي",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "سالم النجدي",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "ناصر الدوسري",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "TAKAHIRO先生",
+      "place": "worldwide",
+      "volume": null
+    },
+    {
+      "headlines": [],
+      "hits": [],
+      "matched": "",
+      "name": "꼬들 1827",
       "place": "worldwide",
       "volume": null
     }
