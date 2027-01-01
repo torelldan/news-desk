@@ -89,7 +89,7 @@
       "assetId": "dxy",
       "category": "war",
       "days": 30,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -187,7 +187,7 @@
       "assetId": "dxy",
       "category": "war",
       "days": 90,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -285,7 +285,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 30,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -383,7 +383,7 @@
       "assetId": "gold",
       "category": "war",
       "days": 90,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -481,7 +481,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 30,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -579,7 +579,7 @@
       "assetId": "silver",
       "category": "war",
       "days": 90,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -677,7 +677,7 @@
       "assetId": "btc",
       "category": "war",
       "days": 30,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -775,7 +775,7 @@
       "assetId": "btc",
       "category": "war",
       "days": 90,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -873,7 +873,7 @@
       "assetId": "eth",
       "category": "war",
       "days": 30,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -971,7 +971,7 @@
       "assetId": "eth",
       "category": "war",
       "days": 90,
-      "eventDays": 6,
+      "eventDays": 5,
       "r": null,
       "read": {
         "call": "n/a",
@@ -2202,17 +2202,17 @@
       {
         "name": "GLD",
         "price": 326.88,
-        "volume": 6111745
+        "volume": 6405500
       },
       {
         "name": "SLV",
         "price": 38.03,
-        "volume": 24373514
+        "volume": 24474300
       },
       {
         "name": "GOLDBEES",
-        "price": 101.05,
-        "volume": 29032875
+        "price": 101.71,
+        "volume": 302238
       }
     ]
   },
@@ -2224,13 +2224,18 @@
     {
       "asset": "cable",
       "cause": "unconfirmed",
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "guest": "",
-      "id": "infra:d678797fc5e18ff5",
+      "id": "infra:bedb374218994423",
       "kind": "infra",
-      "label": "Dec 24, 2026 2:07 AM CT",
+      "label": "Dec 28, 2026 2:00 AM CT",
       "lane": "threat",
       "links": [
+        {
+          "source": "Shipping Telegraph",
+          "title": "Finland jails captain and crew member over Baltic cable damage - Shipping Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1kxVE1MR2g0VkIwUzNFbWJiRG5qRnUxQW9LQ0NzNjFIUFRfd1kyQWFnX1MycDl5dlhHbkFMd085X2txN0QxekJoMkwyMU9MQlJ5Q1FWSWgtM0JMcXlGa0hmdkphWC1ZX1FsRGlrdlJrMjluNGxvaVRHLTdiUWM2aW5HNndkcGNJYlQtY2l4NzlGaXlIMWQ4QzVSajlsNmE3R01TSm9pbGhEdXpPcTF6WDdXaURicmtwLTNTZUtR?oc=5"
+        },
         {
           "source": "Yle",
           "title": "Finland prevented cable cut attempt in Baltic Sea, magazine reports - Yle",
@@ -2239,20 +2244,24 @@
       ],
       "note": "",
       "open": true,
-      "published": "2026-12-24T02:07:33-06:00",
+      "published": "2026-12-28T02:00:00-06:00",
       "region": "Baltic Sea",
+      "related": 1,
+      "relatedSources": [
+        "Yle"
+      ],
       "severity": "ALERT",
-      "source": "Yle",
-      "sourceCount": 1,
+      "source": "Shipping Telegraph",
+      "sourceCount": 2,
       "sourceId": "infra",
       "tags": [
         "infra",
         "alert"
       ],
       "timeKnown": true,
-      "title": "Finland prevented cable cut attempt in Baltic Sea, magazine reports - Yle",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLdE0zbUNxRXBnY2V4YTZMZThXcG9FSklWc0gycGxOUEtDa0JEcEt3UTJaaGNBU2VibUtqMUZDSWM4UQ?oc=5",
-      "weekday": "Thu"
+      "title": "Finland jails captain and crew member over Baltic cable damage - Shipping Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1kxVE1MR2g0VkIwUzNFbWJiRG5qRnUxQW9LQ0NzNjFIUFRfd1kyQWFnX1MycDl5dlhHbkFMd085X2txN0QxekJoMkwyMU9MQlJ5Q1FWSWgtM0JMcXlGa0hmdkphWC1ZX1FsRGlrdlJrMjluNGxvaVRHLTdiUWM2aW5HNndkcGNJYlQtY2l4NzlGaXlIMWQ4QzVSajlsNmE3R01TSm9pbGhEdXpPcTF6WDdXaURicmtwLTNTZUtR?oc=5",
+      "weekday": "Mon"
     },
     {
       "asset": "cable",
