@@ -1,6 +1,14 @@
 {
   "calls": [],
-  "escalated": [],
+  "escalated": [
+    {
+      "note": "STANDBY → ALERT since 2026-12-25",
+      "related": 0,
+      "relatedSources": [],
+      "severity": "ALERT",
+      "title": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks - CNN"
+    }
+  ],
   "fizzled": [
     {
       "note": "On the board 2026-12-25 at ALERT, absent now.",
@@ -26,15 +34,7 @@
       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires"
     }
   ],
-  "newSince": [
-    {
-      "note": "New since 2026-12-25 · now ALERT",
-      "related": 0,
-      "relatedSources": [],
-      "severity": "ALERT",
-      "title": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian"
-    }
-  ],
+  "newSince": [],
   "note": "Compared with the stored board on 2026-12-25.",
   "since": "2026-12-25"
 }

@@ -14256,8 +14256,13 @@
     },
     {
       "date": "2027-01-01",
-      "label": "Jan 1, 2027 12:19 PM CT",
+      "label": "Jan 1, 2027 6:06 PM CT",
       "outlooks": [
+        {
+          "id": "headline:78dc3f59e83717ab",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
         {
           "id": "headline:f362ac9904b01e40",
           "outlook": "First reading. Watch the next 72 hours.",
@@ -14274,8 +14279,23 @@
           "severity": "STANDBY"
         },
         {
+          "id": "headline:f814602ceae6d5f3",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:e5200dac9622b594",
+          "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "neo:f4d05e78c5fba993",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "neo:4b6142492773248d",
+          "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
         {
@@ -14299,17 +14319,32 @@
           "severity": "STANDBY"
         },
         {
+          "id": "neo:36483e469c155190",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
           "id": "clock:bulletin",
           "outlook": "Steady versus yesterday. No 72-hour escalation in the stored record.",
           "severity": "STANDBY"
         },
         {
-          "id": "headline:904a2c1a314da6fe",
+          "id": "headline:ea640b9f9a2ef632",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:4acce02766a3b14e",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "ALERT"
         },
         {
-          "id": "headline:4ee045df77f14b5d",
+          "id": "headline:868d9251177c1f24",
+          "outlook": "First reading. Watch the next 72 hours.",
+          "severity": "STANDBY"
+        },
+        {
+          "id": "headline:934a0a37ea1be502",
           "outlook": "First reading. Watch the next 72 hours.",
           "severity": "STANDBY"
         },
@@ -14325,6 +14360,12 @@
         }
       ],
       "threats": [
+        {
+          "id": "headline:78dc3f59e83717ab",
+          "kind": "cyber",
+          "severity": "STANDBY",
+          "title": "Michigan’s largest circuit court disrupted by cyberattack, jury trials postponed - NBC News"
+        },
         {
           "id": "headline:f362ac9904b01e40",
           "kind": "cyber",
@@ -14344,10 +14385,28 @@
           "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
         },
         {
+          "id": "headline:f814602ceae6d5f3",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "Where things stand as U.S.-Iran tensions rise again - PBS"
+        },
+        {
+          "id": "headline:e5200dac9622b594",
+          "kind": "war-iran",
+          "severity": "STANDBY",
+          "title": "Rubio Says No Need for Major Combat Operations on Iran Given US Economic Campaign - EnergyNow.com"
+        },
+        {
           "id": "neo:f4d05e78c5fba993",
           "kind": "neo",
           "severity": "STANDBY",
           "title": "Close approach 2026 YM3"
+        },
+        {
+          "id": "neo:4b6142492773248d",
+          "kind": "neo",
+          "severity": "STANDBY",
+          "title": "Close approach 2027 AD"
         },
         {
           "id": "neo:2e05f383a6fc4bef",
@@ -14374,22 +14433,40 @@
           "title": "Close approach 2015 DG200"
         },
         {
+          "id": "neo:36483e469c155190",
+          "kind": "neo",
+          "severity": "STANDBY",
+          "title": "Close approach 2027 AB"
+        },
+        {
           "id": "clock:bulletin",
           "kind": "clock",
           "severity": "STANDBY",
           "title": "Doomsday Clock"
         },
         {
-          "id": "headline:904a2c1a314da6fe",
-          "kind": "global",
-          "severity": "ALERT",
-          "title": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian"
-        },
-        {
-          "id": "headline:4ee045df77f14b5d",
+          "id": "headline:ea640b9f9a2ef632",
           "kind": "global",
           "severity": "STANDBY",
-          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations - AP News"
+          "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends - NBC News"
+        },
+        {
+          "id": "headline:4acce02766a3b14e",
+          "kind": "global",
+          "severity": "ALERT",
+          "title": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks - CNN"
+        },
+        {
+          "id": "headline:868d9251177c1f24",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends - Al Jazeera"
+        },
+        {
+          "id": "headline:934a0a37ea1be502",
+          "kind": "global",
+          "severity": "STANDBY",
+          "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations - AP News"
         },
         {
           "id": "infra:bedb374218994423",
@@ -14407,13 +14484,13 @@
       "trends": [
         {
           "category": "tornado",
-          "name": "Tornado Warning",
-          "volume": 3569
+          "name": "southern california tornado warning",
+          "volume": "50000+"
         },
         {
-          "category": "tornado",
-          "name": "tornado warning irvine",
-          "volume": "2000+"
+          "category": "global",
+          "name": "global",
+          "volume": null
         }
       ],
       "triggers": [
